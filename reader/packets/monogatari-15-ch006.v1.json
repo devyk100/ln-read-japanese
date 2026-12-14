@@ -1,0 +1,8104 @@
+{
+  "id": "monogatari-15-ch006",
+  "version": 1,
+  "schema": 1,
+  "title": "００１",
+  "source": "monogatari series/15. Koyomimonogatari.pdf",
+  "sha256": "c2d1e1054c9b58555cb1ae3d72ccf4f1d89b39d32f55e8c3b53be56c283cb512",
+  "pages": [
+    67,
+    68
+  ],
+  "sentences": [
+    {
+      "id": "monogatari-15-ch006.s001",
+      "block": 1,
+      "writingMode": "vertical-rl",
+      "text": "００１",
+      "pages": [
+        67
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "０",
+          "start": 0,
+          "end": 1,
+          "id": "monogatari-15-ch006.s001.w01",
+          "candidates": [
+            {
+              "lemma": "０",
+              "reading": "ゼロ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "０",
+          "start": 1,
+          "end": 2,
+          "id": "monogatari-15-ch006.s001.w02",
+          "candidates": [
+            {
+              "lemma": "０",
+              "reading": "ゼロ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "１",
+          "start": 2,
+          "end": 3,
+          "id": "monogatari-15-ch006.s001.w03",
+          "candidates": [
+            {
+              "lemma": "１",
+              "reading": "イチ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s002",
+      "block": 2,
+      "writingMode": "vertical-rl",
+      "text": "　戦場ヶ原ひたぎと奇縁が生じた五月の初旬、つまりはゴールデンウィークが明けた頃の僕は、まあこれと言って弱音を吐くわけじゃあないが、心身ともに疲れ切っていた。",
+      "pages": [
+        67
+      ],
+      "ruby": [
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "せんじょう"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "reading": "はら"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "戦場ヶ原",
+          "start": 1,
+          "end": 5,
+          "id": "monogatari-15-ch006.s002.w02",
+          "candidates": [
+            {
+              "lemma": "戦場ヶ原",
+              "reading": "センジョウガハラ",
+              "pos": "名詞,固有名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ひ",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s002.w03",
+          "candidates": [
+            {
+              "lemma": "ひる",
+              "reading": "ヒ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-15-ch006.s002.w04",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ぎと",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s002.w05",
+          "candidates": [
+            {
+              "lemma": "ぎと",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "奇縁",
+          "start": 9,
+          "end": 11,
+          "id": "monogatari-15-ch006.s002.w06",
+          "candidates": [
+            {
+              "lemma": "奇縁",
+              "reading": "キエン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 11,
+          "end": 12,
+          "id": "monogatari-15-ch006.s002.w07",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "生じ",
+          "start": 12,
+          "end": 14,
+          "id": "monogatari-15-ch006.s002.w08",
+          "candidates": [
+            {
+              "lemma": "生じる",
+              "reading": "ショウジ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 14,
+          "end": 15,
+          "id": "monogatari-15-ch006.s002.w09",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "五月",
+          "start": 15,
+          "end": 17,
+          "id": "monogatari-15-ch006.s002.w10",
+          "candidates": [
+            {
+              "lemma": "五月",
+              "reading": "ゴガツ",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 17,
+          "end": 18,
+          "id": "monogatari-15-ch006.s002.w11",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "初旬",
+          "start": 18,
+          "end": 20,
+          "id": "monogatari-15-ch006.s002.w12",
+          "candidates": [
+            {
+              "lemma": "初旬",
+              "reading": "ショジュン",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "surface": "つまり",
+          "start": 21,
+          "end": 24,
+          "id": "monogatari-15-ch006.s002.w14",
+          "candidates": [
+            {
+              "lemma": "つまり",
+              "reading": "ツマリ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 24,
+          "end": 25,
+          "id": "monogatari-15-ch006.s002.w15",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ゴールデンウィーク",
+          "start": 25,
+          "end": 34,
+          "id": "monogatari-15-ch006.s002.w16",
+          "candidates": [
+            {
+              "lemma": "ゴールデンウィーク",
+              "reading": "ゴールデンウィーク",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 34,
+          "end": 35,
+          "id": "monogatari-15-ch006.s002.w17",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "明け",
+          "start": 35,
+          "end": 37,
+          "id": "monogatari-15-ch006.s002.w18",
+          "candidates": [
+            {
+              "lemma": "明ける",
+              "reading": "アケ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 37,
+          "end": 38,
+          "id": "monogatari-15-ch006.s002.w19",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "頃",
+          "start": 38,
+          "end": 39,
+          "id": "monogatari-15-ch006.s002.w20",
+          "candidates": [
+            {
+              "lemma": "頃",
+              "reading": "コロ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 39,
+          "end": 40,
+          "id": "monogatari-15-ch006.s002.w21",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "僕",
+          "start": 40,
+          "end": 41,
+          "id": "monogatari-15-ch006.s002.w22",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 41,
+          "end": 42,
+          "id": "monogatari-15-ch006.s002.w23",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 42,
+          "end": 43
+        },
+        {
+          "surface": "まあ",
+          "start": 43,
+          "end": 45,
+          "id": "monogatari-15-ch006.s002.w25",
+          "candidates": [
+            {
+              "lemma": "まあ",
+              "reading": "マア",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "これ",
+          "start": 45,
+          "end": 47,
+          "id": "monogatari-15-ch006.s002.w26",
+          "candidates": [
+            {
+              "lemma": "これ",
+              "reading": "コレ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 47,
+          "end": 48,
+          "id": "monogatari-15-ch006.s002.w27",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "言っ",
+          "start": 48,
+          "end": 50,
+          "id": "monogatari-15-ch006.s002.w28",
+          "candidates": [
+            {
+              "lemma": "言う",
+              "reading": "イッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 50,
+          "end": 51,
+          "id": "monogatari-15-ch006.s002.w29",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "弱音",
+          "start": 51,
+          "end": 53,
+          "id": "monogatari-15-ch006.s002.w30",
+          "candidates": [
+            {
+              "lemma": "弱音",
+              "reading": "ヨワネ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 53,
+          "end": 54,
+          "id": "monogatari-15-ch006.s002.w31",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "吐く",
+          "start": 54,
+          "end": 56,
+          "id": "monogatari-15-ch006.s002.w32",
+          "candidates": [
+            {
+              "lemma": "吐く",
+              "reading": "ハク",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "わけ",
+          "start": 56,
+          "end": 58,
+          "id": "monogatari-15-ch006.s002.w33",
+          "candidates": [
+            {
+              "lemma": "わけ",
+              "reading": "ワケ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "じゃあ",
+          "start": 58,
+          "end": 61,
+          "id": "monogatari-15-ch006.s002.w34",
+          "candidates": [
+            {
+              "lemma": "じゃあ",
+              "reading": "ジャア",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 61,
+          "end": 63,
+          "id": "monogatari-15-ch006.s002.w35",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 63,
+          "end": 64,
+          "id": "monogatari-15-ch006.s002.w36",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 64,
+          "end": 65
+        },
+        {
+          "surface": "心身",
+          "start": 65,
+          "end": 67,
+          "id": "monogatari-15-ch006.s002.w38",
+          "candidates": [
+            {
+              "lemma": "心身",
+              "reading": "シンシン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "とも",
+          "start": 67,
+          "end": 69,
+          "id": "monogatari-15-ch006.s002.w39",
+          "candidates": [
+            {
+              "lemma": "とも",
+              "reading": "トモ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 69,
+          "end": 70,
+          "id": "monogatari-15-ch006.s002.w40",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "疲れ",
+          "start": 70,
+          "end": 72,
+          "id": "monogatari-15-ch006.s002.w41",
+          "candidates": [
+            {
+              "lemma": "疲れる",
+              "reading": "ツカレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "切っ",
+          "start": 72,
+          "end": 74,
+          "id": "monogatari-15-ch006.s002.w42",
+          "candidates": [
+            {
+              "lemma": "切る",
+              "reading": "キッ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 74,
+          "end": 75,
+          "id": "monogatari-15-ch006.s002.w43",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 75,
+          "end": 76,
+          "id": "monogatari-15-ch006.s002.w44",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 76,
+          "end": 77,
+          "id": "monogatari-15-ch006.s002.w45",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 77,
+          "end": 78
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s003",
+      "block": 2,
+      "writingMode": "vertical-rl",
+      "text": "心身ともに疲れ切っていたというか、心身ともに痛めつけられ切っていたというか──とにかく、散々だった。",
+      "pages": [
+        67
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "心身",
+          "start": 0,
+          "end": 2,
+          "id": "monogatari-15-ch006.s003.w01",
+          "candidates": [
+            {
+              "lemma": "心身",
+              "reading": "シンシン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "とも",
+          "start": 2,
+          "end": 4,
+          "id": "monogatari-15-ch006.s003.w02",
+          "candidates": [
+            {
+              "lemma": "とも",
+              "reading": "トモ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 4,
+          "end": 5,
+          "id": "monogatari-15-ch006.s003.w03",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "疲れ",
+          "start": 5,
+          "end": 7,
+          "id": "monogatari-15-ch006.s003.w04",
+          "candidates": [
+            {
+              "lemma": "疲れる",
+              "reading": "ツカレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "切っ",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s003.w05",
+          "candidates": [
+            {
+              "lemma": "切る",
+              "reading": "キッ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-15-ch006.s003.w06",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 10,
+          "end": 11,
+          "id": "monogatari-15-ch006.s003.w07",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 11,
+          "end": 12,
+          "id": "monogatari-15-ch006.s003.w08",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 12,
+          "end": 13,
+          "id": "monogatari-15-ch006.s003.w09",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いう",
+          "start": 13,
+          "end": 15,
+          "id": "monogatari-15-ch006.s003.w10",
+          "candidates": [
+            {
+              "lemma": "いう",
+              "reading": "イウ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "か",
+          "start": 15,
+          "end": 16,
+          "id": "monogatari-15-ch006.s003.w11",
+          "candidates": [
+            {
+              "lemma": "か",
+              "reading": "カ",
+              "pos": "助詞,副助詞／並立助詞／終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "surface": "心身",
+          "start": 17,
+          "end": 19,
+          "id": "monogatari-15-ch006.s003.w13",
+          "candidates": [
+            {
+              "lemma": "心身",
+              "reading": "シンシン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "とも",
+          "start": 19,
+          "end": 21,
+          "id": "monogatari-15-ch006.s003.w14",
+          "candidates": [
+            {
+              "lemma": "とも",
+              "reading": "トモ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 21,
+          "end": 22,
+          "id": "monogatari-15-ch006.s003.w15",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "痛めつけ",
+          "start": 22,
+          "end": 26,
+          "id": "monogatari-15-ch006.s003.w16",
+          "candidates": [
+            {
+              "lemma": "痛めつける",
+              "reading": "イタメツケ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "られ",
+          "start": 26,
+          "end": 28,
+          "id": "monogatari-15-ch006.s003.w17",
+          "candidates": [
+            {
+              "lemma": "られる",
+              "reading": "ラレ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "切っ",
+          "start": 28,
+          "end": 30,
+          "id": "monogatari-15-ch006.s003.w18",
+          "candidates": [
+            {
+              "lemma": "切る",
+              "reading": "キッ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 30,
+          "end": 31,
+          "id": "monogatari-15-ch006.s003.w19",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 31,
+          "end": 32,
+          "id": "monogatari-15-ch006.s003.w20",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 32,
+          "end": 33,
+          "id": "monogatari-15-ch006.s003.w21",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 33,
+          "end": 34,
+          "id": "monogatari-15-ch006.s003.w22",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いう",
+          "start": 34,
+          "end": 36,
+          "id": "monogatari-15-ch006.s003.w23",
+          "candidates": [
+            {
+              "lemma": "いう",
+              "reading": "イウ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "か",
+          "start": 36,
+          "end": 37,
+          "id": "monogatari-15-ch006.s003.w24",
+          "candidates": [
+            {
+              "lemma": "か",
+              "reading": "カ",
+              "pos": "助詞,副助詞／並立助詞／終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 37,
+          "end": 38
+        },
+        {
+          "surface": "─",
+          "start": 38,
+          "end": 39
+        },
+        {
+          "surface": "とにかく",
+          "start": 39,
+          "end": 43,
+          "id": "monogatari-15-ch006.s003.w27",
+          "candidates": [
+            {
+              "lemma": "とにかく",
+              "reading": "トニカク",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 43,
+          "end": 44
+        },
+        {
+          "surface": "散々",
+          "start": 44,
+          "end": 46,
+          "id": "monogatari-15-ch006.s003.w29",
+          "candidates": [
+            {
+              "lemma": "散々",
+              "reading": "サンザン",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だっ",
+          "start": 46,
+          "end": 48,
+          "id": "monogatari-15-ch006.s003.w30",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 48,
+          "end": 49,
+          "id": "monogatari-15-ch006.s003.w31",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 49,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s004",
+      "block": 3,
+      "writingMode": "vertical-rl",
+      "text": "　散々屍々と言うべきか──日常というものが信じられなくなるほど、散々だった。",
+      "pages": [
+        67
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "散々",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s004.w02",
+          "candidates": [
+            {
+              "lemma": "散々",
+              "reading": "サンザン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "屍",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s004.w03",
+          "candidates": [
+            {
+              "lemma": "屍",
+              "reading": "カバネ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "々",
+          "start": 4,
+          "end": 5,
+          "id": "monogatari-15-ch006.s004.w04",
+          "candidates": [
+            {
+              "lemma": "々",
+              "reading": "々",
+              "pos": "記号,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s004.w05",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "言う",
+          "start": 6,
+          "end": 8,
+          "id": "monogatari-15-ch006.s004.w06",
+          "candidates": [
+            {
+              "lemma": "言う",
+              "reading": "イウ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "べき",
+          "start": 8,
+          "end": 10,
+          "id": "monogatari-15-ch006.s004.w07",
+          "candidates": [
+            {
+              "lemma": "べし",
+              "reading": "ベキ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "か",
+          "start": 10,
+          "end": 11,
+          "id": "monogatari-15-ch006.s004.w08",
+          "candidates": [
+            {
+              "lemma": "か",
+              "reading": "カ",
+              "pos": "助詞,副助詞／並立助詞／終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "surface": "─",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "surface": "日常",
+          "start": 13,
+          "end": 15,
+          "id": "monogatari-15-ch006.s004.w11",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 15,
+          "end": 18,
+          "id": "monogatari-15-ch006.s004.w12",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "もの",
+          "start": 18,
+          "end": 20,
+          "id": "monogatari-15-ch006.s004.w13",
+          "candidates": [
+            {
+              "lemma": "もの",
+              "reading": "モノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 20,
+          "end": 21,
+          "id": "monogatari-15-ch006.s004.w14",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "信じ",
+          "start": 21,
+          "end": 23,
+          "id": "monogatari-15-ch006.s004.w15",
+          "candidates": [
+            {
+              "lemma": "信じる",
+              "reading": "シンジ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "られ",
+          "start": 23,
+          "end": 25,
+          "id": "monogatari-15-ch006.s004.w16",
+          "candidates": [
+            {
+              "lemma": "られる",
+              "reading": "ラレ",
+              "pos": "動詞,接尾,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "なく",
+          "start": 25,
+          "end": 27,
+          "id": "monogatari-15-ch006.s004.w17",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナク",
+              "pos": "助動詞,*,*,*",
+              "form": "連用テ接続"
+            }
+          ]
+        },
+        {
+          "surface": "なる",
+          "start": 27,
+          "end": 29,
+          "id": "monogatari-15-ch006.s004.w18",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ほど",
+          "start": 29,
+          "end": 31,
+          "id": "monogatari-15-ch006.s004.w19",
+          "candidates": [
+            {
+              "lemma": "ほど",
+              "reading": "ホド",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 31,
+          "end": 32
+        },
+        {
+          "surface": "散々",
+          "start": 32,
+          "end": 34,
+          "id": "monogatari-15-ch006.s004.w21",
+          "candidates": [
+            {
+              "lemma": "散々",
+              "reading": "サンザン",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だっ",
+          "start": 34,
+          "end": 36,
+          "id": "monogatari-15-ch006.s004.w22",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 36,
+          "end": 37,
+          "id": "monogatari-15-ch006.s004.w23",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 37,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s005",
+      "block": 4,
+      "writingMode": "vertical-rl",
+      "text": "　板子一枚下は地獄──それは船に乗り、海に出る漁師が使うたとえだったはずだが、しかし陸の上でも同じことらしい。",
+      "pages": [
+        67
+      ],
+      "ruby": [
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "いたご"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "板子",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s005.w02",
+          "candidates": [
+            {
+              "lemma": "板子",
+              "reading": "イタゴ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "一",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s005.w03",
+          "candidates": [
+            {
+              "lemma": "一",
+              "reading": "イチ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "枚",
+          "start": 4,
+          "end": 5,
+          "id": "monogatari-15-ch006.s005.w04",
+          "candidates": [
+            {
+              "lemma": "枚",
+              "reading": "マイ",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "下",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s005.w05",
+          "candidates": [
+            {
+              "lemma": "下",
+              "reading": "カ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-15-ch006.s005.w06",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "地獄",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s005.w07",
+          "candidates": [
+            {
+              "lemma": "地獄",
+              "reading": "ジゴク",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "surface": "─",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "surface": "それ",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-15-ch006.s005.w10",
+          "candidates": [
+            {
+              "lemma": "それ",
+              "reading": "ソレ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 13,
+          "end": 14,
+          "id": "monogatari-15-ch006.s005.w11",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "船",
+          "start": 14,
+          "end": 15,
+          "id": "monogatari-15-ch006.s005.w12",
+          "candidates": [
+            {
+              "lemma": "船",
+              "reading": "フネ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 15,
+          "end": 16,
+          "id": "monogatari-15-ch006.s005.w13",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "乗り",
+          "start": 16,
+          "end": 18,
+          "id": "monogatari-15-ch006.s005.w14",
+          "candidates": [
+            {
+              "lemma": "乗る",
+              "reading": "ノリ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 18,
+          "end": 19
+        },
+        {
+          "surface": "海",
+          "start": 19,
+          "end": 20,
+          "id": "monogatari-15-ch006.s005.w16",
+          "candidates": [
+            {
+              "lemma": "海",
+              "reading": "ウミ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 20,
+          "end": 21,
+          "id": "monogatari-15-ch006.s005.w17",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "出る",
+          "start": 21,
+          "end": 23,
+          "id": "monogatari-15-ch006.s005.w18",
+          "candidates": [
+            {
+              "lemma": "出る",
+              "reading": "デル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "漁師",
+          "start": 23,
+          "end": 25,
+          "id": "monogatari-15-ch006.s005.w19",
+          "candidates": [
+            {
+              "lemma": "漁師",
+              "reading": "リョウシ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 25,
+          "end": 26,
+          "id": "monogatari-15-ch006.s005.w20",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "使う",
+          "start": 26,
+          "end": 28,
+          "id": "monogatari-15-ch006.s005.w21",
+          "candidates": [
+            {
+              "lemma": "使う",
+              "reading": "ツカウ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "たとえ",
+          "start": 28,
+          "end": 31,
+          "id": "monogatari-15-ch006.s005.w22",
+          "candidates": [
+            {
+              "lemma": "たとえ",
+              "reading": "タトエ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だっ",
+          "start": 31,
+          "end": 33,
+          "id": "monogatari-15-ch006.s005.w23",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 33,
+          "end": 34,
+          "id": "monogatari-15-ch006.s005.w24",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "はず",
+          "start": 34,
+          "end": 36,
+          "id": "monogatari-15-ch006.s005.w25",
+          "candidates": [
+            {
+              "lemma": "はず",
+              "reading": "ハズ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だ",
+          "start": 36,
+          "end": 37,
+          "id": "monogatari-15-ch006.s005.w26",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 37,
+          "end": 38,
+          "id": "monogatari-15-ch006.s005.w27",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 38,
+          "end": 39
+        },
+        {
+          "surface": "しかし",
+          "start": 39,
+          "end": 42,
+          "id": "monogatari-15-ch006.s005.w29",
+          "candidates": [
+            {
+              "lemma": "しかし",
+              "reading": "シカシ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "陸",
+          "start": 42,
+          "end": 43,
+          "id": "monogatari-15-ch006.s005.w30",
+          "candidates": [
+            {
+              "lemma": "陸",
+              "reading": "リク",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 43,
+          "end": 44,
+          "id": "monogatari-15-ch006.s005.w31",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "上",
+          "start": 44,
+          "end": 45,
+          "id": "monogatari-15-ch006.s005.w32",
+          "candidates": [
+            {
+              "lemma": "上",
+              "reading": "ウエ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "でも",
+          "start": 45,
+          "end": 47,
+          "id": "monogatari-15-ch006.s005.w33",
+          "candidates": [
+            {
+              "lemma": "でも",
+              "reading": "デモ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "同じ",
+          "start": 47,
+          "end": 49,
+          "id": "monogatari-15-ch006.s005.w34",
+          "candidates": [
+            {
+              "lemma": "同じ",
+              "reading": "オナジ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 49,
+          "end": 51,
+          "id": "monogatari-15-ch006.s005.w35",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "らしい",
+          "start": 51,
+          "end": 54,
+          "id": "monogatari-15-ch006.s005.w36",
+          "candidates": [
+            {
+              "lemma": "らしい",
+              "reading": "ラシイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 54,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s006",
+      "block": 5,
+      "writingMode": "vertical-rl",
+      "text": "　地面一枚下は地獄。",
+      "pages": [
+        67
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "地面",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s006.w02",
+          "candidates": [
+            {
+              "lemma": "地面",
+              "reading": "ジメン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "一",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s006.w03",
+          "candidates": [
+            {
+              "lemma": "一",
+              "reading": "イチ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "枚",
+          "start": 4,
+          "end": 5,
+          "id": "monogatari-15-ch006.s006.w04",
+          "candidates": [
+            {
+              "lemma": "枚",
+              "reading": "マイ",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "下",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s006.w05",
+          "candidates": [
+            {
+              "lemma": "下",
+              "reading": "カ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-15-ch006.s006.w06",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "地獄",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s006.w07",
+          "candidates": [
+            {
+              "lemma": "地獄",
+              "reading": "ジゴク",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s007",
+      "block": 6,
+      "writingMode": "vertical-rl",
+      "text": "　普段自分が歩いている地面が、地盤が、どれほど頼りなく、どれほど脆く、壊れやすいものなのか──僕は痛感した。",
+      "pages": [
+        67
+      ],
+      "ruby": [
+        {
+          "start": 32,
+          "end": 33,
+          "reading": "もろ"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "普段",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s007.w02",
+          "candidates": [
+            {
+              "lemma": "普段",
+              "reading": "フダン",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "自分",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-15-ch006.s007.w03",
+          "candidates": [
+            {
+              "lemma": "自分",
+              "reading": "ジブン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s007.w04",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "歩い",
+          "start": 6,
+          "end": 8,
+          "id": "monogatari-15-ch006.s007.w05",
+          "candidates": [
+            {
+              "lemma": "歩く",
+              "reading": "アルイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-15-ch006.s007.w06",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 9,
+          "end": 11,
+          "id": "monogatari-15-ch006.s007.w07",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "地面",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-15-ch006.s007.w08",
+          "candidates": [
+            {
+              "lemma": "地面",
+              "reading": "ジメン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 13,
+          "end": 14,
+          "id": "monogatari-15-ch006.s007.w09",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "surface": "地盤",
+          "start": 15,
+          "end": 17,
+          "id": "monogatari-15-ch006.s007.w11",
+          "candidates": [
+            {
+              "lemma": "地盤",
+              "reading": "ジバン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 17,
+          "end": 18,
+          "id": "monogatari-15-ch006.s007.w12",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 18,
+          "end": 19
+        },
+        {
+          "surface": "どれ",
+          "start": 19,
+          "end": 21,
+          "id": "monogatari-15-ch006.s007.w14",
+          "candidates": [
+            {
+              "lemma": "どれ",
+              "reading": "ドレ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ほど",
+          "start": 21,
+          "end": 23,
+          "id": "monogatari-15-ch006.s007.w15",
+          "candidates": [
+            {
+              "lemma": "ほど",
+              "reading": "ホド",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "頼り",
+          "start": 23,
+          "end": 25,
+          "id": "monogatari-15-ch006.s007.w16",
+          "candidates": [
+            {
+              "lemma": "頼り",
+              "reading": "タヨリ",
+              "pos": "名詞,ナイ形容詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なく",
+          "start": 25,
+          "end": 27,
+          "id": "monogatari-15-ch006.s007.w17",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナク",
+              "pos": "助動詞,*,*,*",
+              "form": "連用テ接続"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "surface": "どれ",
+          "start": 28,
+          "end": 30,
+          "id": "monogatari-15-ch006.s007.w19",
+          "candidates": [
+            {
+              "lemma": "どれ",
+              "reading": "ドレ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ほど",
+          "start": 30,
+          "end": 32,
+          "id": "monogatari-15-ch006.s007.w20",
+          "candidates": [
+            {
+              "lemma": "ほど",
+              "reading": "ホド",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "脆く",
+          "start": 32,
+          "end": 34,
+          "id": "monogatari-15-ch006.s007.w21",
+          "candidates": [
+            {
+              "lemma": "脆い",
+              "reading": "モロク",
+              "pos": "形容詞,自立,*,*",
+              "form": "連用テ接続"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "surface": "壊れ",
+          "start": 35,
+          "end": 37,
+          "id": "monogatari-15-ch006.s007.w23",
+          "candidates": [
+            {
+              "lemma": "壊れる",
+              "reading": "コワレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "やすい",
+          "start": 37,
+          "end": 40,
+          "id": "monogatari-15-ch006.s007.w24",
+          "candidates": [
+            {
+              "lemma": "やすい",
+              "reading": "ヤスイ",
+              "pos": "形容詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "もの",
+          "start": 40,
+          "end": 42,
+          "id": "monogatari-15-ch006.s007.w25",
+          "candidates": [
+            {
+              "lemma": "もの",
+              "reading": "モノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 42,
+          "end": 43,
+          "id": "monogatari-15-ch006.s007.w26",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 43,
+          "end": 44,
+          "id": "monogatari-15-ch006.s007.w27",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "か",
+          "start": 44,
+          "end": 45,
+          "id": "monogatari-15-ch006.s007.w28",
+          "candidates": [
+            {
+              "lemma": "か",
+              "reading": "カ",
+              "pos": "助詞,副助詞／並立助詞／終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 45,
+          "end": 46
+        },
+        {
+          "surface": "─",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "surface": "僕",
+          "start": 47,
+          "end": 48,
+          "id": "monogatari-15-ch006.s007.w31",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 48,
+          "end": 49,
+          "id": "monogatari-15-ch006.s007.w32",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "痛感",
+          "start": 49,
+          "end": 51,
+          "id": "monogatari-15-ch006.s007.w33",
+          "candidates": [
+            {
+              "lemma": "痛感",
+              "reading": "ツウカン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 51,
+          "end": 52,
+          "id": "monogatari-15-ch006.s007.w34",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "シ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 52,
+          "end": 53,
+          "id": "monogatari-15-ch006.s007.w35",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 53,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s008",
+      "block": 7,
+      "writingMode": "vertical-rl",
+      "text": "　痛みと共に感じた。",
+      "pages": [
+        67
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "痛み",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s008.w02",
+          "candidates": [
+            {
+              "lemma": "痛み",
+              "reading": "イタミ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と共に",
+          "start": 3,
+          "end": 6,
+          "id": "monogatari-15-ch006.s008.w03",
+          "candidates": [
+            {
+              "lemma": "と共に",
+              "reading": "トトモニ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "感じ",
+          "start": 6,
+          "end": 8,
+          "id": "monogatari-15-ch006.s008.w04",
+          "candidates": [
+            {
+              "lemma": "感じる",
+              "reading": "カンジ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-15-ch006.s008.w05",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s009",
+      "block": 8,
+      "writingMode": "vertical-rl",
+      "text": "　当たり前のように学校に向かう道や、当たり前のように学校から帰る道すら、当たり前のようにあっさりと崩落するかもしれないという──危ういバランスの上に建立されていることを思い知った。",
+      "pages": [
+        67
+      ],
+      "ruby": [
+        {
+          "start": 74,
+          "end": 76,
+          "reading": "こんりゅう"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "当たり前",
+          "start": 1,
+          "end": 5,
+          "id": "monogatari-15-ch006.s009.w02",
+          "candidates": [
+            {
+              "lemma": "当たり前",
+              "reading": "アタリマエ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s009.w03",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 6,
+          "end": 8,
+          "id": "monogatari-15-ch006.s009.w04",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-15-ch006.s009.w05",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "学校",
+          "start": 9,
+          "end": 11,
+          "id": "monogatari-15-ch006.s009.w06",
+          "candidates": [
+            {
+              "lemma": "学校",
+              "reading": "ガッコウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 11,
+          "end": 12,
+          "id": "monogatari-15-ch006.s009.w07",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "向かう",
+          "start": 12,
+          "end": 15,
+          "id": "monogatari-15-ch006.s009.w08",
+          "candidates": [
+            {
+              "lemma": "向かう",
+              "reading": "ムカウ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "道",
+          "start": 15,
+          "end": 16,
+          "id": "monogatari-15-ch006.s009.w09",
+          "candidates": [
+            {
+              "lemma": "道",
+              "reading": "ミチ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "や",
+          "start": 16,
+          "end": 17,
+          "id": "monogatari-15-ch006.s009.w10",
+          "candidates": [
+            {
+              "lemma": "や",
+              "reading": "ヤ",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 17,
+          "end": 18
+        },
+        {
+          "surface": "当たり前",
+          "start": 18,
+          "end": 22,
+          "id": "monogatari-15-ch006.s009.w12",
+          "candidates": [
+            {
+              "lemma": "当たり前",
+              "reading": "アタリマエ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 22,
+          "end": 23,
+          "id": "monogatari-15-ch006.s009.w13",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 23,
+          "end": 25,
+          "id": "monogatari-15-ch006.s009.w14",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 25,
+          "end": 26,
+          "id": "monogatari-15-ch006.s009.w15",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "学校",
+          "start": 26,
+          "end": 28,
+          "id": "monogatari-15-ch006.s009.w16",
+          "candidates": [
+            {
+              "lemma": "学校",
+              "reading": "ガッコウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 28,
+          "end": 30,
+          "id": "monogatari-15-ch006.s009.w17",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "帰る",
+          "start": 30,
+          "end": 32,
+          "id": "monogatari-15-ch006.s009.w18",
+          "candidates": [
+            {
+              "lemma": "帰る",
+              "reading": "カエル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "道",
+          "start": 32,
+          "end": 33,
+          "id": "monogatari-15-ch006.s009.w19",
+          "candidates": [
+            {
+              "lemma": "道",
+              "reading": "ミチ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "すら",
+          "start": 33,
+          "end": 35,
+          "id": "monogatari-15-ch006.s009.w20",
+          "candidates": [
+            {
+              "lemma": "すら",
+              "reading": "スラ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "surface": "当たり前",
+          "start": 36,
+          "end": 40,
+          "id": "monogatari-15-ch006.s009.w22",
+          "candidates": [
+            {
+              "lemma": "当たり前",
+              "reading": "アタリマエ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 40,
+          "end": 41,
+          "id": "monogatari-15-ch006.s009.w23",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 41,
+          "end": 43,
+          "id": "monogatari-15-ch006.s009.w24",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 43,
+          "end": 44,
+          "id": "monogatari-15-ch006.s009.w25",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "あっさり",
+          "start": 44,
+          "end": 48,
+          "id": "monogatari-15-ch006.s009.w26",
+          "candidates": [
+            {
+              "lemma": "あっさり",
+              "reading": "アッサリ",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 48,
+          "end": 49,
+          "id": "monogatari-15-ch006.s009.w27",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "崩落",
+          "start": 49,
+          "end": 51,
+          "id": "monogatari-15-ch006.s009.w28",
+          "candidates": [
+            {
+              "lemma": "崩落",
+              "reading": "ホウラク",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "する",
+          "start": 51,
+          "end": 53,
+          "id": "monogatari-15-ch006.s009.w29",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "スル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "かも",
+          "start": 53,
+          "end": 55,
+          "id": "monogatari-15-ch006.s009.w30",
+          "candidates": [
+            {
+              "lemma": "かも",
+              "reading": "カモ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "しれ",
+          "start": 55,
+          "end": 57,
+          "id": "monogatari-15-ch006.s009.w31",
+          "candidates": [
+            {
+              "lemma": "しれる",
+              "reading": "シレ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 57,
+          "end": 59,
+          "id": "monogatari-15-ch006.s009.w32",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 59,
+          "end": 62,
+          "id": "monogatari-15-ch006.s009.w33",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "surface": "─",
+          "start": 63,
+          "end": 64
+        },
+        {
+          "surface": "危うい",
+          "start": 64,
+          "end": 67,
+          "id": "monogatari-15-ch006.s009.w36",
+          "candidates": [
+            {
+              "lemma": "危うい",
+              "reading": "アヤウイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "バランス",
+          "start": 67,
+          "end": 71,
+          "id": "monogatari-15-ch006.s009.w37",
+          "candidates": [
+            {
+              "lemma": "バランス",
+              "reading": "バランス",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 71,
+          "end": 72,
+          "id": "monogatari-15-ch006.s009.w38",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "上",
+          "start": 72,
+          "end": 73,
+          "id": "monogatari-15-ch006.s009.w39",
+          "candidates": [
+            {
+              "lemma": "上",
+              "reading": "ウエ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 73,
+          "end": 74,
+          "id": "monogatari-15-ch006.s009.w40",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "建立",
+          "start": 74,
+          "end": 76,
+          "id": "monogatari-15-ch006.s009.w41",
+          "candidates": [
+            {
+              "lemma": "建立",
+              "reading": "コンリュウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "さ",
+          "start": 76,
+          "end": 77,
+          "id": "monogatari-15-ch006.s009.w42",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "サ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然レル接続"
+            }
+          ]
+        },
+        {
+          "surface": "れ",
+          "start": 77,
+          "end": 78,
+          "id": "monogatari-15-ch006.s009.w43",
+          "candidates": [
+            {
+              "lemma": "れる",
+              "reading": "レ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 78,
+          "end": 79,
+          "id": "monogatari-15-ch006.s009.w44",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 79,
+          "end": 81,
+          "id": "monogatari-15-ch006.s009.w45",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 81,
+          "end": 83,
+          "id": "monogatari-15-ch006.s009.w46",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 83,
+          "end": 84,
+          "id": "monogatari-15-ch006.s009.w47",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "思い知っ",
+          "start": 84,
+          "end": 88,
+          "id": "monogatari-15-ch006.s009.w48",
+          "candidates": [
+            {
+              "lemma": "思い知る",
+              "reading": "オモイシッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 88,
+          "end": 89,
+          "id": "monogatari-15-ch006.s009.w49",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 89,
+          "end": 90
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s010",
+      "block": 9,
+      "writingMode": "vertical-rl",
+      "text": "　思い知った？",
+      "pages": [
+        67
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "思い知っ",
+          "start": 1,
+          "end": 5,
+          "id": "monogatari-15-ch006.s010.w02",
+          "candidates": [
+            {
+              "lemma": "思い知る",
+              "reading": "オモイシッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s010.w03",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "？",
+          "start": 6,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s011",
+      "block": 10,
+      "writingMode": "vertical-rl",
+      "text": "　否。",
+      "pages": [
+        68
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "否",
+          "start": 1,
+          "end": 2,
+          "id": "monogatari-15-ch006.s011.w02",
+          "candidates": [
+            {
+              "lemma": "否",
+              "reading": "イナ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 2,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s012",
+      "block": 11,
+      "writingMode": "vertical-rl",
+      "text": "　僕は何も知らない──異形の羽を持つ少女、羽川翼の言い草じゃあないが、しかし僕が知っていると言えるのは、精々、僕が知っていることだけで、そして僕が知っていることと言えば、僕という男の愚かっぷりくらいだった。",
+      "pages": [
+        68
+      ],
+      "ruby": [
+        {
+          "start": 11,
+          "end": 13,
+          "reading": "いぎょう"
+        },
+        {
+          "start": 52,
+          "end": 54,
+          "reading": "せいぜい"
+        },
+        {
+          "start": 91,
+          "end": 92,
+          "reading": "おろ"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "僕",
+          "start": 1,
+          "end": 2,
+          "id": "monogatari-15-ch006.s012.w02",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 2,
+          "end": 3,
+          "id": "monogatari-15-ch006.s012.w03",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "何",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s012.w04",
+          "candidates": [
+            {
+              "lemma": "何",
+              "reading": "ナニ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "も",
+          "start": 4,
+          "end": 5,
+          "id": "monogatari-15-ch006.s012.w05",
+          "candidates": [
+            {
+              "lemma": "も",
+              "reading": "モ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "知ら",
+          "start": 5,
+          "end": 7,
+          "id": "monogatari-15-ch006.s012.w06",
+          "candidates": [
+            {
+              "lemma": "知る",
+              "reading": "シラ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s012.w07",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "surface": "─",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "surface": "異形",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-15-ch006.s012.w10",
+          "candidates": [
+            {
+              "lemma": "異形",
+              "reading": "イギョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 13,
+          "end": 14,
+          "id": "monogatari-15-ch006.s012.w11",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "羽",
+          "start": 14,
+          "end": 15,
+          "id": "monogatari-15-ch006.s012.w12",
+          "candidates": [
+            {
+              "lemma": "羽",
+              "reading": "ハネ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 15,
+          "end": 16,
+          "id": "monogatari-15-ch006.s012.w13",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "持つ",
+          "start": 16,
+          "end": 18,
+          "id": "monogatari-15-ch006.s012.w14",
+          "candidates": [
+            {
+              "lemma": "持つ",
+              "reading": "モツ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "少女",
+          "start": 18,
+          "end": 20,
+          "id": "monogatari-15-ch006.s012.w15",
+          "candidates": [
+            {
+              "lemma": "少女",
+              "reading": "ショウジョ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "surface": "羽川",
+          "start": 21,
+          "end": 23,
+          "id": "monogatari-15-ch006.s012.w17",
+          "candidates": [
+            {
+              "lemma": "羽川",
+              "reading": "ハネカワ",
+              "pos": "名詞,固有名詞,地域,一般",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "翼",
+          "start": 23,
+          "end": 24,
+          "id": "monogatari-15-ch006.s012.w18",
+          "candidates": [
+            {
+              "lemma": "翼",
+              "reading": "ツバサ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 24,
+          "end": 25,
+          "id": "monogatari-15-ch006.s012.w19",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "言い草",
+          "start": 25,
+          "end": 28,
+          "id": "monogatari-15-ch006.s012.w20",
+          "candidates": [
+            {
+              "lemma": "言い草",
+              "reading": "イイグサ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "じゃあ",
+          "start": 28,
+          "end": 31,
+          "id": "monogatari-15-ch006.s012.w21",
+          "candidates": [
+            {
+              "lemma": "じゃあ",
+              "reading": "ジャア",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 31,
+          "end": 33,
+          "id": "monogatari-15-ch006.s012.w22",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 33,
+          "end": 34,
+          "id": "monogatari-15-ch006.s012.w23",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "surface": "しかし",
+          "start": 35,
+          "end": 38,
+          "id": "monogatari-15-ch006.s012.w25",
+          "candidates": [
+            {
+              "lemma": "しかし",
+              "reading": "シカシ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "僕",
+          "start": 38,
+          "end": 39,
+          "id": "monogatari-15-ch006.s012.w26",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 39,
+          "end": 40,
+          "id": "monogatari-15-ch006.s012.w27",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "知っ",
+          "start": 40,
+          "end": 42,
+          "id": "monogatari-15-ch006.s012.w28",
+          "candidates": [
+            {
+              "lemma": "知る",
+              "reading": "シッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 42,
+          "end": 43,
+          "id": "monogatari-15-ch006.s012.w29",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 43,
+          "end": 45,
+          "id": "monogatari-15-ch006.s012.w30",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 45,
+          "end": 46,
+          "id": "monogatari-15-ch006.s012.w31",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "言える",
+          "start": 46,
+          "end": 49,
+          "id": "monogatari-15-ch006.s012.w32",
+          "candidates": [
+            {
+              "lemma": "言える",
+              "reading": "イエル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 49,
+          "end": 50,
+          "id": "monogatari-15-ch006.s012.w33",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 50,
+          "end": 51,
+          "id": "monogatari-15-ch006.s012.w34",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "surface": "精々",
+          "start": 52,
+          "end": 54,
+          "id": "monogatari-15-ch006.s012.w36",
+          "candidates": [
+            {
+              "lemma": "精",
+              "reading": "キヨシ",
+              "pos": "名詞,固有名詞,人名,名",
+              "form": "*"
+            },
+            {
+              "lemma": "々",
+              "reading": "々",
+              "pos": "記号,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "surface": "僕",
+          "start": 55,
+          "end": 56,
+          "id": "monogatari-15-ch006.s012.w38",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 56,
+          "end": 57,
+          "id": "monogatari-15-ch006.s012.w39",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "知っ",
+          "start": 57,
+          "end": 59,
+          "id": "monogatari-15-ch006.s012.w40",
+          "candidates": [
+            {
+              "lemma": "知る",
+              "reading": "シッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 59,
+          "end": 60,
+          "id": "monogatari-15-ch006.s012.w41",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 60,
+          "end": 62,
+          "id": "monogatari-15-ch006.s012.w42",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 62,
+          "end": 64,
+          "id": "monogatari-15-ch006.s012.w43",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だけ",
+          "start": 64,
+          "end": 66,
+          "id": "monogatari-15-ch006.s012.w44",
+          "candidates": [
+            {
+              "lemma": "だけ",
+              "reading": "ダケ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 66,
+          "end": 67,
+          "id": "monogatari-15-ch006.s012.w45",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 67,
+          "end": 68
+        },
+        {
+          "surface": "そして",
+          "start": 68,
+          "end": 71,
+          "id": "monogatari-15-ch006.s012.w47",
+          "candidates": [
+            {
+              "lemma": "そして",
+              "reading": "ソシテ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "僕",
+          "start": 71,
+          "end": 72,
+          "id": "monogatari-15-ch006.s012.w48",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 72,
+          "end": 73,
+          "id": "monogatari-15-ch006.s012.w49",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "知っ",
+          "start": 73,
+          "end": 75,
+          "id": "monogatari-15-ch006.s012.w50",
+          "candidates": [
+            {
+              "lemma": "知る",
+              "reading": "シッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 75,
+          "end": 76,
+          "id": "monogatari-15-ch006.s012.w51",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 76,
+          "end": 78,
+          "id": "monogatari-15-ch006.s012.w52",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 78,
+          "end": 80,
+          "id": "monogatari-15-ch006.s012.w53",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 80,
+          "end": 81,
+          "id": "monogatari-15-ch006.s012.w54",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "言え",
+          "start": 81,
+          "end": 83,
+          "id": "monogatari-15-ch006.s012.w55",
+          "candidates": [
+            {
+              "lemma": "言う",
+              "reading": "イエ",
+              "pos": "動詞,自立,*,*",
+              "form": "仮定形"
+            }
+          ]
+        },
+        {
+          "surface": "ば",
+          "start": 83,
+          "end": 84,
+          "id": "monogatari-15-ch006.s012.w56",
+          "candidates": [
+            {
+              "lemma": "ば",
+              "reading": "バ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 84,
+          "end": 85
+        },
+        {
+          "surface": "僕",
+          "start": 85,
+          "end": 86,
+          "id": "monogatari-15-ch006.s012.w58",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 86,
+          "end": 89,
+          "id": "monogatari-15-ch006.s012.w59",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "男",
+          "start": 89,
+          "end": 90,
+          "id": "monogatari-15-ch006.s012.w60",
+          "candidates": [
+            {
+              "lemma": "男",
+              "reading": "オトコ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 90,
+          "end": 91,
+          "id": "monogatari-15-ch006.s012.w61",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "愚か",
+          "start": 91,
+          "end": 93,
+          "id": "monogatari-15-ch006.s012.w62",
+          "candidates": [
+            {
+              "lemma": "愚か",
+              "reading": "オロカ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "っぷり",
+          "start": 93,
+          "end": 96,
+          "id": "monogatari-15-ch006.s012.w63",
+          "candidates": [
+            {
+              "lemma": "っぷり",
+              "reading": "ップリ",
+              "pos": "名詞,接尾,特殊,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "くらい",
+          "start": 96,
+          "end": 99,
+          "id": "monogatari-15-ch006.s012.w64",
+          "candidates": [
+            {
+              "lemma": "くらい",
+              "reading": "クライ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だっ",
+          "start": 99,
+          "end": 101,
+          "id": "monogatari-15-ch006.s012.w65",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 101,
+          "end": 102,
+          "id": "monogatari-15-ch006.s012.w66",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 102,
+          "end": 103
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s013",
+      "block": 12,
+      "writingMode": "vertical-rl",
+      "text": "　戦場ヶ原ひたぎ。",
+      "pages": [
+        68
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "戦場ヶ原",
+          "start": 1,
+          "end": 5,
+          "id": "monogatari-15-ch006.s013.w02",
+          "candidates": [
+            {
+              "lemma": "戦場ヶ原",
+              "reading": "センジョウガハラ",
+              "pos": "名詞,固有名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ひ",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-15-ch006.s013.w03",
+          "candidates": [
+            {
+              "lemma": "ひる",
+              "reading": "ヒ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-15-ch006.s013.w04",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ぎ",
+          "start": 7,
+          "end": 8,
+          "id": "monogatari-15-ch006.s013.w05",
+          "candidates": [
+            {
+              "lemma": "ぎ",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 8,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s014",
+      "block": 13,
+      "writingMode": "vertical-rl",
+      "text": "　深窓の令嬢と呼ばれたあのクラスメイトならば、しかし、僕がそんな日常の脆さを、身をもって思い知るよりずっと以前から、知っていた。",
+      "pages": [
+        68
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "深窓",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s014.w02",
+          "candidates": [
+            {
+              "lemma": "深窓",
+              "reading": "シンソウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s014.w03",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "令嬢",
+          "start": 4,
+          "end": 6,
+          "id": "monogatari-15-ch006.s014.w04",
+          "candidates": [
+            {
+              "lemma": "令嬢",
+              "reading": "レイジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-15-ch006.s014.w05",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "呼ば",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s014.w06",
+          "candidates": [
+            {
+              "lemma": "呼ぶ",
+              "reading": "ヨバ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "れ",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-15-ch006.s014.w07",
+          "candidates": [
+            {
+              "lemma": "れる",
+              "reading": "レ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 10,
+          "end": 11,
+          "id": "monogatari-15-ch006.s014.w08",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "あの",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-15-ch006.s014.w09",
+          "candidates": [
+            {
+              "lemma": "あの",
+              "reading": "アノ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "クラスメイト",
+          "start": 13,
+          "end": 19,
+          "id": "monogatari-15-ch006.s014.w10",
+          "candidates": [
+            {
+              "lemma": "クラスメイト",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なら",
+          "start": 19,
+          "end": 21,
+          "id": "monogatari-15-ch006.s014.w11",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナラ",
+              "pos": "助動詞,*,*,*",
+              "form": "仮定形"
+            }
+          ]
+        },
+        {
+          "surface": "ば",
+          "start": 21,
+          "end": 22,
+          "id": "monogatari-15-ch006.s014.w12",
+          "candidates": [
+            {
+              "lemma": "ば",
+              "reading": "バ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 22,
+          "end": 23
+        },
+        {
+          "surface": "しかし",
+          "start": 23,
+          "end": 26,
+          "id": "monogatari-15-ch006.s014.w14",
+          "candidates": [
+            {
+              "lemma": "しかし",
+              "reading": "シカシ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 26,
+          "end": 27
+        },
+        {
+          "surface": "僕",
+          "start": 27,
+          "end": 28,
+          "id": "monogatari-15-ch006.s014.w16",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 28,
+          "end": 29,
+          "id": "monogatari-15-ch006.s014.w17",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "そんな",
+          "start": 29,
+          "end": 32,
+          "id": "monogatari-15-ch006.s014.w18",
+          "candidates": [
+            {
+              "lemma": "そんな",
+              "reading": "ソンナ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "日常",
+          "start": 32,
+          "end": 34,
+          "id": "monogatari-15-ch006.s014.w19",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 34,
+          "end": 35,
+          "id": "monogatari-15-ch006.s014.w20",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "脆",
+          "start": 35,
+          "end": 36,
+          "id": "monogatari-15-ch006.s014.w21",
+          "candidates": [
+            {
+              "lemma": "脆い",
+              "reading": "モロ",
+              "pos": "形容詞,自立,*,*",
+              "form": "ガル接続"
+            }
+          ]
+        },
+        {
+          "surface": "さ",
+          "start": 36,
+          "end": 37,
+          "id": "monogatari-15-ch006.s014.w22",
+          "candidates": [
+            {
+              "lemma": "さ",
+              "reading": "サ",
+              "pos": "名詞,接尾,特殊,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 37,
+          "end": 38,
+          "id": "monogatari-15-ch006.s014.w23",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 38,
+          "end": 39
+        },
+        {
+          "surface": "身",
+          "start": 39,
+          "end": 40,
+          "id": "monogatari-15-ch006.s014.w25",
+          "candidates": [
+            {
+              "lemma": "身",
+              "reading": "ミ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 40,
+          "end": 41,
+          "id": "monogatari-15-ch006.s014.w26",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "もっ",
+          "start": 41,
+          "end": 43,
+          "id": "monogatari-15-ch006.s014.w27",
+          "candidates": [
+            {
+              "lemma": "もつ",
+              "reading": "モッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 43,
+          "end": 44,
+          "id": "monogatari-15-ch006.s014.w28",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "思い知る",
+          "start": 44,
+          "end": 48,
+          "id": "monogatari-15-ch006.s014.w29",
+          "candidates": [
+            {
+              "lemma": "思い知る",
+              "reading": "オモイシル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "より",
+          "start": 48,
+          "end": 50,
+          "id": "monogatari-15-ch006.s014.w30",
+          "candidates": [
+            {
+              "lemma": "より",
+              "reading": "ヨリ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ずっと",
+          "start": 50,
+          "end": 53,
+          "id": "monogatari-15-ch006.s014.w31",
+          "candidates": [
+            {
+              "lemma": "ずっと",
+              "reading": "ズット",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "以前",
+          "start": 53,
+          "end": 55,
+          "id": "monogatari-15-ch006.s014.w32",
+          "candidates": [
+            {
+              "lemma": "以前",
+              "reading": "イゼン",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 55,
+          "end": 57,
+          "id": "monogatari-15-ch006.s014.w33",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 57,
+          "end": 58
+        },
+        {
+          "surface": "知っ",
+          "start": 58,
+          "end": 60,
+          "id": "monogatari-15-ch006.s014.w35",
+          "candidates": [
+            {
+              "lemma": "知る",
+              "reading": "シッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 60,
+          "end": 61,
+          "id": "monogatari-15-ch006.s014.w36",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 61,
+          "end": 62,
+          "id": "monogatari-15-ch006.s014.w37",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 62,
+          "end": 63,
+          "id": "monogatari-15-ch006.s014.w38",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 63,
+          "end": 64
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s015",
+      "block": 14,
+      "writingMode": "vertical-rl",
+      "text": "　その生活から、人生から、嫌でも理解せざるを得なかったと表現できるかもしれない──控えめに伝え聞いている彼女の、古びたタイトロープのような半生は、話半分に聞いても恐るべきものがあった。",
+      "pages": [
+        68
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "その",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s015.w02",
+          "candidates": [
+            {
+              "lemma": "その",
+              "reading": "ソノ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "生活",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-15-ch006.s015.w03",
+          "candidates": [
+            {
+              "lemma": "生活",
+              "reading": "セイカツ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 5,
+          "end": 7,
+          "id": "monogatari-15-ch006.s015.w04",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "surface": "人生",
+          "start": 8,
+          "end": 10,
+          "id": "monogatari-15-ch006.s015.w06",
+          "candidates": [
+            {
+              "lemma": "人生",
+              "reading": "ジンセイ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 10,
+          "end": 12,
+          "id": "monogatari-15-ch006.s015.w07",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "surface": "嫌",
+          "start": 13,
+          "end": 14,
+          "id": "monogatari-15-ch006.s015.w09",
+          "candidates": [
+            {
+              "lemma": "嫌",
+              "reading": "イヤ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "でも",
+          "start": 14,
+          "end": 16,
+          "id": "monogatari-15-ch006.s015.w10",
+          "candidates": [
+            {
+              "lemma": "でも",
+              "reading": "デモ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "理解",
+          "start": 16,
+          "end": 18,
+          "id": "monogatari-15-ch006.s015.w11",
+          "candidates": [
+            {
+              "lemma": "理解",
+              "reading": "リカイ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "せ",
+          "start": 18,
+          "end": 19,
+          "id": "monogatari-15-ch006.s015.w12",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "セ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然ヌ接続"
+            }
+          ]
+        },
+        {
+          "surface": "ざる",
+          "start": 19,
+          "end": 21,
+          "id": "monogatari-15-ch006.s015.w13",
+          "candidates": [
+            {
+              "lemma": "ぬ",
+              "reading": "ザル",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 21,
+          "end": 22,
+          "id": "monogatari-15-ch006.s015.w14",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "得",
+          "start": 22,
+          "end": 23,
+          "id": "monogatari-15-ch006.s015.w15",
+          "candidates": [
+            {
+              "lemma": "得る",
+              "reading": "エ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "なかっ",
+          "start": 23,
+          "end": 26,
+          "id": "monogatari-15-ch006.s015.w16",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナカッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 26,
+          "end": 27,
+          "id": "monogatari-15-ch006.s015.w17",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 27,
+          "end": 28,
+          "id": "monogatari-15-ch006.s015.w18",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "表現",
+          "start": 28,
+          "end": 30,
+          "id": "monogatari-15-ch006.s015.w19",
+          "candidates": [
+            {
+              "lemma": "表現",
+              "reading": "ヒョウゲン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "できる",
+          "start": 30,
+          "end": 33,
+          "id": "monogatari-15-ch006.s015.w20",
+          "candidates": [
+            {
+              "lemma": "できる",
+              "reading": "デキル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "かも",
+          "start": 33,
+          "end": 35,
+          "id": "monogatari-15-ch006.s015.w21",
+          "candidates": [
+            {
+              "lemma": "かも",
+              "reading": "カモ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "しれ",
+          "start": 35,
+          "end": 37,
+          "id": "monogatari-15-ch006.s015.w22",
+          "candidates": [
+            {
+              "lemma": "しれる",
+              "reading": "シレ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 37,
+          "end": 39,
+          "id": "monogatari-15-ch006.s015.w23",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 39,
+          "end": 40
+        },
+        {
+          "surface": "─",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "surface": "控えめ",
+          "start": 41,
+          "end": 44,
+          "id": "monogatari-15-ch006.s015.w26",
+          "candidates": [
+            {
+              "lemma": "控えめ",
+              "reading": "ヒカエメ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 44,
+          "end": 45,
+          "id": "monogatari-15-ch006.s015.w27",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "伝え聞い",
+          "start": 45,
+          "end": 49,
+          "id": "monogatari-15-ch006.s015.w28",
+          "candidates": [
+            {
+              "lemma": "伝え聞く",
+              "reading": "ツタエキイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 49,
+          "end": 50,
+          "id": "monogatari-15-ch006.s015.w29",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 50,
+          "end": 52,
+          "id": "monogatari-15-ch006.s015.w30",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "彼女",
+          "start": 52,
+          "end": 54,
+          "id": "monogatari-15-ch006.s015.w31",
+          "candidates": [
+            {
+              "lemma": "彼女",
+              "reading": "カノジョ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 54,
+          "end": 55,
+          "id": "monogatari-15-ch006.s015.w32",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "surface": "古び",
+          "start": 56,
+          "end": 58,
+          "id": "monogatari-15-ch006.s015.w34",
+          "candidates": [
+            {
+              "lemma": "古びる",
+              "reading": "フルビ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 58,
+          "end": 59,
+          "id": "monogatari-15-ch006.s015.w35",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "タイトロープ",
+          "start": 59,
+          "end": 65,
+          "id": "monogatari-15-ch006.s015.w36",
+          "candidates": [
+            {
+              "lemma": "タイトロープ",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 65,
+          "end": 66,
+          "id": "monogatari-15-ch006.s015.w37",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 66,
+          "end": 68,
+          "id": "monogatari-15-ch006.s015.w38",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 68,
+          "end": 69,
+          "id": "monogatari-15-ch006.s015.w39",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "半生",
+          "start": 69,
+          "end": 71,
+          "id": "monogatari-15-ch006.s015.w40",
+          "candidates": [
+            {
+              "lemma": "半生",
+              "reading": "ハンセイ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 71,
+          "end": 72,
+          "id": "monogatari-15-ch006.s015.w41",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "surface": "話半分",
+          "start": 73,
+          "end": 76,
+          "id": "monogatari-15-ch006.s015.w43",
+          "candidates": [
+            {
+              "lemma": "話半分",
+              "reading": "ハナシハンブン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 76,
+          "end": 77,
+          "id": "monogatari-15-ch006.s015.w44",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "聞い",
+          "start": 77,
+          "end": 79,
+          "id": "monogatari-15-ch006.s015.w45",
+          "candidates": [
+            {
+              "lemma": "聞く",
+              "reading": "キイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 79,
+          "end": 80,
+          "id": "monogatari-15-ch006.s015.w46",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "も",
+          "start": 80,
+          "end": 81,
+          "id": "monogatari-15-ch006.s015.w47",
+          "candidates": [
+            {
+              "lemma": "も",
+              "reading": "モ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "恐る",
+          "start": 81,
+          "end": 83,
+          "id": "monogatari-15-ch006.s015.w48",
+          "candidates": [
+            {
+              "lemma": "恐る",
+              "reading": "オソレル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "べき",
+          "start": 83,
+          "end": 85,
+          "id": "monogatari-15-ch006.s015.w49",
+          "candidates": [
+            {
+              "lemma": "べし",
+              "reading": "ベキ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "もの",
+          "start": 85,
+          "end": 87,
+          "id": "monogatari-15-ch006.s015.w50",
+          "candidates": [
+            {
+              "lemma": "もの",
+              "reading": "モノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 87,
+          "end": 88,
+          "id": "monogatari-15-ch006.s015.w51",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "あっ",
+          "start": 88,
+          "end": 90,
+          "id": "monogatari-15-ch006.s015.w52",
+          "candidates": [
+            {
+              "lemma": "ある",
+              "reading": "アッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 90,
+          "end": 91,
+          "id": "monogatari-15-ch006.s015.w53",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 91,
+          "end": 92
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s016",
+      "block": 14,
+      "writingMode": "vertical-rl",
+      "text": "「日常と非日常の間に壁がある、みたいな考えかたがそもそも間違っているのよ──もちろん、日常と非日常は区別しなければならないけれど、そうでなければ生きていけないけれど、でも、そことそこは地続きであって──こなたとかなたは、繋がっている」",
+      "pages": [
+        68
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "「",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "日常",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s016.w02",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s016.w03",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "非",
+          "start": 4,
+          "end": 5,
+          "id": "monogatari-15-ch006.s016.w04",
+          "candidates": [
+            {
+              "lemma": "非",
+              "reading": "ヒ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "日常",
+          "start": 5,
+          "end": 7,
+          "id": "monogatari-15-ch006.s016.w05",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 7,
+          "end": 8,
+          "id": "monogatari-15-ch006.s016.w06",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "間",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-15-ch006.s016.w07",
+          "candidates": [
+            {
+              "lemma": "間",
+              "reading": "マ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-15-ch006.s016.w08",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "壁",
+          "start": 10,
+          "end": 11,
+          "id": "monogatari-15-ch006.s016.w09",
+          "candidates": [
+            {
+              "lemma": "壁",
+              "reading": "カベ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 11,
+          "end": 12,
+          "id": "monogatari-15-ch006.s016.w10",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ある",
+          "start": 12,
+          "end": 14,
+          "id": "monogatari-15-ch006.s016.w11",
+          "candidates": [
+            {
+              "lemma": "ある",
+              "reading": "アル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "surface": "みたい",
+          "start": 15,
+          "end": 18,
+          "id": "monogatari-15-ch006.s016.w13",
+          "candidates": [
+            {
+              "lemma": "みたい",
+              "reading": "ミタイ",
+              "pos": "名詞,非自立,形容動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 18,
+          "end": 19,
+          "id": "monogatari-15-ch006.s016.w14",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "考え",
+          "start": 19,
+          "end": 21,
+          "id": "monogatari-15-ch006.s016.w15",
+          "candidates": [
+            {
+              "lemma": "考え",
+              "reading": "カンガエ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "かた",
+          "start": 21,
+          "end": 23,
+          "id": "monogatari-15-ch006.s016.w16",
+          "candidates": [
+            {
+              "lemma": "かた",
+              "reading": "カタ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 23,
+          "end": 24,
+          "id": "monogatari-15-ch006.s016.w17",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "そもそも",
+          "start": 24,
+          "end": 28,
+          "id": "monogatari-15-ch006.s016.w18",
+          "candidates": [
+            {
+              "lemma": "そもそも",
+              "reading": "ソモソモ",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "間違っ",
+          "start": 28,
+          "end": 31,
+          "id": "monogatari-15-ch006.s016.w19",
+          "candidates": [
+            {
+              "lemma": "間違う",
+              "reading": "マチガッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 31,
+          "end": 32,
+          "id": "monogatari-15-ch006.s016.w20",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 32,
+          "end": 34,
+          "id": "monogatari-15-ch006.s016.w21",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 34,
+          "end": 35,
+          "id": "monogatari-15-ch006.s016.w22",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "よ",
+          "start": 35,
+          "end": 36,
+          "id": "monogatari-15-ch006.s016.w23",
+          "candidates": [
+            {
+              "lemma": "よ",
+              "reading": "ヨ",
+              "pos": "助詞,終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "surface": "─",
+          "start": 37,
+          "end": 38
+        },
+        {
+          "surface": "もちろん",
+          "start": 38,
+          "end": 42,
+          "id": "monogatari-15-ch006.s016.w26",
+          "candidates": [
+            {
+              "lemma": "もちろん",
+              "reading": "モチロン",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 42,
+          "end": 43
+        },
+        {
+          "surface": "日常",
+          "start": 43,
+          "end": 45,
+          "id": "monogatari-15-ch006.s016.w28",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 45,
+          "end": 46,
+          "id": "monogatari-15-ch006.s016.w29",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "非",
+          "start": 46,
+          "end": 47,
+          "id": "monogatari-15-ch006.s016.w30",
+          "candidates": [
+            {
+              "lemma": "非",
+              "reading": "ヒ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "日常",
+          "start": 47,
+          "end": 49,
+          "id": "monogatari-15-ch006.s016.w31",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 49,
+          "end": 50,
+          "id": "monogatari-15-ch006.s016.w32",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "区別",
+          "start": 50,
+          "end": 52,
+          "id": "monogatari-15-ch006.s016.w33",
+          "candidates": [
+            {
+              "lemma": "区別",
+              "reading": "クベツ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 52,
+          "end": 53,
+          "id": "monogatari-15-ch006.s016.w34",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "シ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "なけれ",
+          "start": 53,
+          "end": 56,
+          "id": "monogatari-15-ch006.s016.w35",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナケレ",
+              "pos": "助動詞,*,*,*",
+              "form": "仮定形"
+            }
+          ]
+        },
+        {
+          "surface": "ば",
+          "start": 56,
+          "end": 57,
+          "id": "monogatari-15-ch006.s016.w36",
+          "candidates": [
+            {
+              "lemma": "ば",
+              "reading": "バ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なら",
+          "start": 57,
+          "end": 59,
+          "id": "monogatari-15-ch006.s016.w37",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナラ",
+              "pos": "動詞,非自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 59,
+          "end": 61,
+          "id": "monogatari-15-ch006.s016.w38",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "けれど",
+          "start": 61,
+          "end": 64,
+          "id": "monogatari-15-ch006.s016.w39",
+          "candidates": [
+            {
+              "lemma": "けれど",
+              "reading": "ケレド",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 64,
+          "end": 65
+        },
+        {
+          "surface": "そう",
+          "start": 65,
+          "end": 67,
+          "id": "monogatari-15-ch006.s016.w41",
+          "candidates": [
+            {
+              "lemma": "そう",
+              "reading": "ソウ",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 67,
+          "end": 68,
+          "id": "monogatari-15-ch006.s016.w42",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "なけれ",
+          "start": 68,
+          "end": 71,
+          "id": "monogatari-15-ch006.s016.w43",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナケレ",
+              "pos": "助動詞,*,*,*",
+              "form": "仮定形"
+            }
+          ]
+        },
+        {
+          "surface": "ば",
+          "start": 71,
+          "end": 72,
+          "id": "monogatari-15-ch006.s016.w44",
+          "candidates": [
+            {
+              "lemma": "ば",
+              "reading": "バ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "生き",
+          "start": 72,
+          "end": 74,
+          "id": "monogatari-15-ch006.s016.w45",
+          "candidates": [
+            {
+              "lemma": "生きる",
+              "reading": "イキ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 74,
+          "end": 75,
+          "id": "monogatari-15-ch006.s016.w46",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いけ",
+          "start": 75,
+          "end": 77,
+          "id": "monogatari-15-ch006.s016.w47",
+          "candidates": [
+            {
+              "lemma": "いける",
+              "reading": "イケ",
+              "pos": "動詞,非自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 77,
+          "end": 79,
+          "id": "monogatari-15-ch006.s016.w48",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "けれど",
+          "start": 79,
+          "end": 82,
+          "id": "monogatari-15-ch006.s016.w49",
+          "candidates": [
+            {
+              "lemma": "けれど",
+              "reading": "ケレド",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "surface": "でも",
+          "start": 83,
+          "end": 85,
+          "id": "monogatari-15-ch006.s016.w51",
+          "candidates": [
+            {
+              "lemma": "でも",
+              "reading": "デモ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 85,
+          "end": 86
+        },
+        {
+          "surface": "そこ",
+          "start": 86,
+          "end": 88,
+          "id": "monogatari-15-ch006.s016.w53",
+          "candidates": [
+            {
+              "lemma": "そこ",
+              "reading": "ソコ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 88,
+          "end": 89,
+          "id": "monogatari-15-ch006.s016.w54",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "そこ",
+          "start": 89,
+          "end": 91,
+          "id": "monogatari-15-ch006.s016.w55",
+          "candidates": [
+            {
+              "lemma": "そこ",
+              "reading": "ソコ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 91,
+          "end": 92,
+          "id": "monogatari-15-ch006.s016.w56",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "地続き",
+          "start": 92,
+          "end": 95,
+          "id": "monogatari-15-ch006.s016.w57",
+          "candidates": [
+            {
+              "lemma": "地続き",
+              "reading": "ジツヅキ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 95,
+          "end": 96,
+          "id": "monogatari-15-ch006.s016.w58",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "あっ",
+          "start": 96,
+          "end": 98,
+          "id": "monogatari-15-ch006.s016.w59",
+          "candidates": [
+            {
+              "lemma": "ある",
+              "reading": "アッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 98,
+          "end": 99,
+          "id": "monogatari-15-ch006.s016.w60",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 99,
+          "end": 100
+        },
+        {
+          "surface": "─",
+          "start": 100,
+          "end": 101
+        },
+        {
+          "surface": "こ",
+          "start": 101,
+          "end": 102,
+          "id": "monogatari-15-ch006.s016.w63",
+          "candidates": [
+            {
+              "lemma": "くる",
+              "reading": "コ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 102,
+          "end": 103,
+          "id": "monogatari-15-ch006.s016.w64",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "ガル接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 103,
+          "end": 104,
+          "id": "monogatari-15-ch006.s016.w65",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 104,
+          "end": 105,
+          "id": "monogatari-15-ch006.s016.w66",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "かなた",
+          "start": 105,
+          "end": 108,
+          "id": "monogatari-15-ch006.s016.w67",
+          "candidates": [
+            {
+              "lemma": "かなた",
+              "reading": "カナタ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 108,
+          "end": 109,
+          "id": "monogatari-15-ch006.s016.w68",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 109,
+          "end": 110
+        },
+        {
+          "surface": "繋がっ",
+          "start": 110,
+          "end": 113,
+          "id": "monogatari-15-ch006.s016.w70",
+          "candidates": [
+            {
+              "lemma": "繋がる",
+              "reading": "ツナガッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 113,
+          "end": 114,
+          "id": "monogatari-15-ch006.s016.w71",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 114,
+          "end": 116,
+          "id": "monogatari-15-ch006.s016.w72",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "」",
+          "start": 116,
+          "end": 117
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s017",
+      "block": 15,
+      "writingMode": "vertical-rl",
+      "text": "　彼女は淡々と、平坦で平淡な、何の感情もこもっていないような口調で言うのだった。",
+      "pages": [
+        68
+      ],
+      "ruby": [
+        {
+          "start": 4,
+          "end": 6,
+          "reading": "たんたん"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "reading": "へいたん"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "彼女",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s017.w02",
+          "candidates": [
+            {
+              "lemma": "彼女",
+              "reading": "カノジョ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s017.w03",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "淡々",
+          "start": 4,
+          "end": 6,
+          "id": "monogatari-15-ch006.s017.w04",
+          "candidates": [
+            {
+              "lemma": "淡々",
+              "reading": "タンタン",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-15-ch006.s017.w05",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "surface": "平坦",
+          "start": 8,
+          "end": 10,
+          "id": "monogatari-15-ch006.s017.w07",
+          "candidates": [
+            {
+              "lemma": "平坦",
+              "reading": "ヘイタン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 10,
+          "end": 11,
+          "id": "monogatari-15-ch006.s017.w08",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "平淡",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-15-ch006.s017.w09",
+          "candidates": [
+            {
+              "lemma": "平淡",
+              "reading": "ヘイタン",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 13,
+          "end": 14,
+          "id": "monogatari-15-ch006.s017.w10",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "surface": "何",
+          "start": 15,
+          "end": 16,
+          "id": "monogatari-15-ch006.s017.w12",
+          "candidates": [
+            {
+              "lemma": "何",
+              "reading": "ナニ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 16,
+          "end": 17,
+          "id": "monogatari-15-ch006.s017.w13",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "感情",
+          "start": 17,
+          "end": 19,
+          "id": "monogatari-15-ch006.s017.w14",
+          "candidates": [
+            {
+              "lemma": "感情",
+              "reading": "カンジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "も",
+          "start": 19,
+          "end": 20,
+          "id": "monogatari-15-ch006.s017.w15",
+          "candidates": [
+            {
+              "lemma": "も",
+              "reading": "モ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "こもっ",
+          "start": 20,
+          "end": 23,
+          "id": "monogatari-15-ch006.s017.w16",
+          "candidates": [
+            {
+              "lemma": "こもる",
+              "reading": "コモッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 23,
+          "end": 24,
+          "id": "monogatari-15-ch006.s017.w17",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 24,
+          "end": 25,
+          "id": "monogatari-15-ch006.s017.w18",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 25,
+          "end": 27,
+          "id": "monogatari-15-ch006.s017.w19",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 27,
+          "end": 29,
+          "id": "monogatari-15-ch006.s017.w20",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 29,
+          "end": 30,
+          "id": "monogatari-15-ch006.s017.w21",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "口調",
+          "start": 30,
+          "end": 32,
+          "id": "monogatari-15-ch006.s017.w22",
+          "candidates": [
+            {
+              "lemma": "口調",
+              "reading": "クチョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 32,
+          "end": 33,
+          "id": "monogatari-15-ch006.s017.w23",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "言う",
+          "start": 33,
+          "end": 35,
+          "id": "monogatari-15-ch006.s017.w24",
+          "candidates": [
+            {
+              "lemma": "言う",
+              "reading": "イウ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 35,
+          "end": 36,
+          "id": "monogatari-15-ch006.s017.w25",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だっ",
+          "start": 36,
+          "end": 38,
+          "id": "monogatari-15-ch006.s017.w26",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 38,
+          "end": 39,
+          "id": "monogatari-15-ch006.s017.w27",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 39,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s018",
+      "block": 15,
+      "writingMode": "vertical-rl",
+      "text": "「上と下ということもない──日常から非日常に落ちるということもないし、非日常から日常に這い上がるということでもない。",
+      "pages": [
+        68
+      ],
+      "ruby": [
+        {
+          "start": 43,
+          "end": 44,
+          "reading": "は"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "「",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "上と下",
+          "start": 1,
+          "end": 4,
+          "id": "monogatari-15-ch006.s018.w02",
+          "candidates": [
+            {
+              "lemma": "上と下",
+              "reading": "ウエトシタ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 4,
+          "end": 7,
+          "id": "monogatari-15-ch006.s018.w03",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s018.w04",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "も",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-15-ch006.s018.w05",
+          "candidates": [
+            {
+              "lemma": "も",
+              "reading": "モ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 10,
+          "end": 12,
+          "id": "monogatari-15-ch006.s018.w06",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "surface": "─",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "surface": "日常",
+          "start": 14,
+          "end": 16,
+          "id": "monogatari-15-ch006.s018.w09",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 16,
+          "end": 18,
+          "id": "monogatari-15-ch006.s018.w10",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "非",
+          "start": 18,
+          "end": 19,
+          "id": "monogatari-15-ch006.s018.w11",
+          "candidates": [
+            {
+              "lemma": "非",
+              "reading": "ヒ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "日常",
+          "start": 19,
+          "end": 21,
+          "id": "monogatari-15-ch006.s018.w12",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 21,
+          "end": 22,
+          "id": "monogatari-15-ch006.s018.w13",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "落ちる",
+          "start": 22,
+          "end": 25,
+          "id": "monogatari-15-ch006.s018.w14",
+          "candidates": [
+            {
+              "lemma": "落ちる",
+              "reading": "オチル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 25,
+          "end": 28,
+          "id": "monogatari-15-ch006.s018.w15",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 28,
+          "end": 30,
+          "id": "monogatari-15-ch006.s018.w16",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "も",
+          "start": 30,
+          "end": 31,
+          "id": "monogatari-15-ch006.s018.w17",
+          "candidates": [
+            {
+              "lemma": "も",
+              "reading": "モ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 31,
+          "end": 33,
+          "id": "monogatari-15-ch006.s018.w18",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 33,
+          "end": 34,
+          "id": "monogatari-15-ch006.s018.w19",
+          "candidates": [
+            {
+              "lemma": "し",
+              "reading": "シ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "surface": "非",
+          "start": 35,
+          "end": 36,
+          "id": "monogatari-15-ch006.s018.w21",
+          "candidates": [
+            {
+              "lemma": "非",
+              "reading": "ヒ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "日常",
+          "start": 36,
+          "end": 38,
+          "id": "monogatari-15-ch006.s018.w22",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 38,
+          "end": 40,
+          "id": "monogatari-15-ch006.s018.w23",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "日常",
+          "start": 40,
+          "end": 42,
+          "id": "monogatari-15-ch006.s018.w24",
+          "candidates": [
+            {
+              "lemma": "日常",
+              "reading": "ニチジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 42,
+          "end": 43,
+          "id": "monogatari-15-ch006.s018.w25",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "這い",
+          "start": 43,
+          "end": 45,
+          "id": "monogatari-15-ch006.s018.w26",
+          "candidates": [
+            {
+              "lemma": "這う",
+              "reading": "ハイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "上がる",
+          "start": 45,
+          "end": 48,
+          "id": "monogatari-15-ch006.s018.w27",
+          "candidates": [
+            {
+              "lemma": "上がる",
+              "reading": "アガル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 48,
+          "end": 51,
+          "id": "monogatari-15-ch006.s018.w28",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 51,
+          "end": 53,
+          "id": "monogatari-15-ch006.s018.w29",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 53,
+          "end": 54,
+          "id": "monogatari-15-ch006.s018.w30",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "も",
+          "start": 54,
+          "end": 55,
+          "id": "monogatari-15-ch006.s018.w31",
+          "candidates": [
+            {
+              "lemma": "も",
+              "reading": "モ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 55,
+          "end": 57,
+          "id": "monogatari-15-ch006.s018.w32",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 57,
+          "end": 58
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s019",
+      "block": 15,
+      "writingMode": "vertical-rl",
+      "text": "歩いていたら、ふと違う場所に、ふと知らない場所にいる、みたいなもの──」",
+      "pages": [
+        68
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "歩い",
+          "start": 0,
+          "end": 2,
+          "id": "monogatari-15-ch006.s019.w01",
+          "candidates": [
+            {
+              "lemma": "歩く",
+              "reading": "アルイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 2,
+          "end": 3,
+          "id": "monogatari-15-ch006.s019.w02",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s019.w03",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "たら",
+          "start": 4,
+          "end": 6,
+          "id": "monogatari-15-ch006.s019.w04",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タラ",
+              "pos": "助動詞,*,*,*",
+              "form": "仮定形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "surface": "ふと",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-15-ch006.s019.w06",
+          "candidates": [
+            {
+              "lemma": "ふと",
+              "reading": "フト",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "違う",
+          "start": 9,
+          "end": 11,
+          "id": "monogatari-15-ch006.s019.w07",
+          "candidates": [
+            {
+              "lemma": "違う",
+              "reading": "チガウ",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "場所",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-15-ch006.s019.w08",
+          "candidates": [
+            {
+              "lemma": "場所",
+              "reading": "バショ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 13,
+          "end": 14,
+          "id": "monogatari-15-ch006.s019.w09",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "surface": "ふと",
+          "start": 15,
+          "end": 17,
+          "id": "monogatari-15-ch006.s019.w11",
+          "candidates": [
+            {
+              "lemma": "ふと",
+              "reading": "フト",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "知ら",
+          "start": 17,
+          "end": 19,
+          "id": "monogatari-15-ch006.s019.w12",
+          "candidates": [
+            {
+              "lemma": "知る",
+              "reading": "シラ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 19,
+          "end": 21,
+          "id": "monogatari-15-ch006.s019.w13",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "場所",
+          "start": 21,
+          "end": 23,
+          "id": "monogatari-15-ch006.s019.w14",
+          "candidates": [
+            {
+              "lemma": "場所",
+              "reading": "バショ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 23,
+          "end": 24,
+          "id": "monogatari-15-ch006.s019.w15",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 24,
+          "end": 26,
+          "id": "monogatari-15-ch006.s019.w16",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 26,
+          "end": 27
+        },
+        {
+          "surface": "みたい",
+          "start": 27,
+          "end": 30,
+          "id": "monogatari-15-ch006.s019.w18",
+          "candidates": [
+            {
+              "lemma": "みたい",
+              "reading": "ミタイ",
+              "pos": "名詞,非自立,形容動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 30,
+          "end": 31,
+          "id": "monogatari-15-ch006.s019.w19",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "もの",
+          "start": 31,
+          "end": 33,
+          "id": "monogatari-15-ch006.s019.w20",
+          "candidates": [
+            {
+              "lemma": "もの",
+              "reading": "モノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "surface": "─",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "surface": "」",
+          "start": 35,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s020",
+      "block": 16,
+      "writingMode": "vertical-rl",
+      "text": "　道を踏み外す、みたいなものだろうか。",
+      "pages": [
+        68
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "道",
+          "start": 1,
+          "end": 2,
+          "id": "monogatari-15-ch006.s020.w02",
+          "candidates": [
+            {
+              "lemma": "道",
+              "reading": "ミチ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 2,
+          "end": 3,
+          "id": "monogatari-15-ch006.s020.w03",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "踏み外す",
+          "start": 3,
+          "end": 7,
+          "id": "monogatari-15-ch006.s020.w04",
+          "candidates": [
+            {
+              "lemma": "踏み外す",
+              "reading": "フミハズス",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "surface": "みたい",
+          "start": 8,
+          "end": 11,
+          "id": "monogatari-15-ch006.s020.w06",
+          "candidates": [
+            {
+              "lemma": "みたい",
+              "reading": "ミタイ",
+              "pos": "名詞,非自立,形容動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 11,
+          "end": 12,
+          "id": "monogatari-15-ch006.s020.w07",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "もの",
+          "start": 12,
+          "end": 14,
+          "id": "monogatari-15-ch006.s020.w08",
+          "candidates": [
+            {
+              "lemma": "もの",
+              "reading": "モノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だろ",
+          "start": 14,
+          "end": 16,
+          "id": "monogatari-15-ch006.s020.w09",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダロ",
+              "pos": "助動詞,*,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "う",
+          "start": 16,
+          "end": 17,
+          "id": "monogatari-15-ch006.s020.w10",
+          "candidates": [
+            {
+              "lemma": "う",
+              "reading": "ウ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "か",
+          "start": 17,
+          "end": 18,
+          "id": "monogatari-15-ch006.s020.w11",
+          "candidates": [
+            {
+              "lemma": "か",
+              "reading": "カ",
+              "pos": "助詞,副助詞／並立助詞／終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 18,
+          "end": 19
+        }
+      ]
+    },
+    {
+      "id": "monogatari-15-ch006.s021",
+      "block": 17,
+      "writingMode": "vertical-rl",
+      "text": "　歩道を歩いていたら、ふと、知らないうちに車道に出てしまっていたとか──まあ、比喩としては納得できそうな話だった。",
+      "pages": [
+        68
+      ],
+      "ruby": [
+        {
+          "start": 39,
+          "end": 40,
+          "reading": "ひ"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "reading": "ゆ"
+        },
+        {
+          "start": 45,
+          "end": 47,
+          "reading": "なっとく"
+        }
+      ],
+      "tokens": [
+        {
+          "surface": "　",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "歩道",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-15-ch006.s021.w02",
+          "candidates": [
+            {
+              "lemma": "歩道",
+              "reading": "ホドウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-15-ch006.s021.w03",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "歩い",
+          "start": 4,
+          "end": 6,
+          "id": "monogatari-15-ch006.s021.w04",
+          "candidates": [
+            {
+              "lemma": "歩く",
+              "reading": "アルイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-15-ch006.s021.w05",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 7,
+          "end": 8,
+          "id": "monogatari-15-ch006.s021.w06",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "たら",
+          "start": 8,
+          "end": 10,
+          "id": "monogatari-15-ch006.s021.w07",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タラ",
+              "pos": "助動詞,*,*,*",
+              "form": "仮定形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "surface": "ふと",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-15-ch006.s021.w09",
+          "candidates": [
+            {
+              "lemma": "ふと",
+              "reading": "フト",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "surface": "知ら",
+          "start": 14,
+          "end": 16,
+          "id": "monogatari-15-ch006.s021.w11",
+          "candidates": [
+            {
+              "lemma": "知る",
+              "reading": "シラ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 16,
+          "end": 18,
+          "id": "monogatari-15-ch006.s021.w12",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "うち",
+          "start": 18,
+          "end": 20,
+          "id": "monogatari-15-ch006.s021.w13",
+          "candidates": [
+            {
+              "lemma": "うち",
+              "reading": "ウチ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 20,
+          "end": 21,
+          "id": "monogatari-15-ch006.s021.w14",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "車道",
+          "start": 21,
+          "end": 23,
+          "id": "monogatari-15-ch006.s021.w15",
+          "candidates": [
+            {
+              "lemma": "車道",
+              "reading": "シャドウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 23,
+          "end": 24,
+          "id": "monogatari-15-ch006.s021.w16",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "出",
+          "start": 24,
+          "end": 25,
+          "id": "monogatari-15-ch006.s021.w17",
+          "candidates": [
+            {
+              "lemma": "出る",
+              "reading": "デ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 25,
+          "end": 26,
+          "id": "monogatari-15-ch006.s021.w18",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "しまっ",
+          "start": 26,
+          "end": 29,
+          "id": "monogatari-15-ch006.s021.w19",
+          "candidates": [
+            {
+              "lemma": "しまう",
+              "reading": "シマッ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 29,
+          "end": 30,
+          "id": "monogatari-15-ch006.s021.w20",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 30,
+          "end": 31,
+          "id": "monogatari-15-ch006.s021.w21",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 31,
+          "end": 32,
+          "id": "monogatari-15-ch006.s021.w22",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "とか",
+          "start": 32,
+          "end": 34,
+          "id": "monogatari-15-ch006.s021.w23",
+          "candidates": [
+            {
+              "lemma": "とか",
+              "reading": "トカ",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "─",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "surface": "─",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "surface": "まあ",
+          "start": 36,
+          "end": 38,
+          "id": "monogatari-15-ch006.s021.w26",
+          "candidates": [
+            {
+              "lemma": "まあ",
+              "reading": "マア",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 38,
+          "end": 39
+        },
+        {
+          "surface": "比喩",
+          "start": 39,
+          "end": 41,
+          "id": "monogatari-15-ch006.s021.w28",
+          "candidates": [
+            {
+              "lemma": "比喩",
+              "reading": "ヒユ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "として",
+          "start": 41,
+          "end": 44,
+          "id": "monogatari-15-ch006.s021.w29",
+          "candidates": [
+            {
+              "lemma": "として",
+              "reading": "トシテ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 44,
+          "end": 45,
+          "id": "monogatari-15-ch006.s021.w30",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "納得",
+          "start": 45,
+          "end": 47,
+          "id": "monogatari-15-ch006.s021.w31",
+          "candidates": [
+            {
+              "lemma": "納得",
+              "reading": "ナットク",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "でき",
+          "start": 47,
+          "end": 49,
+          "id": "monogatari-15-ch006.s021.w32",
+          "candidates": [
+            {
+              "lemma": "できる",
+              "reading": "デキ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "そう",
+          "start": 49,
+          "end": 51,
+          "id": "monogatari-15-ch006.s021.w33",
+          "candidates": [
+            {
+              "lemma": "そう",
+              "reading": "ソウ",
+              "pos": "名詞,接尾,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 51,
+          "end": 52,
+          "id": "monogatari-15-ch006.s021.w34",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "話",
+          "start": 52,
+          "end": 53,
+          "id": "monogatari-15-ch006.s021.w35",
+          "candidates": [
+            {
+              "lemma": "話",
+              "reading": "ハナシ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だっ",
+          "start": 53,
+          "end": 55,
+          "id": "monogatari-15-ch006.s021.w36",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 55,
+          "end": 56,
+          "id": "monogatari-15-ch006.s021.w37",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 56,
+          "end": 57
+        }
+      ]
+    }
+  ]
+}

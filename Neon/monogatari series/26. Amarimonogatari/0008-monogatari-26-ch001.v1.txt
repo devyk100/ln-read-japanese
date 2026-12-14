@@ -1,0 +1,39 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-26-ch001.s001 斧乃木余接とも、思えば長い付き合いになった。
+monogatari-26-ch001.s002 初めてあのキュートな死体人形と対面したときには、まさかこんな複雑な関係になるだなんて、まるで思いもしなかった……、『関係』と言ったものの、しかし、あの付喪神との関係性を、ぴったり表現する言葉というのは、少なくとも僕の語彙の中には見当たらない。
+monogatari-26-ch001.s003 友達同士？
+monogatari-26-ch001.s004 　敵同士？
+monogatari-26-ch001.s005 　監視する者とされる者？
+monogatari-26-ch001.s006 　加害者？
+monogatari-26-ch001.s007 　被害者？
+monogatari-26-ch001.s008 　第三者？
+monogatari-26-ch001.s009 　理解者？
+monogatari-26-ch001.s010 　パートナー？
+monogatari-26-ch001.s011 　同居人？
+monogatari-26-ch001.s012 　利害関係者？
+monogatari-26-ch001.s013 敵対的証人？
+monogatari-26-ch001.s014 　弁護士？
+monogatari-26-ch001.s015 　死刑執行人？
+monogatari-26-ch001.s016 どれもあからさまなまでにその通りであるようでいて、事実、実際にそんな風に言挙げすることもあるけれど、しかしそれを口に出した瞬間に、てんで的外れな方向にスライドしていくようだった。
+monogatari-26-ch001.s017 無表情で棒読みで。
+monogatari-26-ch001.s018 何を考えているのかさっぱりわからない。
+monogatari-26-ch001.s019 何を考え、何を感じ、何をしているのか、極めて不可解だ。
+monogatari-26-ch001.s020 戦場ヶ原ひたぎは恋人だ。
+monogatari-26-ch001.s021 羽川翼は恩人で、八九寺真宵は友人だ。
+monogatari-26-ch001.s022 神原駿河は後輩で、千石撫子は旧知だ。
+monogatari-26-ch001.s023 老倉育は幼馴染で、食飼命日子は親友だ。
+monogatari-26-ch001.s024 　忍野忍は相棒で、忍野扇は分身だ。
+monogatari-26-ch001.s025 　阿良々木火憐は家族で、阿良々木月火も家族だ。
+monogatari-26-ch001.s026 　じゃあ、斧乃木余接は何なんだろう？
+monogatari-26-ch001.s027 　僕と彼女の間には何がある？
+monogatari-26-ch001.s028 とは言えそんな風に、これみよがしに思い悩むことこそ、はなはだ時間の無駄である……、時間稼ぎと言ってもいい。
+monogatari-26-ch001.s029 いくら僕がかつて、ほんの二週間ほど不老不死だったことがあると言っても、どうして僕と斧乃木余接との関係に、しっくりくる名前をつけなければならないのか？
+monogatari-26-ch001.s030 名前なんて、識別して、呼びやすくするためにつけるものだ。
+Batch 2
+monogatari-26-ch001.s031 元吸血鬼と式神ゾンビなんて関係が、他のどこにも存在しない以上、僕と彼女との関係性は、『僕達』でいい。
+monogatari-26-ch001.s032 長い付き合いが、長いお別れになるまでは。

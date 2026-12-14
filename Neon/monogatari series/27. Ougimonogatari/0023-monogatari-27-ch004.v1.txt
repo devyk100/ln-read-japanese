@@ -1,0 +1,51 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+街談巷説。
+道聴塗説。
+話半分──なんだか懐かしい響きである。
+しかし懐かしんでもいられない。
+「……具体的には？」
+「具体的にと言うかー、肉体的にと言うかー、わたしねー、なんかねー」
+命日子は、懐かしのペン回しなどをしながら、僕の質問に答えた……、ペン回しと言ってもスタイラスペンを回しているあたり、近代的な女子大生ではあるものの、しかし発せられた言葉は、いかにも暗号学の未来の大家が持ち出してきそうな、酷く古めかしい、酷く艶かしい、そしてただただ酷いそれだった。
+「知らない間にねー、夜這いされちゃったみたいなんだよねー」
+Batch 1
+monogatari-27-ch004.s001 「悪いことをしたら、ごめんなさい。
+monogatari-27-ch004.s002 「当たり前の教育よね。
+monogatari-27-ch004.s003 私とて、幼少の頃に、そんな薫陶を受けたことが、ないわけではないわ──担任の先生だったか、それとも、両親だったか祖父母だったか、知らないおじさんだったかに、ちゃんとそう教えられたものよ。
+monogatari-27-ch004.s004 「だけど同時にこうも教わった。
+monogatari-27-ch004.s005 「ごめんで済んだら、警察はいらない。
+monogatari-27-ch004.s006 「……もちろん、警察官一家の長男であるあなたからすれば、異論反論噴出するスローガンではあるでしょう。
+monogatari-27-ch004.s007 「ごめんで済んだら職を失ってしまうことになりかねないものね──もっとも、警察官の仕事が悪人を取り締まることだけだという考えかたも、結構な偏見だけれど。
+monogatari-27-ch004.s008 「警察ドラマでまれに目にする、運転免許試験場に飛ばすぞという上司からの脅し……、あれはさしもの私とて、謝罪に値すると思わずにはいられないわね。
+monogatari-27-ch004.s009 「無茶苦茶大事な仕事じゃない。
+monogatari-27-ch004.s010 「全国一千万人の警察官がみんな、運転免許の交付だけをしている社会って、すごく平和なユートピアじゃない──ん？
+monogatari-27-ch004.s011 「日本に警察官は一千万人もいない？
+monogatari-27-ch004.s012 「十人にひとりが警察官って、この国はモナコ公国かって？
+monogatari-27-ch004.s013 「いいじゃない、モナコ。
+monogatari-27-ch004.s014 日本より平和よ。
+monogatari-27-ch004.s015 「もっとも、その素晴らしい治安のよさは、国中に設置された防犯カメラによるところも大きいそうだけれど──防犯。
+monogatari-27-ch004.s016 「犯罪を未然に防ぐのも、警察官のお仕事よねえ──話が国際的に逸れちゃったけれども、逸れが、もとい、それが成立するなら、謝罪も必要なくなるってわけ。
+monogatari-27-ch004.s017 「ごめんがいらなくなる。
+monogatari-27-ch004.s018 「御免状の御免──免じて許す、免許かしら。
+monogatari-27-ch004.s019 「もっとも、ユートピアと言うだけあって、これはやっぱり理想論よね──実際には、ごめんで済んだら警察はいらないなんて言われたら、だったら謝らないって、開き直りたくもなるわ。
+monogatari-27-ch004.s020 「ただでさえ謝りたくないのに。
+monogatari-27-ch004.s021 「ますます謝りたくなくなる。
+monogatari-27-ch004.s022 「だってごめんじゃ済まないでしょ？
+monogatari-27-ch004.s023 　ならば、謝っても無意味じゃない──いえ、これは結構、一般的な話題でもあるわ。
+monogatari-27-ch004.s024 「謝っても済まないどころか、謝ることで、事態が悪化してしまうケースも、多々あるのだから──経験したでしょう？
+monogatari-27-ch004.s025 　そういうケースを。
+monogatari-27-ch004.s026 「ケースバイケースではないケースを。
+monogatari-27-ch004.s027 「自分が悪いと思っているから謝るのか、それとも許してもらうために謝るのか、実際はその両者が相半ばと言ったところなのでしょうね──悪いと思っているから、許してもらうために謝る。
+monogatari-27-ch004.s028 「ごめんで済まないから、すみませんと言う。
+monogatari-27-ch004.s029 「でも、そんなディールが成立しないのであれば、謝罪という妥協をするメリットがないと、そう考えてしまうのは、とても人間らしい性なのではないかしら。
+monogatari-27-ch004.s030 「メリットとか、ディールとか、そんな打算は謝罪行為にはそぐわないと言うのであれば、廊下で肩がぶつかったり、駅で足を踏んじゃったときに反射的に出る『あ、ごめん』が、もっとも誠意のこもった謝罪ということになるわけよね。
+Batch 2
+monogatari-27-ch004.s031 「とは言え、これもこれで真理。
+monogatari-27-ch004.s032 「気軽に謝ってくれたほうが、気軽に許しやすい──正式な謝罪には、正式な容赦が必要とされるもの。
+monogatari-27-ch004.s033 「ふわっとさせておきたくとも、それが許されない。
+monogatari-27-ch004.s034 「人を許すのは、人に謝るのと同じくらい、難しいわよね？
+monogatari-27-ch004.s035 「私は謝らない。
+monogatari-27-ch004.s036 「私は許さない」

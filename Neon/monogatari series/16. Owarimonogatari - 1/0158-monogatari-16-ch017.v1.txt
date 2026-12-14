@@ -1,0 +1,82 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　では次です。
+　出席番号六番。
+──
+　私老倉育が犯人だと思う人。
+　手をあげてください。
+「僕が正しさに絶望したのは」
+　僕が正しさに絶望したのは。
+「あのとき、老倉を犯人に指名したクラスの連中に紛れて……、教師である鉄条もまた、ぴんとまっすぐ、手を挙げていたからだ」
+Batch 1
+monogatari-16-ch017.s001 　チャイムが鳴った。
+monogatari-16-ch017.s002 　扉が開いた。
+monogatari-16-ch017.s003 ──
+monogatari-16-ch017.s004 　さあ帰ろう学級会は終わりだ。
+monogatari-16-ch017.s005 　学校はいつまでもいられる場所じゃない。
+monogatari-16-ch017.s006 ０１９
+monogatari-16-ch017.s007 　後日談と言うか、今回のオチ。
+monogatari-16-ch017.s008 　翌日、二人の妹、僕と違って未だ世界には変わらない正しさがあると信じている火憐と月火に叩き起こされ、僕は学校へと向かった──新しい自転車はまだ購入できていないので、徒歩通学。
+monogatari-16-ch017.s009 まあ、健康にはいいかもしれない。
+monogatari-16-ch017.s010 そして僕は気まぐれで、自分の教室に向かう前に、視聴覚室に寄ることにした。
+monogatari-16-ch017.s011 正確には視聴覚室、の隣に。
+monogatari-16-ch017.s012 　当然のごとく。
+monogatari-16-ch017.s013 　そこには無人の教室なんてなかった──と言うより、扇ちゃんがノートに書いていたような、デッドスペース自体がなかった。
+monogatari-16-ch017.s014 ただの角部屋として、視聴覚室があるだけで、その視聴覚室も、特別、教室一つ分長いということもない。
+monogatari-16-ch017.s015 ──
+monogatari-16-ch017.s016 　またぞろ怪奇現象かとも思ったけれど、いやいや、違うだろう。
+monogatari-16-ch017.s017 結局、扇ちゃんの測量ミスだったのだ。
+monogatari-16-ch017.s018 校舎を図面に描き起こしていく中、ありもしない空間を作りだしてしまっただけだ。
+monogatari-16-ch017.s019 　ここには何もなかった。
+monogatari-16-ch017.s020 　ここでは何もなかった。
+monogatari-16-ch017.s021 『隠し部屋』も『密室』も『犯人当て』も。
+monogatari-16-ch017.s022 ──『意外な真相』や学級会も多数決も。
+monogatari-16-ch017.s023 　すべては過去のことで、すべては終わったことなのだ。
+monogatari-16-ch017.s024 ──
+monogatari-16-ch017.s025 　まあそれでも一応、扇ちゃんに報告はしておいたほうがいいだろう連絡先を聞いていなかったので、今度神原に繋いでもらおう。
+monogatari-16-ch017.s026 そんなことを考えつつ、僕は校舎を移動し、自分の教室へ。
+monogatari-16-ch017.s027 　途中、職員室の前を通る。
+monogatari-16-ch017.s028 ……この職員室の中には、鉄条径はもういない。
+monogatari-16-ch017.s029 と言っても、自責の念にかられて教職を辞したとか、不正行為がバレて免職されたとか、そういうことではない。
+monogatari-16-ch017.s030 このたび彼女は妊娠して産休に入ったという、めでたい話だ──生徒に好かれていた彼女は、盛大に祝われて、直江津高校を去っていった。
+Batch 2
+monogatari-16-ch017.s031 育休までを計算に入れなくとも、僕が卒業するまでに学校に戻ってくることはないだろうから、僕と鉄条は、たぶん一生、二度と会わない。
+monogatari-16-ch017.s032 　それについては何も思わない。
+monogatari-16-ch017.s033 　そもそも僕にとって、あの人は二年前のあの日、挙手している後ろ姿を見て以来、教師でもな
+monogatari-16-ch017.s034 ──ければ大人でもなかったのだから僕がことの真相を、本当のところ、意識上にしろ無意識下にしろ、どこまで察していたかは自分でもわからないが、もしも物語の最中、僕が彼女を教師のように語らなかった理由があるとすれば、そんなところだ。
+monogatari-16-ch017.s035 扇ちゃんが言うように、鉄条を庇おうとしたわけでは、断じてない。
+monogatari-16-ch017.s036 そんな主張をしても扇ちゃんは、「へえ、そうなんですかあ。
+monogatari-16-ch017.s037 勉強になりますう」なんて、とぼけた返事をするだけだろうけれど。
+monogatari-16-ch017.s038 　僕はまったく歩調を変えることなく、職員室を通り過ぎた。
+monogatari-16-ch017.s039 そして今の、高校三年生としての自分の教室に到着──と、中に這入ろうとしたところで、ちょうど教室から出てきた羽川とぶつかりそうになった。
+monogatari-16-ch017.s040 「あ。
+monogatari-16-ch017.s041 おはよ、阿良々木くん」「おお。
+monogatari-16-ch017.s042 おはよう、羽川」「バッドタイミング」「はい？」
+monogatari-16-ch017.s043 「阿良々木くん、今、教室に這入らないほうがいいかも」「え？」
+monogatari-16-ch017.s044 「よいしょっとー」
+monogatari-16-ch017.s045 ──
+monogatari-16-ch017.s046 　両手のひらで、僕を押し出すように教室から引き離す羽川えらく可愛らしい突っ張りもあったものである。
+monogatari-16-ch017.s047 数メートル下がったところで、羽川は僕に耳打ちする。
+monogatari-16-ch017.s048 「阿良々木くん、うちのクラスに空席がひとつあるの、気付いてた？」
+monogatari-16-ch017.s049 「ん？
+monogatari-16-ch017.s050 　んん。
+monogatari-16-ch017.s051 ああ。
+monogatari-16-ch017.s052 気付いてたって言うか……、あれは予備の席だと思ってたけど、それが？」
+monogatari-16-ch017.s053 　わけのわからないまま返答する僕──空席？
+monogatari-16-ch017.s054  「なんだよ。
+monogatari-16-ch017.s055 今日来てみたら、あの席に幽霊が座ってたとか、そういう話か？
+monogatari-16-ch017.s056 言っておくが、もう僕は幽霊くらいでは全然ビビらないぞ」「座ってたのは、幽霊じゃなくて人間だよ。
+monogatari-16-ch017.s057 ずっと学校に来てなかったクラスメイトが、今日になって突然登校してきていたの」
+monogatari-16-ch017.s058 ……「へえそうなんだ。
+monogatari-16-ch017.s059 じゃああの席は、そいつの席だったんだな。
+monogatari-16-ch017.s060 僕の組にもう一人クラスメイトがいたとは驚きだ。
+Batch 3
+monogatari-16-ch017.s061 でも、それでどうして僕は教室に這入らないほうがいいんだ？」
+monogatari-16-ch017.s062 「それが老倉さんだから」
+monogatari-16-ch017.s063 　羽川翼は。
+monogatari-16-ch017.s064 　これから僕の身に起こるであろう悲劇的な展開を予見させるような、神妙極まる顔つきで、心配そうに言った。
+monogatari-16-ch017.s065 「老倉育さん──二年ほど、ずっと自宅学習していたらしいんだけど、まるで鉄条先生と入れ替わるみたいに登校してきたの。
+monogatari-16-ch017.s066 ……阿良々木くんって、確か彼女と、折り合い悪いんだったよね？」

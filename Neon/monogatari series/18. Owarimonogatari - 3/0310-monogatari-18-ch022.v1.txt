@@ -1,0 +1,43 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ 私にはあるのです。
+あとひとつだけ、あるのです。
+だから何をおいてもそれをしなければならないのですけれど──だからこそ、専門家の元締め、臥煙伊豆湖が罠を張るとすれば、そこなのでしょう。
+ええ、わかっています。
+わかっていても、その罠には引っかかるしかない──その反撃を、私は甘んじて受けるしかない」「…………」「つまり、私はこれから、正面切って誤魔化しなく、何でも知ってるおねーさんと戦うことになるのですけれど──阿良々木先輩。
+そのときは、私の味方をしてくれませんか？」
+　私を助けてください。
+　忍野扇は、澄ました笑顔でそう言った。
+Batch 1
+monogatari-18-ch022.s001 ００１
+monogatari-18-ch022.s002 　忍野扇がいてくれたから、今がある──あの謎めいた、正体不明を正体不明でくるんだような彼女が僕達の町にいてくれたからこそ、僕は、そして僕達は、今に辿り着けた。
+monogatari-18-ch022.s003 　今があり──先がある。
+monogatari-18-ch022.s004 　そんな風に思えるときが、いつかきっと来るのだろう──今はまだ無理だけれど、彼女がやったことを考えれば、彼女が仕出かしたことを考えれば、とてもそんな日がくるとは思いにくいけれど、それでもこの先、僕はそんな風に、彼女のことを思い出すに違いないのだ。
+monogatari-18-ch022.s005 　僕はそういう奴で。
+monogatari-18-ch022.s006 　彼女はそういう者だ。
+monogatari-18-ch022.s007 　忍野扇。
+monogatari-18-ch022.s008 　彼女は僕の青春の象徴だと──僕は彼女を思い出す。
+monogatari-18-ch022.s009 　そう──将来、高校生時代の阿良々木暦を回想するとき、まず一等最初に思い出すのは、戦場ヶ原ひたぎでも羽川翼でも神原駿河でもなく、忍野忍や八九寺真宵でもなく、忍野扇の笑顔なのだろう。
+monogatari-18-ch022.s010 　何を考えているのかわからず。
+monogatari-18-ch022.s011 　何を面白がっているのかもわからない。
+monogatari-18-ch022.s012 　目的も経歴もわからない。
+monogatari-18-ch022.s013 　にやにやとした彼女の笑顔。
+monogatari-18-ch022.s014 　とは言え、彼女がいったい、どうしてあんなに笑っていたのかは、それは今、現時点の現在地点でも、既に明白でもあった──彼女にとっては、僕の愚かしさが面白かったに違いないのだ。
+monogatari-18-ch022.s015 　いつまで経っても彼女の正体に気付かない、僕という愚か者が、大いに笑えたに違いないのだ──実際、失笑を禁じ得ないものがある。
+monogatari-18-ch022.s016 　僕自身、笑ってしまう。
+monogatari-18-ch022.s017 　大笑いしてしまう。
+monogatari-18-ch022.s018 　ならば結局、笑い話だったのかもしれない。
+monogatari-18-ch022.s019 　僕が過ごした青春は。
+monogatari-18-ch022.s020 　僕が過ごした高校生活最後の一年間は。
+monogatari-18-ch022.s021 　伝説の吸血鬼との遭遇から始まった一年間は──辛くもあり、悲しくもあり、苦くもあり、醜くもあり、どうしようもなくもあった一年間は、それでも、いつか思い出すとき。
+monogatari-18-ch022.s022 　誰かに話すとき、皆に伝えるとき。
+monogatari-18-ch022.s023 　語るときは──笑顔で語るべき、他愛のない自愛に満ちた、笑い話だったのかもしれない。
+monogatari-18-ch022.s024 「しれない？
+monogatari-18-ch022.s025 　いいえ、知っているはずですよ──私は何も知りませんが」
+monogatari-18-ch022.s026 　扇ちゃんなら、きっとこう言う。
+monogatari-18-ch022.s027 「あなたが知っているんです──阿良々木先輩」
+monogatari-18-ch022.s028 　そう。
+monogatari-18-ch022.s029 　僕は知っていた──忍野扇の正体も、最初からきっと、知り尽くしていたのだ。

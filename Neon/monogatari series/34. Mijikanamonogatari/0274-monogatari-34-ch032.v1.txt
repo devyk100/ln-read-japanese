@@ -1,0 +1,68 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ただし、実際に立ち去ったのは、僕のほうなのだろう。
+あの春休みから、僕は逃げ出して、今もなお、逃げ続けているようなものだ──だから、ドラマツルギーの誘いに応じられなかった。
+とは言え、考えるだけならただだろう。
+考えるだけなら、人は死なないし、鬼も死なない。
+せいぜい傷が痛むだけである──生傷と古傷が、じくじくと。
+　僕もいつまでも十八歳じゃない、将来について思い悩むにはいい頃だ。
+高校を卒業しただけじゃあ大人になんてなれない僕は、自分の影に目を向け、目を逸らし、目を閉じて、考える。
+　そして。
+Batch 1
+monogatari-34-ch032.s001 たまには僕からもいいかな。
+monogatari-34-ch032.s002 怪異譚の蒐集家が怪異譚を語るね。
+monogatari-34-ch032.s003 あれは春休み初日のことだった……、なんて、もっとも、大人になって久しい僕には春休みという概念はなかったし、勤め人になったことがない僕には春休みという概念はもっとなかった。
+monogatari-34-ch032.s004 だからこれは、僕がふらりと立ち寄ったその町の、とある高校生にとっての春休み初日という意味だ。
+monogatari-34-ch032.s005 　僕は不思議なものを見た。
+monogatari-34-ch032.s006 不思議なものを見るのが仕事なのでね。
+monogatari-34-ch032.s007 　どうせ吸血鬼だろうって？
+monogatari-34-ch032.s008 　それじゃあ正解の半分だ。
+monogatari-34-ch032.s009 鉄血にして熱血にして冷血の吸血鬼だろうって？
+monogatari-34-ch032.s010 　それじゃあ正義の半分だね。
+monogatari-34-ch032.s011 僕が見たのは、鉄血にして熱血にして冷血の吸血鬼が幼童と化し、とある高校生を引きずっている姿だった。
+monogatari-34-ch032.s012 大きな蕪でも引くように、死体みたいな死に体を引きずっていた。
+monogatari-34-ch032.s013 大学生だった頃に臥煙先輩と知り合って以来、あるいはそれ以前から、霊的体験は霊峰ほどに積んできた僕だったけれど、ああも奇天烈な光景を見たことは、かつてなかったね。
+monogatari-34-ch032.s014 　見るからにそれは重労働だった。
+monogatari-34-ch032.s015 労働ではなく拷問のようだった。
+monogatari-34-ch032.s016 　とある高校生は小柄だったけれど、しかしそれでも明白に、しかしそれでもお先真っ暗なほど、幼童の手には余っていた──意識を失っているらしい彼は、路面でずりずりすり下ろされているかのようだった。
+monogatari-34-ch032.s017 それでも幼童は、とある高校生を手放そうとはしなかった。
+monogatari-34-ch032.s018 命のように握り締め、それが自分の肉体の一部であるかのように、かたくなに引きずり続けていた。
+monogatari-34-ch032.s019 何があったか、だいたいわかった。
+monogatari-34-ch032.s020 しかし、こんなことになるとは、僕はてんで思ってもいなかった──公平を期すため、僕が心臓を抜き取ったキスショット・アセロラオリオン・ハートアンダーブレードが、ドラマツルギーやエピソードやギロチンカッターという吸血鬼退治の専門家連合に、勝つ未来もあれば、負ける未来もあっただろう。
+monogatari-34-ch032.s021 生きる未来も死ぬ未来もあっただろう。
+monogatari-34-ch032.s022 しかし、死にかけたところを一介の高校生におめおめ助けられて、幼童と化してまで生き残るなんて未来があるなんて。
+monogatari-34-ch032.s023 正直、そんな姿になってまで生きたがる鬼とは思えなかった──むしろ、死にたがりの鬼だと思っていた。
+monogatari-34-ch032.s024 だからこそ、僕は彼女の心臓を抜いたんだ。
+monogatari-34-ch032.s025 だからこそ、今こそ。
+monogatari-34-ch032.s026 一匹の吸血鬼と三人のヴァンパイア・ハンターのいざこざの、バランスを取ろうとしたというのはもちろん譲れない大前提だけれど、あれはキスショット・アセロラオリオン・ハートアンダーブレードの、生と死のバランスを取るための心臓奪取でもあった。
+monogatari-34-ch032.s027 右心室に閉じ込められた自殺願望を、左心室に封じられた生存本能を、右心房に監禁された希死念慮を、左心房に潜んだ新陳代謝を、一度、ゼロベースに戻した。
+monogatari-34-ch032.s028 胸の内に、数百年間積もり積もったしがらみから彼女を自由にしてあげたつもりだ──当然、親切でね。
+monogatari-34-ch032.s029 もしくは哀切でね。
+monogatari-34-ch032.s030 僕が敬意を払うものがあるとすれば、それは年月だ。
+Batch 2
+monogatari-34-ch032.s031 そして敵意を向けるものがあるとしたら、それもやっぱり年月なのさ。
+monogatari-34-ch032.s032 伝説の吸血鬼には、伝統の吸血鬼には、今だけを見つめて結論を出してもらいたかった──なのに、それがどうして、こんなことになる？
+monogatari-34-ch032.s033 どうして？
+monogatari-34-ch032.s034 なんのことはない。
+monogatari-34-ch032.s035 どうしてもこうしてもない。
+monogatari-34-ch032.s036 通りすがりのおっさんは吸血鬼の心臓を抜いたけれど、吸血鬼の心臓を射貫いたのは、通りすがりの高校生だったってわけさ。
+monogatari-34-ch032.s037 そんな恩人のために、彼女は無様にも無体にも、みっともなく生きながらえようとしている──吸血鬼のなんたるかを知りもせずに吸血鬼を助けた恩人から、その結果、どう思われるかを知りもせず、死に際し、安楽よりも苦痛を、尊厳よりも屈辱を求めている。
+monogatari-34-ch032.s038 はっはー。
+monogatari-34-ch032.s039 愚かだね。
+monogatari-34-ch032.s040 だが感動した。
+monogatari-34-ch032.s041 噓じゃない、本当さ。
+monogatari-34-ch032.s042 作り話じゃない。
+monogatari-34-ch032.s043 僕は真実の話をしている。
+monogatari-34-ch032.s044 その証拠に、とある高校生を引きずる吸血鬼に、近付いて行った──近付いて言った。
+monogatari-34-ch032.s045 　助けるためじゃあなく、続けるために。
+monogatari-34-ch032.s046 　生き続けるために、死に続けるために。
+monogatari-34-ch032.s047 　彼女を退治するためじゃあなく。
+monogatari-34-ch032.s048 　彼女の退路を断つために。
+monogatari-34-ch032.s049 「追われているのかい？
+monogatari-34-ch032.s050 　ハートアンダーブレード。
+monogatari-34-ch032.s051 だったら、僕はいい隠れ場所を知っているよ」
+monogatari-34-ch032.s052 　心臓を失ってもなお、心をなくさなかったお姫さまの老後に、せめてひとつくらい、何かいいことでもあるように。
+monogatari-34-ch032.s053 　死んでもいいことでもあるように。

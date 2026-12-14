@@ -1,0 +1,38 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ウチに帰って、洗濯物を干していく。
+トゥーリの服、マインのエプロンに続いて、ギュンターの仕事服が出てきた。
+それを広げて干していると、あの時の言葉が脳裏をよぎる。
+吟遊詩人の騎士物語に憧れていたギュンターは、求婚の時も騎士の真似事をしていた。
+わたしの前に跪き、魔獣を倒した後に得られる小さな魔石を捧げて言った。
+「街ごと家族を守れる兵士になりたいと俺は本気で思っている。
+その夢を笑わなかったエーファに側にいてほしい」
+そんな言葉にドキリとして、うっかりほだされてしまった辺り、実はわたしも結構夢見がちなのかもしれない。
+Batch 1
+bookworm-02-afterword.s001 二ヶ月連続刊行ということで、先月ぶりのお目見えですね、香月美夜です。
+bookworm-02-afterword.s002 この度は『本好きの下剋上　〜司書になるためには手段を選んでいられません〜　第一部　兵士の娘Ⅱ』をお手に取っていただき、ありがとうございます。
+bookworm-02-afterword.s003 このあとがきを書いている時点では、まだ一巻が発売されていません。
+bookworm-02-afterword.s004 あと一週間、という時期で、非常にドキドキしながら、更新を続けている毎日です。
+bookworm-02-afterword.s005 さて、一巻で商人との伝手を手に入れたマインは、二巻でとうとう紙作りへと着手することができました。
+bookworm-02-afterword.s006 後ろ盾となってくれる大人ができたことで、ないない尽くしの環境がガラリと変わります。
+bookworm-02-afterword.s007 本作りへの大きな一歩です。
+bookworm-02-afterword.s008 そして、紙を作る中で「お前はマインじゃない」とルッツの糾弾を受け、「オレのマインはお前でいい」と受け入れられることで、麗乃はやっとマインとして生きていくことができるようになります。
+bookworm-02-afterword.s009 自分にとってわからないこと、ずれている部分をルッツに尋ねたり、指摘されたりすることで常識をすり合わせていけるようになったのです。
+bookworm-02-afterword.s010 指摘されないとわからないですよね。
+bookworm-02-afterword.s011 自分がずれている部分は。
+bookworm-02-afterword.s012 特にマインは麗乃時代からちょっと、いえ、かなりずれていたので、尚更です。
+bookworm-02-afterword.s013 この二巻では、一巻に引き続き、短編を二つ書きました。
+bookworm-02-afterword.s014 コリンナ側から見たオットーとの結婚話と、エーファ母さんから見たマイン達とギュンター父さんとの馴れ初め話です。
+bookworm-02-afterword.s015 これは「小説家になろう」の読者様からリクエストを募って決めたのですが、お楽しみいただけたでしょうか？
+bookworm-02-afterword.s016 特にエーファ視点の短編はこれまで「小説家になろう」でも書いたことがありませんでした。
+bookworm-02-afterword.s017 そのため、リクエストされた項目がたくさんあり、なるべく多くのリクエストに応えられるように、設定としてあったネタを色々と詰めています。
+bookworm-02-afterword.s018 二ヶ月連続刊行ということで、私もとても忙しかったのですが、各関係者の皆様はもっと大変だったと思います。
+bookworm-02-afterword.s019 ＴＯブックスの皆様、本当にありがとうございました。
+bookworm-02-afterword.s020 そして、そんな忙しいスケジュールの中、キャラのラフや表紙イラストなどで「こんなふうにできれば嬉しいです」という細かい注文に超特急でお応えくださった椎名優様には足を向けて眠れません。
+bookworm-02-afterword.s021 本当にありがとうございました。
+bookworm-02-afterword.s022 最後に、この本をお手に取ってくださった皆様に最上級の感謝を捧げます。
+bookworm-02-afterword.s023 続きの三巻は初夏になる予定です。
+bookworm-02-afterword.s024 そちらでまたお会いいたしましょう。

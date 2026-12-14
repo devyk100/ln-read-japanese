@@ -1,0 +1,65 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-11-ch001.s001 ００１
+monogatari-11-ch001.s002 　千石撫子、十四歳。
+monogatari-11-ch001.s003 　六月三日生まれ、ふたご座、Ｂ型。
+monogatari-11-ch001.s004 　身長百五十三センチ（成長中）、体重三十八キロ±。
+monogatari-11-ch001.s005 　右利き。
+monogatari-11-ch001.s006 　視力、左右共に二・〇。
+monogatari-11-ch001.s007 　両親健在。
+monogatari-11-ch001.s008 　お小遣い、月に千二〇〇円。
+monogatari-11-ch001.s009 　公立七百一中学校二年二組所属、出席番号二十八番。
+monogatari-11-ch001.s010 　一学期の通知表、国語３、数学２、社会４、理科２、英語３、保健体育２、音楽２、美術４、技術・家庭５。
+monogatari-11-ch001.s011 　得意科目、特になし。
+monogatari-11-ch001.s012 苦手科目、数学。
+monogatari-11-ch001.s013 　帰宅部。
+monogatari-11-ch001.s014 　一年の一時期、ソフトボール部に所属していたが、一ヶ月と持たずに自主退部。
+monogatari-11-ch001.s015 理由は「疲れたから」。
+monogatari-11-ch001.s016 　自転車は持っていない。
+monogatari-11-ch001.s017 　携帯電話は持っていない。
+monogatari-11-ch001.s018 パソコンは持っていない。
+monogatari-11-ch001.s019 　読書は月２冊くらい。
+monogatari-11-ch001.s020 　購読する雑誌も月２冊。
+monogatari-11-ch001.s021 　友人少なめ。
+monogatari-11-ch001.s022 　親友なし。
+monogatari-11-ch001.s023 彼氏なし。
+monogatari-11-ch001.s024 　スカートよりはズボンを好む。
+monogatari-11-ch001.s025 　私服では滅多にはかない。
+monogatari-11-ch001.s026 　制服については諦めている。
+monogatari-11-ch001.s027 　裸足が好き、裸足にサンダルが。
+monogatari-11-ch001.s028 　部屋の中では冬でも裸足。
+monogatari-11-ch001.s029 　要は靴下が苦手。
+monogatari-11-ch001.s030 　はいていると気持ち悪い。
+Batch 2
+monogatari-11-ch001.s031 　髪型にこだわりはないが、前髪が長い。
+monogatari-11-ch001.s032 　小学生の頃から一貫して伸ばしている。
+monogatari-11-ch001.s033 　散髪は昔は親が、今は自分で。
+monogatari-11-ch001.s034 　趣味、帽子集め。
+monogatari-11-ch001.s035 　現在所有している帽子の数、十二個。
+monogatari-11-ch001.s036 あらゆる種類の帽子を持つが（防暑帽からスイムキャップまで）、どちらかと言えば、庇のついている帽子が好み。
+monogatari-11-ch001.s037 　そんな帽子を目深にかぶる。
+monogatari-11-ch001.s038 　目を見られないように。
+monogatari-11-ch001.s039 　目を見ずに済むように。
+monogatari-11-ch001.s040 　人と目を合わせるのが苦手。
+monogatari-11-ch001.s041 　人の多いところが苦手。
+monogatari-11-ch001.s042 　性格は内気、根暗、人見知り。
+monogatari-11-ch001.s043 　語彙が少なく、喋るのが苦手。
+monogatari-11-ch001.s044 　相手の顔を見ながら喋れない。
+monogatari-11-ch001.s045 　人の視線が苦手、見られたくない。
+monogatari-11-ch001.s046 　見るのも見られるのも嫌。
+monogatari-11-ch001.s047 　いつも俯いて、地面を向いて、ぼそぼそと、途切れ途切れに言葉を紡ぐ、喋るときは。
+monogatari-11-ch001.s048 　大抵は黙っている。
+monogatari-11-ch001.s049 　口をつむぐ。
+monogatari-11-ch001.s050 　無口、無言。
+monogatari-11-ch001.s051 　好きな食べ物、ハンバーグ、焼きそば。
+monogatari-11-ch001.s052 　好きな漫画、八〇年代。
+monogatari-11-ch001.s053 　好きな小説、ジュブナイル。
+monogatari-11-ch001.s054 　好きな映画、ファンタジー。
+monogatari-11-ch001.s055 　好きなスポーツ、フィギュアスケート（観戦）。
+monogatari-11-ch001.s056 　好きなゲーム、レトロ。
+monogatari-11-ch001.s057 　好きな音楽、フォークソング。
+monogatari-11-ch001.s058 　好きな色、紫。

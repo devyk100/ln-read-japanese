@@ -1,0 +1,59 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　だから知らん。
+　第三者であり、他人であり、無関係な俺が踏み入るべきところではない──精々いつまでも、恋人ごっこ、恋愛ごっこを続けていればよかろう。
+　まだ仕事が終わったわけではないが──というよりまだまだ、下調べを終え、これから仕事を始めるという時点ではあるが、しかしそれでも、俺はこの時点で、ある程度肩の荷を下ろしたような気持ちになった。
+　既に仕事の成功を確信したとでも言うのか。
+　だが、根っこのところが疑い深い俺の性格は、こんな中からでも不安要素を見出しはする。
+そう、気になることがないでもない。
+　阿良々木暦の今後の行動よりも、本来気にするべきは、そう──「……お待たせ」
+　戦場ヶ原が帰ってきた。
+Batch 1
+monogatari-13-ch020.s001 　さっきの軽口を一応、形式的に謝っておこうかと彼女のほうを見て、俺は驚く。
+monogatari-13-ch020.s002 驚くと言うか、絶句した。
+monogatari-13-ch020.s003 完全に虚をつかれたと言っていい──戦場ヶ原の目元が、真っ赤になっていたのだ。
+monogatari-13-ch020.s004 　それを見れば、どんな察しの悪い人間でも、化粧室で彼女が目元を、泣き腫らして来たのであろうことは簡単に推測できるだろう。
+monogatari-13-ch020.s005 　それも生半可な泣き方ではない、号泣をしていたようだ──そうでもないと、そんな、暴漢に殴られたんじゃないのかというような腫れかたはすまい。
+monogatari-13-ch020.s006 今でも、よく見れば目がうるんでいるようだ。
+monogatari-13-ch020.s007 「貝木」
+monogatari-13-ch020.s008 　戦場ヶ原は言った。
+monogatari-13-ch020.s009 　声も未だ、涙声だった。
+monogatari-13-ch020.s010 「ありがとう。
+monogatari-13-ch020.s011 感謝するわ」０２０
+monogatari-13-ch020.s012 　戦場ヶ原が千石撫子から『死刑宣告』を受けたのは、今をさかのぼること二ヵ月前、十一月のことらしい。
+monogatari-13-ch020.s013 以来今日まで、彼女はずっと、死の恐怖と戦ってきたわけだ。
+monogatari-13-ch020.s014 　何度も死んでいる──不死身の吸血鬼の血が混じっているゆえに、何度も死を経験している阿良々木にも、それはもちろん恐怖というものがなかったわけではないだろうが、しかし戦場ヶ原が体感していた恐れは、きっとその比ではなかったはずだ。
+monogatari-13-ch020.s015 　だからようやく。
+monogatari-13-ch020.s016 　戦場ヶ原ひたぎはようやく、気を緩めることができたのだろう──それでも俺の前では泣かず、化粧室に逃げたところなんかは、可愛くなくて面白いが。
+monogatari-13-ch020.s017 　むろん、それでも自分のことだけだったのなら、意地を張って、あの女は泣かなかったかもしれない──だが、恋人の命まで助かったとなれば、泣かずにはいられなかったのだろう。
+monogatari-13-ch020.s018 　そういう女だ。
+monogatari-13-ch020.s019 　そういう馬鹿だ。
+monogatari-13-ch020.s020 　とにかく、そこから先は話にならなくなってしまったので（戦場ヶ原が、もう何を話そうとしても、脈絡なく俺に礼を言うだけのモードになってしまった。
+monogatari-13-ch020.s021 邪魔っぽい）、俺はミスタードーナツから戦場ヶ原を連れ出し、一万円札を握らせた上でタクシーに荷物のように押し込んで、家に送り返した。
+monogatari-13-ch020.s022 　まだ残っていた懸念、つまり『本来気にするべき』事柄について話しそびれてしまったが、まあそれは、戦場ヶ原には話さず、俺の胸に秘めておいてもいいことだ。
+monogatari-13-ch020.s023 　千石撫子を騙すことがあまりにたやすそうなので、俺は無理矢理不安要素を探して、心のバランスを保とうとしているというのは確かだしな。
+monogatari-13-ch020.s024 　俺は戦場ヶ原の乗ったタクシーが信号を渡るのを見送ってから、宿泊しているホテルに帰った。
+monogatari-13-ch020.s025 それから、ノートを更新する。
+monogatari-13-ch020.s026 　仕事の記録、というわけではない──俺のような職業にありながら、そんなものを残しておくのは愚か過ぎる。
+monogatari-13-ch020.s027 　日記でもない、あくまで、今後の仕事のための計画書だ。
+monogatari-13-ch020.s028 未来へのノートだ。
+monogatari-13-ch020.s029 地図の情報を増やしておかなければならない。
+monogatari-13-ch020.s030 古いナビをいつまでも使っているようではだめなのだ。
+Batch 2
+monogatari-13-ch020.s031 　それから何本か電話をかける。
+monogatari-13-ch020.s032 　夜中でないと起きていないような連中に話をつける──根回しというか、下準備のための下準備というか、そんな感じだ。
+monogatari-13-ch020.s033 千石撫子を騙すこと自体はたやすいが、しかし、だからと言って手を抜いていいということにはならない。
+monogatari-13-ch020.s034 　万全を期して、万難を排して、挑むべきだ。
+monogatari-13-ch020.s035 「そして厄介なのは……経費のほうかな」
+monogatari-13-ch020.s036 　ノートの地図に、千石撫子の似顔絵、それに賽銭箱を描きながら、俺は思う。
+monogatari-13-ch020.s037 賽銭箱に『→』を描いて、福沢諭吉の顔も描いた。
+monogatari-13-ch020.s038 　そう。
+monogatari-13-ch020.s039 それがつまり、戦場ヶ原に言いそびれた『本来気にするべき』事柄だった。
+monogatari-13-ch020.s040 「一度会うたびに一万円とか……、必要経費の残金じゃあ、あと五回も会いに行けないぜ」
+monogatari-13-ch020.s041 　千石撫子。
+monogatari-13-ch020.s042 　金のかかる女である。
+monogatari-13-ch020.s043 　千石撫子の信頼を勝ち取るためには、戦場ヶ原と阿良々木が死んだという虚言を、あいつに伝えるところまで関係を深めるためには（伝えるところまでいけば、あっさり鵜呑みにする。
+monogatari-13-ch020.s044 問題は、そういう話ができる関係にまでなれるかどうかなのだ）、まあ、残念ながら五回では足りないだろう。

@@ -1,0 +1,49 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+解放される。
+命を手放せば。
+だけど力尽きましたでした。
+わたしは屋上まであと少しというところで、倒れてしまいましたでした。
+食い込むランドセルを、身体をねじるようにして──全身をねじ切るようにして、なんとか下ろすのがやっとでしたました。
+拾い集めた歯も、このとき全部床に、落としてしまいましたでした。
+　目の前がまっくらになりましたでした。
+　てっきり気絶したからだと思いましたでしたけれど、それは気が付いたときには一メートルほど伸びていた前髪が、倒れたときに、わたしの顔を塞いだからでしたました。
+Batch 1
+monogatari-25-ch034.s001 気がついたとき、わたしは大人になっていましたでした。
+monogatari-25-ch034.s002 早く大人になりなさいと言われ続けたわたしが、早く大人になりたいと思っていたわたしが、本当に、大人になっていましたでした。
+monogatari-25-ch034.s003 最初は、タイムスリップしたのかと思いましたでした。
+monogatari-25-ch034.s004 わたしは十年くらいの間、この階段でずっと寝ていたんじゃないかと思いましたでした──でも、だんだんと、昨夜のことを思い出してきましたでした。
+monogatari-25-ch034.s005 　身体中の痛みはもう引いていましたでした。
+monogatari-25-ch034.s006 口の中には歯が生えそろっていましたでした──元は生えてなかった奥の奥のほうにも、右上、右下、左上、左下に、一本ずつ生えていましたでした。
+monogatari-25-ch034.s007 これが噂に聞く、親知らずでしょうかましょうか。
+monogatari-25-ch034.s008 鏡を持っていないので、ランドセルの金具に反射させて、自分の顔を確認しますです……、大人ですます。
+monogatari-25-ch034.s009 丁度ひばりお姉ちゃんと同い年くらいの。
+monogatari-25-ch034.s010 頭が重くて、髪がすごく伸びていることに今更のように気付いたり、あとは胸が重くて、何これみたいな……、他にも、身体がいろいろ変わっていました。
+monogatari-25-ch034.s011 学校で、女の子だけが受けた授業のことを思い出しましたでした。
+monogatari-25-ch034.s012 乳歯さえ生え替わっていないわたしには関係ないと思っていましたでしたけれど、どころか、わたしはクラスのみんなを、一気に追い抜かしてしまったのでしたました。
+monogatari-25-ch034.s013 ひばりお姉ちゃんと同じ、十八歳の大人。
+monogatari-25-ch034.s014 　家を出られるわたしでした。
+monogatari-25-ch034.s015 　きっと神様が願いを叶えてくれたのだと思いましたでした。
+monogatari-25-ch034.s016 わたしが踏み潰したと思ったあのかたつむりさんは、神様だったのかもしれませんでしたました。
+monogatari-25-ch034.s017 　踏み潰して、天罰を与えられたのだと思いましたでした──でも、なぜかご褒美をくれたみたいですます。
+monogatari-25-ch034.s018 神様の考えることはわかりませんですます。
+monogatari-25-ch034.s019 これで家を出られる。
+monogatari-25-ch034.s020 ひばりお姉ちゃんのところにいける。
+monogatari-25-ch034.s021 またひばりお姉ちゃんと一緒に住める。
+monogatari-25-ch034.s022 痛みのままに、乱暴にふりほどいたとき、ランドセルの中身があっちこっちに散らばっていましたでしたけれど、合い鍵はすぐに見つかりましたでした。
+monogatari-25-ch034.s023 テープで貼りつけたメモがあるので、マンションの場所はわかりますです。
+monogatari-25-ch034.s024 『アレンジメントフラワー曲直瀬』、三〇七号室ですます。
+monogatari-25-ch034.s025 すぐに行こうと思いましたでしたけれど、でも、ちょっと考えて、夜まで待つことにしましたでした。
+monogatari-25-ch034.s026 はっきりとはわかりませんけれど、十八歳になった今のわたしが、はだかでひばりお姉ちゃんの家に出発するのは、なんとなくまずい気がしましたでした。
+monogatari-25-ch034.s027 もうわたしは大人ですます。
+monogatari-25-ch034.s028 節度のある行動を心がけねば。
+monogatari-25-ch034.s029 ひばりお姉ちゃんにも学校があるはずですし、せめて夜まで待ちましょうでしょう。
+monogatari-25-ch034.s030 このままここにいれば、人も来ないみたいですしますし。
+Batch 2
+monogatari-25-ch034.s031 まあ、床が固くて、音も響くし、快適な隠れ場所とは言えませんですます──けれど、それでも、家の中よりは快適ですます。
+monogatari-25-ch034.s032 初めての外泊でしたました。
+monogatari-25-ch034.s033 お母さんの気持ちが、わかった気がしましたでした。
+monogatari-25-ch034.s034 家の外だと、よく眠れますです。

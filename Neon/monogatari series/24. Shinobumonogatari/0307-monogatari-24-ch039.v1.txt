@@ -1,0 +1,77 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　死因は──死因は、なんだったんですか？」
+被害者に直接死因を訊くという、イタコ系ミステリを地で行く僕の問いかけに、スーサイドマスターは尊大に答えた。
+「食中毒だぜ」「しょ──食中毒？」
+「ああ。
+変なもん食った。
+ええと、日本語では」
+と、スーサイドマスター。
+「女子高生って言うんだっけ、あの食材？」
+Batch 1
+monogatari-24-ch039.s001 「ありゃあそう、一週間前のことか？
+monogatari-24-ch039.s002 「時間の単位って奴も、地域ごとによって違うし、太古の吸血鬼である俺様にとっちゃ、一週間前も一千年前も、似たり寄ったりなんだがね。
+monogatari-24-ch039.s003 「あれは一週間前だったんだか、一千年前だったんだか──とにかく、一週間前。
+monogatari-24-ch039.s004 「俺様はこの町にやってきたわけだ。
+monogatari-24-ch039.s005 噂には聞いていた極東の島国、日本──極東の島国ってのは褒め言葉じゃねえのか？
+monogatari-24-ch039.s006 「どんなもんでも、極めるってのは大したもんだと思うんだがな、俺様は。
+monogatari-24-ch039.s007 「俺様の生んだ伝説、キスショット・アセロラオリオン・ハートアンダーブレードの安否を確認しようって腹だったわけだが、到着早々、俺様の安否がしれなくなったってんだから心底笑える。
+monogatari-24-ch039.s008 「着陸に失敗し、粉々になって。
+monogatari-24-ch039.s009 「どうやらまた、死んでしまったらしい。
+monogatari-24-ch039.s010 「けれど、俺様としてはあのとき、死んだことよりもよっぽどショックなことがあった──そこの神様が、俺様を出迎えてくれたわけだが、聞くところによると、結界なんつーもんが張ってあったそうじゃねえか。
+monogatari-24-ch039.s011 「町を守る結界。
+monogatari-24-ch039.s012 「この国の文化伝統に則って言うなら、『鬼は外、福は内』って奴か？
+monogatari-24-ch039.s013 　かかっ、『鬼は外』か──吸血鬼にとっちゃあ、きっついご挨拶だぜ。
+monogatari-24-ch039.s014 「その結界のせいで粉々の木っ端微塵になったってえ話じゃねえぜ？
+monogatari-24-ch039.s015 　俺様の万死、一万回目か一億回目か一兆回目かの死は、あくまで着陸失敗による自滅だ。
+monogatari-24-ch039.s016 「よくあることさ。
+monogatari-24-ch039.s017 「そこの神様が仕掛けた結界は、誰から引き継いだものか知らねーが、そんな攻撃的なもんじゃねえ──そっと迷わす、進路妨害の結界。
+monogatari-24-ch039.s018 「ある意味積極的な結界のほうがわかりやすくって助かるくらいタチの悪い結界なんだが、問題は、そのタチの悪さが、俺様にはまったく作動しなかったって点なんだ。
+monogatari-24-ch039.s019 「セキュリティが。
+monogatari-24-ch039.s020 「言うなら入国ゲートの金属探知機が。
+monogatari-24-ch039.s021 「このデストピア・ヴィルトゥオーゾ・スーサイドマスター様々には、まるっきり反応しなかった──つまり、俺様を脅威と見なさなかった。
+monogatari-24-ch039.s022 「そう。
+monogatari-24-ch039.s023 「俺様は強力な結界を、すさまじいパワーで突破して入国してきたわけじゃねえ──そのすさまじいパワーがなかったからこそ、すんなり入国できたってわけだ。
+monogatari-24-ch039.s024 「ここまで弱体化しているとは、我ながら愕然としたね。
+monogatari-24-ch039.s025 「歳は取りたくねえもんだな。
+monogatari-24-ch039.s026 「もっとも、すぐにそれに気付いたわけでもない。
+monogatari-24-ch039.s027 自覚症状がないってのは厄介だぜ──自分が老骨だと気付かない老骨は厄介だぜ。
+monogatari-24-ch039.s028 ましてそれが老害ともなれば。
+monogatari-24-ch039.s029 「そこの神様から入国審査を受けているうちに、俺様は遅まきながら、自分が今、どんな格好をしているか気付いた。
+monogatari-24-ch039.s030 「日本の人間は歳を重ねてもベビーフェイスだって噂は聞いていたが、この国の神はこんなに幼いのかと、エキゾチックな文化の違いに、年甲斐もなくわくわくしていたんだが、どうも何やら、様子がおかしい。
+Batch 2
+monogatari-24-ch039.s031 「幼い神様よりも。
+monogatari-24-ch039.s032 「俺様のほうが幼いらしい──ハードでクールな、この俺様のほうが、背が低く、胴体が薄く、手が小さく、腕が細く、足が短く、身体が軽い。
+monogatari-24-ch039.s033 「長いものと言えば髪くらいだぜ。
+monogatari-24-ch039.s034 「へえ、なるほど。
+monogatari-24-ch039.s035 「自身の変化ってのは、誰かを鏡にしてみねーと、話してみねーと気付けないもんだ──隠居生活が長かったからな。
+monogatari-24-ch039.s036 「吸血鬼ゆえに鏡には写らねーんだが、それもよくなかった。
+monogatari-24-ch039.s037 「無節操に死を繰り返しているうちに、凶悪な吸血鬼ハンターから逃げ回っているうちに、俺様は完全体を、見かけだけでも維持できないところまで追い詰められていたようだ。
+monogatari-24-ch039.s038 「どうやら、幼体化してしまったらしい。
+monogatari-24-ch039.s039 「何のことはない、キスショットのことを心配する前に、まず自分のことを心配しろって話だ──死にかけてんのは、元より俺様のほうじゃねえか。
+monogatari-24-ch039.s040 「どうやら神様の思わせぶりなナビによりゃあ、伝説の吸血鬼、俺様が名付けたところのキスショット・アセロラオリオン・ハートアンダーブレードは、確かにこの町にいるらしかったが、こんな状態で会いに行っても、旧交を温めるどころか、心配をかけることしかできねえだろう。
+monogatari-24-ch039.s041 「トラウマがある。
+monogatari-24-ch039.s042 「俺様にはかつて、愛する眷属にさんざ心配をかけた挙句、頓死させちまったってトラウマが──あのときも幼体化していたみてーだし。
+monogatari-24-ch039.s043 「かかっ。
+monogatari-24-ch039.s044 「吸血鬼の癖に、ふてぶてしくも自殺もせず、しぶとく生き続けてきた老体が幼体になるってのは、なんとも皮肉なもんだが、いくら千年生きて、歴史が繰り返す様を見てきた俺様も、己の失態を繰り返したいとは思えない。
+monogatari-24-ch039.s045 「ってのは、格好つけだな。
+monogatari-24-ch039.s046 「この国の言葉で言うなら、『見栄』って奴だ。
+monogatari-24-ch039.s047 「俺様にも千年生きた誇りってもんがあった──生みの親にして名付け親のプライドがあった。
+monogatari-24-ch039.s048 心配させたくねえなんてのは、表現力を駆使しているだけだ。
+monogatari-24-ch039.s049 「要は。
+monogatari-24-ch039.s050 「見栄を張りたかったのさ。
+monogatari-24-ch039.s051 「六百年ぶりに再会するダチに、失望されたくなかった──『こいつ、変わったな』と思われたくもなかったし、『こいつ、相変わらずだな』と思われたくもなかった。
+monogatari-24-ch039.s052 「ただこう思われたかった。
+monogatari-24-ch039.s053 「『これでこそ、我が友』と。
+monogatari-24-ch039.s054 「思ってほしかった。
+monogatari-24-ch039.s055 「こうして実際に会ってみりゃあ、お互いに幼体化していたってオチだし、そんなもんがいかに余計な試行錯誤だったのかは瞭然なんだが、当時の俺様は大真面目だった。
+monogatari-24-ch039.s056 「ハードでクールな、シリアスだった。
+monogatari-24-ch039.s057 「当時、なんてすげー昔のことみてえに語っちまったが、だから一週間前だ──一千年前と区別のつかない一週間前。
+monogatari-24-ch039.s058 「せめて俺様は、再会に際して、表面上だけでも正装しようと思った──完全体になるのは無理でも、せめて上っ面だけでも着飾ろうと思った。
+monogatari-24-ch039.s059 「だから。
+monogatari-24-ch039.s060 「現地の食材に手を出した。
+Batch 3
+monogatari-24-ch039.s061 「毒牙にかけた──女子高生を」

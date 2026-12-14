@@ -1,0 +1,34 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+わたし達のときもー、ＯＢ訪問みたいなのー、あったじゃないー？」
+「ＯＢを訪問したことはないが──と言うか、僕は校舎を見学にさえ来なかったが」「あははー。
+暦ちゃんってばー、天才肌ー」
+お前にそう言われたら暦ちゃんもおしまいだし、人間って奴は万華鏡みたいに、いろんな見えかたをするもんだとつくづく思わされてしまうけれど──なるほど、なるほど。
+オープンキャンパス……、まさか扇ちゃんでも八九寺でもなく、一番どうでもいいと思っていた日傘ちゃんとの雑談が、伏線になろうとは。
+わからんもんだ。
+ＯＢ訪問か。
+どうやら僕は、またも地元に、とんぼ返りすることになりそうだった──折角老倉の隣に引っ越したというのに、これじゃあ自動車通学していた頃と変わりないぜ。
+Batch 1
+monogatari-27-ch026.s001 「一言、謝って欲しい。
+monogatari-27-ch026.s002 「軽い要求のようでいて、応じがたいお願いでもあるわよね──いっそ『謝らなくていいから黙って死んでくれ』と言ってくれたほうが、リアクションが簡単でもあるわ。
+monogatari-27-ch026.s003 「無理無体な要求であれば、断りやすいもの。
+monogatari-27-ch026.s004 「頭を下げる、謝るということが、死ぬより辛いと考えている人間に対し、謝れと要求するのは、卑怯でさえあるわね。
+monogatari-27-ch026.s005 「温度差ってあるじゃない。
+monogatari-27-ch026.s006 「他のみんなは当たり前にやっていることでも、自分はどうしても、どうしてだかわからないけれどとにかく嫌だってこと、ない？
+monogatari-27-ch026.s007 「スカートはどうしても穿きたくないとか、麵をすする音に嫌悪感を覚えるとか、四人以上の集合に耐えられないとか、カメラに写るのが大嫌いとか、飛行機にはどうしても乗れないとか、人それぞれ、どうしても譲れない不好きはあって、そこを突かれると、なんでそんな当たり前のこともできないんだと、不好きが不実みたいに捉えられるトラップよ。
+monogatari-27-ch026.s008 「一方で、謝れという要求が、振りのように聞こえるときもある──『どうせお前にはできないだろうけれど』みたいな響きがあると、それが煽りではなく、期待に聞こえるときもある。
+monogatari-27-ch026.s009 「一言、謝って欲しいといいながら。
+monogatari-27-ch026.s010 「謝るとは思っていないし、ここで謝ったら、逆に拍子抜けみたいに思われちゃうんじゃないかしら──謝れと言われて謝るような雑魚に対し怒っていたなんて、彼ら彼女らの自己評価を下げてしまうんじゃないかと、不安になるわ。
+monogatari-27-ch026.s011 「私は、打ち倒すべき強敵であるべきなのではないかしら。
+monogatari-27-ch026.s012 「わざとやったんじゃないと言えば許しやすいかもしれないけれど、それって反対から見れば、そう言われれば、怒りにくくなるということでもあるわよね。
+monogatari-27-ch026.s013 「故意じゃなかった、事故みたいなもので、誰も悪くないのなら、確かに誰も恨まずに済むけれど──そのとき、抱えているストレスやフラストレーションは、いったいどこに持っていけばいいのよ。
+monogatari-27-ch026.s014 「消えてなくなりはしないでしょう。
+monogatari-27-ch026.s015 「物語に悪役が必要な理由は、どうやらそこにあるようね──そう簡単には謝らない悪役であることが、被害者に対する償いになるケースも、あるのでしょう。
+monogatari-27-ch026.s016 「更生しないという更生。
+monogatari-27-ch026.s017 「改心しないという改心。
+monogatari-27-ch026.s018 「成長しないという成長。
+monogatari-27-ch026.s019 「謝罪しないという謝罪。
+monogatari-27-ch026.s020 「阿良々木暦にも戦場ヶ原ひたぎにも、はたまた羽川翼にも老倉育にもできなかったそんな振る舞いを、『あの男』は、空々しくもしやがったということなのかしら」

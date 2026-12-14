@@ -1,0 +1,43 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+今更ながら──改めて。
+「ま、濁ってようが汚れてようが、それがあんたなら、それでいいんだよ。
+だけど、それがただの水じゃあ、いただけないね」「ただの──水」「薬になれなきゃ毒になれ。
+でなきゃあんたはただの水だ──ああ、そうそう。
+だから、もしも、また会うことがあったなら、貝木くんにも伝えといてよ──いつまでもあたしの背中、追いかけてさまよってんじゃねえって。
+心配しなくともあの世で旦那とラブラブだからって」
+伝えにくいな！
+て言うか、伝えられるか！
+Batch 1
+monogatari-20-ch033.s001 「すみません、お待たせしました。
+monogatari-20-ch033.s002 阿良々木先輩、話長くって──巨乳先輩が海外で陥った窮状を思えば、無理もありませんが。
+monogatari-20-ch033.s003 しかし参ったなあ、今回ばかりは、いざというときにはこの僕も、微力ながら協力しないわけにはいきませんかねえ──おや、駿河先輩、どうされました？
+monogatari-20-ch033.s004 妙にすっきりした表情をされてますが」
+monogatari-20-ch033.s005 携帯電話を手の内で回しながら、飄々と戻ってきた扇くんにそんなことを言われて、そんなにすっきりした表情をしているかな、と私は自分の頰に触れつつ、「いや、なんでもないよ」と応じる。
+monogatari-20-ch033.s006 「ちょっと、白昼夢を見ただけだ。
+monogatari-20-ch033.s007 それに──懐かしい顔を、ふたつほど」「へえ？」
+monogatari-20-ch033.s008 と、扇くんは不思議そうな顔をする。
+monogatari-20-ch033.s009 ただ、自分には関係ないことだと割り切ったのか、すぐに、「では、暗号文についての考察を続けましょうか、駿河先輩」
+monogatari-20-ch033.s010 と言った。
+monogatari-20-ch033.s011 「……電話の件はよかったのか？
+monogatari-20-ch033.s012 　阿良々木先輩は、なんと言っていた？」
+monogatari-20-ch033.s013 「ああ、ご安心ください。
+monogatari-20-ch033.s014 駿河先輩が不安がっているほど、怒ってはいませんでしたから。
+monogatari-20-ch033.s015 最近連絡が取れなくなっていたのは、例によって、トラブっていたからのようです──阿良々木先輩がトラブっていたというより、羽川先輩がトラブっているのですが」
+monogatari-20-ch033.s016 思ったよりも阿良々木先輩が怒っていないというのは、飛び上がりたいくらいに嬉しいお知らせだったが、しかし、このとき、私が確認したかったのはそこではなく、まさしくその、『羽川先輩がトラブっている』という点だった。
+monogatari-20-ch033.s017 　あの人なら滅多なことはないと思いつつも、しかし、ことが海外での窮地となれば、さすがに聞き捨てならない。
+monogatari-20-ch033.s018 「いえ、とりあえずはまだ、手出し無用です。
+monogatari-20-ch033.s019 見って奴ですかね──阿良々木先輩も、難しい判断を迫られる局面ですよ。
+monogatari-20-ch033.s020 巨乳先輩の場合痛し痒しなのは、下手に助けにいくと、邪魔をしちゃうかもしれないって点なんですよね」「…………」
+monogatari-20-ch033.s021 なんだか、スケールの違う話をしているな。
+monogatari-20-ch033.s022 いや、こっちの話も、相当の規模になっているのだが──なにせ、木乃伊が全国津々浦々に無限増殖する可能性さえ、示唆されてしまったのだ。
+monogatari-20-ch033.s023 「まあまあ、大きい乳房は、揺れたり跳ねたり重かったりで、意外と本人は邪魔に思っているって話ですかね」
+monogatari-20-ch033.s024 と、扇くんはまとめるように言って（まとまっていない）、「例の暗号文なのですが、愚かなる阿良々木先輩と話しているうちにふと、思いついた仮説がありまして──」
+monogatari-20-ch033.s025 そう切り出し始めた。
+monogatari-20-ch033.s026 私は、しかしそれを、「ああ、仮説はもういいんだ、扇くん」と遮った。
+monogatari-20-ch033.s027 「もう、解けたから。
+monogatari-20-ch033.s028 結論は出たから」「え？」
+monogatari-20-ch033.s029 暗黒の坊やの、ぽかんとした顔は、なかなかの見物だった──虚無の化身の虚をついたようなものなのだから、私にしては、やったほうだろう。

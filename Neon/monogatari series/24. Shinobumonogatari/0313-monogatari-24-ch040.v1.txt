@@ -1,0 +1,44 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「思ってほしかった。
+「こうして実際に会ってみりゃあ、お互いに幼体化していたってオチだし、そんなもんがいかに余計な試行錯誤だったのかは瞭然なんだが、当時の俺様は大真面目だった。
+「ハードでクールな、シリアスだった。
+「当時、なんてすげー昔のことみてえに語っちまったが、だから一週間前だ──一千年前と区別のつかない一週間前。
+「せめて俺様は、再会に際して、表面上だけでも正装しようと思った──完全体になるのは無理でも、せめて上っ面だけでも着飾ろうと思った。
+「だから。
+「現地の食材に手を出した。
+「毒牙にかけた──女子高生を」
+Batch 1
+monogatari-24-ch040.s001 話が違うじゃないか、スーサイドマスターは、自身が連続吸血犯であることを否定したんじゃなかったのか？
+monogatari-24-ch040.s002 それに、スーサイドマスターは、六百年前に『うつくし姫』を食して以来、その美味にとらわれて、他の『食材』を吞み込むことのできない、拒食症になったんじゃなかったのか？
+monogatari-24-ch040.s003 歳を取ったから幼体化した、なんて話じゃなくって、あくまで栄養失調で、熟女から幼女になったんじゃなかったのか？
+monogatari-24-ch040.s004 　──なんて、様々な疑問符が、僕の脳裏を駆け巡る。
+monogatari-24-ch040.s005 　だが、何も言えない。
+monogatari-24-ch040.s006 スーサイドマスターの語りに、口を挟めない──忍もまた、押し黙っていた。
+monogatari-24-ch040.s007 何を考えている。
+monogatari-24-ch040.s008 何を決断している？
+monogatari-24-ch040.s009 人間の側につくのか、怪異の側につくのか。
+monogatari-24-ch040.s010 そんなことを考えている？
+monogatari-24-ch040.s011 それとも、こんな堂々とした自白があっても、まだ友人の無罪を信じている？
+monogatari-24-ch040.s012 無垢に？
+monogatari-24-ch040.s013 中立であり、仲立ちの神として八九寺が、ここで口を挟まないのはやはり当然としても、臥煙さんが縁側に座ったまま、動こうとしないのは少し意外だった──この自供をもってして、スーサイドマスターの有罪を確定し、速攻、具体的な処断に入ってもよさそうなものなのに。
+monogatari-24-ch040.s014 結局、素数がらしくないとか、吸血鬼が隠蔽工作をするものだろうかとか、あれこれ考えはしたものの、つまるところはオッカムの剃刀で、普通に太古の吸血鬼が犯人だった──が、面白くもない真相なのか？
+monogatari-24-ch040.s015 　疑問符がいくら多量に乱舞したところで、特筆に値するような大した疑問点なんて、今の自供の前には残ってはいないのか？
+monogatari-24-ch040.s016 　ＤＮＡ鑑定の結果や『Ｂ７７７Ｑ』のメッセージは、素直にそのまま受け取ってしまってよかったのか？
+monogatari-24-ch040.s017 女子高生を毒牙にかけた。
+monogatari-24-ch040.s018 見栄を張るために。
+monogatari-24-ch040.s019 そう語るスーサイドマスターの、悪びれない態度には覚えがあった──言うまでもなく、僕が過ごした地獄のような春休みにおける、キスショット・アセロラオリオン・ハートアンダーブレードの態度である。
+monogatari-24-ch040.s020 お互いに見栄を張ろうとしていたなんてのは、まるで道徳的な教訓を含むおとぎ話のようであり、その辺、類は友を呼んだという気もするにはするのだけれど、悪びれなさの類似に関して言えば、そんな微笑ましいものじゃない。
+monogatari-24-ch040.s021 あの春休みにおいて、怪異の王は、人間を糧とすることに、それこそ何の疑問も持っていなかった──人間は、吸血鬼に食べられるために生まれてきたのだとさえ思っていた。
+monogatari-24-ch040.s022 食物連鎖の頂点。
+monogatari-24-ch040.s023 遥か高みの絶巓。
+monogatari-24-ch040.s024 僕を前に臆面もなくそんな話をすることを、無神経だと思えない無神経さ──もっとも、スーサイドマスターについて言うなら、ここで僕達を前に自白という名の演説を打つことは、無神経であるばかりか、自殺行為でもある。
+monogatari-24-ch040.s025 自殺行為。
+monogatari-24-ch040.s026 自殺志願の吸血鬼。
+monogatari-24-ch040.s027 それもまた、覚えがある。
+monogatari-24-ch040.s028 記憶に新しい──古びない。
+monogatari-24-ch040.s029 一年くらいじゃ、千年経っても、古びない。
+monogatari-24-ch040.s030 悪びれることもなく、恥じることもなく、むしろ誇らしげに──デストピア・ヴィルトゥオーゾ・スーサイドマスターの語りは続いた。

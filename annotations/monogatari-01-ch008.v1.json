@@ -1,0 +1,1021 @@
+{
+  "id": "monogatari-01-ch008",
+  "version": 1,
+  "schema": 1,
+  "sha256": "65beb3ce3c987e51eda57e8cf6e44559e389d30c2721b6684df170aac14c9b37",
+  "sentences": [
+    {
+      "id": "monogatari-01-ch008.s001",
+      "translation": "An epilogue—or rather, the punchline to this whole affair.",
+      "explanation": "後日談 (ごじつだん) = epilogue/aftermath; オチ = comedic twist or punchline.",
+      "citations": [],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s001.w01",
+          "gloss": "in the future / another day"
+        },
+        {
+          "id": "monogatari-01-ch008.s001.w02",
+          "gloss": "talk / story"
+        },
+        {
+          "id": "monogatari-01-ch008.s001.w03",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-ch008.s001.w04",
+          "gloss": "question / or / whether"
+        },
+        {
+          "id": "monogatari-01-ch008.s001.w06",
+          "gloss": "this time / now"
+        },
+        {
+          "id": "monogatari-01-ch008.s001.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s001.w08",
+          "gloss": "slip / omission",
+          "reading": "おち"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s002",
+      "translation": "The next morning, when I was shaken awake as usual by my two little sisters, Karen and Tsukihi, my body felt strangely heavy and sluggish.",
+      "explanation": "Printed ruby gives かれん (火憐) and つきひ (月火). 叩き起こす (たたきおこす) = roughly wake someone up. やけに = unusually/awfully.",
+      "citations": [],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s002.w01",
+          "gloss": "next day"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w03",
+          "gloss": "always / all the time"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w05",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w06",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w07",
+          "gloss": "two / 2"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w08",
+          "gloss": "counter for people"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w09",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w10",
+          "gloss": "younger sister"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w12",
+          "gloss": "Karen (Araragi's younger sister)",
+          "reading": "かれん"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w13",
+          "gloss": "and (exhaustive)"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w14",
+          "gloss": "Tsukihi (Araragi's youngest sister)",
+          "reading": "つきひ"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w15",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w16",
+          "gloss": "slap / shake awake (stem of 叩き起こす)",
+          "reading": "たたき"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w17",
+          "gloss": "to raise / to raise up",
+          "inflection": "Inflected form of 起こす"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w18",
+          "gloss": "passive / potential suffix",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w19",
+          "gloss": "when / if (natural result)"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w21",
+          "gloss": "awfully / frightfully"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w22",
+          "gloss": "body / physical system"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w23",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w24",
+          "gloss": "sluggish / languid",
+          "inflection": "Past stem of だるい"
+        },
+        {
+          "id": "monogatari-01-ch008.s002.w25",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s003",
+      "translation": "Forcing myself upright, even just standing up took serious effort.",
+      "explanation": "一仕事 (ひとしごと) literally 'one job' here means 'quite a chore / hard work'.",
+      "citations": [
+        "monogatari-01-ch008.s002"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s003.w01",
+          "gloss": "forcibly / by force"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w03",
+          "gloss": "that / the"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w04",
+          "gloss": "body / physical system"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w05",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w06",
+          "gloss": "to raise / to raise up",
+          "inflection": "Inflected form of 起こす"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w08",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w09",
+          "gloss": "from"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w10",
+          "gloss": "to stand up / to get up"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w11",
+          "gloss": "only / just"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w12",
+          "gloss": "even / or something"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w13",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "monogatari-01-ch008.s003.w14",
+          "gloss": "work / job"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s004",
+      "translation": "Just like when you have a bad fever, every joint ached with a dull, heavy weight.",
+      "explanation": "ずっしり = heavily/ponderously (foreshadowing extra physical weight).",
+      "citations": [
+        "monogatari-01-ch008.s002"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s004.w01",
+          "gloss": "cruel / heartless"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w02",
+          "gloss": "heat"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w03",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w04",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w05",
+          "gloss": "to exist / there is",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w06",
+          "gloss": "time / hour"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w08",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w09",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w11",
+          "gloss": "heavily / profoundly"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w12",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w14",
+          "gloss": "joints"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w15",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s004.w16",
+          "gloss": "painful / sore"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s005",
+      "translation": "Unlike my own incident or Hanekawa's, there hadn't been any grappling or big brawl, so it couldn't be sore muscles—yet every single step was agonizing.",
+      "explanation": "大立ち回り (おおたちまわり) = big physical fight scene; わけでもないのだから = 'it's not like there was even..., yet'.",
+      "citations": [
+        "monogatari-01-ch008.s003"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s005.w01",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w03",
+          "gloss": "time / hour"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w04",
+          "gloss": "arrow"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w05",
+          "gloss": "Hanekawa (family name)",
+          "reading": "はねかわ"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w06",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w07",
+          "gloss": "time / hour"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w08",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w09",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w10",
+          "gloss": "to differ (from) / to be different",
+          "inflection": "Past/te-stem (音便) of 違う"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w11",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w13",
+          "gloss": "grapple / scuffle"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w14",
+          "gloss": "and / or (non-exhaustive)"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w15",
+          "gloss": "fight / scuffle"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w16",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w17",
+          "gloss": "existed / was",
+          "inflection": "Past/te-stem (音便) of ある"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w18",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w19",
+          "gloss": "reason / meaning / case"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w20",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w21",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w22",
+          "gloss": "there is not / absent",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w23",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w24",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w25",
+          "gloss": "because / since"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w27",
+          "gloss": "muscle"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w28",
+          "gloss": "pain / ache"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w29",
+          "gloss": "things like / such as"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w30",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w31",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w32",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w33",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w34",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w35",
+          "gloss": "even though / although"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w37",
+          "gloss": "anyway / anyhow"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w39",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w40",
+          "gloss": "step / stride"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w41",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w42",
+          "gloss": "step / stride"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w43",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s005.w44",
+          "gloss": "painful / difficult"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s006",
+      "translation": "Even while going down the stairs, if my attention slipped for a moment, it felt like I'd go tumbling straight down.",
+      "explanation": "気を抜く = let one's guard/focus slip; 〜そうだった = looked/felt on the verge of.",
+      "citations": [
+        "monogatari-01-ch008.s005"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s006.w01",
+          "gloss": "stairs / stairway"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w02",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w03",
+          "gloss": "to descend (e.g. a mountain) / to go down",
+          "inflection": "Inflected stem of 降りる"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w04",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w05",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w06",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w07",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w09",
+          "gloss": "suddenly / casually"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w10",
+          "gloss": "spirit / mind"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w11",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w12",
+          "gloss": "to pull out / to draw out",
+          "inflection": "Inflected form of 抜く"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w13",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w15",
+          "gloss": "without change / as is"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w16",
+          "gloss": "to roll / to tumble",
+          "inflection": "Inflected form of 転がる"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w17",
+          "gloss": "to fall / to drop",
+          "inflection": "Inflected stem of 落ちる"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w18",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w19",
+          "gloss": "end up / completely",
+          "inflection": "Continuative stem of auxiliary しまう"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w20",
+          "gloss": "looks like / seems"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w21",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch008.s006.w22",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s007",
+      "translation": "My head was clear and it wasn't even flu season, so what on earth could be going on?",
+      "explanation": "一体どういうことだろう = 'what on earth does this mean?'",
+      "citations": [
+        "monogatari-01-ch008.s004"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s007.w01",
+          "gloss": "consciousness"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w03",
+          "gloss": "clearly / plainly"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w04",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w05",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w06",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w07",
+          "gloss": "and moreover (listing reasons)"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w09",
+          "gloss": "influenza / flu",
+          "reading": "いんふるえんざ"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w10",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w11",
+          "gloss": "season / time of year"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w12",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w13",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w14",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w15",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w16",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w17",
+          "gloss": "load / baggage"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w19",
+          "gloss": "(what) the heck / (why) in the world"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w20",
+          "gloss": "what kind of / what sort of"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w21",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w22",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch008.s007.w23",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s008",
+      "translation": "Thinking it over, an unlikely suspicion crossed my mind.",
+      "explanation": "まさかという考え = a 'no way, could it be...?' thought; 脳裏をよぎる = flash across one's mind.",
+      "citations": [
+        "monogatari-01-ch008.s007"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s008.w01",
+          "gloss": "to think (about, of) / to think over",
+          "inflection": "Inflected stem of 考える"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w02",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w04",
+          "gloss": "by no means / never!"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w05",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w06",
+          "gloss": "thinking / thought"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w07",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w09",
+          "gloss": "one's mind"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w10",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s008.w11",
+          "gloss": "to go by / to cross"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s009",
+      "translation": "Before heading to the dining room, I went to the washroom.",
+      "explanation": "洗面所 (せんめんじょ) = bathroom/washroom area (where the scale is kept).",
+      "citations": [
+        "monogatari-01-ch008.s008"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s009.w01",
+          "gloss": "dining",
+          "reading": "だいにんぐ"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w03",
+          "gloss": "to go / to move (towards)"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w04",
+          "gloss": "in front (of) / before (e.g. a building)"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w05",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w07",
+          "gloss": "washing one's face"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w08",
+          "gloss": "counter for places (offices, facilities, stations)"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w09",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w10",
+          "gloss": "to face",
+          "inflection": "Past/te-stem (音便) of 向かう"
+        },
+        {
+          "id": "monogatari-01-ch008.s009.w11",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s010",
+      "translation": "There's a bathroom scale in there.",
+      "explanation": "ヘルスメーター (lit. 'health meter') is a standard Japanese wasei-eigo term for a bathroom/body-weight scale.",
+      "citations": [
+        "monogatari-01-ch008.s009"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s010.w01",
+          "gloss": "there (place relatively near listener)"
+        },
+        {
+          "id": "monogatari-01-ch008.s010.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch008.s010.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s010.w04",
+          "gloss": "health (first half of ヘルスメーター 'bathroom scale')",
+          "reading": "へるす"
+        },
+        {
+          "id": "monogatari-01-ch008.s010.w05",
+          "gloss": "meter / scale (with ヘルス = bathroom scale)",
+          "reading": "めーたー"
+        },
+        {
+          "id": "monogatari-01-ch008.s010.w06",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s010.w07",
+          "gloss": "to exist / there is",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s011",
+      "translation": "I stepped on it.",
+      "explanation": "乗る = step onto (the scale).",
+      "citations": [
+        "monogatari-01-ch008.s010"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s011.w01",
+          "gloss": "to get on (train, plane, bus, ship, etc.)",
+          "inflection": "Past/te-stem (音便) of 乗る"
+        },
+        {
+          "id": "monogatari-01-ch008.s011.w02",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s012",
+      "translation": "For reference, my normal weight is fifty-five kilograms.",
+      "explanation": "ちなみに = incidentally / by the way.",
+      "citations": [],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s012.w01",
+          "gloss": "by the way / in this connection"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w03",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w05",
+          "gloss": "(body) weight"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w06",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w07",
+          "gloss": "five / 5"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w08",
+          "gloss": "ten / 10"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w09",
+          "gloss": "five / 5"
+        },
+        {
+          "id": "monogatari-01-ch008.s012.w10",
+          "gloss": "kilograms (kg)",
+          "reading": "きろ"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s013",
+      "translation": "The scale's reading pointed to one hundred kilograms.",
+      "explanation": "55 kg + Senjougahara's missing ~45 kg returned onto Araragi by mistake (~100 kg total!).",
+      "citations": [
+        "monogatari-01-ch008.s011",
+        "monogatari-01-ch008.s012"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s013.w01",
+          "gloss": "scale / meter (referring to the bathroom scale)",
+          "reading": "めーたー"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w03",
+          "gloss": "numerical value"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w04",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w06",
+          "gloss": "hundred / 100"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w07",
+          "gloss": "kilograms (kg)",
+          "reading": "きろ"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w08",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w09",
+          "gloss": "to point",
+          "inflection": "Inflected form of 指す"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w10",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w11",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch008.s013.w12",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s014",
+      "translation": "'...Hey, come on.'",
+      "explanation": "Deadpan exasperation at realizing the gag.",
+      "citations": [
+        "monogatari-01-ch008.s013"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s014.w04",
+          "gloss": "hey! / wait a minute!"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s015",
+      "translation": "I see how it is.",
+      "explanation": "なるほど marks wry acceptance as Oshino's earlier words click.",
+      "citations": [
+        "monogatari-01-ch008.s014"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s015.w01",
+          "gloss": "I see / that's right!"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "monogatari-01-ch008.s016",
+      "translation": "Gods really are a pretty sloppy bunch, it seems.",
+      "explanation": "Echoes Oshino's warning that gods are 大雑把 ('sloppy / indiscriminate'—they didn't distinguish which human was supposed to get the weight back).",
+      "citations": [
+        "monogatari-01-ch008.s013",
+        "monogatari-01-ch008.s015"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch008.s016.w01",
+          "gloss": "God / god"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w02",
+          "gloss": "quoting particle (colloquial と)"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w03",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w04",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w06",
+          "gloss": "sure / certain"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w07",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w09",
+          "gloss": "rough (estimate, summary, etc.) / broad"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w10",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w11",
+          "gloss": "company / lot"
+        },
+        {
+          "id": "monogatari-01-ch008.s016.w12",
+          "gloss": "seems / apparently",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ただし、見様によっては、くらやみよりもタチが悪いそうです」
+そう言っていたな。
+鬼さえ敵ではない──「妖魔令は令ですよ。
+文字通りの命令であり、法令です」「法令？」
+「そう。
+徳政令とか、生類憐れみの令とか、その令です」
+実在しないという意味では幽霊同然の。
+近代法治国家の、縛られた共同幻想です。
+Batch 1
+monogatari-27-ch020.s001 「──と、何者かから命令してもらえたら、私のようなしょうもない人間でも、素直に謝罪することができるのかしら。
+monogatari-27-ch020.s002 「強制してもらえたら。
+monogatari-27-ch020.s003 「素直に、それとも、不本意に。
+monogatari-27-ch020.s004 「渋々、または潔く。
+monogatari-27-ch020.s005 「謝れるのかしら。
+monogatari-27-ch020.s006 「許すときに、許す口実が必要であるように、謝るためにも、謝る口実が欲しいというのは、これは私でなくとも、ひねくれちゃった人間の、本心ではあるでしょうね。
+monogatari-27-ch020.s007 「将棋の棋士の話をすると、彼ら彼女らが、打つ手がなくなったときに、自ら降参の言葉を発するのは、別に棋士という生き物がこぞって素直だからでも、潔いからでもなく、そういうしきたりだからなのだもの。
+monogatari-27-ch020.s008 「法整備がされているから。
+monogatari-27-ch020.s009 「だから、たとえ身がよじれるほどに悔しくても、本音では負けを認めたくなんてぜんぜんなくて、これが実力差なんだと納得もできなくても、どこかで『まだあるはずだ』と感じていても、『ありません』と言うことができる。
+monogatari-27-ch020.s010 「負けを認めることを。
+monogatari-27-ch020.s011 「自分に許せる。
+monogatari-27-ch020.s012 「気持ちの上では負けてないけれどルールだから仕方ない、と思える。
+monogatari-27-ch020.s013 「調停と言えばいいのかしらね。
+monogatari-27-ch020.s014 融通の利かない習わしでも、そう明確に定めてくれさえすれば、従いやすい。
+monogatari-27-ch020.s015 「謝るか謝らないかくらい自分で決めろと言われても、自分で決めたら、謝らないに寄ってしまう人間にとっては、やっぱりきっかけは欲しくなる。
+monogatari-27-ch020.s016 「謝ったほうがいいことはわかっているもの。
+monogatari-27-ch020.s017 「正しい謝りかたがわからないだけで──白状すれば、謝りたくないという以上に、謝っちゃ駄目なんじゃないかという、そんな強迫観念もある。
+monogatari-27-ch020.s018 「我ながらわけがわからないけれど、そこで謝ったら、大切なものを失うんじゃないかという予感がある──プライドなのかしら、矜持なのかしら、もっと大切なものを喪失するという気がする。
+monogatari-27-ch020.s019 「変な言いかたをすれば、そう、信頼を失うような──一言謝れば、今は凌げるかもしれないけれど、将来に禍根を残す気がしてならない。
+monogatari-27-ch020.s020 「凌ぐために忍ばなければ。
+monogatari-27-ch020.s021 「実際は逆で、今謝らないと、タイミングを逃せば、一生後悔することになるというのに──私がもう母に、暴言を謝ることができないように。
+monogatari-27-ch020.s022 「あのとき何者かが、『お母さんに謝りなさい』と、きつく私を窘めてくれていたら、どれだけよかったか──何者か、じゃなくて。
+monogatari-27-ch020.s023 「そんな法の精神があれば、どれだけ救われたか──少なくとも、お母さんは救われた。
+monogatari-27-ch020.s024 「私も救われた。
+monogatari-27-ch020.s025 「謝罪は強制されるものじゃない。
+monogatari-27-ch020.s026 「己の意志で発されたのではない謝罪など、完全に無意味だ──そうなんでしょうけれども、でも、何が悪いかを定義するのが法律であるなら、罪刑法定主義に従って、その解決策を提示するのも、やっぱり法律であるべきなのじゃないかしら」

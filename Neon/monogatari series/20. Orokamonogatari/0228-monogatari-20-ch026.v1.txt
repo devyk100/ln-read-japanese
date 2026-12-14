@@ -1,0 +1,30 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+行動だけは忠実な後輩は、私に言われるがまま、物怖じせずに木乃伊をつかんで、丁寧さをまったく感じさせない力ずくの動きで、ふすまに突き刺さった、まるでふすまから生えているみたいな手首を引っこ抜いた。
+その動作で、ふすまの破れた箇所が、更に広がったようだが、まあ致し方あるまい──と。
+「おやおや？
+　これは何でしょうねえ」
+扇くんが首を傾げた。
+ぐにゃりと傾げた──有り体に言って、それは気持ちの悪い動作だったが、しかしそれもわかろう、だった。
+なぜなら。
+ふすまの内側から引き抜かれた木乃伊の手が、ぎゅっと強く握られていたからだ──さっき見たときはぱーの形に開かれていたはずの手が、ふすまの内側に隠されてあったと見える一通の手紙を、強く強く、握り込んでいたのだった。
+Batch 1
+monogatari-20-ch026.s001 脳を混ぜて髪を蓄えろ
+monogatari-20-ch026.s002 顔を掛いて喉をくくれ
+monogatari-20-ch026.s003 鼻口を合わせて耳目を集めろ
+monogatari-20-ch026.s004 歯を増やして舌を繫げろ
+monogatari-20-ch026.s005 　角を募って爪を積め
+monogatari-20-ch026.s006 　肉をこねこね骨を束ねろ
+monogatari-20-ch026.s007 皮膚を重ねて血管を結べ
+monogatari-20-ch026.s008 腕を組んで脚を納めろ
+monogatari-20-ch026.s009 胸を寄せて腹を占めろ
+monogatari-20-ch026.s010 腰を貯めて角を募れ
+monogatari-20-ch026.s011 肘を招け膝を呼べ
+monogatari-20-ch026.s012 指紋を採れ声を狩れ
+monogatari-20-ch026.s013 涙を汲め踝を統べろ
+monogatari-20-ch026.s014 胃袋をつかめ腸を掘れ
+monogatari-20-ch026.s015 心臓を縛って肺を揃えろ
+monogatari-20-ch026.s016 命を奪って魂を抉れ

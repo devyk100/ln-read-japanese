@@ -1,0 +1,67 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　建物だけが、施設だけが新しくなった、何もない、からっぽの吹き溜まりのような神社。
+　その神社の境内から、僕が知る限り最強のおねーさん──人生無敗の専門家・影縫余弦がいなくなっていた。
+　影も形も残さず、いなくなっていた。
+「あれ？」
+──
+　あの人が別れの言葉を口にせずに去ることなんてまして斧乃木ちゃんを置き去りにいなくなることなんて、あるはずがないのに。
+……「あれ？」
+　続く。
+Batch 1
+monogatari-15-ch055.s001 ００１
+monogatari-15-ch055.s002 　臥煙伊豆湖が道についてどういう風に考えているのか、僕は知らない──というより、僕は彼女のことを、何も知らない。
+monogatari-15-ch055.s003 何でも知っていると言う、堂々と言ってのける、威風堂々と言い切る彼女のことを、僕は何も知らない──せいぜい、忍野メメや貝木泥舟、影縫余弦の『先輩』であること、神原駿河の『叔母』であること、その程度しか知らない。
+monogatari-15-ch055.s004 その程度の知識で『知っている』と言えるのであれば、僕は大抵の人のことを知っていることになるだろう。
+monogatari-15-ch055.s005 　もっとも現代社会は、ニックネームと携帯アドレスを知っているだけであっさり友達同士になれたりもするので、そういう観点で言えば、僕は十分彼女の知人ではあるだろうし、何より臥煙伊豆湖は僕を『友達』というのだった。
+monogatari-15-ch055.s006 　よく知りもしない僕のことを。
+monogatari-15-ch055.s007 　いや、それとも知っているのだろうか？
+monogatari-15-ch055.s008 　何でも知っているように──僕のことも知っているのだろうか。
+monogatari-15-ch055.s009 　だとしても別に──不思議ではないが。
+monogatari-15-ch055.s010 　彼女が有する知識の、ほんのミクロンパーセントくらいの領地を、僕がしめていても不思議ではないが──だが、そうなると、自分が把握されているということになるのだが、あまりそれは気持ちのいいことではなかった。
+monogatari-15-ch055.s011 　なぜなら、彼女がする把握は、羽川翼のそれとは打って変わって、把握よりも掌握に近いからだ──『知ってることだけ』しか知らない羽川翼と、『何でも知っている』臥煙伊豆湖との違いが、そこにこそある。
+monogatari-15-ch055.s012 　将棋に例えるとわかりやすい。
+monogatari-15-ch055.s013 　僕がせいぜい、個々の駒の動きかた、動かしかたをつかんでいる程度だとして──羽川は己の陣にあるすべての駒を『一個の軍』としてつかんでいる。
+monogatari-15-ch055.s014 それが把握ということだ──知識を組み合わせ、つなぎ合わせることができる。
+monogatari-15-ch055.s015 　知識と知識をリンクできる。
+monogatari-15-ch055.s016 　それが知識人ということだ。
+monogatari-15-ch055.s017 　雑学と知識の違いと言ってもいいけれど──だが、臥煙伊豆湖の場合はどうなのかというと、彼女の場合は、自陣だけではなく、敵陣のことまでつかんでいる──いや、向かいの陣を、敵陣なんて一方的な捉えかたをしていないのだ。
+monogatari-15-ch055.s018 向かいに並ぶ駒まで合わせて『一個の軍』と──『一個の群』とつかんでいる。
+monogatari-15-ch055.s019 　それが掌握ということだ。
+monogatari-15-ch055.s020 　手のひらの上ということだ。
+monogatari-15-ch055.s021 　手中ということだ。
+monogatari-15-ch055.s022 　ある意味上座にも下座にも座り、先手も後手も指すという、オールラウンダーということになるけれど──ただ、そういう人に、『ワンオブゼム』としてとらえられているということは、気持ちがいいことではないというより、普通に気持ち悪いことだ。
+monogatari-15-ch055.s023 たとえ『友達』と言われようと、それは友達と彫られた五角形以上の何物でもないのだから。
+monogatari-15-ch055.s024 　友達には友達の使い方があり。
+monogatari-15-ch055.s025 　友達には友達の使い道がある。
+monogatari-15-ch055.s026 　それだけのことだ。
+monogatari-15-ch055.s027 　それだけのことであり、つまりはそれだけのことでしかない。
+monogatari-15-ch055.s028 　もっとも僕は、友達という駒がどういう動きをするものなのか、知らないけれど──００２「解決策とはきみが死ぬことだ」「え？」
+monogatari-15-ch055.s029 「飛車を打たせて王を討つ──ってことでもないんだけれどね」「え？
+monogatari-15-ch055.s030 　え？」
+Batch 2
+monogatari-15-ch055.s031 「大丈夫、痛いのは一瞬だよ──」
+monogatari-15-ch055.s032 　臥煙さんはそう言って剣を振るう。
+monogatari-15-ch055.s033 　その剣には見覚えがあった。
+monogatari-15-ch055.s034 　いや、見覚えがあるというのとは少し違う──かなり違う。
+monogatari-15-ch055.s035 それそのものを見たことがあるというわけではなく、知っているものに似ているということだった。
+monogatari-15-ch055.s036 　似ている？
+monogatari-15-ch055.s037 　この言い方も違う。
+monogatari-15-ch055.s038 　似ているというと、僕が知るほうが本物みたいだ──だけれど、僕がかつて見、かつて知り、斬ったことも斬られたこともある剣のほうこそが、レプリカなのだ。
+monogatari-15-ch055.s039 　今。
+monogatari-15-ch055.s040 ──
+monogatari-15-ch055.s041 　彼女が振るうその刀こそが本物。
+monogatari-15-ch055.s042 　怪異殺しと呼ばれる──刀。
+monogatari-15-ch055.s043 　怪異殺し。
+monogatari-15-ch055.s044 　遥か昔に消滅したはずの──元祖怪異殺し。
+monogatari-15-ch055.s045 　その刀が。
+monogatari-15-ch055.s046 　本物の刀が──僕を斬った。
+monogatari-15-ch055.s047 　僕の指を、僕の手首を、僕の肘を、僕の二の腕を、僕の肩を、僕の足首を、僕の向うずねを、僕の膝を、僕の太ももを、僕の腰を、僕の胴を、僕の腹を、僕の胸を、僕の鎖骨を、僕の首を、僕の喉を、僕の顎を、僕の鼻を、僕の目を、僕の脳を、僕の脳天を──斬った。
+monogatari-15-ch055.s048 　輪切りにした。
+monogatari-15-ch055.s049 　一瞬で。
+monogatari-15-ch055.s050 　悲鳴をあげようとしたが──悲鳴をあげるための口も喉も肺も、さながら輪投げみたいに輪切りだった。
+monogatari-15-ch055.s051 　一瞬というのは嘘ではなかったが、しかし臥煙さんはひとつ、それでも大きな嘘をついた──あまりの速さに。
+monogatari-15-ch055.s052 　刀速に。

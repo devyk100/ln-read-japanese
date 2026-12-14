@@ -1,0 +1,49 @@
+{
+  "id": "monogatari-27-ch018",
+  "version": 1,
+  "schema": 1,
+  "title": "018",
+  "source": "monogatari series/27. Ougimonogatari.pdf",
+  "sha256": "24a68c36846a65b10b799d30e17c887e8b363bfbf97612a7a5857aeba2a571e2",
+  "pages": [
+    156
+  ],
+  "sentences": [
+    {
+      "id": "monogatari-27-ch018.s001",
+      "block": 1,
+      "writingMode": "vertical-rl",
+      "text": "「謝れ」",
+      "pages": [
+        156
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "「",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "surface": "謝れ",
+          "start": 1,
+          "end": 3,
+          "id": "monogatari-27-ch018.s001.w02",
+          "candidates": [
+            {
+              "lemma": "謝る",
+              "reading": "アヤマレ",
+              "pos": "動詞,自立,*,*",
+              "form": "命令ｅ"
+            }
+          ]
+        },
+        {
+          "surface": "」",
+          "start": 3,
+          "end": 4
+        }
+      ]
+    }
+  ]
+}

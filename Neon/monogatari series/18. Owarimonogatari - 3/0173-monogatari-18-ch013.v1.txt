@@ -1,0 +1,39 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「こよみんには明日から動いてもらうことにする──なあに、卒業式までにはすべて、終わっているよ。
+武器は揃った。
+今日まではやられっぱなしだったが、ようやく準備が整った。
+決着をつけようじゃないか、こよみん──奇しくも明日はホワイトデーじゃあないか。
+かつて白蛇が君臨したこの町の物語を終えるには、ちょうどいい頃合いだろう」
+　臥煙さんは。
+　らしからぬ好戦的な笑みで言った。
+「反撃開始だよん」
+Batch 1
+monogatari-18-ch013.s001 ００１
+monogatari-18-ch013.s002 　戦場ヶ原ひたぎを愛している。
+monogatari-18-ch013.s003 臆面もなくそう言える──どうしてそう言えるのかと言えば、そうだからだ。
+monogatari-18-ch013.s004 他に言葉は必要ないし、他に理屈は必要ない──いちいち説明するのが馬鹿馬鹿しくなるくらいに、それは明白な気持ちだった。
+monogatari-18-ch013.s005 　しかしながら、この僕がそんな風に誰かのことを思うことがあるだなんて、一年前にはまったく、思いもよらないことだった──吸血鬼の存在を信じるよりも、地獄の存在を信じるよりも、それは信じがたいことだっただろう。
+monogatari-18-ch013.s006 もっと踏み込んで言えば、許しがたいことだったかもしれない。
+monogatari-18-ch013.s007 　誰かを愛する僕なんて、都市伝説よりも嘘っぽかった。
+monogatari-18-ch013.s008 　誰かを好きになったり。
+monogatari-18-ch013.s009 　誰かを愛することを──僕は恐れていた。
+monogatari-18-ch013.s010 　誤解を恐れずに言うのであれば、そんな事態を招くことを、僕は忌避してさえいた──人間関係を築くのが、未だに下手っぴである僕だけれど、しかしそれを、意図して他人を避け続けていたという表現を選ぶのであれば、それなりに上首尾にやり遂げていたということが、できなくもない。
+monogatari-18-ch013.s011 　ではなぜ、そんな風に、誰かを愛することに臆病であったかと言えば、これは簡単明瞭な話、自身が可愛かったからだと思われる──その可愛い自身を失うことが怖かった。
+monogatari-18-ch013.s012 　変わるのが怖かった。
+monogatari-18-ch013.s013 　変えられるのが怖かった。
+monogatari-18-ch013.s014 　そういうことなのだと考える──言っておくけれど、この気持ち自体については、今もそんなに変わらない。
+monogatari-18-ch013.s015 　人と人がかかわるということは、そういうことなのだと理解している──誰かを愛するということは、誰かを憎むということと同じくらいに、そういうことなのだと考えている。
+monogatari-18-ch013.s016 　土台、自己愛を放棄しなければ。
+monogatari-18-ch013.s017 　自分以外の誰かを愛することなんてできやしない。
+monogatari-18-ch013.s018 　この点については、むしろ僕よりも戦場ヶ原ひたぎのほうが、強くそう思っているかもしれない──そしてそれでいいのだと思う。
+monogatari-18-ch013.s019 　彼女の愛情は──たぶん。
+monogatari-18-ch013.s020 　己一人に向けるには重過ぎる。
+monogatari-18-ch013.s021 　僕と分けっこするくらいで丁度いい。
+monogatari-18-ch013.s022 　自分だけで持ち上げる気がなければ、二人がかりでも持ち上がらないなんて言うけれど、きっと彼女の愛は、そんな風にシェアすべきものなのだろう──と。
+monogatari-18-ch013.s023 　そうイメージしたところで、はたと思う。
+monogatari-18-ch013.s024 　僕は戦場ヶ原ひたぎを愛していて。
+monogatari-18-ch013.s025 　臆面もなくそう言えて──だけどその分。

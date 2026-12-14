@@ -1,0 +1,72 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「……まあ、どうでもいいか」
+　かつての宿敵がわけのわからない行為に手を染めているというのは、言葉にしがたい複雑な気持ちをもたらしてくれたが、だからと言って、私が彼女に対してできることがあるわけではない。
+　宿敵とか言っても、こうして会いでもしなければ、町ですれ違っても気付かないくらいの関係なのだ。
+　それでも。
+　それでも阿良々木先輩ならば、ここで彼女のやっていることに深入りするのだろうか。
+　それとも。
+　ふと思い立って、私は阿良々木先輩にメールを打つことにした。
+細かな経緯を説明すれば本気で首を突っ込んできかねないので、もちろん、要点は伏せて、端的にだ。
+Batch 1
+monogatari-10-ch007.s001 『昔の知り合い（女の子）におっぱい揉まれた』
+monogatari-10-ch007.s002 　普段、阿良々木先輩はそれほどメールの返信が早い人ではないのだが、今回に限っては、即座に返信があった。
+monogatari-10-ch007.s003 『僕も混ぜて！』
+monogatari-10-ch007.s004 「…………」
+monogatari-10-ch007.s005 　私は微笑んで、携帯電話の電源を切った。
+monogatari-10-ch007.s006 ０１０
+monogatari-10-ch007.s007 　以上のような出来事を、ここまで長々と語ったあとでこんなことを言うのもとんだちゃぶ台返しだが、しかし、こういうエピソードは私にとってさほど珍しいことではなく、よくあることだった。
+monogatari-10-ch007.s008 　ちょっとした風評に引っかかって、不安になって動いて、そんな罪業妄想が空振りする──前述の通り、それは去年から私が繰り返していることだ。
+monogatari-10-ch007.s009 　リピート、リピート、リピート。
+monogatari-10-ch007.s010 エンドレス。
+monogatari-10-ch007.s011 　いや、去年からより酷くなり、行動に移すようになったというだけで、そういう思考そのものは、正確には小学生のとき──初めて私が悪魔と契約を交わしたあのときから、ずっと繰り返している。
+monogatari-10-ch007.s012 　塾が潰れたのを自分のせいだと思ったように。
+monogatari-10-ch007.s013 　阿良々木先輩をストーキングしたのもいうなれば同じようなもので、我ながらほとんど病的だとも言えるのだけれど、しかし逆に言えば、そんな異常行動も、それは神原駿河にとっては慣れ親しんだルーチンワークだとすることも、極端ながらできないこともない。
+monogatari-10-ch007.s014 　できるはずだ。
+monogatari-10-ch007.s015 　慣れれば異常も日常、異常こそ日常。
+monogatari-10-ch007.s016 　奇行も大事な日常作り。
+monogatari-10-ch007.s017 　だから焼野原における沼地蝋花との再会は、そりゃあもちろん意外ではあったけれど──もう二度と会うことはないと思っていた旧知の人間が、中学時代の宿敵が、突然目の前に現れたことに対する衝撃はそれなりにあったけれど──驚いた、ただそれだけのことだった。
+monogatari-10-ch007.s018 　引退した選手は忘れられる。
+monogatari-10-ch007.s019 私は彼女のことを会うまで忘れていたし、彼女も私のことを会うまで忘れていただろう。
+monogatari-10-ch007.s020 　時間の流れとは不思議なものだ、人の縁とは奇妙なものだ──なんてありきたりの感想を持ったばかりで、そんな感想ならば、古典の小説を手にすれば誰だって抱けるわけで、わざわざ実体験として特筆すべきほどではない。
+monogatari-10-ch007.s021 　あの程度の驚きは日々に溢れている。
+monogatari-10-ch007.s022 　冷めていると言われればその通りだが、しかしそれが偽らぬ本音なのだから仕方がない──そもそも私は真っ直ぐにしか物事を見ることができないというのは沼地の言うとおりであり、すべての出来事に、阿良々木先輩や戦場ヶ原先輩に対するように感情移入していれば、身が持たない、と言うより精神が持たない。
+monogatari-10-ch007.s023 　阿良々木先輩から見れば私は猪突猛進型の熱血漢なのだろうが、別の誰かから見れば、クールな無感動屋だったりもするのだ。
+monogatari-10-ch007.s024 　そして私から見た私は──いや、その話はここではよそう。
+monogatari-10-ch007.s025 　その話の広げ方は危険だ。
+monogatari-10-ch007.s026 　いずれにしても私にとって、沼地蝋花との再会は、その程度のことであり、仮に私がツイッターという噂に聞く例の今時な制度に手を出していたとしても、呟くこともなく終わったであろう出来事だったのだ。
+monogatari-10-ch007.s027 　何も呟かない。
+monogatari-10-ch007.s028 　本来ならば。
+monogatari-10-ch007.s029 　本来ならばと言うからには、当然、実際にはそうではなかったということであり、そう、実際には私にとっては沼地蝋花という中学時代の宿敵の名前は、この後、忘れがたいものとなる。
+monogatari-10-ch007.s030 　忘れがたい？
+Batch 2
+monogatari-10-ch007.s031 　無意識にそんな言葉を使ってしまうところを見ると、心のどこかでは彼女のことを忘れたいと強く思っているのかもしれないが──ともかく、翌日のことである。
+monogatari-10-ch007.s032 　高校三年生になって二日目。
+monogatari-10-ch007.s033 ──
+monogatari-10-ch007.s034 　新学期の新生活二日目の朝私はいつも通りの時間に目を覚ました。
+monogatari-10-ch007.s035 「難しい顔をして思い悩んでいると賢い風に見えるけれどそんなのは誤解だよ。
+monogatari-10-ch007.s036 考えればいいってわけじゃない。
+monogatari-10-ch007.s037 何も考えずにほっこりと生きている奴のほうがよっぽど天下を取っている。
+monogatari-10-ch007.s038 悩むなんてのは時間の無駄だ。
+monogatari-10-ch007.s039 考える暇があるなら動け。
+monogatari-10-ch007.s040 悩みは忘れろ。
+monogatari-10-ch007.s041 先に立たないなら後悔するな」
+monogatari-10-ch007.s042 　今日の母は、夢の中でそんなことを言っていた──母親は確かによく、私の夢に出てくるけれど、二日連続というのは久しぶりだな、なんて思いながら、私は身を起こす。
+monogatari-10-ch007.s043 　身を起こそうとして、柱にガムテープで固定した左腕が引っかかる。
+monogatari-10-ch007.s044 「……んー」
+monogatari-10-ch007.s045 　ぼんやりとした頭で、そのガムテープを剥がしにかかる──剥がしているうちに眼が冴えてくる。
+monogatari-10-ch007.s046 この梱包を解く作業は私にとってはラジオ体操なのかな、なんて思う。
+monogatari-10-ch007.s047 　まあいつも通りの目覚めだ。
+monogatari-10-ch007.s048 　いつも通り。
+monogatari-10-ch007.s049 そう思っていた。
+monogatari-10-ch007.s050 　と、そのとき、次第にはっきりしてくる視界の中に、私は爪切りを発見した──昨日はあれだけ探しても見つからなかった、あの爪切りである。
+monogatari-10-ch007.s051 　いや、思えばあれだけど言うほどには探してはいなかったが──しかし、探しているときにはいくら探しても見つからず、諦めたときにこうして見つかるというのが探し物というものである。
+monogatari-10-ch007.s052 　私はガムテープを剥がし終え、だからそのまま左腕の包帯をほどきにかかった。
+monogatari-10-ch007.s053 見つけたときに切っておかないと、また見失ってしまう。
+monogatari-10-ch007.s054 結局、昨日は扇くんに邪魔されてしまい、コンビニで新しい爪切りを買う計画は頓挫してしまったし。
+monogatari-10-ch007.s055 　まあこうして見つかったのだから、ちょっと得をした気分だ。
+monogatari-10-ch007.s056 浮いたお金で今度扇くんにジュースくらいおごってあげようか、いや生意気な後輩を甘やかすのはよくない、とかなんとか、どうでもいいことを考えつつ、私は左手の爪を切った。
+monogatari-10-ch007.s057 　親指、人差し指、中指。

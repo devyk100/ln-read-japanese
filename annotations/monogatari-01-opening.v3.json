@@ -1,0 +1,1528 @@
+{
+  "id": "monogatari-01-opening",
+  "version": 3,
+  "schema": 1,
+  "sha256": "65beb3ce3c987e51eda57e8cf6e44559e389d30c2721b6684df170aac14c9b37",
+  "sentences": [
+    {
+      "id": "monogatari-01-opening.s001",
+      "translation": "In our class, Senjougahara Hitagi has been given the role of the so-called frail, sickly girl—as a matter of course she doesn't join things like gym class, and even at all-school morning meetings or assemblies, she attends alone in the shade, supposedly as a precaution against anemia.",
+      "explanation": "立ち位置を与えられている (passive of 与える) frames \"sickly girl\" as a social role assigned by the class. とやらで marks hearsay/dismissive distance (\"for something like anemia prevention\"). Note 一人 is split by the tokenizer and reads ひとり, not いちにん.",
+      "citations": [],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s001.w01",
+          "gloss": "Senjougahara (surname)",
+          "reading": "せんじょうがはら",
+          "kanji": "Authored partial ruby はら on 原"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w02",
+          "gloss": "Hitagi (given name)",
+          "reading": "ひたぎ"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w05",
+          "gloss": "homeroom class",
+          "reading": "くらす"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w06",
+          "gloss": "in / within (formal)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w08",
+          "gloss": "so-called / what you'd call"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w09",
+          "gloss": "frail / sickly"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w10",
+          "gloss": "na-adjective linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w11",
+          "gloss": "girl"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w12",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w13",
+          "gloss": "standing (in 立ち位置)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w14",
+          "gloss": "position / role"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w15",
+          "gloss": "direct object marker"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w16",
+          "gloss": "be given",
+          "inflection": "Continuative stem of 与える (before passive られる)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w17",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive られる"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w18",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w19",
+          "gloss": "ongoing / habitual state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w22",
+          "gloss": "natural / as a matter of course"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w23",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w24",
+          "gloss": "like / seeming"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w25",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w26",
+          "gloss": "physical education / gym"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w27",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w28",
+          "gloss": "class / lesson"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w29",
+          "gloss": "things like (colloquial)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w30",
+          "gloss": "in (PE class)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w31",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w32",
+          "gloss": "participation"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w33",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w34",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w35",
+          "gloss": "and moreover"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w37",
+          "gloss": "all-school"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w38",
+          "gloss": "morning assembly"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w39",
+          "gloss": "and / or"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w40",
+          "gloss": "all-school"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w41",
+          "gloss": "assembly / gathering"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w42",
+          "gloss": "even at (assemblies)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w43",
+          "gloss": "even"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w45",
+          "gloss": "anemia"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w46",
+          "gloss": "precaution / countermeasure"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w47",
+          "gloss": "quoting / naming / enumerating particle"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w48",
+          "gloss": "supposedly / something like (in とやら)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w49",
+          "gloss": "with / on grounds of",
+          "inflection": "Te-form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w51",
+          "gloss": "alone (part 1 of 一人)",
+          "reading": "ひと"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w52",
+          "gloss": "alone (part 2 of 一人)",
+          "reading": "り"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w53",
+          "gloss": "only / alone"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w54",
+          "gloss": "shade"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w55",
+          "gloss": "in (the shade)"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w56",
+          "gloss": "attend / stand through",
+          "inflection": "Continuative stem of 受ける"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w57",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-opening.s001.w58",
+          "gloss": "ongoing / habitual state",
+          "inflection": "Plain non-past of auxiliary いる"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "monogatari-01-opening.s001.w13",
+            "monogatari-01-opening.s001.w14"
+          ],
+          "explanation": "立ち位置 means \"standing / position / assigned role in a group.\""
+        },
+        {
+          "words": [
+            "monogatari-01-opening.s001.w47",
+            "monogatari-01-opening.s001.w48"
+          ],
+          "explanation": "とやら adds a vague, slightly skeptical \"supposedly / something like.\""
+        },
+        {
+          "words": [
+            "monogatari-01-opening.s001.w51",
+            "monogatari-01-opening.s001.w52"
+          ],
+          "explanation": "一人 reads ひとり (alone), though split into 一 + 人 by the tokenizer."
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s002",
+      "translation": "I've been in the same class with Senjougahara all through high school—first year, second year, and now our third year—but I have never once in my life seen a picture of her moving around energetically.",
+      "explanation": "The narrator introduces himself as 僕 and calls her あいつ (\"that girl\"), showing casual distance despite three years in the same class. 絵 (\"picture / sight\") + いまだかつて見たことが無い emphasizes he has literally never once seen her active.",
+      "citations": [
+        "monogatari-01-opening.s001"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s002.w01",
+          "gloss": "Senjougahara (surname)",
+          "reading": "せんじょうがはら",
+          "kanji": "Authored partial ruby はら on 原"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w02",
+          "gloss": "with (Senjougahara)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w05",
+          "gloss": "one"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w06",
+          "gloss": "year (of high school)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w08",
+          "gloss": "two"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w09",
+          "gloss": "year (of high school)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w11",
+          "gloss": "and then"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w12",
+          "gloss": "this year"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w13",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w14",
+          "gloss": "three"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w15",
+          "gloss": "year (of high school)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w16",
+          "gloss": "listing years (1st, 2nd, 3rd)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w18",
+          "gloss": "high school"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w19",
+          "gloss": "life"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w21",
+          "gloss": "all along / continuously"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w22",
+          "gloss": "same"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w23",
+          "gloss": "homeroom class",
+          "reading": "くらす"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w24",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w25",
+          "gloss": "although / but"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w27",
+          "gloss": "I / me (male narrator)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w28",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w29",
+          "gloss": "that girl / she (rough/familiar)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w30",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w31",
+          "gloss": "lively / energetic"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w32",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w33",
+          "gloss": "moving / active",
+          "inflection": "Te-stem (音便) of 動く"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w34",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w35",
+          "gloss": "ongoing / habitual state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w36",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w37",
+          "gloss": "picture / scene"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w38",
+          "gloss": "direct object marker"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w39",
+          "gloss": "still / yet (with negative)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w40",
+          "gloss": "ever (before, with negative)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w41",
+          "gloss": "seen",
+          "inflection": "Continuative stem of 見る"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w42",
+          "gloss": "past tense",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w43",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w44",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-opening.s002.w45",
+          "gloss": "have never (in 見たことが無い)",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "monogatari-01-opening.s002.w39",
+            "monogatari-01-opening.s002.w40"
+          ],
+          "explanation": "いまだかつて (+ negative) is an emphatic idiom meaning \"never once yet / never before.\""
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s003",
+      "translation": "She's a regular in the nurse's office, and citing visits to her regular clinic, she repeatedly arrives late, leaves early, or misses school altogether.",
+      "explanation": "かかりつけの病院に行くからという理由で embeds her stated reason (\"because I'm going to my regular clinic\") before 遅刻や早退、あるいは欠席を繰り返す.",
+      "citations": [
+        "monogatari-01-opening.s001"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s003.w01",
+          "gloss": "health (in 保健室)"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w02",
+          "gloss": "room"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w03",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w04",
+          "gloss": "regular visitor"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w05",
+          "gloss": "being (a regular)",
+          "inflection": "Te-form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w07",
+          "gloss": "regular / family (doctor/hospital)"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w08",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w09",
+          "gloss": "hospital / clinic"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w10",
+          "gloss": "to (the hospital)"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w11",
+          "gloss": "to go",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w12",
+          "gloss": "because"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w13",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w14",
+          "gloss": "reason"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w15",
+          "gloss": "for (the reason that)"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w17",
+          "gloss": "tardiness / arriving late"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w18",
+          "gloss": "and / or"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w19",
+          "gloss": "leaving school early"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w21",
+          "gloss": "or / else"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w22",
+          "gloss": "absence"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w23",
+          "gloss": "direct object marker"
+        },
+        {
+          "id": "monogatari-01-opening.s003.w24",
+          "gloss": "to repeat / do repeatedly",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s004",
+      "translation": "To the point that people half-jokingly whisper that she practically lives at the hospital.",
+      "explanation": "This fragment completes s003 via くらいに (\"to the extent that...\"). んじゃないか frames the rumor as an amused guess; 囁かれる is passive (\"it is whispered\").",
+      "citations": [
+        "monogatari-01-opening.s003"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s004.w01",
+          "gloss": "hospital / clinic"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w02",
+          "gloss": "at (the hospital)"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w03",
+          "gloss": "living",
+          "inflection": "Te-stem (音便) of 住む"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w04",
+          "gloss": "te-form linker (voiced)"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w05",
+          "gloss": "ongoing / habitual state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w06",
+          "gloss": "explanatory nominalizer (contracted の)"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w07",
+          "gloss": "isn't it (in んじゃないか)"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w08",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w09",
+          "gloss": "question / whether"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w10",
+          "gloss": "quoting / naming / enumerating particle"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w12",
+          "gloss": "amusing (part 1 of 面白おかしく)"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w13",
+          "gloss": "playfully (part 2 of 面白おかしく)",
+          "inflection": "Adverbial form of おかしい"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w14",
+          "gloss": "be whispered",
+          "inflection": "Irrealis stem of 囁く (before passive れる)",
+          "kanji": "Authored ruby ささや for 囁 (whisper)"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w15",
+          "gloss": "passive suffix",
+          "inflection": "Plain non-past of passive れる"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w16",
+          "gloss": "to the extent that"
+        },
+        {
+          "id": "monogatari-01-opening.s004.w17",
+          "gloss": "to the point that"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "monogatari-01-opening.s004.w12",
+            "monogatari-01-opening.s004.w13"
+          ],
+          "explanation": "面白おかしく means \"gleefully / amusingly / making a joke out of it.\""
+        },
+        {
+          "words": [
+            "monogatari-01-opening.s004.w16",
+            "monogatari-01-opening.s004.w17"
+          ],
+          "explanation": "くらいに means \"to the extent that,\" tying this whole rumor back to s003."
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s005",
+      "translation": "That said, even though I say \"sickly,\" there isn't the slightest image of her being scrawny or pathetic.",
+      "explanation": "病弱とは言っても (\"even though one says sickly\") contrasts 病弱 (\"frail in health,\" from s001) with 貧弱 (\"poor/scrawny/pathetic\"). そこに points to the impression of her just described.",
+      "citations": [
+        "monogatari-01-opening.s001"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s005.w02",
+          "gloss": "however / yet"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w03",
+          "gloss": "frail / sickly"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w04",
+          "gloss": "quoting / naming / enumerating particle"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w05",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w06",
+          "gloss": "say (in とは言っても)",
+          "inflection": "Te-stem (音便) of 言う"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w07",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w08",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w10",
+          "gloss": "there / in that"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w11",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w12",
+          "gloss": "scrawny / meager / pathetic"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w13",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w14",
+          "gloss": "image / impression",
+          "reading": "いめーじ"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w15",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w16",
+          "gloss": "nonexistent / nil"
+        },
+        {
+          "id": "monogatari-01-opening.s005.w17",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s006",
+      "translation": "She has a slender, graceful air as if she might snap at a touch, and she looks so delicate and fleeting that—probably because of that—some of the boys whisper things half in earnest and half in jest like \"a sheltered young lady.\"",
+      "explanation": "線の細い uses の as the subject marker in a modifier clause (\"whose lines/build are slender\"). 所為 has authored ruby せい (\"because of\"). 深窓の令嬢 is a literary phrase for a sheltered daughter of good breeding; たりもする softens the repeated gossip (echoing s004).",
+      "citations": [
+        "monogatari-01-opening.s004",
+        "monogatari-01-opening.s005"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s006.w01",
+          "gloss": "build / frame (lines)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w02",
+          "gloss": "subject in relative clause (線の細い)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w03",
+          "gloss": "slender / thin"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w05",
+          "gloss": "if one touches",
+          "inflection": "Hypothetical stem of 触れる (before ば)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w06",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w07",
+          "gloss": "snap / break",
+          "inflection": "Continuative stem of 折れる (before そう)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w08",
+          "gloss": "seem / look like"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w09",
+          "gloss": "na-adjective linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w10",
+          "gloss": "graceful / slender / delicate"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w11",
+          "gloss": "na-adjective linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w12",
+          "gloss": "impression / aura"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w13",
+          "gloss": "with (a delicate feel)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w15",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w16",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w17",
+          "gloss": "very"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w18",
+          "gloss": "ephemeral / fragile",
+          "kanji": "Authored ruby はかな for 儚 (fleeting/fragile)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w19",
+          "gloss": "-looking / seeming (suffix)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w20",
+          "gloss": "being (fragile-looking)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w22",
+          "gloss": "that"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w23",
+          "gloss": "reason / fault",
+          "reading": "せい",
+          "kanji": "Authored ruby せい (because of), overriding the literal Sino-Japanese reading しょい"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w24",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w25",
+          "gloss": "probably / I suppose",
+          "inflection": "Conjectural auxiliary う (with だろ)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w27",
+          "gloss": "boys / male students"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w28",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w29",
+          "gloss": "some / a portion"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w30",
+          "gloss": "among (some of the boys)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w31",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w33",
+          "gloss": "sheltered / secluded inner room"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w34",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w35",
+          "gloss": "young lady (refined/highborn)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w36",
+          "gloss": "and the like / such things"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w37",
+          "gloss": "quoting / naming / enumerating particle"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w39",
+          "gloss": "half-seriously / with a grain of salt"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w41",
+          "gloss": "joke"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w42",
+          "gloss": "half"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w43",
+          "gloss": "half in (jest)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w44",
+          "gloss": "be whispered",
+          "inflection": "Irrealis stem of 囁く (before passive れる)",
+          "kanji": "Authored ruby ささや for 囁 (whisper)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w45",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w46",
+          "gloss": "things like / sometimes (doing)"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w47",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-opening.s006.w48",
+          "gloss": "to do / be done",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "monogatari-01-opening.s006.w01",
+            "monogatari-01-opening.s006.w02",
+            "monogatari-01-opening.s006.w03"
+          ],
+          "explanation": "線の細い describes a slender, delicate build or figure."
+        },
+        {
+          "words": [
+            "monogatari-01-opening.s006.w33",
+            "monogatari-01-opening.s006.w34",
+            "monogatari-01-opening.s006.w35"
+          ],
+          "explanation": "深窓の令嬢 is a literary idiom for a sheltered upper-class young lady."
+        },
+        {
+          "words": [
+            "monogatari-01-opening.s006.w41",
+            "monogatari-01-opening.s006.w42"
+          ],
+          "explanation": "冗談半分 means \"half-jokingly / half in jest.\""
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s007",
+      "translation": "You could even say they whisper it as if it were the real truth.",
+      "explanation": "Modifies 囁かれたりもする in s006 (contrasting with 話半分、冗談半分に). The tokenizer splits the single adverb まことしやかに (\"plausibly / as if true\") into five fragments including ことし—read them together as one word.",
+      "citations": [
+        "monogatari-01-opening.s006"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s007.w01",
+          "gloss": "part 1 of まことしやかに (not filler まあ)",
+          "reading": "ま"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w02",
+          "gloss": "part 2 of まことしやかに (not \"this year\")",
+          "reading": "ことし"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w03",
+          "gloss": "part 3 of まことしやかに",
+          "reading": "や"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w04",
+          "gloss": "part 4 of まことしやかに",
+          "reading": "か"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w05",
+          "gloss": "part 5 of まことしやかに"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w07",
+          "gloss": "quoting / naming / enumerating particle"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w08",
+          "gloss": "say (in といってもいい)",
+          "reading": "いっ",
+          "inflection": "Te-stem (音便) of 言う"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w09",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w10",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-opening.s007.w11",
+          "gloss": "may / can (in といってもいい)"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "monogatari-01-opening.s007.w01",
+            "monogatari-01-opening.s007.w02",
+            "monogatari-01-opening.s007.w03",
+            "monogatari-01-opening.s007.w04",
+            "monogatari-01-opening.s007.w05"
+          ],
+          "explanation": "まことしやかに is a single adverb meaning \"plausibly / as though it were genuinely true\" (split into 5 tokens by the tokenizer)."
+        },
+        {
+          "words": [
+            "monogatari-01-opening.s007.w07",
+            "monogatari-01-opening.s007.w08",
+            "monogatari-01-opening.s007.w09",
+            "monogatari-01-opening.s007.w10",
+            "monogatari-01-opening.s007.w11"
+          ],
+          "explanation": "といってもいい means \"one could even say / it's fair to say.\""
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s008",
+      "translation": "Indeed, the aura of that phrase did seem to me to suit Senjougahara well.",
+      "explanation": "その言葉 refers back to 深窓の令嬢 (\"sheltered young lady\") in s006. 思われた is the spontaneous passive of 思う (\"came to seem / struck me as\"), with 僕にも marking the narrator.",
+      "citations": [
+        "monogatari-01-opening.s006"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s008.w01",
+          "gloss": "certainly / indeed"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w02",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w03",
+          "gloss": "that"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w04",
+          "gloss": "words / phrase"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w05",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w06",
+          "gloss": "atmosphere / vibe"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w07",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w09",
+          "gloss": "Senjougahara (surname)",
+          "reading": "せんじょうがはら",
+          "kanji": "Authored partial ruby はら on 原"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w10",
+          "gloss": "for / to (Senjougahara)"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w11",
+          "gloss": "fitting / suited to",
+          "reading": "ふさわしい",
+          "kanji": "Authored ruby ふさわ on 相応"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w12",
+          "gloss": "like / seeming"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w13",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w15",
+          "gloss": "I / me (male narrator)"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w16",
+          "gloss": "to (me too)"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w17",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w18",
+          "gloss": "seemed / felt",
+          "inflection": "Irrealis stem of 思う (before spontaneous passive れる)"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w19",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "monogatari-01-opening.s008.w20",
+          "gloss": "past tense",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s009",
+      "translation": "Senjougahara is always reading a book alone in a corner of the classroom.",
+      "explanation": "教室の隅の方で softens \"in the corner of the classroom.\" Note 一人 is split by the tokenizer and reads ひとり (\"alone\"), not いちにん.",
+      "citations": [],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s009.w01",
+          "gloss": "Senjougahara (surname)",
+          "reading": "せんじょうがはら",
+          "kanji": "Authored partial ruby はら on 原"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w03",
+          "gloss": "always"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w04",
+          "gloss": "classroom"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w05",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w06",
+          "gloss": "corner"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w07",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w08",
+          "gloss": "direction / side (in 隅の方)"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w09",
+          "gloss": "in (a corner)",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w11",
+          "gloss": "alone (part 1 of 一人)",
+          "reading": "ひと"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w12",
+          "gloss": "alone (part 2 of 一人)",
+          "reading": "り"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w14",
+          "gloss": "book"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w15",
+          "gloss": "direct object marker"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w16",
+          "gloss": "reading",
+          "inflection": "Te-stem (音便) of 読む"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w17",
+          "gloss": "te-form linker (voiced)"
+        },
+        {
+          "id": "monogatari-01-opening.s009.w18",
+          "gloss": "ongoing / habitual state",
+          "inflection": "Plain non-past of auxiliary いる"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "monogatari-01-opening.s009.w11",
+            "monogatari-01-opening.s009.w12"
+          ],
+          "explanation": "一人 reads ひとり (alone), though split into 一 + 人 by the tokenizer."
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s010",
+      "translation": "Sometimes it's a difficult-looking hardcover, and other times it's a manga with the kind of cover design that makes it look like reading it would lower your IQ.",
+      "explanation": "Aのときもあれば、Bのときもある pairs two alternating cases (\"sometimes A, and sometimes B\"). 読むことによって means \"by reading it.\"",
+      "citations": [
+        "monogatari-01-opening.s009"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s010.w01",
+          "gloss": "difficult",
+          "inflection": "Stem of 難しい (before そう)"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w02",
+          "gloss": "seem / look like"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w03",
+          "gloss": "na-adjective linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w04",
+          "gloss": "hardcover book",
+          "reading": "はーどかばー"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w05",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w06",
+          "gloss": "times / occasions"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w07",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w08",
+          "gloss": "there are (sometimes)",
+          "inflection": "Hypothetical stem of ある (before ば)"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w09",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w11",
+          "gloss": "to read",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w12",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w13",
+          "gloss": "by means of / through"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w14",
+          "gloss": "intellectual"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w15",
+          "gloss": "level",
+          "reading": "れべる"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w16",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w17",
+          "gloss": "drop / decline",
+          "inflection": "Te-stem (音便) of 下がる"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w18",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w19",
+          "gloss": "end up (unfortunately)",
+          "inflection": "Continuative stem of しまう (before そう)"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w20",
+          "gloss": "seem / look like"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w21",
+          "gloss": "na-adjective linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w22",
+          "gloss": "book cover"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w23",
+          "gloss": "design",
+          "reading": "でざいん"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w24",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w25",
+          "gloss": "comic / manga",
+          "reading": "こみっく"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w26",
+          "gloss": "book (in コミック本)",
+          "reading": "ぼん"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w27",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w28",
+          "gloss": "times / occasions"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w29",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-opening.s010.w30",
+          "gloss": "there is / exist",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s011",
+      "translation": "Apparently, she seemed to be quite the omnivorous reader.",
+      "explanation": "どうやら〜のようだった expresses an inference drawn from observing her varied books (s009–s010). 濫読派 (authored ruby らんどく) refers to someone who reads widely and indiscriminately.",
+      "citations": [
+        "monogatari-01-opening.s009",
+        "monogatari-01-opening.s010"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s011.w01",
+          "gloss": "apparently / it seems"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w03",
+          "gloss": "quite a / considerable"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w04",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w05",
+          "gloss": "voracious, indiscriminate reading",
+          "kanji": "Authored ruby らんどく: 濫 (excessive/unrestrained) + 読 (reading)"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w06",
+          "gloss": "-type / devotee"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w07",
+          "gloss": "of / 's"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w08",
+          "gloss": "like / seeming"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w09",
+          "gloss": "was (before た)",
+          "inflection": "Continuative/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s011.w10",
+          "gloss": "past tense",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-opening.s012",
+      "translation": "Maybe anything with printed words was fine with her, or maybe that wasn't it and there was some clear standard behind it.",
+      "explanation": "Presents two contrasting possibilities with 〜のかもしれなかったし、そうではなく〜のかもしれなかった. Note 何でも reads なんでも (\"anything\"), not なにでも. そう refers to \"anything with text is fine\"; そこ refers to her book selection (s010–s011).",
+      "citations": [
+        "monogatari-01-opening.s010",
+        "monogatari-01-opening.s011"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-opening.s012.w01",
+          "gloss": "written text / characters"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w02",
+          "gloss": "being / with / in",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w03",
+          "gloss": "if it is (in であれば)",
+          "inflection": "Hypothetical stem of である (before ば)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w04",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w05",
+          "gloss": "what (in 何でも)",
+          "reading": "なん"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w06",
+          "gloss": "anything / any (in 何でも)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w07",
+          "gloss": "good / fine"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w08",
+          "gloss": "explanatory nominalizer"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w09",
+          "gloss": "maybe / might (with しれない)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w10",
+          "gloss": "can be known (in かもしれない)",
+          "inflection": "Irrealis stem of しれる (before ない)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w11",
+          "gloss": "might not (past of ない)",
+          "inflection": "Past stem of negative ない"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w12",
+          "gloss": "past tense",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w13",
+          "gloss": "and moreover"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w15",
+          "gloss": "so / that way"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w16",
+          "gloss": "being / with / in",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w17",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w18",
+          "gloss": "not (adverbial)",
+          "inflection": "Adverbial form of ない (before は)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w20",
+          "gloss": "there / in that"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w21",
+          "gloss": "in (her reading choices)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w22",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w23",
+          "gloss": "clear / explicit"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w24",
+          "gloss": "na-adjective linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w25",
+          "gloss": "standard / criterion"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w26",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w27",
+          "gloss": "there is / exist",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w28",
+          "gloss": "explanatory nominalizer"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w29",
+          "gloss": "maybe / might (with しれない)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w30",
+          "gloss": "can be known (in かもしれない)",
+          "inflection": "Irrealis stem of しれる (before ない)"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w31",
+          "gloss": "might not (past of ない)",
+          "inflection": "Past stem of negative ない"
+        },
+        {
+          "id": "monogatari-01-opening.s012.w32",
+          "gloss": "past tense",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "monogatari-01-opening.s012.w05",
+            "monogatari-01-opening.s012.w06"
+          ],
+          "explanation": "何でも (なんでも) means \"anything / no matter what.\""
+        },
+        {
+          "words": [
+            "monogatari-01-opening.s012.w09",
+            "monogatari-01-opening.s012.w10",
+            "monogatari-01-opening.s012.w11",
+            "monogatari-01-opening.s012.w12"
+          ],
+          "explanation": "かもしれない (past かもしれなかった) means \"might have been.\""
+        }
+      ]
+    }
+  ]
+}

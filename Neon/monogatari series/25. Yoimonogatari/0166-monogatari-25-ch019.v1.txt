@@ -1,0 +1,80 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+そう言ってひたぎは、右手で作ったピースサインをまず自分の目に、それから僕へと向けた──『見張ってるぞ』のハンドジェスチャーである。
+海外ドラマの見過ぎだよ。
+第一、僕に見張りはもういるのだ。
+「ん……、でも、気をつけてねって言われても。
+僕の身に危険が及ぶような話じゃないんだけれど」「でも」
+と、ひたぎ。
+「このまま、何もしないでいるつもりはないのでしょう？
+　だって、あなたは阿良々木暦なのだから」
+Batch 1
+monogatari-25-ch019.s001 「ここ、空いてますです？」
+monogatari-25-ch019.s002 ひたぎがカフェテリアから出ていって数秒後、まるで、それこそ横合いから見張られていたかのようなタイミングで、相席の申し出があった。
+monogatari-25-ch019.s003 満席で、どこかが空くのをずっと待っていたのだろうか？
+monogatari-25-ch019.s004 　と思ったけれど、そうでもない……、昼休みのカフェテリアは確かに混み合っちゃいるが、まだ空席は、ぽつぽつあった。
+monogatari-25-ch019.s005 　リクルートスーツ姿の女の子だった。
+monogatari-25-ch019.s006 　女の子、じゃないか？
+monogatari-25-ch019.s007 年上……、っぽいし、リクルートスーツということは、就職活動を開始している四年生……、いや、着こなしが慣れていない感じなので、三年生？
+monogatari-25-ch019.s008 三年生にしろ四年生にしろ、どちらにせよ、成人はしているわけで、女の子扱いは失礼だろう。
+monogatari-25-ch019.s009 最近の風潮はそうでもないのか？
+monogatari-25-ch019.s010 ともかく、ひたぎが出番をトチった舞台俳優のように、店内から足早に立ち去った以上、「空いています」
+monogatari-25-ch019.s011 としか答えられない。
+monogatari-25-ch019.s012 「ありがとうございますです」
+monogatari-25-ch019.s013 ぺこりと頭を下げて、着席するリクルートスーツさん。
+monogatari-25-ch019.s014 着席許可があってから座る辺り、やはり就職活動の最中なのかと思わされる。
+monogatari-25-ch019.s015 　上級生か……、先日、最上級生から新入生にジョブチェンジしたばかりなので、僕はまだ大学の先輩に対する接しかたがよくわからない。
+monogatari-25-ch019.s016 　なんだろう、サークル勧誘とかかな？
+monogatari-25-ch019.s017 　ああいうのはもう終わったと思っていたけれど……、自分はもう就職するから、後継者を探しているとか？
+monogatari-25-ch019.s018 この人は僕からいったい何の素質を見出したのだろうとそわそわしていると、注文を取りに来たウエイターに、リクルートスーツさんは「コーヒーを、ブラックでお願いしますです」と、注文してから、「初めまして。
+monogatari-25-ch019.s019 わたしは紅口雲雀といいますです」
+monogatari-25-ch019.s020 そう名乗った。
+monogatari-25-ch019.s021 紅口雲雀？
+monogatari-25-ch019.s022 どこかで聞いたような──なんてことは、さすがの僕でもない。
+monogatari-25-ch019.s023 昨日聞いたばかりの名前だし、なんならその名前が、表札に書かれていたのを見た──罫線で消されていたけれど。
+monogatari-25-ch019.s024 「紅口──さん？」
+monogatari-25-ch019.s025 「あ、呼び捨てでいいですます。
+monogatari-25-ch019.s026 同い年ですからますから」
+monogatari-25-ch019.s027 そう言われた──そう、そうだったはずだ。
+monogatari-25-ch019.s028 僕の後輩の日傘星雨のチームメイトの樟脳水戸乃の中学時代の先輩、紅口雲雀は、僕と同い年だったはずだ──先輩じゃあ、ない。
+monogatari-25-ch019.s029 三年生でも四年生でも……、成人してもいない。
+monogatari-25-ch019.s030 なのに、どうしてリクルートスーツ？
+Batch 2
+monogatari-25-ch019.s031 「就職活動は、もう始まってますからですから」
+monogatari-25-ch019.s032 そんな答だった。
+monogatari-25-ch019.s033 マジかよ……、僕なんてまだ、高校生気分が抜けていないのに。
+monogatari-25-ch019.s034 意識が高いとは、こういうのを言うのか。
+monogatari-25-ch019.s035 家を出るために努力を重ねてきた人間と、実家で安穏と暮らしている人間は、どうもこれくらい違うらしい。
+monogatari-25-ch019.s036 そう言えば、その手のセミナーや勉強会が開催されているというのは、聞いたことがある……、今さっきまでそこに座っていた戦場ヶ原ひたぎ嬢に聞いたのだ。
+monogatari-25-ch019.s037 ここが最適のタイミングだと思うので、ひたぎが入居している女子寮について語っておくと、その寮こそがまさしく、そういう場所なのだ──住み込みで将来のために勉学に励む、一種の私塾というのだろうか。
+monogatari-25-ch019.s038 　大学に通いながら大学に住んでいるようなものである──一年生から四年生まで、さまざまな学部の学生が共同生活の中、切磋琢磨し、知見を高めあっているとか。
+monogatari-25-ch019.s039 ああ、そうか。
+monogatari-25-ch019.s040 言ってたな、斧乃木ちゃんが──紅孔雀ちゃんのお姉ちゃんは、この曲直瀬大学を志望していたとか……。
+monogatari-25-ch019.s041 めでたく合格していたわけだ。
+monogatari-25-ch019.s042 「阿良々木暦さんですますよね？」
+monogatari-25-ch019.s043 自分は呼び捨てでいいと言いながら、ですます調で、さん付けで呼んでくる紅口雲雀──ちぐはぐな印象である。
+monogatari-25-ch019.s044 と言うか、ですます調が過ぎる気がする。
+monogatari-25-ch019.s045 就職活動の面接って、そこまでへりくだらなきゃいけないのか？
+monogatari-25-ch019.s046 　僕の名前をどうして知っているのかとか、そういう疑問よりも先に、雲雀さん──強いて言うなら紅雲雀の、そんな態度に対する疑問が先に立ってしまった。
+monogatari-25-ch019.s047 んん？
+monogatari-25-ch019.s048 「あ、あなたのことは、樟脳水戸乃さんから聞いたんですます」
+monogatari-25-ch019.s049 僕が疑問を抱くよりも先に、紅雲雀は説明してくれた──僕のことを知っていた理由を。
+monogatari-25-ch019.s050 なるほど。
+monogatari-25-ch019.s051 ファイブサークルを逆向きに辿ったのか。
+monogatari-25-ch019.s052 いや、それはでも、単に僕のプロフィールを知るための方法であって、知ろうとした理由ではないよな？
+monogatari-25-ch019.s053 どうして僕との相席を希望した？
+monogatari-25-ch019.s054 妹を誘拐された姉──正直言って、もっとしっかり者のイメージがあったのだが、なんだかそわそわと、落ち着かない様子だ。
+monogatari-25-ch019.s055 そう思ったけれど、しかし、そりゃそうか……、だって、昨日僕が発見した現場──踊り場の様子が、伝わっているのだとすれば。
+monogatari-25-ch019.s056 誘拐であることが確定し、警察も動き出したとなれば──一人残してきた妹を気に掛けていた姉としては、平静を保ってはいられまい。
+monogatari-25-ch019.s057 ああ、つまり事件の詳細を知りたくて、伝手を辿って、僕のところに？
+monogatari-25-ch019.s058 　僕が現場の第一発見者だと、誰かから聞いたのか？
+monogatari-25-ch019.s059 箝口令が敷かれていても、情報は漏れるところからは漏れるということかな……、正直、あの凄惨な現場の様子を、しかも被害児童の身内に語るなんて、気の重い役割ではあるが、だとすれば、この『事情聴取』には応じざるを得ない。
+monogatari-25-ch019.s060 そう思ったけれど、へっぽこ名探偵である僕の推理は、またしても空振りだった──否、かすってはいたのだけれど、ぜんぜん突き詰められてはいなかった。
+Batch 3
+monogatari-25-ch019.s061 紅雲雀はきょろきょろ目を泳がせながら、「単刀直入にお願いしますです、阿良々木さん。
+monogatari-25-ch019.s062 助けてくれませんですかますか？
+monogatari-25-ch019.s063 　わたし、今、妹を誘拐した犯人なんじゃないかって、疑われているんですます」
+monogatari-25-ch019.s064 と言った。

@@ -1,0 +1,105 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ボロボロの廃屋の中から、可憐な少女が現れ
+──るという、その幻想的な、一種倒錯的な情景が、あまりに非現実的で言葉を失った。
+　いつの間にか異世界に迷い込んでしまったのかと思ったほどだ。
+──
+　少女のその佇まいは、透き通ってしまうほどにはかなげで僕には少女が幽霊に見えた。
+　だから、そう。
+──
+　この廃屋を僕は幽霊屋敷と呼んだのだ。
+Batch 1
+monogatari-16-ch025.s001 ──「解けて」
+monogatari-16-ch025.s002 　果たして僕は。
+monogatari-16-ch025.s003 　僕は子供らしい見栄を張ることも忘れて、どうやら手紙の差し出し主であるらしい少女に対して、正直に答えた。
+monogatari-16-ch025.s004 ……「解けて、ない。
+monogatari-16-ch025.s005 選択は変更したけれど、どうして『ｃ』が正解なのかは、わからない」「そう」
+monogatari-16-ch025.s006 　その、『山勘で当てた』と言ったような答に対して、まったく失望した様子もなく、少女はにっこりと微笑んだ。
+monogatari-16-ch025.s007 　とても幸せそうな笑みだった。
+monogatari-16-ch025.s008 「じゃあ、まずは、その問題の解説から始めようか。
+monogatari-16-ch025.s009 這入ってきて、阿良々木くん」「え？」
+monogatari-16-ch025.s010 「勉強しよ。
+monogatari-16-ch025.s011 一緒に、賢くなろう」００９
+monogatari-16-ch025.s012 　そこまで聞いたところで扇ちゃんは、
+monogatari-16-ch025.s013 ──「はああはは」
+monogatari-16-ch025.s014 　と、笑う。
+monogatari-16-ch025.s015 「滑稽ですねえ、なんというか。
+monogatari-16-ch025.s016 いやまったく、私が大ファンである神原先輩のご主人様であるところの阿良々木先輩が語ったのでなければ、ただの妄想の産物だと断言したくなるような、浮わついた思い出話です」「僕の思い出を浮わついたというのはまだいいだろう。
+monogatari-16-ch025.s017 その代わり、僕が神原のご主人様であるという、あいつの妄想の産物設定をまず撤回しろ」
+monogatari-16-ch025.s018 　僕は話を一旦中断し、そんな扇ちゃんに応える。
+monogatari-16-ch025.s019 「僕と神原とは健全な、先輩後輩関係だ」「ふふ、そうですか──私も阿良々木先輩とは、そういう関係でありたいものですね。
+monogatari-16-ch025.s020 えっと、 なんでしたっけ？
+monogatari-16-ch025.s021 つまりまとめると、阿良々木先輩に手紙を出したのは、この廃屋にひゅうどろと出る、少女の幽霊だったってことですか？」
+monogatari-16-ch025.s022 ──「いや、違う違う、そうじゃない僕が怪異と関わり出すのは、高校二年生から三年生にかけての春休み、吸血鬼に襲われたのが最初だよ。
+monogatari-16-ch025.s023 少女は幽霊じゃなく、生きた人間だ──化けて出たわけじゃなく、単に僕より先にここに来て、廃屋の中で待ってただけだよ」
+monogatari-16-ch025.s024 　僕は慌てて言った。
+monogatari-16-ch025.s025 　誤解されるような物言いをしてしまった、これでは語り部失格である。
+monogatari-16-ch025.s026 「まあ、よく見たらわかったはずなんだ。
+monogatari-16-ch025.s027 つーか本来、一目でわかったはずなんだ。
+monogatari-16-ch025.s028 だってその子、僕が通ってた、さっきの七百一中学校の制服を着ていたんだから」「制服を。
+monogatari-16-ch025.s029 えっと、そういえばさっき、手紙の差し出し主は中学一年生だって言ってましたよね。
+monogatari-16-ch025.s030 ということは……、その女の子は、阿良々木先輩の同級生だったってことですか？」
+Batch 2
+monogatari-16-ch025.s031 「そういうことになる」
+monogatari-16-ch025.s032 　うん。
+monogatari-16-ch025.s033 　一応、そういうことになるのだろう──たぶん。
+monogatari-16-ch025.s034 「つまりこんな廃屋で、女の子を待たせちゃったんですか。
+monogatari-16-ch025.s035 阿良々木先輩は罪な男ですねえ、その頃から。
+monogatari-16-ch025.s036 女殺しですね」
+monogatari-16-ch025.s037 　適当な風に僕をからかう扇ちゃん。
+monogatari-16-ch025.s038 　からかうのならちゃんとからかって欲しい。
+monogatari-16-ch025.s039  「つまり結局のところ、これらの封筒はラブレターだったってことでいいんですか？
+monogatari-16-ch025.s040 阿良々木先輩を、人気のない場所に呼び出して、お告白をなさろうという、その子のあざとい戦法だったというわけですか？」
+monogatari-16-ch025.s041 「お告白って……」
+monogatari-16-ch025.s042 　変な言いかたをするなあ。
+monogatari-16-ch025.s043 　茶化しているのだかどうなのだか。
+monogatari-16-ch025.s044 「ラブレターじゃあなかったよ。
+monogatari-16-ch025.s045 あざとい戦法でも、もちろんない。
+monogatari-16-ch025.s046 そもそも、同級生だろうとなんだろうと、初めて会う女子だったしな。
+monogatari-16-ch025.s047 それまでになんら交流があった相手じゃない」「ふむ。
+monogatari-16-ch025.s048 まあ別に、交流がない相手にラブレターを出してはならないという法もありませんけれどね──むしろどちらかと言えばラブレターを出すのは知らない相手になりがちです。
+monogatari-16-ch025.s049 ただ、ラブレターにしては、やっぱり風変わりですか。
+monogatari-16-ch025.s050 数学の、なんとかという問題で興味を引くというのは」「ああ。
+monogatari-16-ch025.s051 実際、そんな話にはまったく発展しない。
+monogatari-16-ch025.s052 本人の話によれば、他にも何人か手紙を出した相手はいたらしい。
+monogatari-16-ch025.s053 だけどその手紙を受けて、廃屋という待ち合わせ場所にやってきたのは、僕だけだったそうだ」「のこのことやってきたのは」
+monogatari-16-ch025.s054 ……「のこのこと、まあ、のこのことだよ」
+monogatari-16-ch025.s055 　ふらふらと、と言ってもいいかもしれない。
+monogatari-16-ch025.s056 　危機意識がなさ過ぎると言えばなさ過ぎる。
+monogatari-16-ch025.s057 　手紙に誘われるままに廃屋にやってきたのもさることながら、その後、見知らぬ少女に誘われるままに廃屋の中に這入るというのも、子供の行動として危なっかしい。
+monogatari-16-ch025.s058 不用心も不見識もいいところだ。
+monogatari-16-ch025.s059 ただ、そんな危なっかしい行動があってこそ──今の僕があるのだった。
+monogatari-16-ch025.s060 ──「少なくともあのひと夏がなければ、僕は数学が苦手になっていただろうし数学が嫌いになっていただろう。
+Batch 3
+monogatari-16-ch025.s061 直江津高校に入ることもできなかったんじゃないのかな」
+monogatari-16-ch025.s062 ──
+monogatari-16-ch025.s063 　とすると、羽川や戦場ヶ原に出会うこともなかったわけでどうなっていたかは定かではないけれど、今の僕とは、まったく違う僕になっていただろうことは間違いない。
+monogatari-16-ch025.s064 ……
+monogatari-16-ch025.s065 　それは、ぞっとしない話だ。
+monogatari-16-ch025.s066 「なるほどね──なんとなく、私にも見えてきた感じがありますね。
+monogatari-16-ch025.s067 いったい老倉先輩が、阿
+monogatari-16-ch025.s068 ──良々木先輩に何を言いたかったのかただまあ、まだいまいち、繋がり切りませんが。
+monogatari-16-ch025.s069 軽々な判断は早計です、まずは愚かなる阿良々木先輩の話を最後まで聞きましょう」
+monogatari-16-ch025.s070 ……「ああだろうな。
+monogatari-16-ch025.s071 話の肝はここからだから」「って言うか正直に言っちゃいましょうよ、阿良々木先輩。
+monogatari-16-ch025.s072 別に私、それで阿良々木先輩を軽蔑
+monogatari-16-ch025.s073 ──したりしませんからこの廃屋までのこのこやって来たところまでは純粋に知的好奇心だとしても、誘われるがままに廃屋の中に導かれちゃったのは、その幽霊少女が可愛かったからでしょ？」
+monogatari-16-ch025.s074 「人の思い出話を下世話な落としかたすんなよ！」
+monogatari-16-ch025.s075 「いやあ」
+monogatari-16-ch025.s076 　声を荒らげた僕に対して、扇ちゃんはひるまない。
+monogatari-16-ch025.s077 飄々としたものである。
+monogatari-16-ch025.s078 「中一の男子なんてそんなもんでしょうよ。
+monogatari-16-ch025.s079 女の子が可愛ければそれでいいって考えかたでしょ？
+monogatari-16-ch025.s080  ここは譲りませんよ、でなければ、阿良々木少年ももうちょっと警戒心をむき出しにするでしょう。
+monogatari-16-ch025.s081 たとえば、廃屋の中から出てきたのが屈強な山賊みたいな男衆でも、阿良々木先輩は屋内へと導かれましたか？」
+monogatari-16-ch025.s082 「たとえば屈強な山賊が出てきたら、僕はどういうシチュエーションだって逃走を図るよ」「で、その幽霊少女は可愛かったんですか？」
+monogatari-16-ch025.s083 　そこがこの調査において一番重要なポイントだというように訊いてくる扇ちゃんだった。
+monogatari-16-ch025.s084 　下世話だ……。
+monogatari-16-ch025.s085 「可愛い女の子に一緒に勉強しよ、一緒に賢くなろうって言われたら、大抵の男子はイチコロだと思いますけれど──事実はそういうことなんですよね？
+monogatari-16-ch025.s086  なんだか美談や怪談っぽく語ろうとしていますけれど、要点は女の子が可愛くて可愛かったってことでしょう？」
+monogatari-16-ch025.s087 「わかった、そういう気持ちがまったくなかったわけではないことは認める。
+monogatari-16-ch025.s088 だから追及の手はその辺で緩めてくれ、扇ちゃん」
+monogatari-16-ch025.s089 　降参する僕。

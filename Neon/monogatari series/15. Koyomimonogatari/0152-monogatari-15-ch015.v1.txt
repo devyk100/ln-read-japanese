@@ -1,0 +1,77 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　こういうのを言わずもがなって言うんだろうなあと思う──僕程度が気付く問題点を、羽川が
+……気付かないとはとても思えない。
+まあ、これも劣等感に溢れた気持ちかもしれないけれど。
+　いや、それをさておいても。
+──
+　あの『鬼の形相』が、仮に自然現象の結果なのだとしても僕が迂闊にも、その可能性はないと決め付けてしまっていたのだとしても、それは言うなら、考えうる限りもっとも平和的な『真相』であって、それに気付かなかったからと言って、羽川から怒られる筋合いはないと思うのだが……。
+──
+　まさか羽川の言う更生プログラムとは、そこまで厳しいものなのだろうかちょっとした不注意も許されないスパルタ教育なのだろうか。
+Batch 1
+monogatari-15-ch015.s001 　そう危惧したが、どうやらそれは僕の勘違いだった。
+monogatari-15-ch015.s002 　羽川が僕を怒ったのは。
+monogatari-15-ch015.s003 　怒るに足るだけの十分な理由があったのだ。
+monogatari-15-ch015.s004 「あのねえ、阿良々木くん。
+monogatari-15-ch015.s005 自然現象っていうのは、風や雨だけじゃあないでしょう」「え？」
+monogatari-15-ch015.s006 ００５
+monogatari-15-ch015.s007 　後日談というか、今回のオチ。
+monogatari-15-ch015.s008 　その後、僕は公園に取って返して、羽川の言う『真相』の確認を行った──そして当然のことながらというか、言うまでもなく、羽川の推理は的中していた。
+monogatari-15-ch015.s009 「ねえ、阿良々木くん。
+monogatari-15-ch015.s010 砂場を調べた──って盛んに言っているけれど、阿良々木くんが調べたのは、砂だけでしょう？」
+monogatari-15-ch015.s011 　彼女はそう言った。
+monogatari-15-ch015.s012 「砂場っていうのは──容器まで含めて、砂場なんだよ」
+monogatari-15-ch015.s013 　砂場の容器？
+monogatari-15-ch015.s014 　咄嗟に言われてもピンと来なかったけれど──確かに、なんとなく、普段は思考の外側に追い出されているけれど、砂浜などとは明確に違って、『遊具』としての『砂場』の『砂』は、周辺の土と混ざらないようにするため、たとえるならプールのような入れ物に入れられ、その状態で土に埋められているのだ。
+monogatari-15-ch015.s015 ──
+monogatari-15-ch015.s016 　砂場をずっと掘っていけば、いずれその『底』に到達するわけだしかし意外とその底は深かったりもするので、子供は、砂場には底がない、あるいは普通に土の層と繋がっていると思い込んだりもする。
+monogatari-15-ch015.s017 　まあ、それは砂場の一般的な構造であって、指摘されれば──あるいは普通に考えれば、わかる話でもある。
+monogatari-15-ch015.s018 「だから、阿良々木くん──『砂場』を調べるって言うんであれば、その容器まで調べないと、
+monogatari-15-ch015.s019 ──ちゃんと調べたことにはならないよ。
+monogatari-15-ch015.s020 そして」
+monogatari-15-ch015.s021 　それについては、羽川はややきびしめの口調で言った。
+monogatari-15-ch015.s022 「砂っていうのは、普通に重い」
+monogatari-15-ch015.s023 　何の変哲もない砂でもね。
+monogatari-15-ch015.s024 　そう言った──で、僕はシャベルを持って、問題の砂場に来て、穴掘りを始めたというわけだ。
+monogatari-15-ch015.s025 　急いで、しかし慎重に掘った。
+monogatari-15-ch015.s026 ──
+monogatari-15-ch015.s027 　そして果たして五十センチほどの掘削によって到達した砂場の底は。
+monogatari-15-ch015.s028 　大きく──罅割れていた。
+monogatari-15-ch015.s029 　罅。
+monogatari-15-ch015.s030 　割れていた。
+Batch 2
+monogatari-15-ch015.s031 「…………」
+monogatari-15-ch015.s032 　最早考えるまでもない。
+monogatari-15-ch015.s033 ──『砂場』の容器の底が割れていたから恐らくは老朽化と、そして羽川の言う砂の重みが相まって割れていたから、そういう形に、砂が均されていたというのが真相のようだった。
+monogatari-15-ch015.s034 　水は方円の器に随うというが、砂もまたしかり──水よりもずっと時間はかかるとは言え、それに水ほどはっきりした形には現れないとは言え、だ。
+monogatari-15-ch015.s035 　だから子供が遊んだ直後、あるいは僕が調査で踏み荒らした直後に、砂が『元に戻る』わけで
+monogatari-15-ch015.s036 ──はないがしかしそれでも、時間が経てば『元に戻る』というわけだ。
+monogatari-15-ch015.s037 　まるで砂自体に意志があるかのごとく。
+monogatari-15-ch015.s038 　容器の底を映した形に。
+monogatari-15-ch015.s039 　それが鬼の形になったのは、予想通り、偶然だったのだろう──シミュラクラ現象なのか何なのかわからないが。
+monogatari-15-ch015.s040 　しかし羽川の言う通り──容器の劣化、そして砂の重みという、怪異でも人為でもないこの原因は、確かに自然現象であり、しかし、まるっきり平和的ではなかった。
+monogatari-15-ch015.s041 　もっとも平和的な真相。
+monogatari-15-ch015.s042 　だなんて、とんでもなかった。
+monogatari-15-ch015.s043 　雨や風とは違う自然現象。
+monogatari-15-ch015.s044 　ここまでは自然現象だし──そして、ここからも、自然現象ということになるのだろう。
+monogatari-15-ch015.s045 　今はまだ、砂の表面に変な模様が浮き出るくらいの自然現象でも、このまま容器の亀裂が大きくなり続ければ、事実上砂場に底がなくなり、土と砂が混ざり合い、小規模な流砂や液状化現象
+monogatari-15-ch015.s046 ──が起こりえる大人ならば問題にならないかもしれない規模だろうが、しかし砂場で遊ぶであろう子供達にしてみれば、致命的になりかねない。
+monogatari-15-ch015.s047 　底なし沼のように。
+monogatari-15-ch015.s048 　呑まれかねない。
+monogatari-15-ch015.s049 　それは最悪の事態だとしても、割れた容器の中で遊ぶというのは、十分に危険な行為である──一刻を争うほどに。
+monogatari-15-ch015.s050 　だから羽川は僕を怒ったのだった。
+monogatari-15-ch015.s051 「とりあえず……、公園の管理会社に電話かな？」
+monogatari-15-ch015.s052 ……
+monogatari-15-ch015.s053 　いや、公園を管理しているのは、会社とかではなく自治体なのだろうか、まあ、きっと、なんでも知っている羽川に連絡をすれば、教えてくれることだろう。
+monogatari-15-ch015.s054 　それでこの件は、ようやく一件落着するようだった。
+monogatari-15-ch015.s055 「しかし……」
+monogatari-15-ch015.s056 　僕は掘った穴を見て、思う。
+monogatari-15-ch015.s057 「確かに──的外れな議論かもな。
+monogatari-15-ch015.s058 怪異よりも人間のほうが怖いとか、人間よりも怪異のほうが
+monogatari-15-ch015.s059 ──怖いとかそんなの、まったく的外れな議論だったな」
+monogatari-15-ch015.s060 　もっとも怖く、そして平和的でないのは、怪異でも人為でもなく、どうやら自然のようだった。
+Batch 3
+monogatari-15-ch015.s061 　鬼のように怖く、人のように怖い。

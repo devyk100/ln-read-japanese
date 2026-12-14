@@ -1,0 +1,5808 @@
+{
+  "bookworm-02-ch01.s001": {
+    "id": "bookworm-02-ch01.s001",
+    "translation": "Make washi.",
+    "explanation": "A brief plain-form sentence announcing Myne's goal with punchy excitement. 和紙 (わし) refers to traditional Japanese paper.",
+    "citations": [],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s001.w01",
+        "gloss": "washi / Japanese paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s001.w02",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s001.w03",
+        "gloss": "to make / to produce"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s002": {
+    "id": "bookworm-02-ch01.s002",
+    "translation": "A situation where I can make washi has arrived.",
+    "explanation": "作れる is the potential form of 作る ('can make'), with が marking the object 和紙. やってきた ('has come along') gives the arrival of this chance an exciting, almost dramatic feel.",
+    "citations": [
+      "bookworm-02-ch01.s001"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s002.w01",
+        "gloss": "washi / Japanese paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s002.w02",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s002.w03",
+        "gloss": "can make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s002.w04",
+        "gloss": "state of affairs / situation"
+      },
+      {
+        "id": "bookworm-02-ch01.s002.w05",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s002.w06",
+        "gloss": "to come along / to come around",
+        "inflection": "Inflected stem of やってくる"
+      },
+      {
+        "id": "bookworm-02-ch01.s002.w07",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s003": {
+    "id": "bookworm-02-ch01.s003",
+    "translation": "What's more, instead of me making it myself, Lutz is going to do it for me.",
+    "explanation": "それも adds an extra bonus ('on top of that'), and ～のではなく contrasts two options ('not A, but B'). やってくれる uses ～てくれる to highlight that Lutz is doing this for her benefit, reinforced by explanatory のだ.",
+    "citations": [
+      "bookworm-02-ch01.s002"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s003.w01",
+        "gloss": "that / it"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w02",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w04",
+        "gloss": "oneself"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w05",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w06",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w07",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w08",
+        "gloss": "being / and",
+        "inflection": "Te-form/continuative of copula だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w09",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w10",
+        "gloss": "not (adverbial)",
+        "inflection": "Adverbial form of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w12",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w13",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w14",
+        "gloss": "to do / to undertake",
+        "inflection": "Past/te-stem (音便) of やる"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w15",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w16",
+        "gloss": "do for me/us",
+        "inflection": "Plain non-past of auxiliary くれる"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w17",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s003.w18",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s004": {
+    "id": "bookworm-02-ch01.s004",
+    "translation": "As part of his job-hunting activities.",
+    "explanation": "～の一環として means 'as part of ~.' Myne humorously uses the modern term 就職活動 ('job hunting') for Lutz's effort to become a merchant apprentice.",
+    "citations": [
+      "bookworm-02-ch01.s003"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s004.w01",
+        "gloss": "finding employment / getting a job"
+      },
+      {
+        "id": "bookworm-02-ch01.s004.w02",
+        "gloss": "activity (of a person, organization, animal, volcano, etc.)"
+      },
+      {
+        "id": "bookworm-02-ch01.s004.w03",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s004.w04",
+        "gloss": "link (e.g. in a chain of events)"
+      },
+      {
+        "id": "bookworm-02-ch01.s004.w05",
+        "gloss": "as / in the role of"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s005": {
+    "id": "bookworm-02-ch01.s005",
+    "translation": "How wonderful!",
+    "explanation": "なんて before an adjective expresses strong exclamation ('how ~!'). Dropping the copula だ keeps the inner thought light and gleeful.",
+    "citations": [
+      "bookworm-02-ch01.s003",
+      "bookworm-02-ch01.s004"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s005.w01",
+        "gloss": "things like / such as"
+      },
+      {
+        "id": "bookworm-02-ch01.s005.w02",
+        "gloss": "lovely / wonderful"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s006": {
+    "id": "bookworm-02-ch01.s006",
+    "translation": "Having finished the meeting with the merchant, I walk along the road home with a bouncy step.",
+    "explanation": "家へと adds と to へ for a slightly literary sense of heading toward home. 跳ねるような uses ～ような ('like / as if') to describe her light, hopping footsteps, and 歩いていく shows continuous forward movement.",
+    "citations": [],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s006.w01",
+        "gloss": "merchant / trader"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w02",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w03",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w04",
+        "gloss": "meeting / assembly"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w05",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w06",
+        "gloss": "to finish / to get through with",
+        "inflection": "Inflected stem of 終える"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w07",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w09",
+        "gloss": "house / residence"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w10",
+        "gloss": "toward / to"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w11",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w12",
+        "gloss": "to return / to come home"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w13",
+        "gloss": "road / path"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w14",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w15",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w16",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w17",
+        "gloss": "to jump / to leap"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w18",
+        "gloss": "like / seeming / in order to"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w19",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w20",
+        "gloss": "gait / walk"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w21",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w22",
+        "gloss": "to walk",
+        "inflection": "Past/te-stem (音便) of 歩く"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w23",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s006.w24",
+        "gloss": "continue / go on doing",
+        "inflection": "Plain non-past of auxiliary いく"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s007": {
+    "id": "bookworm-02-ch01.s007",
+    "translation": "...Right now, I feel like I could pull off a single or one-and-a-half spin figure skating jump.",
+    "explanation": "今なら ('if it's right now') frames a playful hypothetical based on her soaring mood. 飛べそう attaches ～そう ('looks/feels like') to the potential stem 飛べ ('able to jump').",
+    "citations": [
+      "bookworm-02-ch01.s006"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s007.w03",
+        "gloss": "now / the present time"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w04",
+        "gloss": "if it is / if",
+        "inflection": "Conditional なら"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w06",
+        "gloss": "figure / form",
+        "reading": "ふぃぎゅあ"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w07",
+        "gloss": "skating (esp. ice) / skate",
+        "reading": "すけーと"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w08",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w09",
+        "gloss": "horizontal (as opposed to vertical)"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w10",
+        "gloss": "rotation / revolution"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w11",
+        "gloss": "jump",
+        "reading": "じゃんぷ"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w12",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w13",
+        "gloss": "one / 1"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w14",
+        "gloss": "counter for occurrences"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w15",
+        "gloss": "転か"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w16",
+        "gloss": "one / 1"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w17",
+        "gloss": "rotation / revolution"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w18",
+        "gloss": "half / semi-"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w19",
+        "gloss": "about / to the extent that"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w20",
+        "gloss": "can fly / to soar",
+        "inflection": "Inflected stem of 飛べる"
+      },
+      {
+        "id": "bookworm-02-ch01.s007.w21",
+        "gloss": "looks like / seems"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s008": {
+    "id": "bookworm-02-ch01.s008",
+    "translation": "“Mhm-hmm.",
+    "explanation": "A cheerful humming sound showing how giddy Myne feels on the walk home.",
+    "citations": [
+      "bookworm-02-ch01.s006"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s008.w02",
+        "gloss": "tee-hee! / hee!"
+      },
+      {
+        "id": "bookworm-02-ch01.s008.w03",
+        "gloss": "minute (unit of time)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s009": {
+    "id": "bookworm-02-ch01.s009",
+    "translation": "Hmm-hmm.”",
+    "explanation": "Continues her happy humming from the previous line.",
+    "citations": [
+      "bookworm-02-ch01.s008"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s009.w01",
+        "gloss": "to fall (of rain, snow, ash, etc.)",
+        "inflection": "Inflected stem of ふる"
+      },
+      {
+        "id": "bookworm-02-ch01.s009.w02",
+        "gloss": "minute (unit of time)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s010": {
+    "id": "bookworm-02-ch01.s010",
+    "translation": "“Myne, it's fine that you're in a good mood, but... don't get too worked up.",
+    "explanation": "～のはいいけど concedes one point before adding a caution ('it's fine that..., but'). 興奮しすぎるな combines ～すぎる ('too much') with the blunt prohibitive particle な ('don't'), softened slightly by よ.",
+    "citations": [
+      "bookworm-02-ch01.s008",
+      "bookworm-02-ch01.s009"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s010.w02",
+        "gloss": "Myne",
+        "reading": "まいん"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w04",
+        "gloss": "humour / humor"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w05",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w06",
+        "gloss": "good / fine"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w07",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w08",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w10",
+        "gloss": "good / excellent"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w11",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w12",
+        "gloss": "you know (casual filler)"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w15",
+        "gloss": "(not) very / (not) much"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w16",
+        "gloss": "excitement / stimulation"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w17",
+        "gloss": "do",
+        "inflection": "Continuative stem of する"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w18",
+        "gloss": "too much",
+        "inflection": "Plain non-past of すぎる"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w19",
+        "gloss": "don't / I wonder (sentence-final)"
+      },
+      {
+        "id": "bookworm-02-ch01.s010.w20",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s011": {
+    "id": "bookworm-02-ch01.s011",
+    "translation": "You'll come down with a fever again, you know?”",
+    "explanation": "熱(を)出す is the common expression for 'to get a fever,' with the particle を casually dropped in speech. Sentence-final ぞ is a masculine warning particle showing Lutz's concern.",
+    "citations": [
+      "bookworm-02-ch01.s010"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s011.w01",
+        "gloss": "moreover / also / again"
+      },
+      {
+        "id": "bookworm-02-ch01.s011.w03",
+        "gloss": "heat"
+      },
+      {
+        "id": "bookworm-02-ch01.s011.w04",
+        "gloss": "to take out / to get out"
+      },
+      {
+        "id": "bookworm-02-ch01.s011.w05",
+        "gloss": "emphatic sentence-ender"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s012": {
+    "id": "bookworm-02-ch01.s012",
+    "translation": "“I can't help getting excited!",
+    "explanation": "～ずにいられない attaches to the negative stem (する becomes せず) to mean 'cannot help doing / cannot keep from doing.' It directly counters Lutz's warning to calm down.",
+    "citations": [
+      "bookworm-02-ch01.s010"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s012.w02",
+        "gloss": "excitement / stimulation"
+      },
+      {
+        "id": "bookworm-02-ch01.s012.w03",
+        "gloss": "to do / to carry out",
+        "inflection": "Inflected stem of する"
+      },
+      {
+        "id": "bookworm-02-ch01.s012.w04",
+        "gloss": "without doing",
+        "inflection": "Negative continuative ず"
+      },
+      {
+        "id": "bookworm-02-ch01.s012.w05",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s012.w06",
+        "gloss": "to be / to stay (animate)",
+        "inflection": "Irrealis/continuative stem of いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s012.w07",
+        "gloss": "passive / potential suffix",
+        "inflection": "Continuative/irrealis stem of られる"
+      },
+      {
+        "id": "bookworm-02-ch01.s012.w08",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s012.w09",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s013": {
+    "id": "bookworm-02-ch01.s013",
+    "translation": "I mean, we're going to make paper, you know?",
+    "explanation": "だって casually introduces a passionate justification ('I mean / after all'). んだよ？ adds emphatic explanatory tone, inviting Lutz to share her excitement.",
+    "citations": [
+      "bookworm-02-ch01.s012"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s013.w01",
+        "gloss": "after all / because"
+      },
+      {
+        "id": "bookworm-02-ch01.s013.w03",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s013.w04",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s013.w05",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s013.w06",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s013.w07",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s013.w08",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s014": {
+    "id": "bookworm-02-ch01.s014",
+    "translation": "We can actually make it!",
+    "explanation": "Repeats the idea from the previous line using the potential form 作れる ('can make') to stress how unbelievable the opportunity is.",
+    "citations": [
+      "bookworm-02-ch01.s013"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s014.w02",
+        "gloss": "can make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s014.w03",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s014.w04",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s014.w05",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s015": {
+    "id": "bookworm-02-ch01.s015",
+    "translation": "If we can make paper, we can make books too!",
+    "explanation": "作れたら is the conditional ～たら form of the potential verb 作れる ('if we can make'). The particle も ('too') highlights Myne's ultimate goal: books.",
+    "citations": [
+      "bookworm-02-ch01.s014"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s015.w02",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w03",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w04",
+        "gloss": "can make / to produce",
+        "inflection": "Inflected stem of 作れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w05",
+        "gloss": "if / when",
+        "inflection": "Conditional たら"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w07",
+        "gloss": "book / volume"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w08",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w09",
+        "gloss": "can make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w10",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w11",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s015.w12",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s016": {
+    "id": "bookworm-02-ch01.s016",
+    "translation": "Yahoo!”",
+    "explanation": "A playful Japanese rendering of the exclamation ‘yahoo!,’ with the small っ and ぅ capturing her burst of joy.",
+    "citations": [
+      "bookworm-02-ch01.s015"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s016.w01",
+        "gloss": "to be / to stay (animate)",
+        "inflection": "Irrealis/continuative stem of いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s016.w02",
+        "gloss": "to do / to undertake",
+        "inflection": "Inflected form of やる"
+      },
+      {
+        "id": "bookworm-02-ch01.s016.w03",
+        "gloss": "to fall (of rain, snow, ash, etc.)",
+        "inflection": "Inflected stem of ふる"
+      },
+      {
+        "id": "bookworm-02-ch01.s016.w04",
+        "gloss": "ぅ",
+        "reading": "ぅ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s017": {
+    "id": "bookworm-02-ch01.s017",
+    "translation": "Knowing that books are right before my eyes, how could I possibly not get excited?",
+    "explanation": "目前に迫る means 'to be right around the corner / drawing right up before one's eyes.' どうして～ようか uses the volitional form plus か as a dramatic rhetorical question ('how could I possibly...?').",
+    "citations": [
+      "bookworm-02-ch01.s012",
+      "bookworm-02-ch01.s015"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s017.w01",
+        "gloss": "book / volume"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w02",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w03",
+        "gloss": "before one's very eyes / under one's nose"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w04",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w05",
+        "gloss": "to approach / to draw near",
+        "inflection": "Past/te-stem (音便) of 迫る"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w06",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w07",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Plain non-past of auxiliary いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w08",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w09",
+        "gloss": "to understand / to comprehend",
+        "inflection": "Past/te-stem (音便) of わかる"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w10",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w11",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Continuative stem of auxiliary いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w12",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w14",
+        "gloss": "how / in what way"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w15",
+        "gloss": "excitement / stimulation"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w16",
+        "gloss": "to do / to carry out",
+        "inflection": "Inflected stem of する"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w17",
+        "gloss": "without doing",
+        "inflection": "Negative continuative ず"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w18",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w19",
+        "gloss": "to be / to stay (animate)",
+        "inflection": "Irrealis/continuative stem of いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w20",
+        "gloss": "indicates passive voice (incl. the \"suffering passive\")",
+        "inflection": "Inflected form of られる"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w21",
+        "gloss": "let's / probably (volitional)",
+        "inflection": "Volitional/conjectural auxiliary"
+      },
+      {
+        "id": "bookworm-02-ch01.s017.w22",
+        "gloss": "question / or / whether"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s018": {
+    "id": "bookworm-02-ch01.s018",
+    "translation": "Watching me walk while hopping along, Lutz held his head and let out a sigh.",
+    "explanation": "ぴょんぴょこ is a mimetic word for bouncing up and down, linked with ～ながら ('while hopping'). 頭を抱える ('to hold one's head') is an idiom showing exasperation or worry.",
+    "citations": [
+      "bookworm-02-ch01.s006",
+      "bookworm-02-ch01.s016"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s018.w01",
+        "gloss": "ぴょんぴょこ",
+        "reading": "ぴょんぴょこ"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w02",
+        "gloss": "to jump / to leap",
+        "inflection": "Inflected stem of 跳ねる"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w03",
+        "gloss": "while doing"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w04",
+        "gloss": "to walk"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w05",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w06",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w08",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w09",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w10",
+        "gloss": "head"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w11",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w12",
+        "gloss": "to hold in one's arms",
+        "inflection": "Inflected stem of 抱える"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w13",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w14",
+        "gloss": "sigh"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w15",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w16",
+        "gloss": "to breathe out / to breathe",
+        "inflection": "Past/te-stem (音便) of 吐く"
+      },
+      {
+        "id": "bookworm-02-ch01.s018.w17",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s019": {
+    "id": "bookworm-02-ch01.s019",
+    "translation": "“...Myne, making it is all well and good, but...",
+    "explanation": "作るのはいいけどさ ('making it is fine, but...') concedes her enthusiasm before bringing up a practical problem, with さ adding a conversational pause.",
+    "citations": [
+      "bookworm-02-ch01.s013"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s019.w04",
+        "gloss": "Myne",
+        "reading": "まいん"
+      },
+      {
+        "id": "bookworm-02-ch01.s019.w06",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s019.w07",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s019.w08",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s019.w09",
+        "gloss": "good / excellent"
+      },
+      {
+        "id": "bookworm-02-ch01.s019.w10",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s019.w11",
+        "gloss": "you know (casual filler)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s020": {
+    "id": "bookworm-02-ch01.s020",
+    "translation": "How are we supposed to make it?",
+    "explanation": "どうやって asks for the concrete method ('how / by what means'). The explanatory んだ？ presses Myne for a real answer.",
+    "citations": [
+      "bookworm-02-ch01.s019"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s020.w01",
+        "gloss": "how / in what way"
+      },
+      {
+        "id": "bookworm-02-ch01.s020.w02",
+        "gloss": "to do / to undertake",
+        "inflection": "Past/te-stem (音便) of やる"
+      },
+      {
+        "id": "bookworm-02-ch01.s020.w03",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s020.w04",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s020.w05",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s020.w06",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s021": {
+    "id": "bookworm-02-ch01.s021",
+    "translation": "I don't know anything about it at all, remember.",
+    "explanation": "全然 paired with a negative verb (知らない) means 'not at all.' Sentence-final からな states a firm reminder ('because I don't know, okay?').",
+    "citations": [
+      "bookworm-02-ch01.s020"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s021.w02",
+        "gloss": "I / me",
+        "reading": "おれ"
+      },
+      {
+        "id": "bookworm-02-ch01.s021.w03",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s021.w04",
+        "gloss": "(not) at all / (not) in the slightest"
+      },
+      {
+        "id": "bookworm-02-ch01.s021.w05",
+        "gloss": "to know / to be aware (of)",
+        "inflection": "Inflected form of 知る"
+      },
+      {
+        "id": "bookworm-02-ch01.s021.w06",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s021.w07",
+        "gloss": "because / since"
+      },
+      {
+        "id": "bookworm-02-ch01.s021.w08",
+        "gloss": "don't / I wonder (sentence-final)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s022": {
+    "id": "bookworm-02-ch01.s022",
+    "translation": "Don't we need tools or anything?",
+    "explanation": "とか casually gives a representative example ('tools and such'). 必要ないのか？ asks for confirmation with growing concern.",
+    "citations": [
+      "bookworm-02-ch01.s020"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s022.w01",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s022.w02",
+        "gloss": "things like / or"
+      },
+      {
+        "id": "bookworm-02-ch01.s022.w03",
+        "gloss": "necessary / needed"
+      },
+      {
+        "id": "bookworm-02-ch01.s022.w04",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s022.w05",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s022.w06",
+        "gloss": "question / or / whether"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s023": {
+    "id": "bookworm-02-ch01.s023",
+    "translation": "Is this really going to be okay?”",
+    "explanation": "Adding のか？ to 大丈夫 gives his question an anxious, earnest edge, capping off his series of practical doubts.",
+    "citations": [
+      "bookworm-02-ch01.s022"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s023.w02",
+        "gloss": "safe / secure"
+      },
+      {
+        "id": "bookworm-02-ch01.s023.w03",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s023.w04",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s023.w05",
+        "gloss": "question / or / whether"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s024": {
+    "id": "bookworm-02-ch01.s024",
+    "translation": "At Lutz's all-too-levelheaded questions let slip amid a sigh, the giddy atmosphere vanished like mist.",
+    "explanation": "～混じりに means 'mixed with ~' (mixed with a sigh), and こぼされた is the passive of こぼす ('to let slip'). 冷静すぎる attaches ～すぎる ('too ~') to 冷静 ('calm/coolheaded'), while 霧散する literally means 'disperse like fog.'",
+    "citations": [
+      "bookworm-02-ch01.s018",
+      "bookworm-02-ch01.s022",
+      "bookworm-02-ch01.s023"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s024.w01",
+        "gloss": "sigh"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w02",
+        "gloss": "mixed with / mingled with"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w03",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w04",
+        "gloss": "to spill / to drop",
+        "inflection": "Inflected form of こぼす"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w05",
+        "gloss": "passive / potential suffix",
+        "inflection": "Continuative/irrealis stem of れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w06",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w07",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w08",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w09",
+        "gloss": "calmness / composure"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w10",
+        "gloss": "too much",
+        "inflection": "Plain non-past of すぎる"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w11",
+        "gloss": "doubt / question"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w12",
+        "gloss": "adverbial marker (-ly)"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w14",
+        "gloss": "浮",
+        "reading": "浮"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w15",
+        "gloss": "sentence-final emphasis (mild/feminine)"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w16",
+        "gloss": "to ascend (the throne) / to accede",
+        "inflection": "Past/te-stem (音便) of つく"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w17",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w18",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Continuative stem of auxiliary いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w19",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w20",
+        "gloss": "air / atmosphere"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w21",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w22",
+        "gloss": "dispersing / vanishing"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w23",
+        "gloss": "do",
+        "inflection": "Continuative stem of する"
+      },
+      {
+        "id": "bookworm-02-ch01.s024.w24",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s025": {
+    "id": "bookworm-02-ch01.s025",
+    "translation": "Snapped back to reality all at once, I turn pale at my current situation.",
+    "explanation": "一気に means 'all at once / in one go.' 青くなる literally means 'to turn blue,' an idiom for going pale from shock or dread.",
+    "citations": [
+      "bookworm-02-ch01.s024"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s025.w01",
+        "gloss": "in one go / in one gulp"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w02",
+        "gloss": "reality / actuality"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w03",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w04",
+        "gloss": "to turn back (e.g. half-way)",
+        "inflection": "Past/te-stem (音便) of 戻る"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w05",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w06",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w07",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w09",
+        "gloss": "oneself"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w10",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w11",
+        "gloss": "present condition / existing state"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w12",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w13",
+        "gloss": "blue / azure",
+        "inflection": "Adverbial form of 青い"
+      },
+      {
+        "id": "bookworm-02-ch01.s025.w14",
+        "gloss": "to become / to get"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s026": {
+    "id": "bookworm-02-ch01.s026",
+    "translation": "I know the steps for how to make washi.",
+    "explanation": "作り方 combines the verb stem 作り with 方 ('way of doing'). The topic marker は carries a subtle contrast—she knows the steps, hinting a 'but' is coming.",
+    "citations": [
+      "bookworm-02-ch01.s020"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s026.w01",
+        "gloss": "washi / Japanese paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w02",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w03",
+        "gloss": "style of building / construction"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w04",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w05",
+        "gloss": "process / procedure"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w06",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w07",
+        "gloss": "to know / to be aware (of)",
+        "inflection": "Past/te-stem (音便) of 知る"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w08",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s026.w09",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Plain non-past of auxiliary いる"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s027": {
+    "id": "bookworm-02-ch01.s027",
+    "translation": "I somehow remember the names of the tools.",
+    "explanation": "何とか means 'somehow / barely manage to.' 覚えてる is the spoken contraction of 覚えている ('remember').",
+    "citations": [
+      "bookworm-02-ch01.s022"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s027.w01",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s027.w02",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s027.w03",
+        "gloss": "name"
+      },
+      {
+        "id": "bookworm-02-ch01.s027.w04",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s027.w05",
+        "gloss": "something / something or other"
+      },
+      {
+        "id": "bookworm-02-ch01.s027.w06",
+        "gloss": "to memorize / to memorise",
+        "inflection": "Inflected stem of 覚える"
+      },
+      {
+        "id": "bookworm-02-ch01.s027.w07",
+        "gloss": "be doing (contracted ている)",
+        "inflection": "Plain non-past of contracted てる"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s028": {
+    "id": "bookworm-02-ch01.s028",
+    "translation": "I read about them in books about fading crafts and tools.",
+    "explanation": "廃れていく pairs 廃れる ('fall into disuse') with ～ていく to depict an ongoing decline. ～関係 means 'related to ~' (books related to artisans and tools).",
+    "citations": [
+      "bookworm-02-ch01.s027"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s028.w01",
+        "gloss": "to go out of use / to become obsolete",
+        "inflection": "Inflected stem of 廃れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w02",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w03",
+        "gloss": "continue / go on doing",
+        "inflection": "Plain non-past of auxiliary いく"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w04",
+        "gloss": "craftsman / artisan"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w05",
+        "gloss": "and (exhaustive)"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w06",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w07",
+        "gloss": "relation / relationship"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w08",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w09",
+        "gloss": "book / volume"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w10",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w11",
+        "gloss": "to read",
+        "inflection": "Past/te-stem (音便) of 読む"
+      },
+      {
+        "id": "bookworm-02-ch01.s028.w12",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s029": {
+    "id": "bookworm-02-ch01.s029",
+    "translation": "However, I don't remember in detail all the way down to how to make the tools used in papermaking.",
+    "explanation": "～までは ('even as far as ~') emphasizes the limit of her memory when paired with negative 覚えてない. 細かく modifies the verb to mean 'in fine detail.'",
+    "citations": [
+      "bookworm-02-ch01.s026",
+      "bookworm-02-ch01.s027"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s029.w01",
+        "gloss": "but / even so"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w03",
+        "gloss": "washi / Japanese paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w04",
+        "gloss": "making / forming"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w05",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w06",
+        "gloss": "to use (a tool, method, etc.)"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w07",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w08",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w09",
+        "gloss": "style of building / construction"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w10",
+        "gloss": "until / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w11",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w13",
+        "gloss": "small",
+        "inflection": "Adverbial form of 細かい"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w14",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w15",
+        "gloss": "to memorize / to memorise",
+        "inflection": "Inflected stem of 覚える"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w16",
+        "gloss": "ongoing state (contracted ている)",
+        "inflection": "Te-form/stem of contracted てる"
+      },
+      {
+        "id": "bookworm-02-ch01.s029.w17",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s030": {
+    "id": "bookworm-02-ch01.s030",
+    "translation": "Without tools, there's no way we can make paper.",
+    "explanation": "～ないと expresses a necessary condition ('if we don't have ~'). ～はずがない strongly denies possibility ('there is no way that ~'), attached to the potential verb 作れる.",
+    "citations": [
+      "bookworm-02-ch01.s029"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s030.w01",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w02",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w03",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w04",
+        "gloss": "when / if (natural result)"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w06",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w07",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w08",
+        "gloss": "can make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w09",
+        "gloss": "ought to / expected to"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w10",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s030.w11",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s031": {
+    "id": "bookworm-02-ch01.s031",
+    "translation": "...Whoa, first we have to make the tools, huh.",
+    "explanation": "まずは means 'first of all / to begin with.' The drawn-out かぁ conveys a sinking, reluctant realization.",
+    "citations": [
+      "bookworm-02-ch01.s030"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s031.w03",
+        "gloss": "upper / upward"
+      },
+      {
+        "id": "bookworm-02-ch01.s031.w05",
+        "gloss": "first of all / to begin with"
+      },
+      {
+        "id": "bookworm-02-ch01.s031.w06",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s031.w07",
+        "gloss": "making / forming"
+      },
+      {
+        "id": "bookworm-02-ch01.s031.w08",
+        "gloss": "かぁ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s032": {
+    "id": "bookworm-02-ch01.s032",
+    "translation": "Aaaah, as usual, my knowledge isn't quite usable enough.",
+    "explanation": "相変わらず ('as ever / as usual') shows this is a recurring frustration for Myne. いまいち ('not quite good enough / lacking') modifies the negative potential 使えない ('cannot be used').",
+    "citations": [
+      "bookworm-02-ch01.s029"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s032.w01",
+        "gloss": "muteness / speech impairment"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w02",
+        "gloss": "ぁぁ",
+        "reading": "ぁぁ"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w04",
+        "gloss": "as usual / as always"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w05",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w06",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w07",
+        "gloss": "knowledge / information"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w09",
+        "gloss": "not quite (right) / not very good"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w10",
+        "gloss": "to be usable / to be serviceable",
+        "inflection": "Inflected stem of 使える"
+      },
+      {
+        "id": "bookworm-02-ch01.s032.w11",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s033": {
+    "id": "bookworm-02-ch01.s033",
+    "translation": "“Hey, Myne.",
+    "explanation": "おい is a direct, casual call for attention often used by boys or close friends, signaling Lutz has noticed her sudden silence.",
+    "citations": [
+      "bookworm-02-ch01.s031"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s033.w02",
+        "gloss": "hey! / say!"
+      },
+      {
+        "id": "bookworm-02-ch01.s033.w04",
+        "gloss": "Myne",
+        "reading": "まいん"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s034": {
+    "id": "bookworm-02-ch01.s034",
+    "translation": "You suddenly went quiet, but after coming this far, you're not going to say you can't do it, right?”",
+    "explanation": "ここまできて literally means 'having come this far.' ～なんて adds a tone of disbelief ('something like ‘I can't’'), and よな？ seeks nervous confirmation.",
+    "citations": [
+      "bookworm-02-ch01.s033"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s034.w01",
+        "gloss": "sudden / abrupt"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w02",
+        "gloss": "adverbial marker (-ly)"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w03",
+        "gloss": "gentle / quiet",
+        "inflection": "Adverbial form of おとなしい"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w04",
+        "gloss": "to become / to get",
+        "inflection": "Past/te-stem (音便) of なる"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w05",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w06",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w08",
+        "gloss": "here / this place"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w09",
+        "gloss": "until / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w10",
+        "gloss": "to reel / to wind",
+        "inflection": "Inflected stem of くる"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w11",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w13",
+        "gloss": "can / be able",
+        "inflection": "Continuative/irrealis stem of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w14",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w15",
+        "gloss": "things like / such as"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w16",
+        "gloss": "to say / to utter",
+        "inflection": "Inflected form of 言う"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w17",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w18",
+        "gloss": "you know / emphasis"
+      },
+      {
+        "id": "bookworm-02-ch01.s034.w19",
+        "gloss": "don't / I wonder (sentence-final)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s035": {
+    "id": "bookworm-02-ch01.s035",
+    "translation": "Given an extremely anxious look by Lutz, I hurriedly shook my head.",
+    "explanation": "顔をされて is the passive of 顔をする ('to make a face'), showing Myne is affected by Lutz's worried expression. ものすごく ('extremely') intensifies 不安そう ('looking uneasy').",
+    "citations": [
+      "bookworm-02-ch01.s034"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s035.w01",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w02",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w03",
+        "gloss": "terrific / staggering",
+        "inflection": "Adverbial form of ものすごい"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w04",
+        "gloss": "anxiety / uneasiness"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w05",
+        "gloss": "looks like / seems"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w06",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w07",
+        "gloss": "face / visage"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w08",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w09",
+        "gloss": "to do / to carry out",
+        "inflection": "Inflected stem of する"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w10",
+        "gloss": "passive / potential suffix",
+        "inflection": "Continuative/irrealis stem of れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w11",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w13",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w14",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w15",
+        "gloss": "to become confused (disconcerted, disorganized, disorganised)",
+        "inflection": "Inflected stem of 慌てる"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w16",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w17",
+        "gloss": "neck"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w18",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w19",
+        "gloss": "to wave / to shake",
+        "inflection": "Past/te-stem (音便) of 振る"
+      },
+      {
+        "id": "bookworm-02-ch01.s035.w20",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s036": {
+    "id": "bookworm-02-ch01.s036",
+    "translation": "“I'm not going to say that.",
+    "explanation": "そんなこと ('that sort of thing') points directly back to Lutz's fear that she will back out and say it's impossible.",
+    "citations": [
+      "bookworm-02-ch01.s034"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s036.w02",
+        "gloss": "such / that sort of"
+      },
+      {
+        "id": "bookworm-02-ch01.s036.w03",
+        "gloss": "thing / act (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s036.w04",
+        "gloss": "to say / to utter",
+        "inflection": "Inflected form of 言う"
+      },
+      {
+        "id": "bookworm-02-ch01.s036.w05",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s037": {
+    "id": "bookworm-02-ch01.s037",
+    "translation": "I know how to make paper.",
+    "explanation": "知ってる contracts 知っている ('know'). Marking 作り方 with は reassures Lutz that she genuinely knows the process.",
+    "citations": [
+      "bookworm-02-ch01.s026",
+      "bookworm-02-ch01.s036"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s037.w01",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s037.w03",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s037.w04",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s037.w05",
+        "gloss": "style of building / construction"
+      },
+      {
+        "id": "bookworm-02-ch01.s037.w06",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s037.w07",
+        "gloss": "to know / to be aware (of)",
+        "inflection": "Past/te-stem (音便) of 知る"
+      },
+      {
+        "id": "bookworm-02-ch01.s037.w08",
+        "gloss": "be doing (contracted ている)",
+        "inflection": "Plain non-past of contracted てる"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s038": {
+    "id": "bookworm-02-ch01.s038",
+    "translation": "I've been wanting it this whole time.",
+    "explanation": "ずっと ('all along / continuously') emphasizes how long she has wanted paper. 思ってた contracts 思っていた, describing a sustained desire.",
+    "citations": [
+      "bookworm-02-ch01.s037"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s038.w01",
+        "gloss": "continuously / the whole time"
+      },
+      {
+        "id": "bookworm-02-ch01.s038.w02",
+        "gloss": "wanting (to have) / desiring"
+      },
+      {
+        "id": "bookworm-02-ch01.s038.w03",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s038.w04",
+        "gloss": "to think / to consider",
+        "inflection": "Past/te-stem (音便) of 思う"
+      },
+      {
+        "id": "bookworm-02-ch01.s038.w05",
+        "gloss": "ongoing state (contracted ている)",
+        "inflection": "Te-form/stem of contracted てる"
+      },
+      {
+        "id": "bookworm-02-ch01.s038.w06",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s039": {
+    "id": "bookworm-02-ch01.s039",
+    "translation": "But because I didn't have the strength to cut wood, couldn't draw water from the well, still couldn't use fire, and can't crush fibers, I couldn't do it myself.",
+    "explanation": "A chain of negative te-forms (なくて) lists all the physical barriers modifying わたし ('me, who lacked...'). The final の adds a soft, explanatory tone to her admission.",
+    "citations": [
+      "bookworm-02-ch01.s038"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s039.w01",
+        "gloss": "but / even so"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w03",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w04",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w05",
+        "gloss": "to cut / to cut through"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w06",
+        "gloss": "force / strength"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w07",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w08",
+        "gloss": "not (adverbial)",
+        "inflection": "Adverbial form of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w09",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w11",
+        "gloss": "water well"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w12",
+        "gloss": "from"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w13",
+        "gloss": "water (esp. cool or cold)"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w14",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w15",
+        "gloss": "can draw (water) / to ladle",
+        "inflection": "Inflected stem of 汲める"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w16",
+        "gloss": "not (adverbial)",
+        "inflection": "Adverbial form of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w17",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w19",
+        "gloss": "still / as yet"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w20",
+        "gloss": "fire / flame"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w21",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w22",
+        "gloss": "to be usable / to be serviceable",
+        "inflection": "Inflected stem of 使える"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w23",
+        "gloss": "not (adverbial)",
+        "inflection": "Adverbial form of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w24",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w26",
+        "gloss": "fibre / fiber"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w27",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w28",
+        "gloss": "can smash / to crush",
+        "inflection": "Inflected stem of 潰せる"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w29",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w30",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w31",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w32",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w33",
+        "gloss": "can / be able",
+        "inflection": "Continuative/irrealis stem of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w34",
+        "gloss": "did not / was not",
+        "inflection": "Past stem of negative ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w35",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s039.w36",
+        "gloss": "explanatory / soft assertion"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s040": {
+    "id": "bookworm-02-ch01.s040",
+    "translation": "And I couldn't ask anyone to make paper just for my selfish whim...”",
+    "explanation": "～のために means 'for the sake of.' 作ってなんて quotes an unreasonable request with なんて ('say something like ‘make paper for me’'), while trailing し leaves her hesitation lingering.",
+    "citations": [
+      "bookworm-02-ch01.s039"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s040.w01",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w02",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w03",
+        "gloss": "selfish / egoist"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w04",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w05",
+        "gloss": "in order to / because of"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w06",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w08",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w09",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w10",
+        "gloss": "to make / to produce",
+        "inflection": "Past/te-stem (音便) of 作る"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w11",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w12",
+        "gloss": "things like / such as"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w13",
+        "gloss": "to be possible to say / to be able to say",
+        "inflection": "Inflected stem of 言える"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w14",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s040.w15",
+        "gloss": "and moreover (listing reasons)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s041": {
+    "id": "bookworm-02-ch01.s041",
+    "translation": "“I told you I'd help, so you should've just tried asking me...”",
+    "explanation": "～んだから gives a strong, pointed reason ('since I told you...'). 言ってみればよかったのに combines ～てみる ('try doing') with ばよかったのに ('you should have..., yet you didn't') to express mild reproach.",
+    "citations": [
+      "bookworm-02-ch01.s040"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s041.w02",
+        "gloss": "I / me",
+        "reading": "おれ"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w03",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w04",
+        "gloss": "to help / to assist"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w05",
+        "gloss": "quoting particle (colloquial と)"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w06",
+        "gloss": "to say / to utter",
+        "inflection": "Past/te-stem (音便) of 言う"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w07",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w08",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w09",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w10",
+        "gloss": "because / since"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w12",
+        "gloss": "to say / to utter",
+        "inflection": "Past/te-stem (音便) of 言う"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w13",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w14",
+        "gloss": "try doing",
+        "inflection": "Hypothetical stem of auxiliary みる"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w15",
+        "gloss": "if / when (conditional)"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w16",
+        "gloss": "was good / glad",
+        "inflection": "Past stem of よい"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w17",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s041.w18",
+        "gloss": "even though / although"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s042": {
+    "id": "bookworm-02-ch01.s042",
+    "translation": "Lutz pouted his lips, looking a little frustrated.",
+    "explanation": "悔しそうに adds ～そうに ('looking ~') to 悔しい ('frustrated / mortified'). 唇を尖らせる literally means 'to sharpen one's lips,' the natural Japanese phrase for pouting.",
+    "citations": [
+      "bookworm-02-ch01.s041"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s042.w01",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w02",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w03",
+        "gloss": "a little / a bit"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w04",
+        "gloss": "frustrated (over a failure, humiliation or injustice)",
+        "inflection": "Stem of 悔しい"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w05",
+        "gloss": "looks like / seems"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w06",
+        "gloss": "adverbial marker (-ly)"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w07",
+        "gloss": "lip / lips"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w08",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w09",
+        "gloss": "to taper to a point / to become pointed",
+        "inflection": "Inflected form of 尖る"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w10",
+        "gloss": "causative suffix",
+        "inflection": "Continuative/irrealis stem of せる"
+      },
+      {
+        "id": "bookworm-02-ch01.s042.w11",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s043": {
+    "id": "bookworm-02-ch01.s043",
+    "translation": "I'm happy about Lutz feeling that way, yet making paper is pretty heavy labor.",
+    "explanation": "そんなルッツの気持ち refers back to Lutz's earnest wish to help. かなりの ('considerable / quite a bit of') stresses how demanding 重労働 ('heavy labor') is.",
+    "citations": [
+      "bookworm-02-ch01.s041",
+      "bookworm-02-ch01.s042"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s043.w01",
+        "gloss": "such / that sort of"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w02",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w03",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w04",
+        "gloss": "feeling / sensation"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w05",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w06",
+        "gloss": "happy / glad"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w07",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w09",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w10",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w11",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w12",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w13",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w14",
+        "gloss": "considerably / fairly"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w15",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w16",
+        "gloss": "heavy labor / heavy labour"
+      },
+      {
+        "id": "bookworm-02-ch01.s043.w17",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s044": {
+    "id": "bookworm-02-ch01.s044",
+    "translation": "It's a whole different story from having him help dig dirt or cut wood in between gathering.",
+    "explanation": "～の合間に means 'in the spare moments between ~,' and ～てもらったり lists examples of favors received. ～とはわけが違う is an idiom meaning 'is on a completely different level / a totally different matter.'",
+    "citations": [
+      "bookworm-02-ch01.s043"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s044.w01",
+        "gloss": "collecting / gathering"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w02",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w03",
+        "gloss": "interval / break"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w04",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w05",
+        "gloss": "Saturday"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w06",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w07",
+        "gloss": "to dig / to excavate"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w08",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w09",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w10",
+        "gloss": "to help / to assist",
+        "inflection": "Past/te-stem (音便) of 手伝う"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w11",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w12",
+        "gloss": "to receive / to take",
+        "inflection": "Inflected form of もらう"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w13",
+        "gloss": "doing things like (alternating)"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w15",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w16",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w17",
+        "gloss": "to cut / to cut through"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w18",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w19",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w20",
+        "gloss": "to help / to assist",
+        "inflection": "Past/te-stem (音便) of 手伝う"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w21",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w22",
+        "gloss": "to receive / to take",
+        "inflection": "Inflected form of もらう"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w23",
+        "gloss": "doing things like (alternating)"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w24",
+        "gloss": "to do / make",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w25",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w26",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w27",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w28",
+        "gloss": "sense / meaning / reason"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w29",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s044.w30",
+        "gloss": "to differ (from) / to be different"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s045": {
+    "id": "bookworm-02-ch01.s045",
+    "translation": "“Listen, all I can do is teach you how to make it, Lutz.",
+    "explanation": "あのね gently calls for attention before delivering something serious. ～ことしかできない pairs しか with a negative verb to mean 'can only do ~.'",
+    "citations": [
+      "bookworm-02-ch01.s043"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s045.w02",
+        "gloss": "that / those"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w03",
+        "gloss": "right? / isn't it"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w05",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w07",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w08",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w09",
+        "gloss": "style of building / construction"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w10",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w11",
+        "gloss": "to teach / to instruct"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w12",
+        "gloss": "thing / act (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w13",
+        "gloss": "only (with negative)"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w14",
+        "gloss": "can / be able",
+        "inflection": "Continuative/irrealis stem of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w15",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s045.w16",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s046": {
+    "id": "bookworm-02-ch01.s046",
+    "translation": "Unlike up until now, where I did things I seemed able to manage myself and had you help me, for paper you'll end up making almost the entire thing by yourself from start to finish.",
+    "explanation": "今までと違って means 'unlike before.' ことになる ('it turns out that') combined with ちゃう (casual しまう) conveys Myne's concern that almost all the work will fall on Lutz.",
+    "citations": [
+      "bookworm-02-ch01.s044",
+      "bookworm-02-ch01.s045"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s046.w01",
+        "gloss": "oneself"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w02",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w03",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w04",
+        "gloss": "can / be able",
+        "inflection": "Continuative/irrealis stem of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w05",
+        "gloss": "looks like / seems"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w06",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w07",
+        "gloss": "thing / act (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w08",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w09",
+        "gloss": "to do / to undertake",
+        "inflection": "Past/te-stem (音便) of やる"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w10",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w12",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w13",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w14",
+        "gloss": "to help / to assist",
+        "inflection": "Past/te-stem (音便) of 手伝う"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w15",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w16",
+        "gloss": "to receive / to take",
+        "inflection": "Inflected form of もらう"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w17",
+        "gloss": "ongoing state (contracted ている)",
+        "inflection": "Te-form/stem of contracted てる"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w18",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w19",
+        "gloss": "now / the present time"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w20",
+        "gloss": "until / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w21",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w22",
+        "gloss": "to differ (from) / to be different",
+        "inflection": "Past/te-stem (音便) of 違う"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w23",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w25",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w26",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w27",
+        "gloss": "beginning / outset"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w28",
+        "gloss": "from"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w29",
+        "gloss": "end / conclusion"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w30",
+        "gloss": "until / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w32",
+        "gloss": "almost / nearly"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w33",
+        "gloss": "all / entire"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w34",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w35",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w36",
+        "gloss": "one / 1"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w37",
+        "gloss": "counter for people"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w38",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w39",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w40",
+        "gloss": "thing / act (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w41",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w42",
+        "gloss": "to become / to get",
+        "inflection": "Past/te-stem (音便) of なる"
+      },
+      {
+        "id": "bookworm-02-ch01.s046.w43",
+        "gloss": "to do completely"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s047": {
+    "id": "bookworm-02-ch01.s047",
+    "translation": "Even so, will you still do it?”",
+    "explanation": "それでも ('even so / despite all that') directly tests Lutz's resolve after laying out the heavy workload.",
+    "citations": [
+      "bookworm-02-ch01.s046"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s047.w01",
+        "gloss": "but (still) / and yet"
+      },
+      {
+        "id": "bookworm-02-ch01.s047.w03",
+        "gloss": "to do / to undertake"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s048": {
+    "id": "bookworm-02-ch01.s048",
+    "translation": "“Of course.",
+    "explanation": "当たり前だ literally means 'it's only natural / obvious,' used emphatically here to mean 'of course!'",
+    "citations": [
+      "bookworm-02-ch01.s047"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s048.w02",
+        "gloss": "natural / reasonable"
+      },
+      {
+        "id": "bookworm-02-ch01.s048.w03",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s049": {
+    "id": "bookworm-02-ch01.s049",
+    "translation": "You think it up, Myne, and I make it.",
+    "explanation": "The parallel structure with が clearly contrasts their two roles—Myne provides the ideas, and Lutz handles the making.",
+    "citations": [
+      "bookworm-02-ch01.s048"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s049.w01",
+        "gloss": "Myne",
+        "reading": "まいん"
+      },
+      {
+        "id": "bookworm-02-ch01.s049.w02",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s049.w03",
+        "gloss": "to think (about, of) / to think over",
+        "inflection": "Inflected stem of 考える"
+      },
+      {
+        "id": "bookworm-02-ch01.s049.w04",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s049.w06",
+        "gloss": "I / me",
+        "reading": "おれ"
+      },
+      {
+        "id": "bookworm-02-ch01.s049.w07",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s049.w08",
+        "gloss": "to make / to produce"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s050": {
+    "id": "bookworm-02-ch01.s050",
+    "translation": "That's our promise, right?”",
+    "explanation": "そういう ('that kind of') points back to the partnership he just stated. The casual masculine だろ？ seeks cheerful agreement.",
+    "citations": [
+      "bookworm-02-ch01.s049"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s050.w01",
+        "gloss": "such / like that"
+      },
+      {
+        "id": "bookworm-02-ch01.s050.w02",
+        "gloss": "promise / agreement"
+      },
+      {
+        "id": "bookworm-02-ch01.s050.w03",
+        "gloss": "probably (with う)",
+        "inflection": "Conjectural stem of だ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s051": {
+    "id": "bookworm-02-ch01.s051",
+    "translation": "Lutz nodded immediately, yet confirmation is still necessary.",
+    "explanation": "即座に means 'instantly / on the spot.' Using けれど ('but') shifts from his quick agreement to Myne's cautious mindset.",
+    "citations": [
+      "bookworm-02-ch01.s048",
+      "bookworm-02-ch01.s050"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s051.w01",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w02",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w03",
+        "gloss": "immediate / right there on the spot"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w04",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w05",
+        "gloss": "to nod / to bow one's head in assent",
+        "inflection": "Past/te-stem (音便) of 頷く"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w06",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w07",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w08",
+        "gloss": "confirmation / verification"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w09",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w10",
+        "gloss": "necessary / needed"
+      },
+      {
+        "id": "bookworm-02-ch01.s051.w11",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s052": {
+    "id": "bookworm-02-ch01.s052",
+    "translation": "Because I ended up thinking that maybe he was just swept up in the atmosphere of the moment.",
+    "explanation": "もしかしたら～かもしれない frames a tentative worry ('maybe / perhaps'), and 雰囲気に呑まれる means 'to be swept up by the mood.' Ending with 思ってしまったので supplies the reason for her caution in the previous line.",
+    "citations": [
+      "bookworm-02-ch01.s051"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s052.w01",
+        "gloss": "if / in case"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w02",
+        "gloss": "do",
+        "inflection": "Continuative stem of する"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w03",
+        "gloss": "if / when",
+        "inflection": "Conditional たら"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w05",
+        "gloss": "that / the"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w06",
+        "gloss": "place / spot"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w07",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w08",
+        "gloss": "atmosphere / mood"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w09",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w10",
+        "gloss": "to drink / to swallow",
+        "inflection": "Inflected form of 呑む"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w11",
+        "gloss": "passive / potential suffix",
+        "inflection": "Continuative/irrealis stem of れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w12",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w13",
+        "gloss": "only / just"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w14",
+        "gloss": "maybe / might (with しれない)"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w15",
+        "gloss": "to become known / to come to light",
+        "inflection": "Inflected stem of しれる"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w16",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w17",
+        "gloss": "things like / such as"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w19",
+        "gloss": "to think / to consider",
+        "inflection": "Past/te-stem (音便) of 思う"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w20",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w21",
+        "gloss": "ended up / completely",
+        "inflection": "Past/te-stem (音便) of auxiliary しまう"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w22",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s052.w23",
+        "gloss": "because / since"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s053": {
+    "id": "bookworm-02-ch01.s053",
+    "translation": "“So listen, Lutz.",
+    "explanation": "それでね smoothly moves the conversation to the next practical point while keeping a friendly, gentle tone.",
+    "citations": [
+      "bookworm-02-ch01.s051"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s053.w02",
+        "gloss": "so / therefore"
+      },
+      {
+        "id": "bookworm-02-ch01.s053.w03",
+        "gloss": "right? / isn't it"
+      },
+      {
+        "id": "bookworm-02-ch01.s053.w05",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s054": {
+    "id": "bookworm-02-ch01.s054",
+    "translation": "We have to start from making the tools, but can you hang in there?”",
+    "explanation": "～ところから means 'starting from the stage of ~,' and 始めなきゃいけない contracts 始めなければいけない ('must start'). 頑張れる is the potential form of 頑張る ('can keep at it / manage').",
+    "citations": [
+      "bookworm-02-ch01.s031",
+      "bookworm-02-ch01.s053"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s054.w01",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w02",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w03",
+        "gloss": "just about to / place / point"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w04",
+        "gloss": "from"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w05",
+        "gloss": "to start / to begin",
+        "inflection": "Inflected stem of 始める"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w06",
+        "gloss": "must (contracted なければ)",
+        "inflection": "Colloquial contraction of なければ"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w07",
+        "gloss": "can go on (with て)",
+        "inflection": "Irrealis stem of potential いける"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w08",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w09",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s054.w11",
+        "gloss": "can persevere / to persist"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s055": {
+    "id": "bookworm-02-ch01.s055",
+    "translation": "“...You're going to do it together with me too, right, Myne?”",
+    "explanation": "も ('too') and 一緒に ('together') show Lutz checking that Myne will be working right alongside him. んだろ？ asks for reassurance.",
+    "citations": [
+      "bookworm-02-ch01.s054"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s055.w04",
+        "gloss": "Myne",
+        "reading": "まいん"
+      },
+      {
+        "id": "bookworm-02-ch01.s055.w05",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s055.w06",
+        "gloss": "(doing) together"
+      },
+      {
+        "id": "bookworm-02-ch01.s055.w07",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s055.w08",
+        "gloss": "to do / to undertake"
+      },
+      {
+        "id": "bookworm-02-ch01.s055.w09",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s055.w10",
+        "gloss": "probably (with う)",
+        "inflection": "Conjectural stem of だ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s056": {
+    "id": "bookworm-02-ch01.s056",
+    "translation": "“Of course.",
+    "explanation": "A prompt, reassuring answer confirming Lutz's question.",
+    "citations": [
+      "bookworm-02-ch01.s055"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s056.w02",
+        "gloss": "of course / certainly"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s057": {
+    "id": "bookworm-02-ch01.s057",
+    "translation": "I'll do as much as I can.”",
+    "explanation": "できる限り means 'as much as possible / to the limit of one's ability,' adding realistic honesty given her weak body.",
+    "citations": [
+      "bookworm-02-ch01.s039",
+      "bookworm-02-ch01.s056"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s057.w01",
+        "gloss": "can / possible",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s057.w02",
+        "gloss": "limit / limits"
+      },
+      {
+        "id": "bookworm-02-ch01.s057.w03",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s057.w04",
+        "gloss": "to do / to undertake"
+      },
+      {
+        "id": "bookworm-02-ch01.s057.w05",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s058": {
+    "id": "bookworm-02-ch01.s058",
+    "translation": "Saying that, I thought hard with a ‘hmmm.’",
+    "explanation": "そう言いながら links her spoken reassurance with her simultaneous thought process. The suffix ～込む in 考え込む means 'deeply,' showing she is absorbed in planning.",
+    "citations": [
+      "bookworm-02-ch01.s057"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s058.w01",
+        "gloss": "so / like that"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w02",
+        "gloss": "to say / to utter",
+        "inflection": "Past/te-stem (音便) of 言う"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w03",
+        "gloss": "while doing"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w05",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w06",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w08",
+        "gloss": "six / 6",
+        "reading": "ろく"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w09",
+        "gloss": "long-vowel mark",
+        "reading": "ー"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w10",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w11",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w12",
+        "gloss": "to ponder / to brood",
+        "inflection": "Past/te-stem (音便) of 考え込む"
+      },
+      {
+        "id": "bookworm-02-ch01.s058.w13",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s059": {
+    "id": "bookworm-02-ch01.s059",
+    "translation": "Even to make tools, I have to figure out every kind of tool we need.",
+    "explanation": "～にも here means 'even in order to ~.' 洗い出す ('to identify exhaustively / list out completely') pairs with ～なくてはならない ('must').",
+    "citations": [
+      "bookworm-02-ch01.s054"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s059.w01",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w02",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w03",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w04",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w05",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w07",
+        "gloss": "what kind of / what sort of"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w08",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w09",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w10",
+        "gloss": "necessary / needed"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w11",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w12",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w13",
+        "gloss": "to reveal by washing the surface",
+        "inflection": "Inflected form of 洗い出す"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w14",
+        "gloss": "not (adverbial)",
+        "inflection": "Adverbial form of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w15",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w16",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w17",
+        "gloss": "must (in なければならない)",
+        "inflection": "Irrealis stem of auxiliary なる"
+      },
+      {
+        "id": "bookworm-02-ch01.s059.w18",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s060": {
+    "id": "bookworm-02-ch01.s060",
+    "translation": "While I'm at it, I should also search the house to see if there's anything that looks like it can serve as a substitute.",
+    "explanation": "ついでに means 'while doing that / at the same time.' Ending with 探ってみなければ omits ならない, a natural way to express 'I've got to try looking.'",
+    "citations": [
+      "bookworm-02-ch01.s059"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s060.w01",
+        "gloss": "next / secondly"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w02",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w04",
+        "gloss": "substitution"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w05",
+        "gloss": "can / be able",
+        "inflection": "Continuative/irrealis stem of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w06",
+        "gloss": "looks like / seems"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w07",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w08",
+        "gloss": "thing / object"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w09",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w10",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w11",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w13",
+        "gloss": "house / residence"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w14",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w15",
+        "gloss": "inside / midst"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w16",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w17",
+        "gloss": "to feel around for / to fumble for",
+        "inflection": "Past/te-stem (音便) of 探る"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w18",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w19",
+        "gloss": "try doing",
+        "inflection": "Irrealis/continuative stem of auxiliary みる"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w20",
+        "gloss": "if not (in なければ)",
+        "inflection": "Hypothetical stem of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s060.w21",
+        "gloss": "if / when (conditional)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s061": {
+    "id": "bookworm-02-ch01.s061",
+    "translation": "Even if Mom gets mad at me, since we don't have any money to spend, I have no choice but to look for substitutes as much as possible.",
+    "explanation": "先立つ物 is an idiom meaning 'funds / money needed upfront,' paired with ～以上 ('since / given that'). ～しかない ('have no choice but to') stresses necessity.",
+    "citations": [
+      "bookworm-02-ch01.s060"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s061.w01",
+        "gloss": "mother"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w02",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w03",
+        "gloss": "to get angry / to get mad",
+        "inflection": "Inflected form of 怒る"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w04",
+        "gloss": "passive / potential suffix",
+        "inflection": "Continuative/irrealis stem of れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w05",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w06",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w08",
+        "gloss": "to lead"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w09",
+        "gloss": "thing / object"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w10",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w11",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w12",
+        "gloss": "not less than ... / ... and over"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w14",
+        "gloss": "as much as one can / as much as possible"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w15",
+        "gloss": "charge / cost"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w16",
+        "gloss": "articles / supplies (e.g. office supplies)"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w17",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w18",
+        "gloss": "to search for / to look for"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w19",
+        "gloss": "only (with negative)"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w20",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w21",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s061.w22",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s062": {
+    "id": "bookworm-02-ch01.s062",
+    "translation": "“I'll write down the tools we need and try looking to see if there's anything we can use instead.",
+    "explanation": "書きだす means 'to write out / make a list.' 代わりに使えそうな物がないか embeds a question ('whether there is anything usable instead') before 探してみる ('try searching').",
+    "citations": [
+      "bookworm-02-ch01.s059",
+      "bookworm-02-ch01.s060"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s062.w02",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w03",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w04",
+        "gloss": "necessary / needed"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w05",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w06",
+        "gloss": "tool / implement"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w07",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w08",
+        "gloss": "to write / to compose",
+        "inflection": "Inflected form of 書く"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w09",
+        "gloss": "to take out / to get out",
+        "inflection": "Inflected form of だす"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w10",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w12",
+        "gloss": "substitute / replacement"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w13",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w14",
+        "gloss": "to be usable / to be serviceable",
+        "inflection": "Inflected stem of 使える"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w15",
+        "gloss": "looks like / seems"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w16",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w17",
+        "gloss": "thing / object"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w18",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w19",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w20",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w21",
+        "gloss": "to search for / to look for",
+        "inflection": "Inflected form of 探す"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w22",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s062.w23",
+        "gloss": "try doing",
+        "inflection": "Plain non-past of auxiliary みる"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s063": {
+    "id": "bookworm-02-ch01.s063",
+    "translation": "If there isn't, we'll just have to make them, though...",
+    "explanation": "なかったら is the conditional of ない, referring back to potential substitutes. ～しかないんだけど softens the fallback plan of crafting the tools.",
+    "citations": [
+      "bookworm-02-ch01.s062"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s063.w01",
+        "gloss": "there was not",
+        "inflection": "Past stem of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s063.w02",
+        "gloss": "if / when",
+        "inflection": "Conditional たら"
+      },
+      {
+        "id": "bookworm-02-ch01.s063.w04",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s063.w05",
+        "gloss": "only (with negative)"
+      },
+      {
+        "id": "bookworm-02-ch01.s063.w06",
+        "gloss": "there is not / absent",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s063.w07",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s063.w08",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s063.w09",
+        "gloss": "but / although"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s064": {
+    "id": "bookworm-02-ch01.s064",
+    "translation": "Lutz, I want you to try looking for trees that can become the raw material for paper.”",
+    "explanation": "～てほしい expresses wanting someone else to do something, here combined with ～てみる ('try looking'). The sentence-final の softens her request.",
+    "citations": [
+      "bookworm-02-ch01.s062"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s064.w01",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w02",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w03",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w04",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w05",
+        "gloss": "raw materials / ingredient"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w06",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w07",
+        "gloss": "to become / to get"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w08",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w09",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w10",
+        "gloss": "to search for / to look for",
+        "inflection": "Inflected form of 探す"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w11",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w12",
+        "gloss": "try doing",
+        "inflection": "Irrealis/continuative stem of auxiliary みる"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w13",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w14",
+        "gloss": "wanting (to have) / desiring"
+      },
+      {
+        "id": "bookworm-02-ch01.s064.w15",
+        "gloss": "of / 's (noun modifier)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s065": {
+    "id": "bookworm-02-ch01.s065",
+    "translation": "“As for trees, if you go to the forest there are as many as you want, right?”",
+    "explanation": "なんて casually treats 'trees' as no big deal. 行けば ('if you go') combines with いくらでもある ('there are endless amounts') to show Lutz thinks this task sounds easy.",
+    "citations": [
+      "bookworm-02-ch01.s064"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s065.w02",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w03",
+        "gloss": "things like / such as"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w04",
+        "gloss": "forest"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w05",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w06",
+        "gloss": "to go / to move (towards)",
+        "inflection": "Inflected form of 行く"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w07",
+        "gloss": "if / when (conditional)"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w08",
+        "gloss": "no matter how much"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w09",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w10",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w11",
+        "gloss": "to exist / there is",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s065.w12",
+        "gloss": "probably (with う)",
+        "inflection": "Conjectural stem of だ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s066": {
+    "id": "bookworm-02-ch01.s066",
+    "translation": "“That's true, but I don't know which trees are suited for papermaking!”",
+    "explanation": "適してる contracts 適している ('is suitable for'). The ending んだもん gives a slightly pouty, defensive explanation ('because, well...').",
+    "citations": [
+      "bookworm-02-ch01.s065"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s066.w02",
+        "gloss": "so / like that"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w03",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w04",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w06",
+        "gloss": "which (of several)"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w07",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w08",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w09",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w10",
+        "gloss": "making / forming"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w11",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w12",
+        "gloss": "to fit / to suit",
+        "inflection": "Inflected form of 適す"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w13",
+        "gloss": "be doing (contracted ている)",
+        "inflection": "Plain non-past of contracted てる"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w14",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w16",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w17",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w18",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w19",
+        "gloss": "to understand / to comprehend",
+        "inflection": "Inflected form of わかる"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w20",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w21",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w22",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s066.w23",
+        "gloss": "because / you know (casual explanation)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s067": {
+    "id": "bookworm-02-ch01.s067",
+    "translation": "I know that around kozo, mitsumata, and gampi are woods suited for washi, yet I don't know which trees in this world are suited for papermaking.",
+    "explanation": "～辺り ('around / such things as') loosely groups the three traditional Japanese papermaking plants. 適した modifies 木材 directly ('suitable wood'), contrasting her past-life knowledge with this new world.",
+    "citations": [
+      "bookworm-02-ch01.s066"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s067.w01",
+        "gloss": "in this way / like this"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w02",
+        "gloss": "emphatic sentence-ender"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w04",
+        "gloss": "three-pronged"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w06",
+        "gloss": "cancer"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w07",
+        "gloss": "ぴ",
+        "reading": "ぴ"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w08",
+        "gloss": "(in the) neighbourhood / neighborhood"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w09",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w10",
+        "gloss": "washi / Japanese paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w11",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w12",
+        "gloss": "to fit / to suit",
+        "inflection": "Inflected form of 適す"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w13",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w14",
+        "gloss": "lumber / timber"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w15",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w16",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w17",
+        "gloss": "to know / to be aware (of)",
+        "inflection": "Past/te-stem (音便) of 知る"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w18",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w19",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Plain non-past of auxiliary いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w20",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w22",
+        "gloss": "this"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w23",
+        "gloss": "the world / society"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w24",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w25",
+        "gloss": "which (of several)"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w26",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w27",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w28",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w29",
+        "gloss": "making / forming"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w30",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w31",
+        "gloss": "to fit / to suit",
+        "inflection": "Inflected form of 適す"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w32",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w33",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Plain non-past of auxiliary いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w34",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w35",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w36",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w37",
+        "gloss": "to understand / to comprehend",
+        "inflection": "Inflected form of わかる"
+      },
+      {
+        "id": "bookworm-02-ch01.s067.w38",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s068": {
+    "id": "bookworm-02-ch01.s068",
+    "translation": "“Let's see, for trees that are easy to use for making paper, they should have long, strong fibers.",
+    "explanation": "のに here means 'for the purpose of (making paper),' and 使いやすい adds ～やすい ('easy to') to the stem of 使う. Ending a requirement with こと is a neat way to enumerate criteria.",
+    "citations": [
+      "bookworm-02-ch01.s066"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s068.w02",
+        "gloss": "let me see / well"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w03",
+        "gloss": "right? / isn't it"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w05",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w06",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w07",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w08",
+        "gloss": "one / fact (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w09",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w10",
+        "gloss": "to use (a tool, method, etc.)",
+        "inflection": "Past/te-stem (音便) of 使う"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w11",
+        "gloss": "easy to (after verb stem)"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w12",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w13",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w15",
+        "gloss": "fibre / fiber"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w16",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w17",
+        "gloss": "long (distance, length)",
+        "inflection": "Adverbial form of 長い"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w18",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w20",
+        "gloss": "strong / potent"
+      },
+      {
+        "id": "bookworm-02-ch01.s068.w21",
+        "gloss": "thing / act (nominalizer)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s069": {
+    "id": "bookworm-02-ch01.s069",
+    "translation": "The fibers should have stickiness so they easily tangle together with each other.",
+    "explanation": "～同士 means 'with each other / fellow ~' (fibers tangling with other fibers). Ending in こと continues her checklist of ideal traits from the previous line.",
+    "citations": [
+      "bookworm-02-ch01.s068"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s069.w01",
+        "gloss": "fibre / fiber"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w02",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w03",
+        "gloss": "stickiness / viscosity"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w04",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w05",
+        "gloss": "existed / was",
+        "inflection": "Past/te-stem (音便) of ある"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w06",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w08",
+        "gloss": "fibre / fiber"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w09",
+        "gloss": "fellow / mutual"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w10",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w11",
+        "gloss": "to twine / to get tangled",
+        "inflection": "Inflected form of からむ"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w12",
+        "gloss": "easy to (after verb stem)"
+      },
+      {
+        "id": "bookworm-02-ch01.s069.w13",
+        "gloss": "thing / act (nominalizer)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s070": {
+    "id": "bookworm-02-ch01.s070",
+    "translation": "And you should be able to get lots of fiber... is the idea, but I don't know how to tell whether a tree has long, strong fibers.”",
+    "explanation": "～かどうか embeds a yes/no question ('whether or not'). どうやって見分けたら良いか means 'how one should tell them apart,' softened by んだよね.",
+    "citations": [
+      "bookworm-02-ch01.s068",
+      "bookworm-02-ch01.s069"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s070.w01",
+        "gloss": "fibre / fiber"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w02",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w03",
+        "gloss": "a lot / lots"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w04",
+        "gloss": "to come off (of a button, handle, lid, etc.)"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w05",
+        "gloss": "thing / act (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w08",
+        "gloss": "what / something"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w09",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w10",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w12",
+        "gloss": "fibre / fiber"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w13",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w14",
+        "gloss": "long (distance, length)",
+        "inflection": "Adverbial form of 長い"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w15",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w16",
+        "gloss": "strong / potent"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w17",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w18",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w19",
+        "gloss": "how / in what way"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w20",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w21",
+        "gloss": "quoting particle (colloquial と)"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w23",
+        "gloss": "how / in what way"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w24",
+        "gloss": "to do / to undertake",
+        "inflection": "Past/te-stem (音便) of やる"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w25",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w26",
+        "gloss": "to distinguish / to recognize",
+        "inflection": "Inflected stem of 見分ける"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w27",
+        "gloss": "if / when",
+        "inflection": "Conditional たら"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w28",
+        "gloss": "good / fine"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w29",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w30",
+        "gloss": "to understand / to comprehend",
+        "inflection": "Inflected form of わかる"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w31",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w32",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w33",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w34",
+        "gloss": "you know / emphasis"
+      },
+      {
+        "id": "bookworm-02-ch01.s070.w35",
+        "gloss": "right? / isn't it"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s071": {
+    "id": "bookworm-02-ch01.s071",
+    "translation": "Moreover, it seems that first-year kozo trees are best suited.",
+    "explanation": "しかも ('moreover / on top of that') adds another tricky requirement. 向いている means 'to be suited for,' and らしい signals book-learned information rather than personal experience.",
+    "citations": [
+      "bookworm-02-ch01.s067",
+      "bookworm-02-ch01.s070"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s071.w01",
+        "gloss": "moreover / furthermore"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w03",
+        "gloss": "in this way / like this"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w04",
+        "gloss": "adds force to a statement, decision or conclusion"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w05",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w06",
+        "gloss": "one / 1"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w07",
+        "gloss": "year"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w08",
+        "gloss": "eye / eyeball"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w09",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w10",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w11",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w12",
+        "gloss": "to turn toward / to look (up, down, etc.)",
+        "inflection": "Past/te-stem (音便) of 向く"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w13",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w14",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Plain non-past of auxiliary いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s071.w15",
+        "gloss": "seems / apparently",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s072": {
+    "id": "bookworm-02-ch01.s072",
+    "translation": "I've read that from the second year onward, the fibers get hard and knots start forming, making them harder to use.",
+    "explanation": "～以降 means 'from ~ onward,' and 使いにくくなる combines ～にくい ('hard to') with なる ('become'). ～たことがある expresses past experience ('I have read before').",
+    "citations": [
+      "bookworm-02-ch01.s071"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s072.w01",
+        "gloss": "two / 2"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w02",
+        "gloss": "year"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w03",
+        "gloss": "eye / eyeball"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w04",
+        "gloss": "on and after / from ... onward"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w05",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w06",
+        "gloss": "to become / to get"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w07",
+        "gloss": "when / if (natural result)"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w09",
+        "gloss": "fibre / fiber"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w10",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w11",
+        "gloss": "hard / solid",
+        "inflection": "Adverbial form of 固い"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w12",
+        "gloss": "become",
+        "inflection": "Continuative stem of なる"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w14",
+        "gloss": "joint / knuckle"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w15",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w16",
+        "gloss": "can / be able",
+        "inflection": "Continuative/irrealis stem of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w17",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w18",
+        "gloss": "come to / toward speaker",
+        "inflection": "Plain non-past of auxiliary くる"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w19",
+        "gloss": "because / since"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w20",
+        "gloss": "to use (a tool, method, etc.)",
+        "inflection": "Past/te-stem (音便) of 使う"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w21",
+        "gloss": "hateful / detestable",
+        "inflection": "Adverbial form of にくい"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w22",
+        "gloss": "to become / to get"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w24",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w25",
+        "gloss": "to read",
+        "inflection": "Past/te-stem (音便) of 読む"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w26",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w27",
+        "gloss": "thing / act (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w28",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s072.w29",
+        "gloss": "to exist / there is",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s073": {
+    "id": "bookworm-02-ch01.s073",
+    "translation": "Even with just that kind of knowledge, looking at a tree won't let me tell whether it's a first-year or second-year tree.",
+    "explanation": "～たところで means 'even if one does ~, it makes no difference.' 見分けがつかない is a set phrase meaning 'cannot tell the difference.'",
+    "citations": [
+      "bookworm-02-ch01.s071",
+      "bookworm-02-ch01.s072"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s073.w01",
+        "gloss": "such / that sort of"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w02",
+        "gloss": "knowledge / information"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w03",
+        "gloss": "only / just"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w04",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w05",
+        "gloss": "existed / was",
+        "inflection": "Past/te-stem (音便) of ある"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w06",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w07",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w09",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w10",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w11",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w12",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w13",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w14",
+        "gloss": "to see / to look",
+        "inflection": "Inflected stem of 見る"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w15",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w16",
+        "gloss": "just about to / place / point"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w17",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w18",
+        "gloss": "one / 1"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w19",
+        "gloss": "year"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w20",
+        "gloss": "eye / eyeball"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w21",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w22",
+        "gloss": "two / 2"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w23",
+        "gloss": "year"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w24",
+        "gloss": "eye / eyeball"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w25",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w26",
+        "gloss": "things like / such as"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w27",
+        "gloss": "distinction"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w28",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w29",
+        "gloss": "to ascend (the throne) / to accede",
+        "inflection": "Inflected form of つく"
+      },
+      {
+        "id": "bookworm-02-ch01.s073.w30",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s074": {
+    "id": "bookworm-02-ch01.s074",
+    "translation": "I am seriously useless.",
+    "explanation": "マジ is casual slang for 'seriously / really.' Dropping particles creates a blunt, self-deprecating inner sigh echoing her earlier frustration.",
+    "citations": [
+      "bookworm-02-ch01.s032",
+      "bookworm-02-ch01.s073"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s074.w01",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s074.w03",
+        "gloss": "serious / not joking",
+        "reading": "まじ"
+      },
+      {
+        "id": "bookworm-02-ch01.s074.w04",
+        "gloss": "to be usable / to be serviceable",
+        "inflection": "Inflected stem of 使える"
+      },
+      {
+        "id": "bookworm-02-ch01.s074.w05",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s075": {
+    "id": "bookworm-02-ch01.s075",
+    "translation": "“...Even if you tell me complicated stuff like that, even I don't know, ya know.”",
+    "explanation": "言われても combines passive 言われる with ～ても ('even if I'm told ~'). オレだって means 'even I,' and the masculine particle ぜ adds casual emphasis.",
+    "citations": [
+      "bookworm-02-ch01.s070"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s075.w04",
+        "gloss": "such / that sort of"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w05",
+        "gloss": "difficult / hard"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w06",
+        "gloss": "thing / act (nominalizer)"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w07",
+        "gloss": "to say / to utter",
+        "inflection": "Inflected form of 言う"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w08",
+        "gloss": "passive / potential suffix",
+        "inflection": "Continuative/irrealis stem of れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w09",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w10",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w12",
+        "gloss": "I / me",
+        "reading": "おれ"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w13",
+        "gloss": "even / colloquial quoting"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w14",
+        "gloss": "to understand / to comprehend",
+        "inflection": "Inflected form of わかる"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w15",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s075.w16",
+        "gloss": "emphatic sentence-ender (casual/masculine)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s076": {
+    "id": "bookworm-02-ch01.s076",
+    "translation": "“For now, I think there are soft woods and hard woods, and we need soft, young trees, you know.”",
+    "explanation": "とりあえず means 'for now / to start with.' Note that いる here is 要る ('to need'), not 居る ('to exist')—it takes が and means 'we need soft, young trees.'",
+    "citations": [
+      "bookworm-02-ch01.s072",
+      "bookworm-02-ch01.s075"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s076.w02",
+        "gloss": "first of all / at once"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w03",
+        "gloss": "soft / tender"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w04",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w05",
+        "gloss": "and (exhaustive)"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w06",
+        "gloss": "hard / solid"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w07",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w08",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w09",
+        "gloss": "to exist / there is",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w10",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w11",
+        "gloss": "to think / to consider"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w12",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w13",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w14",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w16",
+        "gloss": "soft / tender",
+        "inflection": "Adverbial form of 柔らかい"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w17",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w18",
+        "gloss": "young / youthful"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w19",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w20",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w21",
+        "gloss": "to be (animate)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w22",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w23",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w24",
+        "gloss": "you know / emphasis"
+      },
+      {
+        "id": "bookworm-02-ch01.s076.w25",
+        "gloss": "right? / isn't it"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s077": {
+    "id": "bookworm-02-ch01.s077",
+    "translation": "“Yeah, they do get harder as the years go by.”",
+    "explanation": "年数がたつ means 'years pass,' linked with conditional ～と ('whenever/as ~ happens'). もんな (from ものな) expresses matter-of-fact agreement based on everyday experience.",
+    "citations": [
+      "bookworm-02-ch01.s076"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s077.w02",
+        "gloss": "number of years"
+      },
+      {
+        "id": "bookworm-02-ch01.s077.w03",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s077.w04",
+        "gloss": "to pass (of time) / to elapse"
+      },
+      {
+        "id": "bookworm-02-ch01.s077.w05",
+        "gloss": "when / if (natural result)"
+      },
+      {
+        "id": "bookworm-02-ch01.s077.w06",
+        "gloss": "hard / solid",
+        "inflection": "Adverbial form of 堅い"
+      },
+      {
+        "id": "bookworm-02-ch01.s077.w07",
+        "gloss": "to become / to get"
+      },
+      {
+        "id": "bookworm-02-ch01.s077.w08",
+        "gloss": "because / you know (casual explanation)"
+      },
+      {
+        "id": "bookworm-02-ch01.s077.w09",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s078": {
+    "id": "bookworm-02-ch01.s078",
+    "translation": "To me every tree is hard and impossible to cut, yet Lutz, who is used to gathering in the forest, apparently can tell the difference between easy and hard to cut, and hard and soft.",
+    "explanation": "～にとって means 'from the perspective of ~,' and どれも means 'every single one.' 慣れた modifies ルッツ ('Lutz, who is accustomed to...'), while らしい shows Myne inferring his skill from his remark.",
+    "citations": [
+      "bookworm-02-ch01.s077"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s078.w01",
+        "gloss": "I / me"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w02",
+        "gloss": "for / from the standpoint of"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w03",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w04",
+        "gloss": "which (of three or more)"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w05",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w06",
+        "gloss": "hard / solid",
+        "inflection": "Adverbial form of 堅い"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w07",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w08",
+        "gloss": "to break / to snap",
+        "inflection": "Inflected stem of 切れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w09",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w10",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w11",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w12",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w14",
+        "gloss": "forest"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w15",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w16",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w17",
+        "gloss": "collecting / gathering"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w18",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w19",
+        "gloss": "to get used to / to grow accustomed to",
+        "inflection": "Inflected stem of 慣れる"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w20",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w21",
+        "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+        "reading": "るっつ"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w22",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w23",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w25",
+        "gloss": "to cut / to cut through",
+        "inflection": "Inflected form of 切る"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w26",
+        "gloss": "easy to (after verb stem)"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w27",
+        "gloss": "to cut / to cut through",
+        "inflection": "Inflected form of 切る"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w28",
+        "gloss": "hard / difficult to (after verb stem)"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w30",
+        "gloss": "hard / solid"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w31",
+        "gloss": "soft / tender"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w32",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w33",
+        "gloss": "difference / distinction"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w34",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w35",
+        "gloss": "to understand / to comprehend"
+      },
+      {
+        "id": "bookworm-02-ch01.s078.w36",
+        "gloss": "seems / apparently",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s079": {
+    "id": "bookworm-02-ch01.s079",
+    "translation": "“Well, there's even paper made using bamboo or bamboo grass, so even if some are more or less suited, in principle any plant should be able to be turned into paper—but even a little easier to make is better, right?",
+    "explanation": "～だって emphasizes 'even ~,' and 向き不向き means 'whether something is suited or not.' 一応 ('in principle / at least') plus ～はず ('should be') shows theoretical possibility, while 少しでも ('even a little') frames her preference.",
+    "citations": [
+      "bookworm-02-ch01.s078"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s079.w02",
+        "gloss": "just (e.g. \"just wait here\") / come now"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w04",
+        "gloss": "bamboo (any grass of subfamily Bambusoideae)"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w05",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w06",
+        "gloss": "to use (a tool, method, etc.)",
+        "inflection": "Past/te-stem (音便) of 使う"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w07",
+        "gloss": "doing things like (alternating)"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w09",
+        "gloss": "bamboo grass"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w10",
+        "gloss": "at / by means of / with"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w11",
+        "gloss": "to make / to produce",
+        "inflection": "Past/te-stem (音便) of 作る"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w12",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w13",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w14",
+        "gloss": "even / colloquial quoting"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w15",
+        "gloss": "to exist / there is",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w16",
+        "gloss": "because / since"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w18",
+        "gloss": "direction / orientation"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w19",
+        "gloss": "unfit / unsuitable"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w20",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w21",
+        "gloss": "existed / was",
+        "inflection": "Past/te-stem (音便) of ある"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w22",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w23",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w25",
+        "gloss": "more or less"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w26",
+        "gloss": "plant / vegetation"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w27",
+        "gloss": "if it is / if",
+        "inflection": "Conditional なら"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w28",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w29",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w30",
+        "gloss": "can / possible",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w31",
+        "gloss": "ought to / expected to"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w32",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w33",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w35",
+        "gloss": "a little / a bit"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w36",
+        "gloss": "even / or something"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w37",
+        "gloss": "to make / to produce",
+        "inflection": "Inflected form of 作る"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w38",
+        "gloss": "easy to (after verb stem)"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w39",
+        "gloss": "side / option (comparison)"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w40",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w41",
+        "gloss": "good / fine"
+      },
+      {
+        "id": "bookworm-02-ch01.s079.w42",
+        "gloss": "right? / probably (polite)",
+        "inflection": "Polite conjectural でしょう (shortened)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s080": {
+    "id": "bookworm-02-ch01.s080",
+    "translation": "Plus, if we're going to make it a product, we have to pick an easy-to-use tree all the more.”",
+    "explanation": "それに adds another point ('moreover'), and 商品にする means 'to make it into a product.' 尚更 ('all the more') stresses 選ばなきゃ, a casual contraction of 選ばなければならない ('must choose').",
+    "citations": [
+      "bookworm-02-ch01.s079"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s080.w02",
+        "gloss": "besides / in addition"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w04",
+        "gloss": "commodity / article of commerce"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w05",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w06",
+        "gloss": "to do / make",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w07",
+        "gloss": "if it is / if",
+        "inflection": "Conditional なら"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w08",
+        "gloss": "still more / even more"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w09",
+        "gloss": "to use (a tool, method, etc.)",
+        "inflection": "Past/te-stem (音便) of 使う"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w10",
+        "gloss": "easy to (after verb stem)"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w11",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w12",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w13",
+        "gloss": "to choose / to select",
+        "inflection": "Inflected form of 選ぶ"
+      },
+      {
+        "id": "bookworm-02-ch01.s080.w14",
+        "gloss": "must (contracted なければ)",
+        "inflection": "Colloquial contraction of なければ"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s081": {
+    "id": "bookworm-02-ch01.s081",
+    "translation": "If we are going to make paper as a product, unless we think ahead about cultivating the trees too, we'll probably run out of raw materials right away.",
+    "explanation": "～ておく in 考えておかなければ means 'think about in advance,' combined with conditional ～なければ ('unless'). なくなってしまうだろう uses ～てしまう ('unfortunately end up') plus だろう ('probably').",
+    "citations": [
+      "bookworm-02-ch01.s080"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s081.w01",
+        "gloss": "commodity / article of commerce"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w02",
+        "gloss": "as / in the role of"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w03",
+        "gloss": "paper"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w04",
+        "gloss": "direct object / path marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w05",
+        "gloss": "to make / to produce"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w06",
+        "gloss": "if it is / if",
+        "inflection": "Conditional なら"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w07",
+        "gloss": "if / when (conditional)"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w09",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w10",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w11",
+        "gloss": "cultivation"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w12",
+        "gloss": "about / on"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w13",
+        "gloss": "also / even"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w14",
+        "gloss": "to think (about, of) / to think over",
+        "inflection": "Inflected stem of 考える"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w15",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w16",
+        "gloss": "inner part / interior",
+        "inflection": "Inflected form of おく"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w17",
+        "gloss": "if not (in なければ)",
+        "inflection": "Hypothetical stem of ない"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w18",
+        "gloss": "if / when (conditional)"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w20",
+        "gloss": "immediately / at once"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w21",
+        "gloss": "adverbial marker (-ly)"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w22",
+        "gloss": "raw materials / ingredient"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w23",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w24",
+        "gloss": "to die / to pass away",
+        "inflection": "Past/te-stem (音便) of なくなる"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w25",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w26",
+        "gloss": "end up / completely",
+        "inflection": "Plain non-past of auxiliary しまう"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w27",
+        "gloss": "probably (with う)",
+        "inflection": "Conjectural stem of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s081.w28",
+        "gloss": "let's / probably (volitional)",
+        "inflection": "Volitional/conjectural auxiliary"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s082": {
+    "id": "bookworm-02-ch01.s082",
+    "translation": "“If possible, it'd be even better if we could cultivate it and get the raw materials easily, though you wouldn't know whether a tree is easy to cultivate or not, right?”",
+    "explanation": "できれば means 'if possible,' and なお良い means 'even better.' ～しやすいかどうか ('whether it is easy to ~') ends with わからないよね？, showing Myne expects Lutz won't know.",
+    "citations": [
+      "bookworm-02-ch01.s081"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s082.w02",
+        "gloss": "to be able to do / to be possible",
+        "inflection": "Inflected form of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w03",
+        "gloss": "if / when (conditional)"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w05",
+        "gloss": "cultivation"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w06",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w07",
+        "gloss": "can / be able",
+        "inflection": "Continuative/irrealis stem of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w08",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w10",
+        "gloss": "raw materials / ingredient"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w11",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w12",
+        "gloss": "acquisition / obtaining"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w13",
+        "gloss": "subject marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w14",
+        "gloss": "to bite",
+        "inflection": "Past/te-stem (音便) of かむ"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w15",
+        "gloss": "past / completed",
+        "inflection": "Past tense auxiliary た"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w16",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w17",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w18",
+        "gloss": "to be able to do / to be possible",
+        "inflection": "Inflected form of できる"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w19",
+        "gloss": "if / when (conditional)"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w21",
+        "gloss": "still / yet"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w22",
+        "gloss": "good / fine"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w23",
+        "gloss": "explanatory nominalizer (contracted の)"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w24",
+        "gloss": "is (copula)",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w25",
+        "gloss": "but / although"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w27",
+        "gloss": "cultivation"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w28",
+        "gloss": "do",
+        "inflection": "Continuative stem of する"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w29",
+        "gloss": "easy to (after verb stem)"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w30",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w31",
+        "gloss": "how / in what way"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w32",
+        "gloss": "question / or / whether"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w33",
+        "gloss": "things like / such as"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w35",
+        "gloss": "to understand / to comprehend",
+        "inflection": "Inflected form of わかる"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w36",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w37",
+        "gloss": "you know / emphasis"
+      },
+      {
+        "id": "bookworm-02-ch01.s082.w38",
+        "gloss": "right? / isn't it"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s083": {
+    "id": "bookworm-02-ch01.s083",
+    "translation": "“No, trees that grow easily and trees that don't are different.",
+    "explanation": "いや casually counters Myne's assumption ('no / actually'). Pairing 簡単に育つ木 ('trees that grow easily') with 育たない木 ('ones that don't') highlights his practical forest knowledge.",
+    "citations": [
+      "bookworm-02-ch01.s082"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s083.w02",
+        "gloss": "no / wait / well"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w04",
+        "gloss": "simple / easy"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w05",
+        "gloss": "adverbial marker (-ly)"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w06",
+        "gloss": "to be raised (e.g. child) / to be brought up"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w07",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w08",
+        "gloss": "with / quoting particle"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w09",
+        "gloss": "to be raised (e.g. child) / to be brought up",
+        "inflection": "Inflected form of 育つ"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w10",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w11",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w12",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s083.w13",
+        "gloss": "to differ (from) / to be different"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s084": {
+    "id": "bookworm-02-ch01.s084",
+    "translation": "There really are trees that grow easily.”",
+    "explanation": "Using は instead of が before ある adds contrastive reassurance ('there *are* trees that grow easily'), emphasized by sentence-final よ.",
+    "citations": [
+      "bookworm-02-ch01.s083"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s084.w01",
+        "gloss": "simple / easy"
+      },
+      {
+        "id": "bookworm-02-ch01.s084.w02",
+        "gloss": "adverbial marker (-ly)"
+      },
+      {
+        "id": "bookworm-02-ch01.s084.w03",
+        "gloss": "to be raised (e.g. child) / to be brought up"
+      },
+      {
+        "id": "bookworm-02-ch01.s084.w04",
+        "gloss": "tree / shrub"
+      },
+      {
+        "id": "bookworm-02-ch01.s084.w05",
+        "gloss": "topic / contrast marker"
+      },
+      {
+        "id": "bookworm-02-ch01.s084.w06",
+        "gloss": "to exist / there is",
+        "inflection": "Plain non-past"
+      },
+      {
+        "id": "bookworm-02-ch01.s084.w07",
+        "gloss": "you know / emphasis"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s085": {
+    "id": "bookworm-02-ch01.s085",
+    "translation": "“Really?!”",
+    "explanation": "そうなの is a casual, surprised reaction ('is that so? / really?'), with !? capturing Myne's sudden amazement at Lutz's answer.",
+    "citations": [
+      "bookworm-02-ch01.s084"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s085.w02",
+        "gloss": "so / like that"
+      },
+      {
+        "id": "bookworm-02-ch01.s085.w03",
+        "gloss": "na-adjective / explanatory linker",
+        "inflection": "Attributive form of だ"
+      },
+      {
+        "id": "bookworm-02-ch01.s085.w04",
+        "gloss": "of / 's (noun modifier)"
+      }
+    ],
+    "expressions": []
+  },
+  "bookworm-02-ch01.s086": {
+    "id": "bookworm-02-ch01.s086",
+    "translation": "I grit my teeth at how low my own experience level is from never going outside.",
+    "explanation": "外に出ていない ('not going outside') modifies 自分, explaining her lack of real-world knowledge. 経験値 is a playful RPG-style word for 'experience level,' and 歯噛みする ('to grit/gnash one's teeth') expresses keen frustration.",
+    "citations": [
+      "bookworm-02-ch01.s078",
+      "bookworm-02-ch01.s084"
+    ],
+    "words": [
+      {
+        "id": "bookworm-02-ch01.s086.w01",
+        "gloss": "outside / exterior"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w02",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w03",
+        "gloss": "to leave / to exit",
+        "inflection": "Inflected stem of 出る"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w04",
+        "gloss": "te-form linker"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w05",
+        "gloss": "ongoing / resulting state",
+        "inflection": "Continuative stem of auxiliary いる"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w06",
+        "gloss": "not (negative)",
+        "inflection": "Plain non-past negative"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w07",
+        "gloss": "oneself"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w08",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w09",
+        "gloss": "experience"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w10",
+        "gloss": "level / value"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w11",
+        "gloss": "of / 's (noun modifier)"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w12",
+        "gloss": "low (rank, degree, value, content, quality, etc.)",
+        "inflection": "Stem of 低い"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w13",
+        "gloss": "-ness (noun suffix)"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w14",
+        "gloss": "in / to / at / by"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w15",
+        "gloss": "grinding of the teeth"
+      },
+      {
+        "id": "bookworm-02-ch01.s086.w16",
+        "gloss": "to do / make",
+        "inflection": "Plain non-past"
+      }
+    ],
+    "expressions": []
+  }
+}

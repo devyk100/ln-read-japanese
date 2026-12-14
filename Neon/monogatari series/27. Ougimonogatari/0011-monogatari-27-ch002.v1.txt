@@ -1,0 +1,59 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+むしろこう考える……、不思議だ。
+どうして僕じゃなかったのだろう？
+　怒りがないわけじゃない──僕の周囲を散々かき乱した彼女に対して、頭に血が昇らないわけじゃ決してないが、その怒りに身を任せるには、あまりにもそれは、誰の身にも起こりうる事態だった。
+否。
+誰の身にも起こりうるミスだった。
+だから──許さねばならないのだろう。
+どれほど広範囲に甚大な被害を及ぼし、未来に禍根を残し、原状回復の不可能なダメージを与えたのだとしても、その悪意のない罪を、僕達は許さねばならないのだろう。
+たとえ彼女が、一言も謝らなくっても。
+Batch 1
+monogatari-27-ch002.s001 「私は謝らない。
+monogatari-27-ch002.s002 一言も謝らない。
+monogatari-27-ch002.s003 「手をつかない。
+monogatari-27-ch002.s004 膝をつかない。
+monogatari-27-ch002.s005 「頭を下げない。
+monogatari-27-ch002.s006 「罪を償わない。
+monogatari-27-ch002.s007 許しを乞わない。
+monogatari-27-ch002.s008 罰を受けない。
+monogatari-27-ch002.s009 「だって私は正しいんだもの。
+monogatari-27-ch002.s010 私は間違っていないんだもの。
+monogatari-27-ch002.s011 誰がなんと言おうと、誰に怒られようと、誰に叱られようと、理は私にあるんだもの。
+monogatari-27-ch002.s012 「謝ったら負けだもの。
+monogatari-27-ch002.s013 「私は負けたくない。
+monogatari-27-ch002.s014 だから謝らない。
+monogatari-27-ch002.s015 「だけど、じゃあ、謝らなかったら、私の勝ちなのかしら？
+monogatari-27-ch002.s016 　とてもそうは思えない。
+monogatari-27-ch002.s017 少なくとも、爽快感はないわね。
+monogatari-27-ch002.s018 「不快ですらある。
+monogatari-27-ch002.s019 「そういう意味じゃ、将棋の棋士っていうのは、すごいと思うわ──あの卓抜した能力を差し引いても、リスペクトせずにはいられないわね。
+monogatari-27-ch002.s020 彼ら彼女らは、他人を尊敬するという感情を教えてくれる。
+monogatari-27-ch002.s021 だって、謝罪とは違うけれど、あれってもう盤面に勝ち目がなくなったとき、『負けました』とか『ありません』とか、自ら口に出してはっきりと、敗北を認めなくちゃいけないって、慈悲のないルールがあるんでしょう？
+monogatari-27-ch002.s022 「卓抜しているだけに、屈辱的よね。
+monogatari-27-ch002.s023 「名人や有段者であることも無関係に。
+monogatari-27-ch002.s024 「ゴルフのことを、審判のいない紳士淑女のスポーツと言うけれど、将棋もなかなか捨てたものじゃないわよね──と言っても、私だったら捨て鉢に、将棋盤を引っ繰り返しちゃうわね。
+monogatari-27-ch002.s025 「負けを認められないわ。
+monogatari-27-ch002.s026 「逆に言えば、負けたと思わなければ負けではないように、自分が悪いと認めなければ、自分は悪くないのかしら。
+monogatari-27-ch002.s027 「謝らなかったら、勝ちではないかもしれないけれど、謝らないことによって、私は悪になることを、拒否しているのかしら──だとすれば、我ながら、潔癖よね。
+monogatari-27-ch002.s028 「潔癖であり、潔白よね。
+monogatari-27-ch002.s029 「やっぱり私は無実なんだわ。
+monogatari-27-ch002.s030 「実がないんだわ。
+Batch 2
+monogatari-27-ch002.s031 「潔癖症の人間ほど部屋が散らかるみたいなものかしら。
+monogatari-27-ch002.s032 「私の部屋は綺麗なほうだけれど──もしかしたらそんな棋士もいるのかしらね。
+monogatari-27-ch002.s033 「自ら負けを認めるくらいだったら、どんな王手をかけられても、むっつりと黙り込んで、時間切れ負けを狙うような負けず嫌いも──もしいたら、きっと批難囂々でしょうけれど、私はそういう者に共感するわね。
+monogatari-27-ch002.s034 「者って。
+monogatari-27-ch002.s035 「笑っちゃうわね、自分で言って。
+monogatari-27-ch002.s036 「ともあれ、能力や立場のある人間が、俯いて、項垂れる姿を、衆目に晒される──対局の生中継なんて、企業や政治家や芸能人の謝罪会見にも似た、残酷ショーよ。
+monogatari-27-ch002.s037 「戦国時代なら智将になれたであろう偉大なる棋士が、精神的に屈服する様子を見たくて、テレビで観戦している将棋ファンも、きっと少なからずいるのでしょうね。
+monogatari-27-ch002.s038 「いない？
+monogatari-27-ch002.s039 「そんな性悪はお前くらいだ？
+monogatari-27-ch002.s040 「あらそう。
+monogatari-27-ch002.s041 「失言だったわね。
+monogatari-27-ch002.s042 馬脚を現しちゃったかしら。
+monogatari-27-ch002.s043 「でも、私は謝らない。
+monogatari-27-ch002.s044 「謝るのはあなたのほうよ──阿良々木暦」

@@ -1,0 +1,7774 @@
+{
+  "id": "bookworm-02-afterword",
+  "version": 1,
+  "schema": 1,
+  "title": "あとがき",
+  "source": "ascendance of bookworm/02. Ascendance of a Bookworm - Part 1 - Volume 2.pdf",
+  "sha256": "6305bc4faa9fb078eb3183260a9ac8d7e56a85bd2014dc10b5f910564e4fa403",
+  "pages": [
+    407,
+    408
+  ],
+  "sentences": [
+    {
+      "id": "bookworm-02-afterword.s001",
+      "block": 1,
+      "writingMode": "horizontal-tb",
+      "text": "二ヶ月連続刊行ということで、先月ぶりのお目見えですね、香月美夜です。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "二",
+          "start": 0,
+          "end": 1,
+          "id": "bookworm-02-afterword.s001.w01",
+          "candidates": [
+            {
+              "lemma": "二",
+              "reading": "ニ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ヶ月",
+          "start": 1,
+          "end": 3,
+          "id": "bookworm-02-afterword.s001.w02",
+          "candidates": [
+            {
+              "lemma": "ヶ月",
+              "reading": "カゲツ",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "連続",
+          "start": 3,
+          "end": 5,
+          "id": "bookworm-02-afterword.s001.w03",
+          "candidates": [
+            {
+              "lemma": "連続",
+              "reading": "レンゾク",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "刊行",
+          "start": 5,
+          "end": 7,
+          "id": "bookworm-02-afterword.s001.w04",
+          "candidates": [
+            {
+              "lemma": "刊行",
+              "reading": "カンコウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 7,
+          "end": 10,
+          "id": "bookworm-02-afterword.s001.w05",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s001.w06",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 12,
+          "end": 13,
+          "id": "bookworm-02-afterword.s001.w07",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "surface": "先月",
+          "start": 14,
+          "end": 16,
+          "id": "bookworm-02-afterword.s001.w09",
+          "candidates": [
+            {
+              "lemma": "先月",
+              "reading": "センゲツ",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ぶり",
+          "start": 16,
+          "end": 18,
+          "id": "bookworm-02-afterword.s001.w10",
+          "candidates": [
+            {
+              "lemma": "ぶり",
+              "reading": "ブリ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 18,
+          "end": 19,
+          "id": "bookworm-02-afterword.s001.w11",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "お目見え",
+          "start": 19,
+          "end": 23,
+          "id": "bookworm-02-afterword.s001.w12",
+          "candidates": [
+            {
+              "lemma": "お目見え",
+              "reading": "オメミエ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 23,
+          "end": 25,
+          "id": "bookworm-02-afterword.s001.w13",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ね",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s001.w14",
+          "candidates": [
+            {
+              "lemma": "ね",
+              "reading": "ネ",
+              "pos": "助詞,終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 26,
+          "end": 27
+        },
+        {
+          "surface": "香月",
+          "start": 27,
+          "end": 29,
+          "id": "bookworm-02-afterword.s001.w16",
+          "candidates": [
+            {
+              "lemma": "香月",
+              "reading": "カヅキ",
+              "pos": "名詞,固有名詞,人名,姓",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "美",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s001.w17",
+          "candidates": [
+            {
+              "lemma": "美",
+              "reading": "ヨシ",
+              "pos": "名詞,固有名詞,人名,名",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "夜",
+          "start": 30,
+          "end": 31,
+          "id": "bookworm-02-afterword.s001.w18",
+          "candidates": [
+            {
+              "lemma": "夜",
+              "reading": "ヨル",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 31,
+          "end": 33,
+          "id": "bookworm-02-afterword.s001.w19",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 33,
+          "end": 34
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s002",
+      "block": 2,
+      "writingMode": "horizontal-tb",
+      "text": "この度は『本好きの下剋上　〜司書になるためには手段を選んでいられません〜　第一部　兵士の娘Ⅱ』をお手に取っていただき、ありがとうございます。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "この",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s002.w01",
+          "candidates": [
+            {
+              "lemma": "この",
+              "reading": "コノ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "度",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s002.w02",
+          "candidates": [
+            {
+              "lemma": "度",
+              "reading": "タビ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 3,
+          "end": 4,
+          "id": "bookworm-02-afterword.s002.w03",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "『",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "surface": "本",
+          "start": 5,
+          "end": 6,
+          "id": "bookworm-02-afterword.s002.w05",
+          "candidates": [
+            {
+              "lemma": "本",
+              "reading": "ホン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "好き",
+          "start": 6,
+          "end": 8,
+          "id": "bookworm-02-afterword.s002.w06",
+          "candidates": [
+            {
+              "lemma": "好き",
+              "reading": "スキ",
+              "pos": "名詞,接尾,形容動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s002.w07",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "下剋上",
+          "start": 9,
+          "end": 12,
+          "id": "bookworm-02-afterword.s002.w08",
+          "candidates": [
+            {
+              "lemma": "下剋上",
+              "reading": "ゲコクジョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "　",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "surface": "〜",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "surface": "司書",
+          "start": 14,
+          "end": 16,
+          "id": "bookworm-02-afterword.s002.w11",
+          "candidates": [
+            {
+              "lemma": "司書",
+              "reading": "シショ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 16,
+          "end": 17,
+          "id": "bookworm-02-afterword.s002.w12",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なる",
+          "start": 17,
+          "end": 19,
+          "id": "bookworm-02-afterword.s002.w13",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ため",
+          "start": 19,
+          "end": 21,
+          "id": "bookworm-02-afterword.s002.w14",
+          "candidates": [
+            {
+              "lemma": "ため",
+              "reading": "タメ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 21,
+          "end": 22,
+          "id": "bookworm-02-afterword.s002.w15",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 22,
+          "end": 23,
+          "id": "bookworm-02-afterword.s002.w16",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "手段",
+          "start": 23,
+          "end": 25,
+          "id": "bookworm-02-afterword.s002.w17",
+          "candidates": [
+            {
+              "lemma": "手段",
+              "reading": "シュダン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s002.w18",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "選ん",
+          "start": 26,
+          "end": 28,
+          "id": "bookworm-02-afterword.s002.w19",
+          "candidates": [
+            {
+              "lemma": "選ぶ",
+              "reading": "エラン",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 28,
+          "end": 29,
+          "id": "bookworm-02-afterword.s002.w20",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s002.w21",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "られ",
+          "start": 30,
+          "end": 32,
+          "id": "bookworm-02-afterword.s002.w22",
+          "candidates": [
+            {
+              "lemma": "られる",
+              "reading": "ラレ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ませ",
+          "start": 32,
+          "end": 34,
+          "id": "bookworm-02-afterword.s002.w23",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マセ",
+              "pos": "助動詞,*,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ん",
+          "start": 34,
+          "end": 35,
+          "id": "bookworm-02-afterword.s002.w24",
+          "candidates": [
+            {
+              "lemma": "ん",
+              "reading": "ン",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "〜",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "surface": "　",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "surface": "第",
+          "start": 37,
+          "end": 38,
+          "id": "bookworm-02-afterword.s002.w27",
+          "candidates": [
+            {
+              "lemma": "第",
+              "reading": "ダイ",
+              "pos": "接頭詞,数接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "一部",
+          "start": 38,
+          "end": 40,
+          "id": "bookworm-02-afterword.s002.w28",
+          "candidates": [
+            {
+              "lemma": "一部",
+              "reading": "イチブ",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "　",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "surface": "兵士",
+          "start": 41,
+          "end": 43,
+          "id": "bookworm-02-afterword.s002.w30",
+          "candidates": [
+            {
+              "lemma": "兵士",
+              "reading": "ヘイシ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 43,
+          "end": 44,
+          "id": "bookworm-02-afterword.s002.w31",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "娘",
+          "start": 44,
+          "end": 45,
+          "id": "bookworm-02-afterword.s002.w32",
+          "candidates": [
+            {
+              "lemma": "娘",
+              "reading": "ムスメ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "Ⅱ",
+          "start": 45,
+          "end": 46,
+          "id": "bookworm-02-afterword.s002.w33",
+          "candidates": [
+            {
+              "lemma": "Ⅱ",
+              "reading": "*",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "』",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "surface": "を",
+          "start": 47,
+          "end": 48,
+          "id": "bookworm-02-afterword.s002.w35",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "お",
+          "start": 48,
+          "end": 49,
+          "id": "bookworm-02-afterword.s002.w36",
+          "candidates": [
+            {
+              "lemma": "お",
+              "reading": "オ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "手",
+          "start": 49,
+          "end": 50,
+          "id": "bookworm-02-afterword.s002.w37",
+          "candidates": [
+            {
+              "lemma": "手",
+              "reading": "テ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 50,
+          "end": 51,
+          "id": "bookworm-02-afterword.s002.w38",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "取っ",
+          "start": 51,
+          "end": 53,
+          "id": "bookworm-02-afterword.s002.w39",
+          "candidates": [
+            {
+              "lemma": "取る",
+              "reading": "トッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 53,
+          "end": 54,
+          "id": "bookworm-02-afterword.s002.w40",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いただき",
+          "start": 54,
+          "end": 58,
+          "id": "bookworm-02-afterword.s002.w41",
+          "candidates": [
+            {
+              "lemma": "いただく",
+              "reading": "イタダキ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 58,
+          "end": 59
+        },
+        {
+          "surface": "ありがとう",
+          "start": 59,
+          "end": 64,
+          "id": "bookworm-02-afterword.s002.w43",
+          "candidates": [
+            {
+              "lemma": "ありがとう",
+              "reading": "アリガトウ",
+              "pos": "感動詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ござい",
+          "start": 64,
+          "end": 67,
+          "id": "bookworm-02-afterword.s002.w44",
+          "candidates": [
+            {
+              "lemma": "ござる",
+              "reading": "ゴザイ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ます",
+          "start": 67,
+          "end": 69,
+          "id": "bookworm-02-afterword.s002.w45",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 69,
+          "end": 70
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s003",
+      "block": 3,
+      "writingMode": "horizontal-tb",
+      "text": "このあとがきを書いている時点では、まだ一巻が発売されていません。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "この",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s003.w01",
+          "candidates": [
+            {
+              "lemma": "この",
+              "reading": "コノ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "あとがき",
+          "start": 2,
+          "end": 6,
+          "id": "bookworm-02-afterword.s003.w02",
+          "candidates": [
+            {
+              "lemma": "あとがき",
+              "reading": "アトガキ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 6,
+          "end": 7,
+          "id": "bookworm-02-afterword.s003.w03",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "書い",
+          "start": 7,
+          "end": 9,
+          "id": "bookworm-02-afterword.s003.w04",
+          "candidates": [
+            {
+              "lemma": "書く",
+              "reading": "カイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 9,
+          "end": 10,
+          "id": "bookworm-02-afterword.s003.w05",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s003.w06",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "時点",
+          "start": 12,
+          "end": 14,
+          "id": "bookworm-02-afterword.s003.w07",
+          "candidates": [
+            {
+              "lemma": "時点",
+              "reading": "ジテン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 14,
+          "end": 15,
+          "id": "bookworm-02-afterword.s003.w08",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s003.w09",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "surface": "まだ",
+          "start": 17,
+          "end": 19,
+          "id": "bookworm-02-afterword.s003.w11",
+          "candidates": [
+            {
+              "lemma": "まだ",
+              "reading": "マダ",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "一",
+          "start": 19,
+          "end": 20,
+          "id": "bookworm-02-afterword.s003.w12",
+          "candidates": [
+            {
+              "lemma": "一",
+              "reading": "イチ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "巻",
+          "start": 20,
+          "end": 21,
+          "id": "bookworm-02-afterword.s003.w13",
+          "candidates": [
+            {
+              "lemma": "巻",
+              "reading": "カン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 21,
+          "end": 22,
+          "id": "bookworm-02-afterword.s003.w14",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "発売",
+          "start": 22,
+          "end": 24,
+          "id": "bookworm-02-afterword.s003.w15",
+          "candidates": [
+            {
+              "lemma": "発売",
+              "reading": "ハツバイ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "さ",
+          "start": 24,
+          "end": 25,
+          "id": "bookworm-02-afterword.s003.w16",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "サ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然レル接続"
+            }
+          ]
+        },
+        {
+          "surface": "れ",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s003.w17",
+          "candidates": [
+            {
+              "lemma": "れる",
+              "reading": "レ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 26,
+          "end": 27,
+          "id": "bookworm-02-afterword.s003.w18",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 27,
+          "end": 28,
+          "id": "bookworm-02-afterword.s003.w19",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ませ",
+          "start": 28,
+          "end": 30,
+          "id": "bookworm-02-afterword.s003.w20",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マセ",
+              "pos": "助動詞,*,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ん",
+          "start": 30,
+          "end": 31,
+          "id": "bookworm-02-afterword.s003.w21",
+          "candidates": [
+            {
+              "lemma": "ん",
+              "reading": "ン",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 31,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s004",
+      "block": 3,
+      "writingMode": "horizontal-tb",
+      "text": "あと一週間、という時期で、非常にドキドキしながら、更新を続けている毎日です。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "あと",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s004.w01",
+          "candidates": [
+            {
+              "lemma": "あと",
+              "reading": "アト",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "一",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s004.w02",
+          "candidates": [
+            {
+              "lemma": "一",
+              "reading": "イチ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "週間",
+          "start": 3,
+          "end": 5,
+          "id": "bookworm-02-afterword.s004.w03",
+          "candidates": [
+            {
+              "lemma": "週間",
+              "reading": "シュウカン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "surface": "という",
+          "start": 6,
+          "end": 9,
+          "id": "bookworm-02-afterword.s004.w05",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "時期",
+          "start": 9,
+          "end": 11,
+          "id": "bookworm-02-afterword.s004.w06",
+          "candidates": [
+            {
+              "lemma": "時期",
+              "reading": "ジキ",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 11,
+          "end": 12,
+          "id": "bookworm-02-afterword.s004.w07",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "surface": "非常",
+          "start": 13,
+          "end": 15,
+          "id": "bookworm-02-afterword.s004.w09",
+          "candidates": [
+            {
+              "lemma": "非常",
+              "reading": "ヒジョウ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s004.w10",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ドキドキ",
+          "start": 16,
+          "end": 20,
+          "id": "bookworm-02-afterword.s004.w11",
+          "candidates": [
+            {
+              "lemma": "ドキドキ",
+              "reading": "ドキドキ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 20,
+          "end": 21,
+          "id": "bookworm-02-afterword.s004.w12",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "シ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ながら",
+          "start": 21,
+          "end": 24,
+          "id": "bookworm-02-afterword.s004.w13",
+          "candidates": [
+            {
+              "lemma": "ながら",
+              "reading": "ナガラ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 24,
+          "end": 25
+        },
+        {
+          "surface": "更新",
+          "start": 25,
+          "end": 27,
+          "id": "bookworm-02-afterword.s004.w15",
+          "candidates": [
+            {
+              "lemma": "更新",
+              "reading": "コウシン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 27,
+          "end": 28,
+          "id": "bookworm-02-afterword.s004.w16",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "続け",
+          "start": 28,
+          "end": 30,
+          "id": "bookworm-02-afterword.s004.w17",
+          "candidates": [
+            {
+              "lemma": "続ける",
+              "reading": "ツヅケ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 30,
+          "end": 31,
+          "id": "bookworm-02-afterword.s004.w18",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 31,
+          "end": 33,
+          "id": "bookworm-02-afterword.s004.w19",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "毎日",
+          "start": 33,
+          "end": 35,
+          "id": "bookworm-02-afterword.s004.w20",
+          "candidates": [
+            {
+              "lemma": "毎日",
+              "reading": "マイニチ",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 35,
+          "end": 37,
+          "id": "bookworm-02-afterword.s004.w21",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 37,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s005",
+      "block": 4,
+      "writingMode": "horizontal-tb",
+      "text": "さて、一巻で商人との伝手を手に入れたマインは、二巻でとうとう紙作りへと着手することができました。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "さて",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s005.w01",
+          "candidates": [
+            {
+              "lemma": "さて",
+              "reading": "サテ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "surface": "一巻",
+          "start": 3,
+          "end": 5,
+          "id": "bookworm-02-afterword.s005.w03",
+          "candidates": [
+            {
+              "lemma": "一巻",
+              "reading": "イッカン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 5,
+          "end": 6,
+          "id": "bookworm-02-afterword.s005.w04",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "商人",
+          "start": 6,
+          "end": 8,
+          "id": "bookworm-02-afterword.s005.w05",
+          "candidates": [
+            {
+              "lemma": "商人",
+              "reading": "ショウニン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s005.w06",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 9,
+          "end": 10,
+          "id": "bookworm-02-afterword.s005.w07",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "伝手",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s005.w08",
+          "candidates": [
+            {
+              "lemma": "伝手",
+              "reading": "ツテ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 12,
+          "end": 13,
+          "id": "bookworm-02-afterword.s005.w09",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "手",
+          "start": 13,
+          "end": 14,
+          "id": "bookworm-02-afterword.s005.w10",
+          "candidates": [
+            {
+              "lemma": "手",
+              "reading": "テ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 14,
+          "end": 15,
+          "id": "bookworm-02-afterword.s005.w11",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "入れ",
+          "start": 15,
+          "end": 17,
+          "id": "bookworm-02-afterword.s005.w12",
+          "candidates": [
+            {
+              "lemma": "入れる",
+              "reading": "イレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 17,
+          "end": 18,
+          "id": "bookworm-02-afterword.s005.w13",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "マイン",
+          "start": 18,
+          "end": 21,
+          "id": "bookworm-02-afterword.s005.w14",
+          "candidates": [
+            {
+              "lemma": "マイン",
+              "reading": "マイン",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 21,
+          "end": 22,
+          "id": "bookworm-02-afterword.s005.w15",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 22,
+          "end": 23
+        },
+        {
+          "surface": "二",
+          "start": 23,
+          "end": 24,
+          "id": "bookworm-02-afterword.s005.w17",
+          "candidates": [
+            {
+              "lemma": "二",
+              "reading": "ニ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "巻",
+          "start": 24,
+          "end": 25,
+          "id": "bookworm-02-afterword.s005.w18",
+          "candidates": [
+            {
+              "lemma": "巻",
+              "reading": "カン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s005.w19",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "とうとう",
+          "start": 26,
+          "end": 30,
+          "id": "bookworm-02-afterword.s005.w20",
+          "candidates": [
+            {
+              "lemma": "とうとう",
+              "reading": "トウトウ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "紙",
+          "start": 30,
+          "end": 31,
+          "id": "bookworm-02-afterword.s005.w21",
+          "candidates": [
+            {
+              "lemma": "紙",
+              "reading": "カミ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "作り",
+          "start": 31,
+          "end": 33,
+          "id": "bookworm-02-afterword.s005.w22",
+          "candidates": [
+            {
+              "lemma": "作り",
+              "reading": "ヅクリ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "へ",
+          "start": 33,
+          "end": 34,
+          "id": "bookworm-02-afterword.s005.w23",
+          "candidates": [
+            {
+              "lemma": "へ",
+              "reading": "ヘ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 34,
+          "end": 35,
+          "id": "bookworm-02-afterword.s005.w24",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "着手",
+          "start": 35,
+          "end": 37,
+          "id": "bookworm-02-afterword.s005.w25",
+          "candidates": [
+            {
+              "lemma": "着手",
+              "reading": "チャクシュ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "する",
+          "start": 37,
+          "end": 39,
+          "id": "bookworm-02-afterword.s005.w26",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "スル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 39,
+          "end": 41,
+          "id": "bookworm-02-afterword.s005.w27",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 41,
+          "end": 42,
+          "id": "bookworm-02-afterword.s005.w28",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "でき",
+          "start": 42,
+          "end": 44,
+          "id": "bookworm-02-afterword.s005.w29",
+          "candidates": [
+            {
+              "lemma": "できる",
+              "reading": "デキ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "まし",
+          "start": 44,
+          "end": 46,
+          "id": "bookworm-02-afterword.s005.w30",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マシ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 46,
+          "end": 47,
+          "id": "bookworm-02-afterword.s005.w31",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 47,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s006",
+      "block": 4,
+      "writingMode": "horizontal-tb",
+      "text": "後ろ盾となってくれる大人ができたことで、ないない尽くしの環境がガラリと変わります。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "後ろ",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s006.w01",
+          "candidates": [
+            {
+              "lemma": "後ろ",
+              "reading": "ウシロ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "盾",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s006.w02",
+          "candidates": [
+            {
+              "lemma": "盾",
+              "reading": "タテ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 3,
+          "end": 4,
+          "id": "bookworm-02-afterword.s006.w03",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なっ",
+          "start": 4,
+          "end": 6,
+          "id": "bookworm-02-afterword.s006.w04",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 6,
+          "end": 7,
+          "id": "bookworm-02-afterword.s006.w05",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "くれる",
+          "start": 7,
+          "end": 10,
+          "id": "bookworm-02-afterword.s006.w06",
+          "candidates": [
+            {
+              "lemma": "くれる",
+              "reading": "クレル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "大人",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s006.w07",
+          "candidates": [
+            {
+              "lemma": "大人",
+              "reading": "オトナ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 12,
+          "end": 13,
+          "id": "bookworm-02-afterword.s006.w08",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "でき",
+          "start": 13,
+          "end": 15,
+          "id": "bookworm-02-afterword.s006.w09",
+          "candidates": [
+            {
+              "lemma": "できる",
+              "reading": "デキ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s006.w10",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 16,
+          "end": 18,
+          "id": "bookworm-02-afterword.s006.w11",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 18,
+          "end": 19,
+          "id": "bookworm-02-afterword.s006.w12",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "surface": "ないない",
+          "start": 20,
+          "end": 24,
+          "id": "bookworm-02-afterword.s006.w14",
+          "candidates": [
+            {
+              "lemma": "ないない",
+              "reading": "ナイナイ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "尽くし",
+          "start": 24,
+          "end": 27,
+          "id": "bookworm-02-afterword.s006.w15",
+          "candidates": [
+            {
+              "lemma": "尽くす",
+              "reading": "ツクシ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 27,
+          "end": 28,
+          "id": "bookworm-02-afterword.s006.w16",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "環境",
+          "start": 28,
+          "end": 30,
+          "id": "bookworm-02-afterword.s006.w17",
+          "candidates": [
+            {
+              "lemma": "環境",
+              "reading": "カンキョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 30,
+          "end": 31,
+          "id": "bookworm-02-afterword.s006.w18",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ガラリ",
+          "start": 31,
+          "end": 34,
+          "id": "bookworm-02-afterword.s006.w19",
+          "candidates": [
+            {
+              "lemma": "ガラリ",
+              "reading": "ガラリ",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 34,
+          "end": 35,
+          "id": "bookworm-02-afterword.s006.w20",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "変わり",
+          "start": 35,
+          "end": 38,
+          "id": "bookworm-02-afterword.s006.w21",
+          "candidates": [
+            {
+              "lemma": "変わる",
+              "reading": "カワリ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ます",
+          "start": 38,
+          "end": 40,
+          "id": "bookworm-02-afterword.s006.w22",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 40,
+          "end": 41
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s007",
+      "block": 4,
+      "writingMode": "horizontal-tb",
+      "text": "本作りへの大きな一歩です。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "本",
+          "start": 0,
+          "end": 1,
+          "id": "bookworm-02-afterword.s007.w01",
+          "candidates": [
+            {
+              "lemma": "本",
+              "reading": "ホン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "作り",
+          "start": 1,
+          "end": 3,
+          "id": "bookworm-02-afterword.s007.w02",
+          "candidates": [
+            {
+              "lemma": "作り",
+              "reading": "ヅクリ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "へ",
+          "start": 3,
+          "end": 4,
+          "id": "bookworm-02-afterword.s007.w03",
+          "candidates": [
+            {
+              "lemma": "へ",
+              "reading": "ヘ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 4,
+          "end": 5,
+          "id": "bookworm-02-afterword.s007.w04",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "大きな",
+          "start": 5,
+          "end": 8,
+          "id": "bookworm-02-afterword.s007.w05",
+          "candidates": [
+            {
+              "lemma": "大きな",
+              "reading": "オオキナ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "一",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s007.w06",
+          "candidates": [
+            {
+              "lemma": "一",
+              "reading": "イチ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "歩",
+          "start": 9,
+          "end": 10,
+          "id": "bookworm-02-afterword.s007.w07",
+          "candidates": [
+            {
+              "lemma": "歩",
+              "reading": "ホ",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s007.w08",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 12,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s008",
+      "block": 5,
+      "writingMode": "horizontal-tb",
+      "text": "そして、紙を作る中で「お前はマインじゃない」とルッツの糾弾を受け、「オレのマインはお前でいい」と受け入れられることで、麗乃はやっとマインとして生きていくことができるようになります。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "そして",
+          "start": 0,
+          "end": 3,
+          "id": "bookworm-02-afterword.s008.w01",
+          "candidates": [
+            {
+              "lemma": "そして",
+              "reading": "ソシテ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "surface": "紙",
+          "start": 4,
+          "end": 5,
+          "id": "bookworm-02-afterword.s008.w03",
+          "candidates": [
+            {
+              "lemma": "紙",
+              "reading": "カミ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 5,
+          "end": 6,
+          "id": "bookworm-02-afterword.s008.w04",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "作る",
+          "start": 6,
+          "end": 8,
+          "id": "bookworm-02-afterword.s008.w05",
+          "candidates": [
+            {
+              "lemma": "作る",
+              "reading": "ツクル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "中",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s008.w06",
+          "candidates": [
+            {
+              "lemma": "中",
+              "reading": "ナカ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 9,
+          "end": 10,
+          "id": "bookworm-02-afterword.s008.w07",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "「",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "surface": "お前",
+          "start": 11,
+          "end": 13,
+          "id": "bookworm-02-afterword.s008.w09",
+          "candidates": [
+            {
+              "lemma": "お前",
+              "reading": "オマエ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 13,
+          "end": 14,
+          "id": "bookworm-02-afterword.s008.w10",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "マイン",
+          "start": 14,
+          "end": 17,
+          "id": "bookworm-02-afterword.s008.w11",
+          "candidates": [
+            {
+              "lemma": "マイン",
+              "reading": "マイン",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "じゃ",
+          "start": 17,
+          "end": 19,
+          "id": "bookworm-02-afterword.s008.w12",
+          "candidates": [
+            {
+              "lemma": "じゃ",
+              "reading": "ジャ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 19,
+          "end": 21,
+          "id": "bookworm-02-afterword.s008.w13",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "」",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "surface": "と",
+          "start": 22,
+          "end": 23,
+          "id": "bookworm-02-afterword.s008.w15",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ルッツ",
+          "start": 23,
+          "end": 26,
+          "id": "bookworm-02-afterword.s008.w16",
+          "candidates": [
+            {
+              "lemma": "ルッツ",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 26,
+          "end": 27,
+          "id": "bookworm-02-afterword.s008.w17",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "糾弾",
+          "start": 27,
+          "end": 29,
+          "id": "bookworm-02-afterword.s008.w18",
+          "candidates": [
+            {
+              "lemma": "糾弾",
+              "reading": "キュウダン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s008.w19",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "受け",
+          "start": 30,
+          "end": 32,
+          "id": "bookworm-02-afterword.s008.w20",
+          "candidates": [
+            {
+              "lemma": "受ける",
+              "reading": "ウケ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 32,
+          "end": 33
+        },
+        {
+          "surface": "「",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "surface": "オレ",
+          "start": 34,
+          "end": 36,
+          "id": "bookworm-02-afterword.s008.w23",
+          "candidates": [
+            {
+              "lemma": "オレ",
+              "reading": "オレ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 36,
+          "end": 37,
+          "id": "bookworm-02-afterword.s008.w24",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "マイン",
+          "start": 37,
+          "end": 40,
+          "id": "bookworm-02-afterword.s008.w25",
+          "candidates": [
+            {
+              "lemma": "マイン",
+              "reading": "マイン",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 40,
+          "end": 41,
+          "id": "bookworm-02-afterword.s008.w26",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "お前",
+          "start": 41,
+          "end": 43,
+          "id": "bookworm-02-afterword.s008.w27",
+          "candidates": [
+            {
+              "lemma": "お前",
+              "reading": "オマエ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 43,
+          "end": 44,
+          "id": "bookworm-02-afterword.s008.w28",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "いい",
+          "start": 44,
+          "end": 46,
+          "id": "bookworm-02-afterword.s008.w29",
+          "candidates": [
+            {
+              "lemma": "いい",
+              "reading": "イイ",
+              "pos": "形容詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "」",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "surface": "と",
+          "start": 47,
+          "end": 48,
+          "id": "bookworm-02-afterword.s008.w31",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "受け入れ",
+          "start": 48,
+          "end": 52,
+          "id": "bookworm-02-afterword.s008.w32",
+          "candidates": [
+            {
+              "lemma": "受け入れる",
+              "reading": "ウケイレ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "られる",
+          "start": 52,
+          "end": 55,
+          "id": "bookworm-02-afterword.s008.w33",
+          "candidates": [
+            {
+              "lemma": "られる",
+              "reading": "ラレル",
+              "pos": "動詞,接尾,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 55,
+          "end": 57,
+          "id": "bookworm-02-afterword.s008.w34",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 57,
+          "end": 58,
+          "id": "bookworm-02-afterword.s008.w35",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 58,
+          "end": 59
+        },
+        {
+          "surface": "麗乃",
+          "start": 59,
+          "end": 61,
+          "id": "bookworm-02-afterword.s008.w37",
+          "candidates": [
+            {
+              "lemma": "麗乃",
+              "reading": "レイノ",
+              "pos": "名詞,固有名詞,人名,名",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 61,
+          "end": 62,
+          "id": "bookworm-02-afterword.s008.w38",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "やっと",
+          "start": 62,
+          "end": 65,
+          "id": "bookworm-02-afterword.s008.w39",
+          "candidates": [
+            {
+              "lemma": "やっと",
+              "reading": "ヤット",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "マイン",
+          "start": 65,
+          "end": 68,
+          "id": "bookworm-02-afterword.s008.w40",
+          "candidates": [
+            {
+              "lemma": "マイン",
+              "reading": "マイン",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "として",
+          "start": 68,
+          "end": 71,
+          "id": "bookworm-02-afterword.s008.w41",
+          "candidates": [
+            {
+              "lemma": "として",
+              "reading": "トシテ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "生き",
+          "start": 71,
+          "end": 73,
+          "id": "bookworm-02-afterword.s008.w42",
+          "candidates": [
+            {
+              "lemma": "生きる",
+              "reading": "イキ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 73,
+          "end": 74,
+          "id": "bookworm-02-afterword.s008.w43",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いく",
+          "start": 74,
+          "end": 76,
+          "id": "bookworm-02-afterword.s008.w44",
+          "candidates": [
+            {
+              "lemma": "いく",
+              "reading": "イク",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 76,
+          "end": 78,
+          "id": "bookworm-02-afterword.s008.w45",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 78,
+          "end": 79,
+          "id": "bookworm-02-afterword.s008.w46",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "できる",
+          "start": 79,
+          "end": 82,
+          "id": "bookworm-02-afterword.s008.w47",
+          "candidates": [
+            {
+              "lemma": "できる",
+              "reading": "デキル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 82,
+          "end": 84,
+          "id": "bookworm-02-afterword.s008.w48",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 84,
+          "end": 85,
+          "id": "bookworm-02-afterword.s008.w49",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なり",
+          "start": 85,
+          "end": 87,
+          "id": "bookworm-02-afterword.s008.w50",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナリ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ます",
+          "start": 87,
+          "end": 89,
+          "id": "bookworm-02-afterword.s008.w51",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 89,
+          "end": 90
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s009",
+      "block": 5,
+      "writingMode": "horizontal-tb",
+      "text": "自分にとってわからないこと、ずれている部分をルッツに尋ねたり、指摘されたりすることで常識をすり合わせていけるようになったのです。",
+      "pages": [
+        407
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "自分",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s009.w01",
+          "candidates": [
+            {
+              "lemma": "自分",
+              "reading": "ジブン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "にとって",
+          "start": 2,
+          "end": 6,
+          "id": "bookworm-02-afterword.s009.w02",
+          "candidates": [
+            {
+              "lemma": "にとって",
+              "reading": "ニトッテ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "わから",
+          "start": 6,
+          "end": 9,
+          "id": "bookworm-02-afterword.s009.w03",
+          "candidates": [
+            {
+              "lemma": "わかる",
+              "reading": "ワカラ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 9,
+          "end": 11,
+          "id": "bookworm-02-afterword.s009.w04",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 11,
+          "end": 13,
+          "id": "bookworm-02-afterword.s009.w05",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "surface": "ずれ",
+          "start": 14,
+          "end": 16,
+          "id": "bookworm-02-afterword.s009.w07",
+          "candidates": [
+            {
+              "lemma": "ずれる",
+              "reading": "ズレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 16,
+          "end": 17,
+          "id": "bookworm-02-afterword.s009.w08",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 17,
+          "end": 19,
+          "id": "bookworm-02-afterword.s009.w09",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "部分",
+          "start": 19,
+          "end": 21,
+          "id": "bookworm-02-afterword.s009.w10",
+          "candidates": [
+            {
+              "lemma": "部分",
+              "reading": "ブブン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 21,
+          "end": 22,
+          "id": "bookworm-02-afterword.s009.w11",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ルッツ",
+          "start": 22,
+          "end": 25,
+          "id": "bookworm-02-afterword.s009.w12",
+          "candidates": [
+            {
+              "lemma": "ルッツ",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s009.w13",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "尋ね",
+          "start": 26,
+          "end": 28,
+          "id": "bookworm-02-afterword.s009.w14",
+          "candidates": [
+            {
+              "lemma": "尋ねる",
+              "reading": "タズネ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "たり",
+          "start": 28,
+          "end": 30,
+          "id": "bookworm-02-afterword.s009.w15",
+          "candidates": [
+            {
+              "lemma": "たり",
+              "reading": "タリ",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "surface": "指摘",
+          "start": 31,
+          "end": 33,
+          "id": "bookworm-02-afterword.s009.w17",
+          "candidates": [
+            {
+              "lemma": "指摘",
+              "reading": "シテキ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "さ",
+          "start": 33,
+          "end": 34,
+          "id": "bookworm-02-afterword.s009.w18",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "サ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然レル接続"
+            }
+          ]
+        },
+        {
+          "surface": "れ",
+          "start": 34,
+          "end": 35,
+          "id": "bookworm-02-afterword.s009.w19",
+          "candidates": [
+            {
+              "lemma": "れる",
+              "reading": "レ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "たり",
+          "start": 35,
+          "end": 37,
+          "id": "bookworm-02-afterword.s009.w20",
+          "candidates": [
+            {
+              "lemma": "たり",
+              "reading": "タリ",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "する",
+          "start": 37,
+          "end": 39,
+          "id": "bookworm-02-afterword.s009.w21",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "スル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 39,
+          "end": 41,
+          "id": "bookworm-02-afterword.s009.w22",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 41,
+          "end": 42,
+          "id": "bookworm-02-afterword.s009.w23",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "常識",
+          "start": 42,
+          "end": 44,
+          "id": "bookworm-02-afterword.s009.w24",
+          "candidates": [
+            {
+              "lemma": "常識",
+              "reading": "ジョウシキ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 44,
+          "end": 45,
+          "id": "bookworm-02-afterword.s009.w25",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "すり",
+          "start": 45,
+          "end": 47,
+          "id": "bookworm-02-afterword.s009.w26",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "スリ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "合わせ",
+          "start": 47,
+          "end": 50,
+          "id": "bookworm-02-afterword.s009.w27",
+          "candidates": [
+            {
+              "lemma": "合わせる",
+              "reading": "アワセ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 50,
+          "end": 51,
+          "id": "bookworm-02-afterword.s009.w28",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いける",
+          "start": 51,
+          "end": 54,
+          "id": "bookworm-02-afterword.s009.w29",
+          "candidates": [
+            {
+              "lemma": "いける",
+              "reading": "イケル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 54,
+          "end": 56,
+          "id": "bookworm-02-afterword.s009.w30",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 56,
+          "end": 57,
+          "id": "bookworm-02-afterword.s009.w31",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なっ",
+          "start": 57,
+          "end": 59,
+          "id": "bookworm-02-afterword.s009.w32",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 59,
+          "end": 60,
+          "id": "bookworm-02-afterword.s009.w33",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 60,
+          "end": 61,
+          "id": "bookworm-02-afterword.s009.w34",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 61,
+          "end": 63,
+          "id": "bookworm-02-afterword.s009.w35",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 63,
+          "end": 64
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s010",
+      "block": 6,
+      "writingMode": "horizontal-tb",
+      "text": "指摘されないとわからないですよね。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "指摘",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s010.w01",
+          "candidates": [
+            {
+              "lemma": "指摘",
+              "reading": "シテキ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "さ",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s010.w02",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "サ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然レル接続"
+            }
+          ]
+        },
+        {
+          "surface": "れ",
+          "start": 3,
+          "end": 4,
+          "id": "bookworm-02-afterword.s010.w03",
+          "candidates": [
+            {
+              "lemma": "れる",
+              "reading": "レ",
+              "pos": "動詞,接尾,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 4,
+          "end": 6,
+          "id": "bookworm-02-afterword.s010.w04",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 6,
+          "end": 7,
+          "id": "bookworm-02-afterword.s010.w05",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "わから",
+          "start": 7,
+          "end": 10,
+          "id": "bookworm-02-afterword.s010.w06",
+          "candidates": [
+            {
+              "lemma": "わかる",
+              "reading": "ワカラ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s010.w07",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 12,
+          "end": 14,
+          "id": "bookworm-02-afterword.s010.w08",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "よ",
+          "start": 14,
+          "end": 15,
+          "id": "bookworm-02-afterword.s010.w09",
+          "candidates": [
+            {
+              "lemma": "よ",
+              "reading": "ヨ",
+              "pos": "助詞,終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ね",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s010.w10",
+          "candidates": [
+            {
+              "lemma": "ね",
+              "reading": "ネ",
+              "pos": "助詞,終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 16,
+          "end": 17
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s011",
+      "block": 6,
+      "writingMode": "horizontal-tb",
+      "text": "自分がずれている部分は。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "自分",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s011.w01",
+          "candidates": [
+            {
+              "lemma": "自分",
+              "reading": "ジブン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s011.w02",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ずれ",
+          "start": 3,
+          "end": 5,
+          "id": "bookworm-02-afterword.s011.w03",
+          "candidates": [
+            {
+              "lemma": "ずれる",
+              "reading": "ズレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 5,
+          "end": 6,
+          "id": "bookworm-02-afterword.s011.w04",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いる",
+          "start": 6,
+          "end": 8,
+          "id": "bookworm-02-afterword.s011.w05",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イル",
+              "pos": "動詞,非自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "部分",
+          "start": 8,
+          "end": 10,
+          "id": "bookworm-02-afterword.s011.w06",
+          "candidates": [
+            {
+              "lemma": "部分",
+              "reading": "ブブン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 10,
+          "end": 11,
+          "id": "bookworm-02-afterword.s011.w07",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 11,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s012",
+      "block": 6,
+      "writingMode": "horizontal-tb",
+      "text": "特にマインは麗乃時代からちょっと、いえ、かなりずれていたので、尚更です。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "特に",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s012.w01",
+          "candidates": [
+            {
+              "lemma": "特に",
+              "reading": "トクニ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "マイン",
+          "start": 2,
+          "end": 5,
+          "id": "bookworm-02-afterword.s012.w02",
+          "candidates": [
+            {
+              "lemma": "マイン",
+              "reading": "マイン",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 5,
+          "end": 6,
+          "id": "bookworm-02-afterword.s012.w03",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "麗乃",
+          "start": 6,
+          "end": 8,
+          "id": "bookworm-02-afterword.s012.w04",
+          "candidates": [
+            {
+              "lemma": "麗乃",
+              "reading": "レイノ",
+              "pos": "名詞,固有名詞,人名,名",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "時代",
+          "start": 8,
+          "end": 10,
+          "id": "bookworm-02-afterword.s012.w05",
+          "candidates": [
+            {
+              "lemma": "時代",
+              "reading": "ジダイ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s012.w06",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ちょっと",
+          "start": 12,
+          "end": 16,
+          "id": "bookworm-02-afterword.s012.w07",
+          "candidates": [
+            {
+              "lemma": "ちょっと",
+              "reading": "チョット",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "surface": "いえ",
+          "start": 17,
+          "end": 19,
+          "id": "bookworm-02-afterword.s012.w09",
+          "candidates": [
+            {
+              "lemma": "いう",
+              "reading": "イエ",
+              "pos": "動詞,自立,*,*",
+              "form": "命令ｅ"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "surface": "かなり",
+          "start": 20,
+          "end": 23,
+          "id": "bookworm-02-afterword.s012.w11",
+          "candidates": [
+            {
+              "lemma": "かなり",
+              "reading": "カナリ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ずれ",
+          "start": 23,
+          "end": 25,
+          "id": "bookworm-02-afterword.s012.w12",
+          "candidates": [
+            {
+              "lemma": "ずれる",
+              "reading": "ズレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s012.w13",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 26,
+          "end": 27,
+          "id": "bookworm-02-afterword.s012.w14",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 27,
+          "end": 28,
+          "id": "bookworm-02-afterword.s012.w15",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ので",
+          "start": 28,
+          "end": 30,
+          "id": "bookworm-02-afterword.s012.w16",
+          "candidates": [
+            {
+              "lemma": "ので",
+              "reading": "ノデ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "surface": "尚更",
+          "start": 31,
+          "end": 33,
+          "id": "bookworm-02-afterword.s012.w18",
+          "candidates": [
+            {
+              "lemma": "尚更",
+              "reading": "ナオサラ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 33,
+          "end": 35,
+          "id": "bookworm-02-afterword.s012.w19",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 35,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s013",
+      "block": 7,
+      "writingMode": "horizontal-tb",
+      "text": "この二巻では、一巻に引き続き、短編を二つ書きました。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "この",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s013.w01",
+          "candidates": [
+            {
+              "lemma": "この",
+              "reading": "コノ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "二",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s013.w02",
+          "candidates": [
+            {
+              "lemma": "二",
+              "reading": "ニ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "巻",
+          "start": 3,
+          "end": 4,
+          "id": "bookworm-02-afterword.s013.w03",
+          "candidates": [
+            {
+              "lemma": "巻",
+              "reading": "カン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 4,
+          "end": 5,
+          "id": "bookworm-02-afterword.s013.w04",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 5,
+          "end": 6,
+          "id": "bookworm-02-afterword.s013.w05",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "surface": "一",
+          "start": 7,
+          "end": 8,
+          "id": "bookworm-02-afterword.s013.w07",
+          "candidates": [
+            {
+              "lemma": "一",
+              "reading": "イチ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "巻",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s013.w08",
+          "candidates": [
+            {
+              "lemma": "巻",
+              "reading": "カン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 9,
+          "end": 10,
+          "id": "bookworm-02-afterword.s013.w09",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "引き続き",
+          "start": 10,
+          "end": 14,
+          "id": "bookworm-02-afterword.s013.w10",
+          "candidates": [
+            {
+              "lemma": "引き続く",
+              "reading": "ヒキツヅキ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "surface": "短編",
+          "start": 15,
+          "end": 17,
+          "id": "bookworm-02-afterword.s013.w12",
+          "candidates": [
+            {
+              "lemma": "短編",
+              "reading": "タンペン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 17,
+          "end": 18,
+          "id": "bookworm-02-afterword.s013.w13",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "二つ",
+          "start": 18,
+          "end": 20,
+          "id": "bookworm-02-afterword.s013.w14",
+          "candidates": [
+            {
+              "lemma": "二つ",
+              "reading": "フタツ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "書き",
+          "start": 20,
+          "end": 22,
+          "id": "bookworm-02-afterword.s013.w15",
+          "candidates": [
+            {
+              "lemma": "書く",
+              "reading": "カキ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "まし",
+          "start": 22,
+          "end": 24,
+          "id": "bookworm-02-afterword.s013.w16",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マシ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 24,
+          "end": 25,
+          "id": "bookworm-02-afterword.s013.w17",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 25,
+          "end": 26
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s014",
+      "block": 7,
+      "writingMode": "horizontal-tb",
+      "text": "コリンナ側から見たオットーとの結婚話と、エーファ母さんから見たマイン達とギュンター父さんとの馴れ初め話です。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "コリンナ",
+          "start": 0,
+          "end": 4,
+          "id": "bookworm-02-afterword.s014.w01",
+          "candidates": [
+            {
+              "lemma": "コリンナ",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "側",
+          "start": 4,
+          "end": 5,
+          "id": "bookworm-02-afterword.s014.w02",
+          "candidates": [
+            {
+              "lemma": "側",
+              "reading": "ガワ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 5,
+          "end": 7,
+          "id": "bookworm-02-afterword.s014.w03",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "見",
+          "start": 7,
+          "end": 8,
+          "id": "bookworm-02-afterword.s014.w04",
+          "candidates": [
+            {
+              "lemma": "見る",
+              "reading": "ミ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s014.w05",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "オットー",
+          "start": 9,
+          "end": 13,
+          "id": "bookworm-02-afterword.s014.w06",
+          "candidates": [
+            {
+              "lemma": "オットー",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 13,
+          "end": 14,
+          "id": "bookworm-02-afterword.s014.w07",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 14,
+          "end": 15,
+          "id": "bookworm-02-afterword.s014.w08",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "結婚",
+          "start": 15,
+          "end": 17,
+          "id": "bookworm-02-afterword.s014.w09",
+          "candidates": [
+            {
+              "lemma": "結婚",
+              "reading": "ケッコン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "話",
+          "start": 17,
+          "end": 18,
+          "id": "bookworm-02-afterword.s014.w10",
+          "candidates": [
+            {
+              "lemma": "話",
+              "reading": "バナシ",
+              "pos": "名詞,接尾,サ変接続,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 18,
+          "end": 19,
+          "id": "bookworm-02-afterword.s014.w11",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "surface": "エーファ",
+          "start": 20,
+          "end": 24,
+          "id": "bookworm-02-afterword.s014.w13",
+          "candidates": [
+            {
+              "lemma": "エーファ",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "母さん",
+          "start": 24,
+          "end": 27,
+          "id": "bookworm-02-afterword.s014.w14",
+          "candidates": [
+            {
+              "lemma": "母さん",
+              "reading": "カアサン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 27,
+          "end": 29,
+          "id": "bookworm-02-afterword.s014.w15",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "見",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s014.w16",
+          "candidates": [
+            {
+              "lemma": "見る",
+              "reading": "ミ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 30,
+          "end": 31,
+          "id": "bookworm-02-afterword.s014.w17",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "マイン",
+          "start": 31,
+          "end": 34,
+          "id": "bookworm-02-afterword.s014.w18",
+          "candidates": [
+            {
+              "lemma": "マイン",
+              "reading": "マイン",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "達",
+          "start": 34,
+          "end": 35,
+          "id": "bookworm-02-afterword.s014.w19",
+          "candidates": [
+            {
+              "lemma": "達",
+              "reading": "タチ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 35,
+          "end": 36,
+          "id": "bookworm-02-afterword.s014.w20",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ギュンター",
+          "start": 36,
+          "end": 41,
+          "id": "bookworm-02-afterword.s014.w21",
+          "candidates": [
+            {
+              "lemma": "ギュンター",
+              "reading": "*",
+              "pos": "名詞,固有名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "父さん",
+          "start": 41,
+          "end": 44,
+          "id": "bookworm-02-afterword.s014.w22",
+          "candidates": [
+            {
+              "lemma": "父さん",
+              "reading": "トウサン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 44,
+          "end": 45,
+          "id": "bookworm-02-afterword.s014.w23",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 45,
+          "end": 46,
+          "id": "bookworm-02-afterword.s014.w24",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "馴れ初め",
+          "start": 46,
+          "end": 50,
+          "id": "bookworm-02-afterword.s014.w25",
+          "candidates": [
+            {
+              "lemma": "馴れ初め",
+              "reading": "ナレソメ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "話",
+          "start": 50,
+          "end": 51,
+          "id": "bookworm-02-afterword.s014.w26",
+          "candidates": [
+            {
+              "lemma": "話",
+              "reading": "バナシ",
+              "pos": "名詞,接尾,サ変接続,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 51,
+          "end": 53,
+          "id": "bookworm-02-afterword.s014.w27",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 53,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s015",
+      "block": 7,
+      "writingMode": "horizontal-tb",
+      "text": "これは「小説家になろう」の読者様からリクエストを募って決めたのですが、お楽しみいただけたでしょうか？",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "これ",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s015.w01",
+          "candidates": [
+            {
+              "lemma": "これ",
+              "reading": "コレ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s015.w02",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "「",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "surface": "小説",
+          "start": 4,
+          "end": 6,
+          "id": "bookworm-02-afterword.s015.w04",
+          "candidates": [
+            {
+              "lemma": "小説",
+              "reading": "ショウセツ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "家",
+          "start": 6,
+          "end": 7,
+          "id": "bookworm-02-afterword.s015.w05",
+          "candidates": [
+            {
+              "lemma": "家",
+              "reading": "カ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 7,
+          "end": 8,
+          "id": "bookworm-02-afterword.s015.w06",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なろ",
+          "start": 8,
+          "end": 10,
+          "id": "bookworm-02-afterword.s015.w07",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナロ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然ウ接続"
+            }
+          ]
+        },
+        {
+          "surface": "う",
+          "start": 10,
+          "end": 11,
+          "id": "bookworm-02-afterword.s015.w08",
+          "candidates": [
+            {
+              "lemma": "う",
+              "reading": "ウ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "」",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "surface": "の",
+          "start": 12,
+          "end": 13,
+          "id": "bookworm-02-afterword.s015.w10",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "読者",
+          "start": 13,
+          "end": 15,
+          "id": "bookworm-02-afterword.s015.w11",
+          "candidates": [
+            {
+              "lemma": "読者",
+              "reading": "ドクシャ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "様",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s015.w12",
+          "candidates": [
+            {
+              "lemma": "様",
+              "reading": "サマ",
+              "pos": "名詞,接尾,人名,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 16,
+          "end": 18,
+          "id": "bookworm-02-afterword.s015.w13",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "リクエスト",
+          "start": 18,
+          "end": 23,
+          "id": "bookworm-02-afterword.s015.w14",
+          "candidates": [
+            {
+              "lemma": "リクエスト",
+              "reading": "リクエスト",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 23,
+          "end": 24,
+          "id": "bookworm-02-afterword.s015.w15",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "募っ",
+          "start": 24,
+          "end": 26,
+          "id": "bookworm-02-afterword.s015.w16",
+          "candidates": [
+            {
+              "lemma": "募る",
+              "reading": "ツノッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 26,
+          "end": 27,
+          "id": "bookworm-02-afterword.s015.w17",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "決め",
+          "start": 27,
+          "end": 29,
+          "id": "bookworm-02-afterword.s015.w18",
+          "candidates": [
+            {
+              "lemma": "決める",
+              "reading": "キメ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s015.w19",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 30,
+          "end": 31,
+          "id": "bookworm-02-afterword.s015.w20",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 31,
+          "end": 33,
+          "id": "bookworm-02-afterword.s015.w21",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 33,
+          "end": 34,
+          "id": "bookworm-02-afterword.s015.w22",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "surface": "お",
+          "start": 35,
+          "end": 36,
+          "id": "bookworm-02-afterword.s015.w24",
+          "candidates": [
+            {
+              "lemma": "お",
+              "reading": "オ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "楽しみ",
+          "start": 36,
+          "end": 39,
+          "id": "bookworm-02-afterword.s015.w25",
+          "candidates": [
+            {
+              "lemma": "楽しみ",
+              "reading": "タノシミ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "いただけ",
+          "start": 39,
+          "end": 43,
+          "id": "bookworm-02-afterword.s015.w26",
+          "candidates": [
+            {
+              "lemma": "いただける",
+              "reading": "イタダケ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 43,
+          "end": 44,
+          "id": "bookworm-02-afterword.s015.w27",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "でしょ",
+          "start": 44,
+          "end": 47,
+          "id": "bookworm-02-afterword.s015.w28",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デショ",
+              "pos": "助動詞,*,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "う",
+          "start": 47,
+          "end": 48,
+          "id": "bookworm-02-afterword.s015.w29",
+          "candidates": [
+            {
+              "lemma": "う",
+              "reading": "ウ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "か",
+          "start": 48,
+          "end": 49,
+          "id": "bookworm-02-afterword.s015.w30",
+          "candidates": [
+            {
+              "lemma": "か",
+              "reading": "カ",
+              "pos": "助詞,副助詞／並立助詞／終助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "？",
+          "start": 49,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s016",
+      "block": 8,
+      "writingMode": "horizontal-tb",
+      "text": "特にエーファ視点の短編はこれまで「小説家になろう」でも書いたことがありませんでした。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "特に",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s016.w01",
+          "candidates": [
+            {
+              "lemma": "特に",
+              "reading": "トクニ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "エーファ",
+          "start": 2,
+          "end": 6,
+          "id": "bookworm-02-afterword.s016.w02",
+          "candidates": [
+            {
+              "lemma": "エーファ",
+              "reading": "*",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "視点",
+          "start": 6,
+          "end": 8,
+          "id": "bookworm-02-afterword.s016.w03",
+          "candidates": [
+            {
+              "lemma": "視点",
+              "reading": "シテン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s016.w04",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "短編",
+          "start": 9,
+          "end": 11,
+          "id": "bookworm-02-afterword.s016.w05",
+          "candidates": [
+            {
+              "lemma": "短編",
+              "reading": "タンペン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 11,
+          "end": 12,
+          "id": "bookworm-02-afterword.s016.w06",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "これ",
+          "start": 12,
+          "end": 14,
+          "id": "bookworm-02-afterword.s016.w07",
+          "candidates": [
+            {
+              "lemma": "これ",
+              "reading": "コレ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "まで",
+          "start": 14,
+          "end": 16,
+          "id": "bookworm-02-afterword.s016.w08",
+          "candidates": [
+            {
+              "lemma": "まで",
+              "reading": "マデ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "「",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "surface": "小説",
+          "start": 17,
+          "end": 19,
+          "id": "bookworm-02-afterword.s016.w10",
+          "candidates": [
+            {
+              "lemma": "小説",
+              "reading": "ショウセツ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "家",
+          "start": 19,
+          "end": 20,
+          "id": "bookworm-02-afterword.s016.w11",
+          "candidates": [
+            {
+              "lemma": "家",
+              "reading": "カ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 20,
+          "end": 21,
+          "id": "bookworm-02-afterword.s016.w12",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なろ",
+          "start": 21,
+          "end": 23,
+          "id": "bookworm-02-afterword.s016.w13",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナロ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然ウ接続"
+            }
+          ]
+        },
+        {
+          "surface": "う",
+          "start": 23,
+          "end": 24,
+          "id": "bookworm-02-afterword.s016.w14",
+          "candidates": [
+            {
+              "lemma": "う",
+              "reading": "ウ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "」",
+          "start": 24,
+          "end": 25
+        },
+        {
+          "surface": "でも",
+          "start": 25,
+          "end": 27,
+          "id": "bookworm-02-afterword.s016.w16",
+          "candidates": [
+            {
+              "lemma": "でも",
+              "reading": "デモ",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "書い",
+          "start": 27,
+          "end": 29,
+          "id": "bookworm-02-afterword.s016.w17",
+          "candidates": [
+            {
+              "lemma": "書く",
+              "reading": "カイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s016.w18",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 30,
+          "end": 32,
+          "id": "bookworm-02-afterword.s016.w19",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 32,
+          "end": 33,
+          "id": "bookworm-02-afterword.s016.w20",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "あり",
+          "start": 33,
+          "end": 35,
+          "id": "bookworm-02-afterword.s016.w21",
+          "candidates": [
+            {
+              "lemma": "ある",
+              "reading": "アリ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ませ",
+          "start": 35,
+          "end": 37,
+          "id": "bookworm-02-afterword.s016.w22",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マセ",
+              "pos": "助動詞,*,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ん",
+          "start": 37,
+          "end": 38,
+          "id": "bookworm-02-afterword.s016.w23",
+          "candidates": [
+            {
+              "lemma": "ん",
+              "reading": "ン",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "でし",
+          "start": 38,
+          "end": 40,
+          "id": "bookworm-02-afterword.s016.w24",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デシ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 40,
+          "end": 41,
+          "id": "bookworm-02-afterword.s016.w25",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 41,
+          "end": 42
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s017",
+      "block": 8,
+      "writingMode": "horizontal-tb",
+      "text": "そのため、リクエストされた項目がたくさんあり、なるべく多くのリクエストに応えられるように、設定としてあったネタを色々と詰めています。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "その",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s017.w01",
+          "candidates": [
+            {
+              "lemma": "その",
+              "reading": "ソノ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ため",
+          "start": 2,
+          "end": 4,
+          "id": "bookworm-02-afterword.s017.w02",
+          "candidates": [
+            {
+              "lemma": "ため",
+              "reading": "タメ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "surface": "リクエスト",
+          "start": 5,
+          "end": 10,
+          "id": "bookworm-02-afterword.s017.w04",
+          "candidates": [
+            {
+              "lemma": "リクエスト",
+              "reading": "リクエスト",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "さ",
+          "start": 10,
+          "end": 11,
+          "id": "bookworm-02-afterword.s017.w05",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "サ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然レル接続"
+            }
+          ]
+        },
+        {
+          "surface": "れ",
+          "start": 11,
+          "end": 12,
+          "id": "bookworm-02-afterword.s017.w06",
+          "candidates": [
+            {
+              "lemma": "れる",
+              "reading": "レ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 12,
+          "end": 13,
+          "id": "bookworm-02-afterword.s017.w07",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "項目",
+          "start": 13,
+          "end": 15,
+          "id": "bookworm-02-afterword.s017.w08",
+          "candidates": [
+            {
+              "lemma": "項目",
+              "reading": "コウモク",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s017.w09",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "たくさん",
+          "start": 16,
+          "end": 20,
+          "id": "bookworm-02-afterword.s017.w10",
+          "candidates": [
+            {
+              "lemma": "たくさん",
+              "reading": "タクサン",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "あり",
+          "start": 20,
+          "end": 22,
+          "id": "bookworm-02-afterword.s017.w11",
+          "candidates": [
+            {
+              "lemma": "ある",
+              "reading": "アリ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 22,
+          "end": 23
+        },
+        {
+          "surface": "なるべく",
+          "start": 23,
+          "end": 27,
+          "id": "bookworm-02-afterword.s017.w13",
+          "candidates": [
+            {
+              "lemma": "なるべく",
+              "reading": "ナルベク",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "多く",
+          "start": 27,
+          "end": 29,
+          "id": "bookworm-02-afterword.s017.w14",
+          "candidates": [
+            {
+              "lemma": "多く",
+              "reading": "オオク",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s017.w15",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "リクエスト",
+          "start": 30,
+          "end": 35,
+          "id": "bookworm-02-afterword.s017.w16",
+          "candidates": [
+            {
+              "lemma": "リクエスト",
+              "reading": "リクエスト",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 35,
+          "end": 36,
+          "id": "bookworm-02-afterword.s017.w17",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "応え",
+          "start": 36,
+          "end": 38,
+          "id": "bookworm-02-afterword.s017.w18",
+          "candidates": [
+            {
+              "lemma": "応える",
+              "reading": "コタエ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "られる",
+          "start": 38,
+          "end": 41,
+          "id": "bookworm-02-afterword.s017.w19",
+          "candidates": [
+            {
+              "lemma": "られる",
+              "reading": "ラレル",
+              "pos": "動詞,接尾,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 41,
+          "end": 43,
+          "id": "bookworm-02-afterword.s017.w20",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 43,
+          "end": 44,
+          "id": "bookworm-02-afterword.s017.w21",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 44,
+          "end": 45
+        },
+        {
+          "surface": "設定",
+          "start": 45,
+          "end": 47,
+          "id": "bookworm-02-afterword.s017.w23",
+          "candidates": [
+            {
+              "lemma": "設定",
+              "reading": "セッテイ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 47,
+          "end": 48,
+          "id": "bookworm-02-afterword.s017.w24",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 48,
+          "end": 49,
+          "id": "bookworm-02-afterword.s017.w25",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "シ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 49,
+          "end": 50,
+          "id": "bookworm-02-afterword.s017.w26",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "あっ",
+          "start": 50,
+          "end": 52,
+          "id": "bookworm-02-afterword.s017.w27",
+          "candidates": [
+            {
+              "lemma": "ある",
+              "reading": "アッ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 52,
+          "end": 53,
+          "id": "bookworm-02-afterword.s017.w28",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ネタ",
+          "start": 53,
+          "end": 55,
+          "id": "bookworm-02-afterword.s017.w29",
+          "candidates": [
+            {
+              "lemma": "ネタ",
+              "reading": "ネタ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 55,
+          "end": 56,
+          "id": "bookworm-02-afterword.s017.w30",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "色々",
+          "start": 56,
+          "end": 58,
+          "id": "bookworm-02-afterword.s017.w31",
+          "candidates": [
+            {
+              "lemma": "色々",
+              "reading": "イロイロ",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 58,
+          "end": 59,
+          "id": "bookworm-02-afterword.s017.w32",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "詰め",
+          "start": 59,
+          "end": 61,
+          "id": "bookworm-02-afterword.s017.w33",
+          "candidates": [
+            {
+              "lemma": "詰める",
+              "reading": "ツメ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 61,
+          "end": 62,
+          "id": "bookworm-02-afterword.s017.w34",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 62,
+          "end": 63,
+          "id": "bookworm-02-afterword.s017.w35",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ます",
+          "start": 63,
+          "end": 65,
+          "id": "bookworm-02-afterword.s017.w36",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 65,
+          "end": 66
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s018",
+      "block": 9,
+      "writingMode": "horizontal-tb",
+      "text": "二ヶ月連続刊行ということで、私もとても忙しかったのですが、各関係者の皆様はもっと大変だったと思います。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "二",
+          "start": 0,
+          "end": 1,
+          "id": "bookworm-02-afterword.s018.w01",
+          "candidates": [
+            {
+              "lemma": "二",
+              "reading": "ニ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ヶ月",
+          "start": 1,
+          "end": 3,
+          "id": "bookworm-02-afterword.s018.w02",
+          "candidates": [
+            {
+              "lemma": "ヶ月",
+              "reading": "カゲツ",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "連続",
+          "start": 3,
+          "end": 5,
+          "id": "bookworm-02-afterword.s018.w03",
+          "candidates": [
+            {
+              "lemma": "連続",
+              "reading": "レンゾク",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "刊行",
+          "start": 5,
+          "end": 7,
+          "id": "bookworm-02-afterword.s018.w04",
+          "candidates": [
+            {
+              "lemma": "刊行",
+              "reading": "カンコウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "という",
+          "start": 7,
+          "end": 10,
+          "id": "bookworm-02-afterword.s018.w05",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "こと",
+          "start": 10,
+          "end": 12,
+          "id": "bookworm-02-afterword.s018.w06",
+          "candidates": [
+            {
+              "lemma": "こと",
+              "reading": "コト",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 12,
+          "end": 13,
+          "id": "bookworm-02-afterword.s018.w07",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "surface": "私",
+          "start": 14,
+          "end": 15,
+          "id": "bookworm-02-afterword.s018.w09",
+          "candidates": [
+            {
+              "lemma": "私",
+              "reading": "ワタシ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "も",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s018.w10",
+          "candidates": [
+            {
+              "lemma": "も",
+              "reading": "モ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "とても",
+          "start": 16,
+          "end": 19,
+          "id": "bookworm-02-afterword.s018.w11",
+          "candidates": [
+            {
+              "lemma": "とても",
+              "reading": "トテモ",
+              "pos": "副詞,助詞類接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "忙しかっ",
+          "start": 19,
+          "end": 23,
+          "id": "bookworm-02-afterword.s018.w12",
+          "candidates": [
+            {
+              "lemma": "忙しい",
+              "reading": "イソガシカッ",
+              "pos": "形容詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 23,
+          "end": 24,
+          "id": "bookworm-02-afterword.s018.w13",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 24,
+          "end": 25,
+          "id": "bookworm-02-afterword.s018.w14",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 25,
+          "end": 27,
+          "id": "bookworm-02-afterword.s018.w15",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 27,
+          "end": 28,
+          "id": "bookworm-02-afterword.s018.w16",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "surface": "各",
+          "start": 29,
+          "end": 30,
+          "id": "bookworm-02-afterword.s018.w18",
+          "candidates": [
+            {
+              "lemma": "各",
+              "reading": "カク",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "関係",
+          "start": 30,
+          "end": 32,
+          "id": "bookworm-02-afterword.s018.w19",
+          "candidates": [
+            {
+              "lemma": "関係",
+              "reading": "カンケイ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "者",
+          "start": 32,
+          "end": 33,
+          "id": "bookworm-02-afterword.s018.w20",
+          "candidates": [
+            {
+              "lemma": "者",
+              "reading": "シャ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 33,
+          "end": 34,
+          "id": "bookworm-02-afterword.s018.w21",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "皆様",
+          "start": 34,
+          "end": 36,
+          "id": "bookworm-02-afterword.s018.w22",
+          "candidates": [
+            {
+              "lemma": "皆様",
+              "reading": "ミナサマ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 36,
+          "end": 37,
+          "id": "bookworm-02-afterword.s018.w23",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "もっと",
+          "start": 37,
+          "end": 40,
+          "id": "bookworm-02-afterword.s018.w24",
+          "candidates": [
+            {
+              "lemma": "もっと",
+              "reading": "モット",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "大変",
+          "start": 40,
+          "end": 42,
+          "id": "bookworm-02-afterword.s018.w25",
+          "candidates": [
+            {
+              "lemma": "大変",
+              "reading": "タイヘン",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だっ",
+          "start": 42,
+          "end": 44,
+          "id": "bookworm-02-afterword.s018.w26",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 44,
+          "end": 45,
+          "id": "bookworm-02-afterword.s018.w27",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 45,
+          "end": 46,
+          "id": "bookworm-02-afterword.s018.w28",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "思い",
+          "start": 46,
+          "end": 48,
+          "id": "bookworm-02-afterword.s018.w29",
+          "candidates": [
+            {
+              "lemma": "思う",
+              "reading": "オモイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ます",
+          "start": 48,
+          "end": 50,
+          "id": "bookworm-02-afterword.s018.w30",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 50,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s019",
+      "block": 9,
+      "writingMode": "horizontal-tb",
+      "text": "ＴＯブックスの皆様、本当にありがとうございました。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "ＴＯ",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s019.w01",
+          "candidates": [
+            {
+              "lemma": "ＴＯ",
+              "reading": "*",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ブックス",
+          "start": 2,
+          "end": 6,
+          "id": "bookworm-02-afterword.s019.w02",
+          "candidates": [
+            {
+              "lemma": "ブックス",
+              "reading": "ブックス",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 6,
+          "end": 7,
+          "id": "bookworm-02-afterword.s019.w03",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "皆様",
+          "start": 7,
+          "end": 9,
+          "id": "bookworm-02-afterword.s019.w04",
+          "candidates": [
+            {
+              "lemma": "皆様",
+              "reading": "ミナサマ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "surface": "本当に",
+          "start": 10,
+          "end": 13,
+          "id": "bookworm-02-afterword.s019.w06",
+          "candidates": [
+            {
+              "lemma": "本当に",
+              "reading": "ホントウニ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ありがとう",
+          "start": 13,
+          "end": 18,
+          "id": "bookworm-02-afterword.s019.w07",
+          "candidates": [
+            {
+              "lemma": "ありがとう",
+              "reading": "アリガトウ",
+              "pos": "感動詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ござい",
+          "start": 18,
+          "end": 21,
+          "id": "bookworm-02-afterword.s019.w08",
+          "candidates": [
+            {
+              "lemma": "ござる",
+              "reading": "ゴザイ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "まし",
+          "start": 21,
+          "end": 23,
+          "id": "bookworm-02-afterword.s019.w09",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マシ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 23,
+          "end": 24,
+          "id": "bookworm-02-afterword.s019.w10",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 24,
+          "end": 25
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s020",
+      "block": 10,
+      "writingMode": "horizontal-tb",
+      "text": "そして、そんな忙しいスケジュールの中、キャラのラフや表紙イラストなどで「こんなふうにできれば嬉しいです」という細かい注文に超特急でお応えくださった椎名優様には足を向けて眠れません。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "そして",
+          "start": 0,
+          "end": 3,
+          "id": "bookworm-02-afterword.s020.w01",
+          "candidates": [
+            {
+              "lemma": "そして",
+              "reading": "ソシテ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "surface": "そんな",
+          "start": 4,
+          "end": 7,
+          "id": "bookworm-02-afterword.s020.w03",
+          "candidates": [
+            {
+              "lemma": "そんな",
+              "reading": "ソンナ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "忙しい",
+          "start": 7,
+          "end": 10,
+          "id": "bookworm-02-afterword.s020.w04",
+          "candidates": [
+            {
+              "lemma": "忙しい",
+              "reading": "イソガシイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "スケジュール",
+          "start": 10,
+          "end": 16,
+          "id": "bookworm-02-afterword.s020.w05",
+          "candidates": [
+            {
+              "lemma": "スケジュール",
+              "reading": "スケジュール",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 16,
+          "end": 17,
+          "id": "bookworm-02-afterword.s020.w06",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "中",
+          "start": 17,
+          "end": 18,
+          "id": "bookworm-02-afterword.s020.w07",
+          "candidates": [
+            {
+              "lemma": "中",
+              "reading": "ナカ",
+              "pos": "名詞,非自立,副詞可能,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 18,
+          "end": 19
+        },
+        {
+          "surface": "キャラ",
+          "start": 19,
+          "end": 22,
+          "id": "bookworm-02-afterword.s020.w09",
+          "candidates": [
+            {
+              "lemma": "キャラ",
+              "reading": "キャラ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 22,
+          "end": 23,
+          "id": "bookworm-02-afterword.s020.w10",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ラフ",
+          "start": 23,
+          "end": 25,
+          "id": "bookworm-02-afterword.s020.w11",
+          "candidates": [
+            {
+              "lemma": "ラフ",
+              "reading": "ラフ",
+              "pos": "名詞,形容動詞語幹,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "や",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s020.w12",
+          "candidates": [
+            {
+              "lemma": "や",
+              "reading": "ヤ",
+              "pos": "助詞,並立助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "表紙",
+          "start": 26,
+          "end": 28,
+          "id": "bookworm-02-afterword.s020.w13",
+          "candidates": [
+            {
+              "lemma": "表紙",
+              "reading": "ヒョウシ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "イラスト",
+          "start": 28,
+          "end": 32,
+          "id": "bookworm-02-afterword.s020.w14",
+          "candidates": [
+            {
+              "lemma": "イラスト",
+              "reading": "イラスト",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "など",
+          "start": 32,
+          "end": 34,
+          "id": "bookworm-02-afterword.s020.w15",
+          "candidates": [
+            {
+              "lemma": "など",
+              "reading": "ナド",
+              "pos": "助詞,副助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 34,
+          "end": 35,
+          "id": "bookworm-02-afterword.s020.w16",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "「",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "surface": "こんな",
+          "start": 36,
+          "end": 39,
+          "id": "bookworm-02-afterword.s020.w18",
+          "candidates": [
+            {
+              "lemma": "こんな",
+              "reading": "コンナ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ふう",
+          "start": 39,
+          "end": 41,
+          "id": "bookworm-02-afterword.s020.w19",
+          "candidates": [
+            {
+              "lemma": "ふう",
+              "reading": "フウ",
+              "pos": "名詞,非自立,形容動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 41,
+          "end": 42,
+          "id": "bookworm-02-afterword.s020.w20",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,副詞化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "できれ",
+          "start": 42,
+          "end": 45,
+          "id": "bookworm-02-afterword.s020.w21",
+          "candidates": [
+            {
+              "lemma": "できる",
+              "reading": "デキレ",
+              "pos": "動詞,自立,*,*",
+              "form": "仮定形"
+            }
+          ]
+        },
+        {
+          "surface": "ば",
+          "start": 45,
+          "end": 46,
+          "id": "bookworm-02-afterword.s020.w22",
+          "candidates": [
+            {
+              "lemma": "ば",
+              "reading": "バ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "嬉しい",
+          "start": 46,
+          "end": 49,
+          "id": "bookworm-02-afterword.s020.w23",
+          "candidates": [
+            {
+              "lemma": "嬉しい",
+              "reading": "ウレシイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 49,
+          "end": 51,
+          "id": "bookworm-02-afterword.s020.w24",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "」",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "surface": "という",
+          "start": 52,
+          "end": 55,
+          "id": "bookworm-02-afterword.s020.w26",
+          "candidates": [
+            {
+              "lemma": "という",
+              "reading": "トイウ",
+              "pos": "助詞,格助詞,連語,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "細かい",
+          "start": 55,
+          "end": 58,
+          "id": "bookworm-02-afterword.s020.w27",
+          "candidates": [
+            {
+              "lemma": "細かい",
+              "reading": "コマカイ",
+              "pos": "形容詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "注文",
+          "start": 58,
+          "end": 60,
+          "id": "bookworm-02-afterword.s020.w28",
+          "candidates": [
+            {
+              "lemma": "注文",
+              "reading": "チュウモン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 60,
+          "end": 61,
+          "id": "bookworm-02-afterword.s020.w29",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "超",
+          "start": 61,
+          "end": 62,
+          "id": "bookworm-02-afterword.s020.w30",
+          "candidates": [
+            {
+              "lemma": "超",
+              "reading": "チョウ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "特急",
+          "start": 62,
+          "end": 64,
+          "id": "bookworm-02-afterword.s020.w31",
+          "candidates": [
+            {
+              "lemma": "特急",
+              "reading": "トッキュウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 64,
+          "end": 65,
+          "id": "bookworm-02-afterword.s020.w32",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "お",
+          "start": 65,
+          "end": 66,
+          "id": "bookworm-02-afterword.s020.w33",
+          "candidates": [
+            {
+              "lemma": "お",
+              "reading": "オ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "応え",
+          "start": 66,
+          "end": 68,
+          "id": "bookworm-02-afterword.s020.w34",
+          "candidates": [
+            {
+              "lemma": "応える",
+              "reading": "コタエ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "くださっ",
+          "start": 68,
+          "end": 72,
+          "id": "bookworm-02-afterword.s020.w35",
+          "candidates": [
+            {
+              "lemma": "くださる",
+              "reading": "クダサッ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 72,
+          "end": 73,
+          "id": "bookworm-02-afterword.s020.w36",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "椎名",
+          "start": 73,
+          "end": 75,
+          "id": "bookworm-02-afterword.s020.w37",
+          "candidates": [
+            {
+              "lemma": "椎名",
+              "reading": "シイナ",
+              "pos": "名詞,固有名詞,人名,姓",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "優",
+          "start": 75,
+          "end": 76,
+          "id": "bookworm-02-afterword.s020.w38",
+          "candidates": [
+            {
+              "lemma": "優",
+              "reading": "ユウ",
+              "pos": "名詞,固有名詞,人名,名",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "様",
+          "start": 76,
+          "end": 77,
+          "id": "bookworm-02-afterword.s020.w39",
+          "candidates": [
+            {
+              "lemma": "様",
+              "reading": "サマ",
+              "pos": "名詞,接尾,人名,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 77,
+          "end": 78,
+          "id": "bookworm-02-afterword.s020.w40",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 78,
+          "end": 79,
+          "id": "bookworm-02-afterword.s020.w41",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "足",
+          "start": 79,
+          "end": 80,
+          "id": "bookworm-02-afterword.s020.w42",
+          "candidates": [
+            {
+              "lemma": "足",
+              "reading": "アシ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 80,
+          "end": 81,
+          "id": "bookworm-02-afterword.s020.w43",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "向け",
+          "start": 81,
+          "end": 83,
+          "id": "bookworm-02-afterword.s020.w44",
+          "candidates": [
+            {
+              "lemma": "向ける",
+              "reading": "ムケ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 83,
+          "end": 84,
+          "id": "bookworm-02-afterword.s020.w45",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "眠れ",
+          "start": 84,
+          "end": 86,
+          "id": "bookworm-02-afterword.s020.w46",
+          "candidates": [
+            {
+              "lemma": "眠れる",
+              "reading": "ネムレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ませ",
+          "start": 86,
+          "end": 88,
+          "id": "bookworm-02-afterword.s020.w47",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マセ",
+              "pos": "助動詞,*,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "ん",
+          "start": 88,
+          "end": 89,
+          "id": "bookworm-02-afterword.s020.w48",
+          "candidates": [
+            {
+              "lemma": "ん",
+              "reading": "ン",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 89,
+          "end": 90
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s021",
+      "block": 10,
+      "writingMode": "horizontal-tb",
+      "text": "本当にありがとうございました。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "本当に",
+          "start": 0,
+          "end": 3,
+          "id": "bookworm-02-afterword.s021.w01",
+          "candidates": [
+            {
+              "lemma": "本当に",
+              "reading": "ホントウニ",
+              "pos": "副詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ありがとう",
+          "start": 3,
+          "end": 8,
+          "id": "bookworm-02-afterword.s021.w02",
+          "candidates": [
+            {
+              "lemma": "ありがとう",
+              "reading": "アリガトウ",
+              "pos": "感動詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ござい",
+          "start": 8,
+          "end": 11,
+          "id": "bookworm-02-afterword.s021.w03",
+          "candidates": [
+            {
+              "lemma": "ござる",
+              "reading": "ゴザイ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "まし",
+          "start": 11,
+          "end": 13,
+          "id": "bookworm-02-afterword.s021.w04",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マシ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 13,
+          "end": 14,
+          "id": "bookworm-02-afterword.s021.w05",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 14,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s022",
+      "block": 11,
+      "writingMode": "horizontal-tb",
+      "text": "最後に、この本をお手に取ってくださった皆様に最上級の感謝を捧げます。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "最後",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s022.w01",
+          "candidates": [
+            {
+              "lemma": "最後",
+              "reading": "サイゴ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s022.w02",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "surface": "この",
+          "start": 4,
+          "end": 6,
+          "id": "bookworm-02-afterword.s022.w04",
+          "candidates": [
+            {
+              "lemma": "この",
+              "reading": "コノ",
+              "pos": "連体詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "本",
+          "start": 6,
+          "end": 7,
+          "id": "bookworm-02-afterword.s022.w05",
+          "candidates": [
+            {
+              "lemma": "本",
+              "reading": "ホン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 7,
+          "end": 8,
+          "id": "bookworm-02-afterword.s022.w06",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "お",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s022.w07",
+          "candidates": [
+            {
+              "lemma": "お",
+              "reading": "オ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "手",
+          "start": 9,
+          "end": 10,
+          "id": "bookworm-02-afterword.s022.w08",
+          "candidates": [
+            {
+              "lemma": "手",
+              "reading": "テ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 10,
+          "end": 11,
+          "id": "bookworm-02-afterword.s022.w09",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "取っ",
+          "start": 11,
+          "end": 13,
+          "id": "bookworm-02-afterword.s022.w10",
+          "candidates": [
+            {
+              "lemma": "取る",
+              "reading": "トッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 13,
+          "end": 14,
+          "id": "bookworm-02-afterword.s022.w11",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "くださっ",
+          "start": 14,
+          "end": 18,
+          "id": "bookworm-02-afterword.s022.w12",
+          "candidates": [
+            {
+              "lemma": "くださる",
+              "reading": "クダサッ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 18,
+          "end": 19,
+          "id": "bookworm-02-afterword.s022.w13",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "皆様",
+          "start": 19,
+          "end": 21,
+          "id": "bookworm-02-afterword.s022.w14",
+          "candidates": [
+            {
+              "lemma": "皆様",
+              "reading": "ミナサマ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 21,
+          "end": 22,
+          "id": "bookworm-02-afterword.s022.w15",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "最上級",
+          "start": 22,
+          "end": 25,
+          "id": "bookworm-02-afterword.s022.w16",
+          "candidates": [
+            {
+              "lemma": "最上級",
+              "reading": "サイジョウキュウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 25,
+          "end": 26,
+          "id": "bookworm-02-afterword.s022.w17",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "感謝",
+          "start": 26,
+          "end": 28,
+          "id": "bookworm-02-afterword.s022.w18",
+          "candidates": [
+            {
+              "lemma": "感謝",
+              "reading": "カンシャ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "start": 28,
+          "end": 29,
+          "id": "bookworm-02-afterword.s022.w19",
+          "candidates": [
+            {
+              "lemma": "を",
+              "reading": "ヲ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "捧げ",
+          "start": 29,
+          "end": 31,
+          "id": "bookworm-02-afterword.s022.w20",
+          "candidates": [
+            {
+              "lemma": "捧げる",
+              "reading": "ササゲ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ます",
+          "start": 31,
+          "end": 33,
+          "id": "bookworm-02-afterword.s022.w21",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 33,
+          "end": 34
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s023",
+      "block": 12,
+      "writingMode": "horizontal-tb",
+      "text": "続きの三巻は初夏になる予定です。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "続き",
+          "start": 0,
+          "end": 2,
+          "id": "bookworm-02-afterword.s023.w01",
+          "candidates": [
+            {
+              "lemma": "続き",
+              "reading": "ツヅキ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 2,
+          "end": 3,
+          "id": "bookworm-02-afterword.s023.w02",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "三",
+          "start": 3,
+          "end": 4,
+          "id": "bookworm-02-afterword.s023.w03",
+          "candidates": [
+            {
+              "lemma": "三",
+              "reading": "サン",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "巻",
+          "start": 4,
+          "end": 5,
+          "id": "bookworm-02-afterword.s023.w04",
+          "candidates": [
+            {
+              "lemma": "巻",
+              "reading": "カン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 5,
+          "end": 6,
+          "id": "bookworm-02-afterword.s023.w05",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "初夏",
+          "start": 6,
+          "end": 8,
+          "id": "bookworm-02-afterword.s023.w06",
+          "candidates": [
+            {
+              "lemma": "初夏",
+              "reading": "ショカ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 8,
+          "end": 9,
+          "id": "bookworm-02-afterword.s023.w07",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "なる",
+          "start": 9,
+          "end": 11,
+          "id": "bookworm-02-afterword.s023.w08",
+          "candidates": [
+            {
+              "lemma": "なる",
+              "reading": "ナル",
+              "pos": "動詞,自立,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "予定",
+          "start": 11,
+          "end": 13,
+          "id": "bookworm-02-afterword.s023.w09",
+          "candidates": [
+            {
+              "lemma": "予定",
+              "reading": "ヨテイ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "start": 13,
+          "end": 15,
+          "id": "bookworm-02-afterword.s023.w10",
+          "candidates": [
+            {
+              "lemma": "です",
+              "reading": "デス",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 15,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "bookworm-02-afterword.s024",
+      "block": 12,
+      "writingMode": "horizontal-tb",
+      "text": "そちらでまたお会いいたしましょう。",
+      "pages": [
+        408
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "そちら",
+          "start": 0,
+          "end": 3,
+          "id": "bookworm-02-afterword.s024.w01",
+          "candidates": [
+            {
+              "lemma": "そちら",
+              "reading": "ソチラ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 3,
+          "end": 4,
+          "id": "bookworm-02-afterword.s024.w02",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "また",
+          "start": 4,
+          "end": 6,
+          "id": "bookworm-02-afterword.s024.w03",
+          "candidates": [
+            {
+              "lemma": "また",
+              "reading": "マタ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "お",
+          "start": 6,
+          "end": 7,
+          "id": "bookworm-02-afterword.s024.w04",
+          "candidates": [
+            {
+              "lemma": "お",
+              "reading": "オ",
+              "pos": "接頭詞,名詞接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "会い",
+          "start": 7,
+          "end": 9,
+          "id": "bookworm-02-afterword.s024.w05",
+          "candidates": [
+            {
+              "lemma": "会う",
+              "reading": "アイ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "いたし",
+          "start": 9,
+          "end": 12,
+          "id": "bookworm-02-afterword.s024.w06",
+          "candidates": [
+            {
+              "lemma": "いたす",
+              "reading": "イタシ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "ましょ",
+          "start": 12,
+          "end": 15,
+          "id": "bookworm-02-afterword.s024.w07",
+          "candidates": [
+            {
+              "lemma": "ます",
+              "reading": "マショ",
+              "pos": "助動詞,*,*,*",
+              "form": "未然ウ接続"
+            }
+          ]
+        },
+        {
+          "surface": "う",
+          "start": 15,
+          "end": 16,
+          "id": "bookworm-02-afterword.s024.w08",
+          "candidates": [
+            {
+              "lemma": "う",
+              "reading": "ウ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 16,
+          "end": 17
+        }
+      ]
+    }
+  ]
+}

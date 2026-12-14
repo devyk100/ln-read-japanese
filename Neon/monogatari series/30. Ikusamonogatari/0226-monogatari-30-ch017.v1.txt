@@ -1,0 +1,16 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「滞りなく」
+仕事に関しては。
+わだかまりは生まれたかもしれないが。
+「お前の深夜取引は？」
+「億というお金を動かしたわ。
+人のお金だけど」「それは何より」「安心して。
+今日の夜は、携帯は電源ごとオフにしておくから。
+雨が降ろうと槍が降ろうと、星が降ろうとね」
+Batch 1
+monogatari-30-ch017.s001 地獄のような春休み、僕は死に物狂いで頑張ったから生き残れたのだと思っていた。
+monogatari-30-ch017.s002 しかし僕達が朝ご飯に作ったピッツァの材料は、頑張らなかったから食べられたわけではない。

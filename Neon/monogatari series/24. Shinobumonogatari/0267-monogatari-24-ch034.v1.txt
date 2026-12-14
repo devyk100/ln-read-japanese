@@ -1,0 +1,58 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+おっかなびっくり聞くと、「進展ではなく、後退でしょうか」
+と、八九寺は答えた。
+「『Ｆ・Ｃ』のイニシャルのことは置いておいて、リストに載っていた女子バスケットボール部の残るメンバーを対象におこなった総当たりローラー調査が、終わったらしいんですが、しかし、全員の無事が確認されたそうです」
+全員の無事が確認された？
+「結構なことじゃないか。
+ようやく飛び込んできたいいニュースだぜ。
+その言祝ぐべき朗報のどこが後退なんだ」「無事ということは、無罪という意味でもあるんですよ──調査の結果、バスケットボール部員の中に吸血鬼なんていないということが、はっきりしたわけですから」
+振り出しに戻る。
+Batch 1
+monogatari-24-ch034.s001 女子バスケットボール部員の容疑が晴れ、ファンクラブの容疑も晴れ、『Ｆ／Ｃ』から連想されるような別の吸血鬼の動きも見えず。
+monogatari-24-ch034.s002 こうなると、デストピア・ヴィルトゥオーゾ・スーサイドマスターは、容疑者筆頭と言うより、唯一の容疑者になってしまう──彼女を無実だと信じるすべは、『偏食を通り越して拒食のスーサイドマスターは、未成熟な女子高生の血など吸わない』という、忍の証言だけだ。
+monogatari-24-ch034.s003 　ますます、今夜の事情聴取が重要性を帯びてくる──僕の奴隷ごっこに、すべてがかかっていると言っても過言ではない。
+monogatari-24-ch034.s004 幼女の奴隷となって幼女を騙すなんて、そんな機会が僕の人生に訪れようとは、つくづく、人生ってのはわからない。
+monogatari-24-ch034.s005 いろいろあって、高校時代が僕の人生のピークなんじゃないかと思ったこともあったけれど、生きていると、面白いことってまだまだいっぱいあるんだね。
+monogatari-24-ch034.s006 そんなわけで、スポンサーの神原にご挨拶。
+monogatari-24-ch034.s007 封印された幼女と神格化された少女を、神原家の駐車場に停めたニュービートルの中に残して──もちろん、クーラーをがんがんに効かせたままで。
+monogatari-24-ch034.s008 車の中にチャイルドを放置して、帰ってきたら木乃伊がふたつできているなんて展開は、御免被る。
+monogatari-24-ch034.s009 「やあ、阿良々木先輩。
+monogatari-24-ch034.s010 昨日会ったばかりなのに、もう遥か昔のことのようだな」「そこまで昔じゃねえよ」「はい、じゃあこれ、家の鍵。
+monogatari-24-ch034.s011 なんでも自由に使ってくれ」
+monogatari-24-ch034.s012 　改めて、この気さくさを模倣するのは、常人には不可能だと思った──無理をして天真爛漫を気取れば、ストレスでぶっ壊れる。
+monogatari-24-ch034.s013 　しかし、人間は鍵の数だけ不幸になると言うが、僕はいったい、生涯でいくつの鍵を持つことになるんだろうな。
+monogatari-24-ch034.s014 「今夜は日傘の家で、パジャマパーティを開催することにしたよ。
+monogatari-24-ch034.s015 もしも、昨日のことで何か進展があるなら、伝えておくが」
+monogatari-24-ch034.s016 進展ではなく後退があった。
+monogatari-24-ch034.s017 とは言いにくい。
+monogatari-24-ch034.s018 ただ、乗りかかった船だし、毒を食らわば皿までだ──女子バスケットボール部について、僕も今更、知らぬ存ぜぬを通す気はない。
+monogatari-24-ch034.s019 今回の件がどういう決着を見るとしても、その後、神原と日傘ちゃんと協力して、現状の改革、あるいは打破のためのプランを考えよう。
+monogatari-24-ch034.s020 臥煙さんの意に反しない程度に。
+monogatari-24-ch034.s021 パジャマパーティなんて言いかたをしているが、その実体は、どうやら女子バスケットボール部のＯＧが集まって、後輩達の現状をブレストするというもののようだし……。
+monogatari-24-ch034.s022 火憐の言い草じゃあないが、かつてあの高校で落ちこぼれたものとして、落ちこぼれようとしている生徒達を見殺しにはできない。
+monogatari-24-ch034.s023 勝手に落ちこぼれた僕と、部活動でがんじがらめになって落ちこぼれようとしている現部員達とを、同日に語るのは無理があるとしても。
+monogatari-24-ch034.s024 「そうだ、神原。
+monogatari-24-ch034.s025 お前って、憧れの先輩であるひたぎさんと、直江津高校で再会するときって、どんな見栄を張った？」
+monogatari-24-ch034.s026 「見栄？
+monogatari-24-ch034.s027 　見栄とはなんだ」
+monogatari-24-ch034.s028 ですよね。
+monogatari-24-ch034.s029 たとえ相手が敬愛する先輩でも、自分を偽るタイプじゃない──あるがままの自分で突撃するタイプだ。
+monogatari-24-ch034.s030 どちらかと言えば、そのとき見栄を張ったのは、ひたぎさんのほうではなかろうか。
+Batch 2
+monogatari-24-ch034.s031 張ったのは見栄じゃなくて意地かな。
+monogatari-24-ch034.s032 そのせいで、結局、戦場ヶ原ひたぎと神原駿河の、ヴァルハラコンビが再結成されるまでには、一年以上の時間がかかってしまったわけだが。
+monogatari-24-ch034.s033 「なんだ。
+monogatari-24-ch034.s034 まるで忍ちゃんが昔の知り合いと再会するにあたって、知恵を求めているかのような物言いじゃないか」「そんな物言いしてねえよ」
+monogatari-24-ch034.s035 　忍ちゃんの名前なんて出してねえ。
+monogatari-24-ch034.s036 やはり臥煙さんの姪っ子だけあって、油断ならない──迂闊なことを言うと、このできた後輩は、自ら絡んできかねない。
+monogatari-24-ch034.s037 自ら奴隷ごっこに乗り出しかねない。
+monogatari-24-ch034.s038 死屍累生死郎のとき、僕の個人的な事情で巻き込んでしまったことを心苦しく思っている身としては、それは避けたい事態だった。
+monogatari-24-ch034.s039 用事をでっち上げてでも話を逸らして、さっさと追い出さなければ。
+monogatari-24-ch034.s040 ここは彼女の家なのに、追い出さなければ。
+monogatari-24-ch034.s041 「そうだ、神原」「阿良々木先輩は頻繁に何かを思いつくな。
+monogatari-24-ch034.s042 なんだ？」
+monogatari-24-ch034.s043 「もう一個、頼まれて欲しいことがあるんだけれど──」

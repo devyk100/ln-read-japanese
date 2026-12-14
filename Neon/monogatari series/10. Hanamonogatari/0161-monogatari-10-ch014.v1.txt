@@ -1,0 +1,78 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ なんで俺を呼び止めた？」
+「えっと──そうだ」
+　頭を探って、私はようやく訊くべきことを思いついて、なんとかその場を取り繕った。
+「どうしてお前は私が、今日、あの駅に現れると知っていた？
+ あそこで私を、待ち伏せできた理由はなんだ？」
+「聞いていたからさ。
+お前の友達に」
+　思えば、その場を取り繕うためだけに出した質問だったのだが、考えてみれば最初に問うべきことだった──貝木を憎まなければならないという気持ちが先に立って、その違和感を完全に忘れていた。
+Batch 1
+monogatari-10-ch014.s001 　けれど貝木にとっては、それは『訊かれたら答える』というくらいの、何気ないことだったらしい。
+monogatari-10-ch014.s002 「友達……？
+monogatari-10-ch014.s003 　つまり、日傘の？」
+monogatari-10-ch014.s004 「日傘？」
+monogatari-10-ch014.s005 　私をオープンキャンパスに連れ出したのは日傘で、貝木の情報源の友人とすれば彼女しか考えられなかった。
+monogatari-10-ch014.s006 ただ、自称人見知りの彼女が貝木と接点を持つとは考えにくかったし、それに貝木は、日傘の名を初めて聞いたというような反応だった。
+monogatari-10-ch014.s007 「そんな名前じゃなかったな──あのガキは」「……じゃあ、どんな名前だったんだ」「沼地」
+monogatari-10-ch014.s008 　貝木は言った。
+monogatari-10-ch014.s009 「沼地蝋花。
+monogatari-10-ch014.s010 そう、確かそんな名前だった」０１７
+monogatari-10-ch014.s011 　全身に匂いがつくのは高級な焼肉でも変わらないようで、私は家に帰ってすぐに、お風呂に入ることにした。
+monogatari-10-ch014.s012 　念入りに髪と、身体を洗って、それからたっぷりと湯を張ったバスタブに身体を浸す。
+monogatari-10-ch014.s013 肩まで、いや、首まで浸す。
+monogatari-10-ch014.s014 　バスケットボールをやっていた頃に比べて随分伸びた髪を、ほどいたままで湯船に入ったので、なんだかそれが海藻のように漂っていた。
+monogatari-10-ch014.s015 　沼地がどうして貝木と接点を持ったのか──それはわからなかったし、訊けなかった。
+monogatari-10-ch014.s016 ひょっとすると貝木は沼地の所在を知っているのかもしれなかったが、その質問をすれば、『悪魔様』のことや『左手』のことにも、触れないわけにはいかない。
+monogatari-10-ch014.s017 　そこまでの情報をあの男に開示するのは、危険という気がした。
+monogatari-10-ch014.s018 　私にとってどれほど『親切なおじさん』であれ、やっぱり貝木泥舟を手放しで信頼するのは危険だ。
+monogatari-10-ch014.s019 私は無事でも、私の周囲に累が及ばないとは限らない。
+monogatari-10-ch014.s020 「ただ……気になるのは貝木よりも、貝木にそんな情報を伝えた、沼地のほうだ……」
+monogatari-10-ch014.s021 　どうしてそんなことをした？
+monogatari-10-ch014.s022 　何が目的なんだ？
+monogatari-10-ch014.s023  彼女は彼女で、私が彼女を追っていることに気付いているのか？
+monogatari-10-ch014.s024 　いずれにしても──もうなりふり構ってはいられなくなった。
+monogatari-10-ch014.s025 　格好つけてはいられない。
+monogatari-10-ch014.s026 　諦めずに必死に探して、会えなければそれでいいなんて気持ちが、それでもこれまでの私にはどこかにあったのかもしれないが、もうそんな、スポーツマン精神からは抜け出す必要がありそうだ。
+monogatari-10-ch014.s027 　こと、ここに至れば、必要なのはフェアプレイじゃあない。
+monogatari-10-ch014.s028 　何がなんでも彼女と決着をつけようという、ひたむきな気概だ──ひょっとするとこの気持ちには、貝木にスプリント勝負で負けたという八つ当たりも含まれているのかもしれないが、それならいっそ、それでいい。
+monogatari-10-ch014.s029 　彼女が貝木に、私の外出情報を与えたために、私はあの屈辱的な敗北を喫したというのも、偽らざる事実なのだから。
+monogatari-10-ch014.s030 　私は三十分ほど、半身浴ならぬ全身浴を続けてから風呂を上がり、タオルをターバンみたいに頭に巻いて、軽く拭いた裸の上にバスローブを着てから自分の部屋に戻り、そして、火憐ちゃんに電話を入れた。
+Batch 2
+monogatari-10-ch014.s031 「お願いがあるんだけど、きいてくれるかな、火憐ちゃん」
+monogatari-10-ch014.s032 　そう切り出した私に、火憐ちゃんは一瞬、不思議そうな沈黙を返したけれど、「うん、わかった」
+monogatari-10-ch014.s033 　と、すぐに頷いてくれた。
+monogatari-10-ch014.s034 　その信頼を利用しているようで、なんだか後ろめたい──これは『正義』とは何らかかわりのない、個人的な事情なんだから。
+monogatari-10-ch014.s035 「沼地蝋花っていう女の子がこの町に住んでいると思うんだけど、探してくれる？」
+monogatari-10-ch014.s036 「いーよー」
+monogatari-10-ch014.s037 　いったん決めると、迷うということはないらしい──あっさり承諾してくれる。
+monogatari-10-ch014.s038 　うん。
+monogatari-10-ch014.s039 本当に心配な性格だ。
+monogatari-10-ch014.s040 　お兄ちゃん、守ってあげて。
+monogatari-10-ch014.s041 　しかし一番、彼女の安全を脅かしているのは、そのお兄ちゃんだったりするのだった。
+monogatari-10-ch014.s042 「通っていた中学校の名前は──」
+monogatari-10-ch014.s043 　私は知っている限りのデータを提供した。
+monogatari-10-ch014.s044 元々知っていた情報と、それからこの一週間で集めた情報とをミックスして。
+monogatari-10-ch014.s045 「わかった。
+monogatari-10-ch014.s046 それくらいわかってたら、月火ちゃんに頼めば一発だよ。
+monogatari-10-ch014.s047 えーっと……そうだね、明日には連絡するね」「明日？
+monogatari-10-ch014.s048 　いや、そんなに急がなくてもいいんだけど……」「急がないっていうのは、月火ちゃんには難しいかなあ──あいつは最近、生き急いでいるところがあるから。
+monogatari-10-ch014.s049 なんでかな？
+monogatari-10-ch014.s050  昔は不死身なんじゃないかってくらい、のんびりさんだったのに」「ふうん……？」
+monogatari-10-ch014.s051 　よくわからない。
+monogatari-10-ch014.s052 　月火ちゃんのことはあまり知らないのだ。
+monogatari-10-ch014.s053 　あまり会ったこともないし。
+monogatari-10-ch014.s054 「わかったよ。
+monogatari-10-ch014.s055 とにかく、よろしく。
+monogatari-10-ch014.s056 お礼は必ずするから」「にゃーに。
+monogatari-10-ch014.s057 また遊んでくれたらいいよん」
+monogatari-10-ch014.s058 　明るい口調で、そう言う火憐ちゃん。
+monogatari-10-ch014.s059 　頼もしく、嬉しい返事だった。
+monogatari-10-ch014.s060 　惚れそうである。
+Batch 3
+monogatari-10-ch014.s061 「ありがとう」
+monogatari-10-ch014.s062 　素直に私は礼を言った。

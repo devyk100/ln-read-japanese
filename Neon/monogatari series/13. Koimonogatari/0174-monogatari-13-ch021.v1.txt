@@ -1,0 +1,62 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+賽銭箱に『→』を描いて、福沢諭吉の顔も描いた。
+　そう。
+それがつまり、戦場ヶ原に言いそびれた『本来気にするべき』事柄だった。
+「一度会うたびに一万円とか……、必要経費の残金じゃあ、あと五回も会いに行けないぜ」
+　千石撫子。
+　金のかかる女である。
+　千石撫子の信頼を勝ち取るためには、戦場ヶ原と阿良々木が死んだという虚言を、あいつに伝えるところまで関係を深めるためには（伝えるところまでいけば、あっさり鵜呑みにする。
+問題は、そういう話ができる関係にまでなれるかどうかなのだ）、まあ、残念ながら五回では足りないだろう。
+Batch 1
+monogatari-13-ch021.s001 　三日に一度くらい、と戦場ヶ原には提案したが、可能ならば毎日会いに行ってもいいくらいだ──百度参りとかなんとか言ってな。
+monogatari-13-ch021.s002 　戦場ヶ原には、必要経費が十万円を超えた場合には請求書を出すと言ったものの、実際問題、あいつから債権を回収するのは不可能だろう。
+monogatari-13-ch021.s003 　たとえあいつが優等生であろうと、それは不良債権である。
+monogatari-13-ch021.s004 　あれほどの才覚を持つ女だ、身体を売るまでもなく、通常のアルバイトで──あるいは父親の仕事を手伝うだけでも、いくらかの金は稼げるのだろうが、あまりあいつと長期間付き合うのは俺にとって危険だ。
+monogatari-13-ch021.s005 　仕事が終わったら、回収できるだけ回収して、さっさととんずらするというのが、俺にとっての正解だろう。
+monogatari-13-ch021.s006 　ほとんどありえないというか、ひょっとすると初めてのことになるが、俺はこの仕事、持ち出し覚悟、赤字覚悟で臨まなければならないようだ。
+monogatari-13-ch021.s007 　なんてことだ。
+monogatari-13-ch021.s008 　とは言え、これでこれっきり、戦場ヶ原ひたぎと縁が切れると思うと、俺の心には清々しくも晴れがましい気持ちしか湧いてこないのだった。
+monogatari-13-ch021.s009 　ノートを書き終え、深夜三時頃、俺は就寝した。
+monogatari-13-ch021.s010 ０２１
+monogatari-13-ch021.s011 　翌朝、俺は開店時間を待って、まずは繁華街の書店に向かった。
+monogatari-13-ch021.s012 購読している雑誌の発売日だからという理由ではない。
+monogatari-13-ch021.s013 そもそも俺に購読している雑誌などない。
+monogatari-13-ch021.s014 雑誌って何だい？
+monogatari-13-ch021.s015  雑なのかい？
+monogatari-13-ch021.s016 　自動ドアの脇にある店内案内図を確認し、『児童書コーナー』が七階にあるのを見て、エレベーターに乗った。
+monogatari-13-ch021.s017 　目的の本はすぐに見つかった。
+monogatari-13-ch021.s018 『あやとり全集』という本だ──比較的大きな書店だし、もっと本格的な、大人向けの指南書も、店内のどこかの書棚にはあるのだろうが、そんなものが理解できるとは思えなかった。
+monogatari-13-ch021.s019 　俺にではない。
+monogatari-13-ch021.s020 千石撫子にだ。
+monogatari-13-ch021.s021 あの娘の知能レベルに合わせれば、うむ、さしずめこの辺りだろう。
+monogatari-13-ch021.s022 　俺は本にカバーをつけられるのが嫌いなのだが、しかしレジの書店員は、俺に必要かどうかを訊くことなく、勝手にその本にカバーを巻いた。
+monogatari-13-ch021.s023 少し苛立ったが、まあ少しだけだ。
+monogatari-13-ch021.s024 大人として目くじらを立てるようなことではない。
+monogatari-13-ch021.s025 　もちろんこの本を、そのまま差し入れとして北白蛇神社に持っていくつもりはない。
+monogatari-13-ch021.s026 そんなことをしては台無しだ。
+monogatari-13-ch021.s027 そうしたところで千石撫子は俺に礼を言うかもしれないが、感心するのはこの本に対してだろう。
+monogatari-13-ch021.s028 　だから俺はこれから、この本を暗記し、自分の知識として取り込んで、それを身に付けた上で千石撫子に披露するのだ。
+monogatari-13-ch021.s029 それでこそ、俺の株が上がろうというものである。
+monogatari-13-ch021.s030 　……純粋な女子中学生相手に、姑息な見栄を張ろうとしているようで、少し自分が嫌になったが、それも仕事だと割り切った。
+Batch 2
+monogatari-13-ch021.s031 というか、別に嫌になっていない。
+monogatari-13-ch021.s032 　成功のために手を尽くすなんてことは当たり前のことだ。
+monogatari-13-ch021.s033 　俺は書店を出て、そのまま近くのスターバックスに入った。
+monogatari-13-ch021.s034 グランデサイズのドリップコーヒーを注文し、それをブラックで飲む。
+monogatari-13-ch021.s035 『あやとり全集』のページを順不同に読みながら、技名と、そのやり方を憶える──そして実際に綾取りが手元にないと、どうやら手順を憶えてもあまり意味はないようだと気付く。
+monogatari-13-ch021.s036 　手元に紐のようなものがあればよかったのだが、しかしそうそう都合よくことは運ばない。
+monogatari-13-ch021.s037 俺は考えて、席を立ち、紙ナプキンを何枚か取って戻って来た。
+monogatari-13-ch021.s038 　手持ちのペンで、それを図に描く──つまり本を描き写しているだけのことなのだが、仕事の前にイメージの地図を描くのと同じで、一度自分で描くことによって、そのイメージが頭の中に入ってくるのだ。
+monogatari-13-ch021.s039 まあ本当にできるかどうかは、ぶっつけ本番になるが……。
+monogatari-13-ch021.s040 「よし。
+monogatari-13-ch021.s041 憶えた」
+monogatari-13-ch021.s042 　言ってみた。
+monogatari-13-ch021.s043 言ってみただけだ。
+monogatari-13-ch021.s044 もちろん今日だけで本一冊をすべて憶える必要などない、まずはとりあえず、いくつか、子供の興味を引きそうな技をピックアップすればいいのだから。
+monogatari-13-ch021.s045 　俺はひと段落終えた気分で、『あやとり全集』を閉じた──閉じたから、当然のことながら、視界が広がる。
+monogatari-13-ch021.s046 広がった結果、俺のテーブルの正面に、いつのまにか誰かが座っていたことが判明した。
+monogatari-13-ch021.s047 　相席するほど混んではいないし、たとえ混んでいたとしても、俺の前に座れる奴なんてそうはいないと思っていたのだが、まあ、今の俺は戦場ヶ原がいうところの『喪服のようなスーツ』を

@@ -1,0 +1,50 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+なる、命日子には珍しい不穏な一文を見てしまうと、そう思わざるを得ない。
+「…………」「どうしたの？
+　鬼のお兄ちゃん。
+何か変なメールが届いたの？」
+こんなときに足を止めた僕に対する、斧乃木ちゃんからの当然の疑問に、「遺書だよ」
+と、率直に答えた。
+「届いたのは、先生の遺書だ」「？
+　『あんやこころ』？」
+Batch 1
+monogatari-26-ch028.s001 「阿良々木くんへ。
+monogatari-26-ch028.s002 「私の自慢の教え子であるきみの語学力では翻訳できないと思うので、安心してこの手紙を残します。
+monogatari-26-ch028.s003 受け取ってくれると嬉しい。
+monogatari-26-ch028.s004 どうかきみに、四ヵ国語を自由に操る友達がいませんように。
+monogatari-26-ch028.s005 「さあて、何から話そうかな？
+monogatari-26-ch028.s006 　満載なんだけど。
+monogatari-26-ch028.s007 「わくわくしちゃうな。
+monogatari-26-ch028.s008 「でもあんまり本気にしないでね。
+monogatari-26-ch028.s009 「なにせ私の人生、噓ばっかりだから。
+monogatari-26-ch028.s010 迫真の演技で、どうにかこうにか騙し騙し、誤魔化しもって生きてきたんだよ。
+monogatari-26-ch028.s011 「正直に本当の気持ちを、素直になって率直に言うっていうのが、どういう感じなのか、私にはぜんぜんわからない。
+monogatari-26-ch028.s012 口を開いて喋るってことは、噓をつくってことじゃないのかな？
+monogatari-26-ch028.s013 「なんてね、こんな主張も、別に本気で言ってるわけじゃない──お手紙の出だしとしてそれっぽいから言ってみただけで、言ってみれば、寝言みたいなものだ。
+monogatari-26-ch028.s014 「寝るのは得意なんだよ。
+monogatari-26-ch028.s015 これは本当。
+monogatari-26-ch028.s016 「ずっと寝てるような人生だったし、ずっと死んでるような人生だった──そもそも生きてもいなかった。
+monogatari-26-ch028.s017 「私はお人形さんだから。
+monogatari-26-ch028.s018 「そう……、やっぱりその辺からかしら。
+monogatari-26-ch028.s019 告白するとすれば。
+monogatari-26-ch028.s020 「阿良々木くんには短い間にたくさん噓をついたから、それを許してもらうためにも、まずは同情してもらいたいもんね。
+monogatari-26-ch028.s021 「情状酌量の余地が欲しい。
+monogatari-26-ch028.s022 「私は可哀想で、哀れなもので、だから許してあげようって、思ってもらわなくちゃ……、そんな気遣いめいたことは、正直考えてはいないのだけれど、たぶんそっちのほうが、きみは納得できるんじゃないかな。
+monogatari-26-ch028.s023 「おかしな大人に利用されて騙されたんだなんて、思いたくないでしょ？
+monogatari-26-ch028.s024 　こんなことを言っても説得力がないけれど、子供には、大人を信じてほしいからねえ。
+monogatari-26-ch028.s025 「私みたいになってほしくない、なんて、言い古された台詞だけど、本当は逆のことを言いたいものだし、言ってほしいものだよね。
+monogatari-26-ch028.s026 「私みたいになれ、人生楽しいぞ。
+monogatari-26-ch028.s027 「そう言ってくれる大人に会いたかった……、おっと、だからって、私の代わりに幸せになって、なんてほざくつもりはないのでご心配なく。
+monogatari-26-ch028.s028 「そんな心配は無用だよ。
+monogatari-26-ch028.s029 「阿良々木くんが一番気にしているのは、『どうして自分だったか』だと思うし、それ以外はどうでもいいかもしれないけれど、その答は勿体ぶって、最後に話そう。
+monogatari-26-ch028.s030 「楽しみは後にとっておこう。
+Batch 2
+monogatari-26-ch028.s031 「阿良々木くんにとっては楽しい答じゃきっとないけど、手紙を最後まで読んでほしいので。
+monogatari-26-ch028.s032 「ひとつ言っておくと、老倉さんはそんなに関係ないってこと……、あの子のせいじゃないのはわかってあげて。
+monogatari-26-ch028.s033 「優しくしてあげてね。
+monogatari-26-ch028.s034 「じゃあ授業を始めまーす。
+monogatari-26-ch028.s035 エンジョイ」

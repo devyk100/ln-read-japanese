@@ -1,0 +1,34 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+──中では、共にあり、共にいるというのは「ん？
+　ああ、そりゃあ自分のおっぱいが見えるな。
+これがまた我ながらすっごくエロくて、入浴中はずっとそれを眺めているな。
+その下の腹筋とのコントラストがすっごく鮮やかで、見蕩れているうちにのぼせてしまうというのが毎夜のことだ。
+正直他には何も目に入らない。
+で、それ
+──がどうした阿良々木先輩」
+　僕は電話を切った。
+Batch 1
+monogatari-15-ch022.s001 ００１
+monogatari-15-ch022.s002 　千石撫子という中学二年生が、道というものをどう考えているのか、そもそも道というものについて考えたことがあるのかと言えば、たぶんそういうのはないのだろうと結論づけざるを得ない。
+monogatari-15-ch022.s003 それは勝手な偏見で、取りようによっては彼女にとってすごく失礼な物言いになってしまうかもしれないけれど、しかしいつも俯きがちに、伏し目がちに生きている彼女に見えているものは、道ではなく、己の足だけに違いないのだから。
+monogatari-15-ch022.s004 　靴だけ見て生きている。
+monogatari-15-ch022.s005 　それが悪いというわけではない。
+monogatari-15-ch022.s006 　誤解しないで欲しい、僕はそれを決して批難しようというつもりはない──そもそも、俯いて伏し目どころか、目を瞑って歩いてきた、場合によっては走ってきた、僕のような文字通りの向こう見ずな人間に、曲がりなりにも──というより、この場合は曲がらず真っ直ぐに、脇目も振らず、か──自分の足元を見つめて生きてきた千石を、どんな風に責められるというのだろうか。
+monogatari-15-ch022.s007 　足も含め、己自身を見つめることも避け、挙句の果てには己を見失ってしまった僕のような人間にとっては、たとえ道から目を逸らしていても、自分の足元を見続けていた千石を批難する言葉など、褒める言葉こそあれ、あるわけもない。
+monogatari-15-ch022.s008 　一歩。
+monogatari-15-ch022.s009 　一歩一歩。
+monogatari-15-ch022.s010 　どういう方向へであれ、歩んできた、歩んでいく自分の足を──靴を見続けるというのは、それはそれで、それはそれこそ、結構重圧のかかる人生ではあるのだから。
+monogatari-15-ch022.s011 　それも人生。
+monogatari-15-ch022.s012 　それこそ人生。
+monogatari-15-ch022.s013 　否定していいものではない──少なくとも、簡単に否定していいものではない。
+monogatari-15-ch022.s014 　もっとも、それは人生ではあっても、人道ではあるまい。
+monogatari-15-ch022.s015 自分がどういう道を歩いているかわからない、自分が歩いている道の名前も知らない彼女には、きっと語るべき人道はない。
+monogatari-15-ch022.s016 　そして千石撫子の生きかたについてもっと重要な、もっとも重要な、指摘すべき点が他にあるとするならば──下を向いて、俯いて生きていれば。
+monogatari-15-ch022.s017 　己の足の動きを把握しながら生きていれば、もちろんこけたり、躓いたり、踏み外したりすることはないのかもしれないけれど──やっぱり、前を見て歩かない限りは、何かに衝突する危険からは逃れられないということ。
+monogatari-15-ch022.s018 　そして、こちらはさして重要ではないことかもしれないけれど、しかし人道云々についてはともかくとして──蛇の道は蛇と言うように。
+monogatari-15-ch022.s019 　邪道ならぬ蛇道に関して言うならば。
+monogatari-15-ch022.s020 　見るべき足など、そこにはないということだ。

@@ -1,0 +1,75 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+はきはきと、声を張って喋ろうとするあまり、句読点が必要以上に多くなりますが（『ご遠慮します』という表現が国語の授業的にはアウトであることも承知の上ですが、でもまあ、去年扇さんと話したときよりは、語彙が増えたつもりです）、とにかくそう言って、私はそそくさと、その場（事故現場）からの撤退を試みます──そこで。
+「そうなんだ──てっきり学校に行くんだと思っていたなあ。
+だって、さっき制服姿の千石ちゃんを見かけたから」
+と。
+扇さんは、外連味たっぷりに言いました──なんですと？
+「お──扇さん！」
+「わ、なんだい。
+急に大きな声を出して」「その私がいたところにこの私を案内してください──私、私を捜してたんです！」
+Batch 1
+monogatari-22-ch003.s001 一万時間の法則。
+monogatari-22-ch003.s002 どんな分野でも、一流と呼ばれるような人達は、必ず一万時間以上の鍛錬を積んでいるという調査結果があるそうです。
+monogatari-22-ch003.s003 裏返せば、一万時間以上の努力をすれば、どんな分野でも一流になれるという、これは希望のある話ではあるのですが、しかし、いざ具体的に一万時間という数字を考えたときには、やっぱり絶望的な気持ちになります。
+monogatari-22-ch003.s004 　希望の希少に、絶望します。
+monogatari-22-ch003.s005 なにせ一日は二十四時間しかありません。
+monogatari-22-ch003.s006 計算しやすくするために、これを丸めて二十五時間としましょうか──つまり、四日で百時間ですね。
+monogatari-22-ch003.s007 四十日で千時間、四百日で一万時間ということになります。
+monogatari-22-ch003.s008 一年が三百六十五日ですから、さっき割り増した分をさっぴくことで帳尻を合わせて、一万時間というのは、約一年と、言い換えることができそうです。
+monogatari-22-ch003.s009 「なあんだ！
+monogatari-22-ch003.s010 　たった一年努力すれば一流になれるんだ！」
+monogatari-22-ch003.s011 楽勝楽勝！
+monogatari-22-ch003.s012 と、ここで思うほど、私も牧歌的な生きかたをしてきたわけではありません──一応、人生らしきものを、十五年以上に亘って、送ってきたのです（ちなみに『らしきもの』というのは、別段へりくだっているわけではありません。
+monogatari-22-ch003.s013 一部、人生ではなかった期間があります）。
+monogatari-22-ch003.s014 学校にも、中学二年生の途中まで通ってました。
+monogatari-22-ch003.s015 あんまり真面目にじゃありませんでしたけれど。
+monogatari-22-ch003.s016 おとなしいけれどあんまり真面目じゃないって、考えてみたら、厄介な生徒ですよね。
+monogatari-22-ch003.s017 そんな厄介な生徒だったから、私は厄介な仕事を押しつけられていたのかもしれません。
+monogatari-22-ch003.s018 　振り返ると、ですが。
+monogatari-22-ch003.s019 　笹藪先生とも、なんだかんだで共犯関係だったのかなあと、思わなくはないです──でも、過去をそんな、他人事のように振り返るのは、やっぱりいいことじゃないんでしょうね。
+monogatari-22-ch003.s020 それはともかく、人間は、努力以外にも、生活というものをしなくちゃいけません。
+monogatari-22-ch003.s021 寝たり食べたりしなくちゃいけません。
+monogatari-22-ch003.s022 おトイレに行ったりお風呂に入ったり、服を着替えたり髪を切ったりしなくちゃいけません──努力だけをして生きていくわけにはいかないのです。
+monogatari-22-ch003.s023 生活は努力の上に来ます。
+monogatari-22-ch003.s024 努力は生活の上に成り立ちます。
+monogatari-22-ch003.s025 ゆえに人には努力ができない時間帯があるのです。
+monogatari-22-ch003.s026 　誰だって、一日の半分以上は、生活に割くことになります──無理をして十二時間以上努力をしたところで、次の日、ぶっ倒れてしまえば、差し引きとんとんになってしまいます。
+monogatari-22-ch003.s027 効率的に、継続的に努力を続けるならば、どんなに多く見積もっても精々、休憩を挟みつつの八時間が限度でしょう。
+monogatari-22-ch003.s028 限界でしょう。
+monogatari-22-ch003.s029 八時間。
+monogatari-22-ch003.s030 一日の三分の一ですね。
+Batch 2
+monogatari-22-ch003.s031 つまり、一万時間＝一年の方程式には、×３をする必要があります──三年ですよ。
+monogatari-22-ch003.s032 三年かー。
+monogatari-22-ch003.s033 気が遠くなるほどの年月ではありませんし、やればできそうな気もしますけれど、しかし、リアルに実感できる数字だけに『いけるなっ！』
+monogatari-22-ch003.s034 と飛びつけるほどの目安とは思えない、躊躇してしまうスパンではあります。
+monogatari-22-ch003.s035 ぶっちゃけ、適度にうんざりする歳月です。
+monogatari-22-ch003.s036 だって、『努力をする』と言えば非常に聞こえはいいですけれど、あることについて努力をしているときは、他の何かをサボっているときです。
+monogatari-22-ch003.s037 大切だと思っている何かを優先して、大切かもしれない他の何かを、放棄しているのです。
+monogatari-22-ch003.s038 たとえば、私。
+monogatari-22-ch003.s039 私は今、漫画家を目指しています。
+monogatari-22-ch003.s040 きゃ、言っちゃった！
+monogatari-22-ch003.s041 　なんて照れません。
+monogatari-22-ch003.s042 　本気です。
+monogatari-22-ch003.s043 　照れ屋ちゃんはもう照れ屋ちゃんではありません。
+monogatari-22-ch003.s044 むしろ照らしてもらったのです──道を。
+monogatari-22-ch003.s045 ある詐欺師さんに唆された、否、騙された結果でもありますけれど──でも、そのための努力を惜しむつもりは一切ありません。
+monogatari-22-ch003.s046 うんざりしようと、食らいつきます。
+monogatari-22-ch003.s047 この夢を丸吞みします。
+monogatari-22-ch003.s048 蛇のように。
+monogatari-22-ch003.s049 ただ、その努力に、人生の大半を割こうという私の決断は、義務教育である中学校に、まったく通わなくなるという決断と、ほぼイコールでもありました。
+monogatari-22-ch003.s050 私は、みんなが授業を受けている間に、自室にこもってがりがり絵の勉強をしているというわけです。
+monogatari-22-ch003.s051 描いて描いて描きまくります。
+monogatari-22-ch003.s052 放棄したのは授業だけではありません。
+monogatari-22-ch003.s053 みんなが友達と遊んだり、喧嘩したり、仲直りしたり、学校という小さな社会で、生活力やコミュニケーション能力を磨いている間に、私が磨いているのは唯一、画力のみなのです。
+monogatari-22-ch003.s054 一万時間の法則にならって言うなら、私は、就学という努力を投げうっているのです──このまま学校をサボり続けていたら、学生という努力をサボり続けていたらどうなってしまうのか、不安でないというと噓になるでしょう。
+monogatari-22-ch003.s055 みんながぴかぴかに磨き上げた社交性は、私にはまぶし過ぎます。
+monogatari-22-ch003.s056 だいたい、一万時間サボり続けることで、単にサボり癖がついてしまう恐れもあります。
+monogatari-22-ch003.s057 まあ実際は、していた努力が実らなかった場合は、近いジャンルの何かで身を立てるというのが、処世術というものなのでしょうが……（『潰しが利く』という奴ですね）、ただし、一万時間の法則の真偽はともかくとして、私には、それだけの時間がありません。
+monogatari-22-ch003.s058 その三分の一もありません。
+monogatari-22-ch003.s059 なぜなら、私はついに言われてしまったからです──私はついに今朝、私のご両親から、言われてしまったからです。
+monogatari-22-ch003.s060 『いつまでもそんな馬鹿なことをやっていないで、中学校を卒業したら働きに出なさい』──と。

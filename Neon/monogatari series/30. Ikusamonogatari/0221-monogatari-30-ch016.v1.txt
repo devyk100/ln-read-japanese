@@ -1,0 +1,80 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+なれっこないし。
+なれっこないことには慣れっこだ。
+既に吸血鬼に捧げた人生である。
+それを失念しかけていたのは痛恨の極みだが……、しかしながら、人生の節目にあたって、今一度はっきりと認識できたことはよかったと、前向きに捉えよう。
+「結婚は人生の墓場だなんて言うけれど、そんな言葉ははかばかしくない。
+むしろ僕は今朝、新たに生まれた気分だぜ」
+ゆえに新しい名前が必要なのは。
+むしろ僕なのかもしれなかった。
+Batch 1
+monogatari-30-ch016.s001 あり合わせの材料で作った石窯で焼いた、あり合わせの材料で作ったピッツァは、これまで食べたどんなピッツァよりも美味しかった──いや、これまでピッツァを食べた経験があるかどうかすら怪しい僕だが（『ピザ』なら食べたことがある。
+monogatari-30-ch016.s002 冷凍の）、やはり食事とは、料理する段階から始まっているのかもしれない。
+monogatari-30-ch016.s003 自分で作ったものは大体おいしい。
+monogatari-30-ch016.s004 　とは言え、できあがってから、寝ぼけまなこで起きてきたひたぎもブラビッシモと言っていたので、実際に味もよいのだろう──寝ぼけまなこの、寝癖のついたひたぎというのも珍しい。
+monogatari-30-ch016.s005 褒めかたも寝言みたいなイントネーションだったしな。
+monogatari-30-ch016.s006 これから普段の生活の中で、こういうひたぎも目にすることになるのだとも思いたいが──「いえ、予定通りでいいんじゃない？
+monogatari-30-ch016.s007 　言ったでしょう？
+monogatari-30-ch016.s008 　雨中の戦場ヶ原を訪ねたというのもいい思い出よ。
+monogatari-30-ch016.s009 思い通りにならないことなんて、これからもいっぱいあるでしょうし」「そう言ってくれるのは、プランナーとしては助かるけれど──でも、天体観測が最優先の目標だったのに？」
+monogatari-30-ch016.s010 「宇宙じゃなくても雨中じゃない」
+monogatari-30-ch016.s011 平時に聞いたらただの駄洒落だが、こんなハネムーン中に細君から聞くと、ものすごくうまいことを言われたみたいな気分になるキャッチフレーズだった。
+monogatari-30-ch016.s012 「最悪、戦場ヶ原の星空なんて、ウェブサイトで見られるでしょうしね」「最悪過ぎるだろう」「帰りにプラネタリウムに寄りましょう」「だったら再訪しようよ。
+monogatari-30-ch016.s013 金婚式のときとかに。
+monogatari-30-ch016.s014 ……いろは坂の運転は大丈夫？
+monogatari-30-ch016.s015 　正直、僕はあんまり自信がない」「あらあら。
+monogatari-30-ch016.s016 アメリカ式の右側通行に慣れちゃったから？」
+monogatari-30-ch016.s017 「そんな道路マウントを取りにいってないよ。
+monogatari-30-ch016.s018 山だけにって。
+monogatari-30-ch016.s019 いろは坂は一方通行だから、右も左もないだろう……」「ならば平気の平左じゃない。
+monogatari-30-ch016.s020 閉鎖されていなければ」
+monogatari-30-ch016.s021 それは普通に駄洒落だな。
+monogatari-30-ch016.s022 Hey, sirとは言えないよ。
+monogatari-30-ch016.s023 「普通に雨の中のワインディングロードが不安なんだ。
+monogatari-30-ch016.s024 神原は無免だというし」「お二人のためなら無免許運転も辞さないぞ！」
+monogatari-30-ch016.s025 「路上のブラック・ジャックみたいなことはやめてくれ。
+monogatari-30-ch016.s026 僕達のためにも。
+monogatari-30-ch016.s027 そんなわけで、ひたぎ、もしも雨天決行するのであれば、いろは坂の安全運転はお前に委ねるしかないんだが」「任せなさい。
+monogatari-30-ch016.s028 ミニバンでもドリフトは決められるというところを見せてあげるわ」
+monogatari-30-ch016.s029 あの世にドリフトしてしまいそうだ。
+monogatari-30-ch016.s030 見せられるのは地獄である──賽の河原なら、昨晩見てきたというのに。
+Batch 2
+monogatari-30-ch016.s031 「本筋は天体観測というより、戦場ヶ原の訪問そのものでしょう？
+monogatari-30-ch016.s032 　土砂崩れでも起きているというならまだしも、そこまでの危険性がないのならば、雨の湿原も乙でしょう」
+monogatari-30-ch016.s033 雨の湿原が乙かどうかはともかく、言われてみればその通りだ。
+monogatari-30-ch016.s034 天体観測さえ、目的としては元々後付けだった──ぼくのせいで名字を喪失したひたぎを、戦場ヶ原に連れて行くというのが、唯一と言ってもいいハネムーンの目的である。
+monogatari-30-ch016.s035 よし。
+monogatari-30-ch016.s036 ここは石橋を叩いて渡るとしよう。
+monogatari-30-ch016.s037 「また石か──石よりは星を見たいんだけどな」「でも、阿良々木先輩。
+monogatari-30-ch016.s038 星も石みたいなものだろう？
+monogatari-30-ch016.s039 　隕石とも言うし」「そうね、神原。
+monogatari-30-ch016.s040 雨じゃなくて隕石が降ってくればよかったのにね。
+monogatari-30-ch016.s041 あたかも流星雨のように」
+monogatari-30-ch016.s042 後輩に甘過ぎますよ、ひたぎさん。
+monogatari-30-ch016.s043 高校時代に冷たくした分を、せっせと取り戻そうとしているのかもしれないが──お互い、罪滅ぼししなきゃいけないことが多いな──さておき、ならばこのあとの予定は、概ね変更なしで決行しよう。
+monogatari-30-ch016.s044 　昼までまったりしてからキャンプ場を出立し、道中のどこかでランチになすべんを食し、日光東照宮へと向かう──雨の中日光へ行くというのも、思えば気が利いている。
+monogatari-30-ch016.s045 それに、神原とピッツァが焼き上がるのを待っている内に、実はひとつ閃きがあった──東照宮には是非行っておきたい。
+monogatari-30-ch016.s046 その後、二荒山神社で縁を結び。
+monogatari-30-ch016.s047 実際にいろは坂を登るかどうかは、今後の天候を慎重に窺いながらということになるだろうけれど、さすがにスワンボートはすっぱり諦めて、中禅寺湖は眺めるにとどめ、二荒山神社中宮祠で祢々切丸を鑑賞したのちに、満を持して戦場ヶ原に向かう。
+monogatari-30-ch016.s048 これでどうだ。
+monogatari-30-ch016.s049 「華厳の滝や竜頭の滝も諦めるの？
+monogatari-30-ch016.s050 　雨で水量が増えて、大迫力になっていること請け合いなのに」「なんで危険に近付こうとするんだ、自ら……、そっちは問答無用で中止だよ」「暦のボートハウスも、ナイアガラの滝に建てればよかったのに」「よかったわけないだろ」
+monogatari-30-ch016.s051 向こう見ずな高校生の頃なら乗ったアイディアかもしれないが、今は家族の安全を最優先に、僕はその提案を却下した。
+monogatari-30-ch016.s052 まあ、ある種、気楽になった。
+monogatari-30-ch016.s053 天気はどうなるんだろうとか、雲がかかったらどうしようとか、晴れていたら朝からしていたであろうそんなやきもきとした心配を、荒天のお陰で、いっそまったくせずに済んだのだから、せいせいすらする。
+monogatari-30-ch016.s054 そんなことを言いながら、山の天気は変わりやすいというフレーズに、期待してしまう自分もいるのだが……、存外、夜になったら戦場ヶ原の空は、見渡す限り晴れ渡っているのでは？
+monogatari-30-ch016.s055 「ところで暦。
+monogatari-30-ch016.s056 新婚の奥さんを一晩ほっぽって出掛けたお仕事の首尾はどうだったのかしら？」
+monogatari-30-ch016.s057 「滞りなく」
+monogatari-30-ch016.s058 仕事に関しては。
+monogatari-30-ch016.s059 わだかまりは生まれたかもしれないが。
+monogatari-30-ch016.s060 「お前の深夜取引は？」
+Batch 3
+monogatari-30-ch016.s061 「億というお金を動かしたわ。
+monogatari-30-ch016.s062 人のお金だけど」「それは何より」「安心して。
+monogatari-30-ch016.s063 今日の夜は、携帯は電源ごとオフにしておくから。
+monogatari-30-ch016.s064 雨が降ろうと槍が降ろうと、星が降ろうとね」

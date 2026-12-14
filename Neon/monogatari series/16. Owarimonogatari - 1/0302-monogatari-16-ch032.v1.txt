@@ -1,0 +1,98 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　とんだタイムアタックである。
+「阿良々木先輩。
+私の記憶が確かならば、確か阿良々木先輩は、どうして自分が老倉先輩から親の仇のように嫌われているのかを探るために、今回の調査を実施したはずだと思うのですが──その目的は、現時刻をもって概ね達成できたと思われます。
+つきましてはそろそろ撤退を図るべき頃合いだと考えますけれど、最後に一言、何かありましたらどうぞ。
+締めの一言を」「…………」
+　親の仇のように。
+　だけど真相はそうじゃなくって、老倉は僕に、親の仇になって欲しかったのだ──そんな皮肉な話があるだろうか。
+　それについてコメントしようかと思ったけれど、しかし締めの一言というのならば、やはり包括的な一言であるべきだろう。
+Batch 1
+monogatari-16-ch032.s001 「今の僕はとても恵まれているよ──確かに順風満帆で、幸せだ。
+monogatari-16-ch032.s002 友達がいて、恋人がいて、後輩がいて──とてもとても幸せだ。
+monogatari-16-ch032.s003 だけど──」
+monogatari-16-ch032.s004 　僕は言った。
+monogatari-16-ch032.s005 「──そんな幸せな僕を、僕は少し、嫌いになってしまったよ」
+monogatari-16-ch032.s006 　ならばその分、私があなたを愛しましょう。
+monogatari-16-ch032.s007 　扇ちゃんはそう受けて、にやにやと笑った。
+monogatari-16-ch032.s008 「それに阿良々木先輩──考えようによっちゃあ、数学までを嫌いにならなくてよかったじゃないですか」「違いねえ」
+monogatari-16-ch032.s009 　確かに。
+monogatari-16-ch032.s010 　何を嫌いになっても、正しさを見失っても、数学だけは愛し続ける。
+monogatari-16-ch032.s011 それはもはや、一種の呪いのようでもあった。
+monogatari-16-ch032.s012 ０１６
+monogatari-16-ch032.s013 　後日談というか、今回のオチ。
+monogatari-16-ch032.s014 　翌日いつものように二人の妹、火憐と月火に叩き起こされた僕は、重い足取りで学校へと向かった。
+monogatari-16-ch032.s015 真実が明らかになり、真相が白日の下に晒され、忘却していた記憶が掘り起こされ、その意味が解かれたところで、結局のところ僕のやることは変わらない──老倉育との関係性を改善。
+monogatari-16-ch032.s016 　二年前にあった確執。
+monogatari-16-ch032.s017 　五年前にあったすれ違い。
+monogatari-16-ch032.s018 　どちらも、今更取り返しがつかない過ちで、取り返しがつかない誤りで、やり直せるとは思えない──だが、それゆえに、今度こそは失敗は許されない。
+monogatari-16-ch032.s019 少なくとも昨日のような騒動は、二度と起きないように取り計らわなくては。
+monogatari-16-ch032.s020 　と、直江津高校の校門をくぐったところで、僕よりも重そうな、重々しい足取りで歩む、この世の苦労を全部一人で背負い込んでいると見える羽川翼の姿を見た。
+monogatari-16-ch032.s021 　普段、とても姿勢良く歩く羽川が、あろうことか猫背である──まあ、戦場ヶ原と老倉との対立構造を抱え込んでいるという点においては、僕に次ぐ立場の彼女だ。
+monogatari-16-ch032.s022 それについては委員長・副委員長として、連携して事態に臨む必要があると思い、僕は羽川に後ろから声をかけた。
+monogatari-16-ch032.s023 　そして僕は、昨日、そして一昨日に判明した、老倉と僕との関係性について、羽川に包み隠さずに話した──己の愚かさや鈍さを丸ごと告白するようなもので、あまり気が進まなかったけれど、しかし今の状況で、羽川に黙っておくべき情報ではないだろう。
+monogatari-16-ch032.s024 ことここに到れば──である。
+monogatari-16-ch032.s025 　この件に限っては、戦場ヶ原に話すかどうかは、もう少し様子を見たほうがよさそうだけれど……果たして羽川から、どんな厳しいリアクションがあるかと身構えていたのだが、しかしあにはからんや、彼女は、「忍野扇？」
+monogatari-16-ch032.s026 　と。
+monogatari-16-ch032.s027 　扇ちゃんの名に反応した。
+monogatari-16-ch032.s028 「忍野さんの──姪っ子？」
+monogatari-16-ch032.s029 「ん……ああ、うん。
+monogatari-16-ch032.s030 その子のお陰で色々と判明してな。
+Batch 2
+monogatari-16-ch032.s031 さすが忍野の係累というか、なかなかの名探偵ぶりだぜ。
+monogatari-16-ch032.s032 あの子がいなければ、昨日も一昨日も、謎は解けないままだっただろうな」「…………」
+monogatari-16-ch032.s033 　羽川は考え込むように──黙った。
+monogatari-16-ch032.s034 　思わぬ真剣な顔つきで。
+monogatari-16-ch032.s035 「……身元は確かなの？
+monogatari-16-ch032.s036 　その子」「ん？
+monogatari-16-ch032.s037 　ああ。
+monogatari-16-ch032.s038 神原の紹介だから間違いない」
+monogatari-16-ch032.s039 　言いながら、神原の紹介だからと言って身元が確かということにはまったくならないことに思い当たる。
+monogatari-16-ch032.s040 底知れない雰囲気のある子だが──そもそも、僕は彼女について、何も知らないということに、今更ながら気付いた。
+monogatari-16-ch032.s041 　私は何も知りませんよ。
+monogatari-16-ch032.s042 　あなたが知っているんです、阿良々木先輩。
+monogatari-16-ch032.s043 　……だが、僕もまた、何も知らないじゃないか。
+monogatari-16-ch032.s044 　これ以上──僕が何を知っているというのだろう。
+monogatari-16-ch032.s045 「阿良々木くん。
+monogatari-16-ch032.s046 今の阿良々木くんを、これ以上追い詰めるようなことを言うのはとても心苦しいんだけれど──」
+monogatari-16-ch032.s047 　そして羽川は僕を向いた。
+monogatari-16-ch032.s048 ここで中途半端に僕を慰めるようなことを言わないのは、非常に彼女らしかったが──ただ、何やら追い打ちをかけるようなことを言うのには、さすがにためらいはあるようだった。
+monogatari-16-ch032.s049 　僕は気にせずに言ってくれと促した。
+monogatari-16-ch032.s050 　ここまで来て、心残りがあるほうが嫌だ。
+monogatari-16-ch032.s051 もしも羽川の視点から何か気付いたことがあったというのなら、腹蔵なく話して欲しかった。
+monogatari-16-ch032.s052 　校舎に這入り、教室へと、並んで階段を昇りつつ、僕達は話を続ける。
+monogatari-16-ch032.s053 「阿良々木くんが、中学一年生の一学期の期末試験で、数学の壁にぶつかっていたことくらいなら、何らかの方法で知ってもおかしくはない。
+monogatari-16-ch032.s054 そこをつくように、モンティ・ホール問題を下駄箱に入れることもできると思う。
+monogatari-16-ch032.s055 でも──その計画の肝である、阿良々木くんのご両親が警察官だってことを、老倉さんはどうやって知ったの？」
+monogatari-16-ch032.s056 「え」「それは阿良々木くんが、ひたすらひた隠しにしていることじゃなかったっけ？」
+monogatari-16-ch032.s057 　そうだ。
+monogatari-16-ch032.s058 　僕の両親の職業のことは、羽川でさえ、つい先日、妹達に教えられるまで知らなかったことだ。
+monogatari-16-ch032.s059 それについては僕は、余計な、あるいは不要なトラブルを避けるために、訊かれても言わない癖がついている──なのにどうして。
+monogatari-16-ch032.s060 　どうして老倉はそれを知っていた？
+Batch 3
+monogatari-16-ch032.s061 　どうやって？
+monogatari-16-ch032.s062 「……そりゃあもちろん、何かのきっかけで、たまたま知っていたってこともあるかもしれないけれど──」
+monogatari-16-ch032.s063 　と、前置きしてから羽川は、「まだ、あるんじゃないのかな。
+monogatari-16-ch032.s064 何か。
+monogatari-16-ch032.s065 阿良々木くんと老倉さんの間には──何か、遡らなければならない記憶が。
+monogatari-16-ch032.s066 開けなければならない扉が」
+monogatari-16-ch032.s067 　と言った。
+monogatari-16-ch032.s068 　記憶については──それに、家庭については一家言以上のものがある羽川翼。
+monogatari-16-ch032.s069 異形の羽を持つ少女の言葉は、あまりに重かった。
+monogatari-16-ch032.s070 　遡らなければならない記憶。
+monogatari-16-ch032.s071 　開けなければならない扉。
+monogatari-16-ch032.s072 　そんなものがあるとすれば、それは、中学一年生の頃よりも更に前──僕と老倉が小学生の頃ということになるのだが……、いったい、何があったというのだろう。
+monogatari-16-ch032.s073 　僕にはまだ、忘れていることがあるのだろうか──これ以上。
+monogatari-16-ch032.s074 　だとすれば。
+monogatari-16-ch032.s075 　阿良々木暦は、どこまで愚かなのだろうか。
+monogatari-16-ch032.s076 　僕の愚かに──限りはないのか。
+monogatari-16-ch032.s077 　──私がお前のことを忘れるはずがないじゃない。
+monogatari-16-ch032.s078 　老倉はそう言っていた。
+monogatari-16-ch032.s079 だとすれば、彼女はきっと覚えているのだ。
+monogatari-16-ch032.s080 二年前の、五年前の、そしてそれ以前の愚か者を。
+monogatari-16-ch032.s081 ──
+monogatari-16-ch032.s082 　僕は教室の前に到着したこの扉の向こうに老倉育がいるのかどうかは、さてもまったく不可能な証明だった。

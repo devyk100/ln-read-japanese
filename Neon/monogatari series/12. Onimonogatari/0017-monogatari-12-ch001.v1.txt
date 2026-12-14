@@ -1,0 +1,30 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-12-ch001.s001 ００１
+monogatari-12-ch001.s002 　忍野忍という名前は、僕達の間では既に十分に馴染んでいて、特段聞いて嬉しくなってしまうこともないし、逆に言えば、僕にとっては何の違和感もなく、胸にすとんと落ちるものである。
+monogatari-12-ch001.s003 元々あったキスショット・アセロラオリオン・ハートアンダーブレードという彼女の名前は、彼女にとってさえ、既に過去のものとなっているだろう。
+monogatari-12-ch001.s004 　過去。
+monogatari-12-ch001.s005 　昔。
+monogatari-12-ch001.s006 　終わったこと。
+monogatari-12-ch001.s007 　あるいは──なかったこと。
+monogatari-12-ch001.s008 　あったかどうかも、定かでないこと。
+monogatari-12-ch001.s009 　そんな風に、思い出と共に語られる何かであり、言ってしまえば今のあいつとは、何ら関係がなかったりする。
+monogatari-12-ch001.s010 　無関係。
+monogatari-12-ch001.s011 　言うまでもなく過去の自分なんてのは、ちょっとした他人よりもよっぽど他人であり、自己嫌悪とはまったく違う嫌悪を抱く対象だ──たとえば僕にしたって、春休みの僕、ゴールデンウィークの僕、階段を昇る僕、母の日の僕、自転車に乗る僕、授業中の僕、全部、別人だ。
+monogatari-12-ch001.s012 　別人で、他人で、知らない人だ。
+monogatari-12-ch001.s013 　責任逃れをしようってわけじゃあない。
+monogatari-12-ch001.s014 　ましてあの頃の自分を否定しようというわけじゃあない──あの頃の僕は、あの頃の僕で、とてもよくやっていたと思う。
+monogatari-12-ch001.s015 できる限りのことを、できる限りの全力で、やっていたように思う。
+monogatari-12-ch001.s016 　ただその全力は、今の僕が思う僕の全力とは違う──きっと今の僕なら、それぞれのときに、それぞれの信念に従って、違うことをするんだろう。
+monogatari-12-ch001.s017 　それにしたって、僕は結局吸血鬼を助け。
+monogatari-12-ch001.s018 　それにしたって、僕は結局猫に襲われ。
+monogatari-12-ch001.s019 　それにしたって、僕は結局戦場ヶ原を受け止めるんだろうけれど──それぞれのとき、それぞれの考えに従って、それらの行為に及ぶはずだ。
+monogatari-12-ch001.s020 　それが間違ったことであろうと、それが正しいことであろうと、そこに辿り着くまでの道筋は無限のようにある──その無限からどれを選ぶかは、究極的には、そのときどきの、言ってしまえば気まぐれに委ねるしかないのだろう。
+monogatari-12-ch001.s021 　忍が、今の忍であること。
+monogatari-12-ch001.s022 　違う忍ではない、今の忍であること。
+monogatari-12-ch001.s023 　伝説の吸血鬼──鉄血にして熱血にして冷血の吸血鬼、キスショット・アセロラオリオン・ハートアンダーブレードの名と姿を捨てて、今の忍であってくれることは──僕にとって何よりの救いであるその事実は、彼女の、そのときどきの気まぐれの産物と言えよう。
+monogatari-12-ch001.s024 　なんという嬉しい気まぐれだろう。

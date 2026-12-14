@@ -1,0 +1,35 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+食事も、移動も、着替えも、──ひょっとしたら睡眠だって、誰かのお陰でできてるものだもんね」「まあ……、そうだよな。
+普段はそんなこと、全然意識せずに日々を過ごしているけれど」「そうだね。
+ひょっとするとそういうさりげない気遣いこそが、一番見つかりにくいものなのかもしれないね」
+　羽川はそうまとめた。
+　斧乃木ちゃんが棒読みで言っていたらどれだけ不快になったかわからないまとめかただった
+──が、羽川が言うとそうは聞こえないから不思議だったいや。
+　たとえ斧乃木ちゃんが言っていても、そうは聞こえなかったかもしれない。
+　そんな気分だった。
+Batch 1
+monogatari-15-ch050.s001 ００１
+monogatari-15-ch050.s002 　影縫余弦に至っては、比喩や印象、概念の話ではなく、本当に道を歩かない──地面を歩かないという制限の下、彼女は日々を暮らしている。
+monogatari-15-ch050.s003 　それだけ聞くと小学生の遊びだ。
+monogatari-15-ch050.s004 　地面を海や奈落と見做して、石段やらブロックやら何やらの上、高いところだけを歩いて移動するという──たとえるなら一人で高鬼をやっているような生きかた、進みかた。
+monogatari-15-ch050.s005 僕が初めて彼女と遭遇したとき、彼女は郵便ポストの上に立っていたものである。
+monogatari-15-ch050.s006 　まあ、小学生がやるならば遊びだけれど、いい大人がやる分には立派な奇行だ──それに、あの遊びは体重の軽い小学生だから可能なことであって、育った大人には意外と難しい。
+monogatari-15-ch050.s007 あの人の身体能力の高さは今更語るまでもないことだけれど、しかし案外、それは普段からの奇行によって鍛えられての成果でもあるのかもしれない。
+monogatari-15-ch050.s008 　ただ、どう言い繕っても奇行は奇行──あまりにも奇行過ぎて、ちょっと触れづらく、僕はその理由を直接的には訊いたことがない。
+monogatari-15-ch050.s009 　しかし、会話の端々から予想する限り、そしてとある折紙好きから聞いた限り、どうやらちゃんとした理由はあるらしい──というか、少なくとも肉体鍛錬として鍛えているわけではなく、そして遊びでやっているわけではないことは確かだ。
+monogatari-15-ch050.s010 もちろん、仮に理由があったとしても、かなりの信念がなければ、その行動規範は貫けまい。
+monogatari-15-ch050.s011 　敵としては、というか。
+monogatari-15-ch050.s012 　彼女と正面から戦った経験を持つ僕としては──戦ったどころか、さながら規範のごとく貫かれた僕としては、まあ、まあまあ、あんなに怖い人もいないだろう。
+monogatari-15-ch050.s013 　僕は忍野を含め、何人か、彼女と同じ専門家に会ったことがあるけれど、やっぱり影縫余弦が一番怖いと思う。
+monogatari-15-ch050.s014 　恐ろしいと思う。
+monogatari-15-ch050.s015 　怪異よりもよっぽど怖い。
+monogatari-15-ch050.s016 　鬼よりもよっぽど強い。
+monogatari-15-ch050.s017 　暴力によって怪異を退治する陰陽師なんて、怪異よりもレアではないか──もっとも、そんな彼女だからこそ、その行動原理は真っ直ぐでわかりやすく、しかしその割にイレギュラーでもある。
+monogatari-15-ch050.s018 　道を歩かないというランダム性は、彼女のイレギュラーの象徴かもしれない。
+monogatari-15-ch050.s019 　そう言えば不死身の怪異を専門とする理由を『やり過ぎるということがないから』と語っていたけれど、実際のところはどうなのだろう。
+monogatari-15-ch050.s020 その言葉は額面通り鵜呑みにしてもよいものなのだろうか。
+monogatari-15-ch050.s021 　忍野や貝木に較べて、方法論はわかりやすい人でありながら、しかし反社会性という意味では、もっともこの世となじまない──人間でありながら、怪異よりも暗い闇で暮らしているような彼女に、いつか訊いてみたいものである。

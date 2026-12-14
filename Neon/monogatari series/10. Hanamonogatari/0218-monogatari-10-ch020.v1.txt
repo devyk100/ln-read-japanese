@@ -1,0 +1,75 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+彼女はいまや格下だと見下している私に、気兼ねなく悩みを相談した上に、その悩みを私に託することで悩みから解放され、しかも悩みは時間が──彼女から見れば私が──解決してくれた。
+「うん、これは誰も困っていないよね。
+「というより、みんな救われている。
+──「パレート最適だったかナッシュ均衡だったかとにかく。
+──「人助けもできて、私の傷も癒される、一石二鳥しかもコストパフォーマンスのレベルは最高だ。
+「だから私は、すぐに決意したよ。
+そこで一晩悩むような──それこそ悩むような、良心や道徳の持ち合わせはなかった。
+もしかしたらそれ以前はあったかもしれないそんなメンタルは、左足
+Batch 1
+monogatari-10-ch020.s001 と一緒に壊れてしまった。
+monogatari-10-ch020.s002 「それをこれからの生き甲斐にしようと心に決めた。
+monogatari-10-ch020.s003 いや、生き甲斐というほど前向きな気持ちはなかったな。
+monogatari-10-ch020.s004 むしろそれは、ひとりのアスリートとして、死に場所を見つけたような気持ちだった。
+monogatari-10-ch020.s005 だからそう、それを墓標にしようと思ったんだ。
+monogatari-10-ch020.s006 「さあ、不幸のコレクター。
+monogatari-10-ch020.s007 「沼地蝋花という、不幸の蒐集家の誕生さ」０２３
+monogatari-10-ch020.s008 　……沼地の話を聞くに連れ、私の気は重くなる一方だった。
+monogatari-10-ch020.s009 他人の不幸を聞くことによって癒されたなどと彼女は言うけれど、しかしこうして彼女の話を聞いている限り、そんな気持ちは毛ほども湧いてこない。
+monogatari-10-ch020.s010 　なんだかずっしりと──荷物を押し付けられた気持ちになる。
+monogatari-10-ch020.s011 　彼女が何と言おうと、やはり他人の不幸話を聞いて楽しむなんていうのは、悪趣味で、偏った嗜好なのだと思った。
+monogatari-10-ch020.s012 　まあ確かに、不幸自慢と不幸嗜好が組み合わされれば、一石二鳥と言うよりは二挙両得の共生関係が成立するのだろうけれど、世の中はそんなにうまくいかないだろう。
+monogatari-10-ch020.s013 　いや、うまくいくのか？
+monogatari-10-ch020.s014 　うまくいったからこそ──今も彼女は、こうして蒐集を続けているのだろうか。
+monogatari-10-ch020.s015 　案外うまくいってしまうのが世の中でもある。
+monogatari-10-ch020.s016 　彼女の考え方が正しいからこそ。
+monogatari-10-ch020.s017 　彼女は私の左腕も──コレクトしたのだろうか。
+monogatari-10-ch020.s018 　確かに、左腕が獣のそれから人のそれに戻ったことで──私は喜びに咽び泣いたものだけれども、それとこれとは話がまったく違う気がする。
+monogatari-10-ch020.s019 　でもそれも、違うと思いたいだけで、本当は同じことなのだろうか……。
+monogatari-10-ch020.s020 　実際、その『彼女』とやらが、沼地のおかげで救われことは確かなのだ。
+monogatari-10-ch020.s021 沼地は何もしなかったと言うが、話を聞き、気を楽にしてやるだけで──十分に救ったとは言えるだろう。
+monogatari-10-ch020.s022 　だが、どうしても納得できない。
+monogatari-10-ch020.s023 　彼女が間違っているとは言えないけれど、だからと言って彼女のやりかたを正しいと認めることが、私にはどうしてもできない。
+monogatari-10-ch020.s024 　それに──「随分長い自分語りだったが……まだ、話は途中なんだよな、沼地選手」「ん？」
+monogatari-10-ch020.s025 　とぼけるように首を傾げる仕草に苛々させられるが、私はそこをぐっとこらえて、辛抱強く話を進める。
+monogatari-10-ch020.s026 「お前が不幸の蒐集を始めたきっかけはわかった。
+monogatari-10-ch020.s027 その動機もな。
+monogatari-10-ch020.s028 趣味と実益を兼ね、その上人助けまで兼ねた、立派な動機だ。
+monogatari-10-ch020.s029 惚れ惚れすると言ってもいいよ」「嫌味とはきみらしくないなあ」「だけどまだ半分だろう」
+monogatari-10-ch020.s030 　沼地の半畳を無視して、私は言う。
+Batch 2
+monogatari-10-ch020.s031 「お前が不幸だけではなく、『悪魔のパーツ』を蒐集するようになったきっかけを、まだ私は聞いていないぞ」「もちろん、それをこれから話すつもりさ。
+monogatari-10-ch020.s032 しかしその前にいったんハーフタイムを取って、一応きみに選択肢を与えておいたほうがいいんじゃないかと思ってね」「選択肢？」
+monogatari-10-ch020.s033 　その言い方と、喋り方がとにかく癇に障る。
+monogatari-10-ch020.s034 　だが一方で不思議だ──どうして私は、沼地のことをこんなに腹立たしく感じるのだろう。
+monogatari-10-ch020.s035 　そして腹立たしく思いながらも。
+monogatari-10-ch020.s036 　更に関わろうと思うのだろう。
+monogatari-10-ch020.s037 　彼女が私にとって──いったいなんだと言うのだ。
+monogatari-10-ch020.s038 母から受け継いだ猿の左手を、まさか取り返したいというわけでもないだろうに。
+monogatari-10-ch020.s039 　貝木に言われるまでもなく、折角現れた回収業者に、渡してしまえばそれでいいはずじゃないか。
+monogatari-10-ch020.s040 　突然降り落ちた幸福に納得がいかないというだけの理由で──沼地の内面に入り込むことが、果たして許されるのだろうか。
+monogatari-10-ch020.s041 「……選択肢というのは、どういう意味だ？
+monogatari-10-ch020.s042 　またぞろ、イージー、ノーマル、ハードか？
+monogatari-10-ch020.s043  話し方を選べとでもいうのか？」
+monogatari-10-ch020.s044 「違う違う、この場合はそんな洒落の利いたものじゃない。
+monogatari-10-ch020.s045 単純に、この先を聞くか聞かないかの二者択一さ」
+monogatari-10-ch020.s046 　沼地は私の苛立ちなどどこ吹く風で、あくまでも自分のペースで話を続ける。
+monogatari-10-ch020.s047 　のんびりと。
+monogatari-10-ch020.s048 　しかし、その口調を聞いていると──どうしても、自分の忍耐力が試されているような気がしてしまうのだ。
+monogatari-10-ch020.s049 　いや、忍耐力というより単純な体力かもしれない。
+monogatari-10-ch020.s050 　話していて疲れる。
+monogatari-10-ch020.s051 　消耗していく自分を感じる──もちろん、そういう意味での、この先を聞くか聞かないかの二者択一ではないのだろう。
+monogatari-10-ch020.s052 　実際、沼地は言う。
+monogatari-10-ch020.s053 「この先は本当に悪魔の話だ。
+monogatari-10-ch020.s054 知らずに済むなら知らずにいたほうがいいんじゃないかとも思うんだ。
+monogatari-10-ch020.s055 きみも普通の生活に戻りやすい。
+monogatari-10-ch020.s056 なんかそうだ、友達作ったり恋したり、本読んだり携帯いじったりしてればいいと思うんだ」「……いい加減にしろ、沼地。
+monogatari-10-ch020.s057 私が選ぶんじゃない、お前が選ぶんだよ。
+monogatari-10-ch020.s058 私にすべてを話すか、それともその悪魔の手を返すか、お前のほうこそ二者択一だ」「おお、怖い怖い」
+monogatari-10-ch020.s059 　脅すような調子さえ帯びてしまった私の台詞に、沼地はぶるぶる震えるような演技をする。
+monogatari-10-ch020.s060 　意外とリアクションの取れる女だったようだ。

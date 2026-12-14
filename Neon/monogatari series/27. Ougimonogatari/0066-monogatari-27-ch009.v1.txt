@@ -1,0 +1,90 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「本人の意志は関係ない。
+「逆らえないし抗えない。
+「抵抗できない。
+「婚姻相手は選べても、親兄弟は選べない。
+「なんて言うと、究極的には『産んでくれなんて頼んでいない』という、幼稚な喧嘩文句に辿り着いてしまいかねないかしら──でも、私、これ、言ったことあるのよね。
+「うん。
+「それだって、私は謝らないんだけれど。
+「謝らないことを、後ろめたくは思っているかしら──今となっては、もう謝罪できないことを、謝ってもいい」
+Batch 1
+monogatari-27-ch009.s001 「ああ、他に何があると言うのと言ったものの、他にもあったわね、たくさん。
+monogatari-27-ch009.s002 無数に、無量大数に。
+monogatari-27-ch009.s003 私の罪は、いやさ、大罪は。
+monogatari-27-ch009.s004 ホッチキスでほっぺたを綴じる前には、あろうことかカッターナイフを口腔内に突っ込んだし、のみならず、言葉の暴力も振るったわ。
+monogatari-27-ch009.s005 私を心配してくれていた阿良々木くんのことを、クズだゴミだ生き恥を晒す生きた屍だと、言い募っていたわ」「生き恥をさらす生きた屍は、今、初めて言われたぞ……」「ほらね、罪深いのよ。
+monogatari-27-ch009.s006 許されないわ」
+monogatari-27-ch009.s007 　弱含みの突っ込みなどに、戦場ヶ原ひたぎは怯まなかった。
+monogatari-27-ch009.s008 堰を切ったかのように、犯した『罪』を暴露し続ける。
+monogatari-27-ch009.s009 「そうそう、阿良々木くんを拉致監禁したこともあったわね。
+monogatari-27-ch009.s010 なんてことを、たとえ阿良々木くんが許してくれても、私が私を許せないわ。
+monogatari-27-ch009.s011 神原が阿良々木くんのストーカーと化したのも、本を正せば私のせい。
+monogatari-27-ch009.s012 阿良々木くんが千石さんに殺されそうになったことだってそう。
+monogatari-27-ch009.s013 私と付き合ってさえいなければ、今頃阿良々木くんは、可愛いだけの女子中学生と、よろしくやっていたはずなのよ」
+monogatari-27-ch009.s014 よろしくやっていたその未来は、今となっては、誰にとってもよろしくない未来であるように思えるし、ホッチキスやカッターナイフ、罵詈雑言や拉致監禁はともかくとして、千石のことまでひたぎが背負うのは、明らかに間違っている。
+monogatari-27-ch009.s015 事実誤認だ。
+monogatari-27-ch009.s016 　あれはむしろ、僕を守るために……。
+monogatari-27-ch009.s017 「高校に内緒で自動車免許を取得したことも、阿良々木くんを事後従犯にしてしまったし……」「え？
+monogatari-27-ch009.s018 　それも？」
+monogatari-27-ch009.s019 　なんでもかんでもじゃん。
+monogatari-27-ch009.s020 「だって、あのとき阿良々木くん、すごく怒っていたじゃないの。
+monogatari-27-ch009.s021 なのに私はそんな無私の忠告を無視して耳を貸さず、阿良々木くんをあっちこっちに連行して……、広い意味では、あれも拉致監禁よ。
+monogatari-27-ch009.s022 再犯じゃない。
+monogatari-27-ch009.s023 阿良々木くんを車中に閉じ込め、シートベルトで拘束して、連れ回したのだわ」「…………」
+monogatari-27-ch009.s024 やっぱりこいつはふざけているのだろうかという疑いが、再び脳裏をよぎってくるが、しかし、彼女の面持ちは真剣そのものである。
+monogatari-27-ch009.s025 真剣を通り越して、深刻と言ってしまってもいいかもしれない。
+monogatari-27-ch009.s026 　彼女ではなく、もはや元カノなのかもしれないけれど……、待て待て、落ち着いて考えよう。
+monogatari-27-ch009.s027 頭を働かせよう。
+monogatari-27-ch009.s028 どこかにお屠蘇気分が残っていて、まだしっかり現実に向き合えていない……、お年玉でテンションが浮わついているというのも、晴れ着姿のひたぎに、ともすると目を奪われるというのもあって、考えがまとまらない。
+monogatari-27-ch009.s029 なんだって？
+monogatari-27-ch009.s030 そんな昔のことを、今更、謝っているのか？
+Batch 2
+monogatari-27-ch009.s031 　罪ではなく大罪だみたいに言っていたけれど、それを言うなら、昔どころか大昔じゃないか。
+monogatari-27-ch009.s032 「だって、十五年も前のことだぜ？」
+monogatari-27-ch009.s033 「十五年？
+monogatari-27-ch009.s034 　一年半では？」
+monogatari-27-ch009.s035 「ああ……、そうだな、一年半だな」
+monogatari-27-ch009.s036 だから、正確には一年八ヵ月前になるけれど……、いずれにしても、とっくに済んだ話であって、とっくに終わった物語であって、今更それを蒸し返すのかという感想しかない。
+monogatari-27-ch009.s037 「だって、蟹の件が片付いた後、ちゃんとお前は謝っていたし……、それを今になってなんて、どんな蟹行カノンだよ」「一度謝ればそれで済むという問題じゃないわ。
+monogatari-27-ch009.s038 いえ、あんな口頭での謝罪は、謝罪でさえないわ。
+monogatari-27-ch009.s039 あのとき、阿良々木くんは、雰囲気に流されて許した振りをしただけなのよ」
+monogatari-27-ch009.s040 　だけなのよと、断定されても。
+monogatari-27-ch009.s041 　阿良々木くんが許してくれても私が私を許せないとも言っていたが、もう許すとか許さないとか、そういうレベルの話題じゃないくらいの過去エピソードである。
+monogatari-27-ch009.s042 蟹シューマイかよ。
+monogatari-27-ch009.s043 「そもそもあのホッチキスの一撃なんて、僕の吸血鬼体質で、すぐに治ったわけで……」「でも、心の傷は、未だに癒えていないのでしょう？
+monogatari-27-ch009.s044 　阿良々木くんがホッチキスで紙束を綴じようとするときに、手が震えているのを、私が見逃しているとでも思って？」
+monogatari-27-ch009.s045 それは単に、不器用な僕の慎重な手つきなだけでは……。
+monogatari-27-ch009.s046 微に入り細を穿ち謝ってくるこの感じ、なんだか怖くなってきた。
+monogatari-27-ch009.s047 絶えず罵詈雑言を浴びていた頃のほうが、まだしもいくらか心穏やかだったくらいである。
+monogatari-27-ch009.s048 状況改善の糸口がつかめず、黙りこくってしまった僕に、「これまで細大漏らさず阿良々木くんを傷つけ続けてきた、私のような罪人に、阿良々木くんに愛してもらう資格なんてなかったのよ。
+monogatari-27-ch009.s049 阿良々木くんには、もっとイノセントな女の子が相応しいわ。
+monogatari-27-ch009.s050 老倉さんや翼ちゃんのように」
+monogatari-27-ch009.s051 と言う。
+monogatari-27-ch009.s052 「あのふたりだって、そういう観点ではお前と大差ないと思うぞ……」
+monogatari-27-ch009.s053 ホワイト羽川もイノセントとは言えない。
+monogatari-27-ch009.s054 老倉に至っては、未だに僕に嚙みついてくる。
+monogatari-27-ch009.s055 リアルに。
+monogatari-27-ch009.s056 見せようか？
+monogatari-27-ch009.s057 　奴の歯形を。
+monogatari-27-ch009.s058 ちなみに首筋には、吸血鬼の嚙み痕のある僕である。
+monogatari-27-ch009.s059 迷子にもよく嚙まれるし……、嚙まれてばっかりだな、僕。
+monogatari-27-ch009.s060 「では、その老倉さんに、これからは優しくしてあげて頂戴。
+Batch 3
+monogatari-27-ch009.s061 私はもう大丈夫だから。
+monogatari-27-ch009.s062 老倉さんにもそうメールしておくわ」「やめて？」
+monogatari-27-ch009.s063 一度目に別れたときと、ぜんぜん違うことを言っている……、窮地に陥った老倉に宿を貸したことを、決して許そうとしなかったあのときの言説は、どこに旅立ってしまったのだ。
+monogatari-27-ch009.s064 マジで成長したのか？
+monogatari-27-ch009.s065 　大人の女に。
+monogatari-27-ch009.s066 それが大人になると言うことなのか？
+monogatari-27-ch009.s067 「初詣には老倉さんと行ってあげて」「地獄の一丁目に住んでいるあの女が、神頼みなんてするわけないだろう……」
+monogatari-27-ch009.s068 その一丁目に、僕も今は住んでいるわけだが、しかしことは、それで済みそうもない範疇に移行している……、引っ越したのは、僕ではなく、彼女の心だった。
+monogatari-27-ch009.s069 だがその変心は、異変だった。
+monogatari-27-ch009.s070 「私はもう大丈夫だから」
+monogatari-27-ch009.s071 かつて蟹に挟まれた少女、戦場ヶ原ひたぎは、まとめるように、切り上げるように、そう言ったのだった。
+monogatari-27-ch009.s072 「今まで本当にごめんなさい。
+monogatari-27-ch009.s073 戦場ヶ原ひたぎは心より謝罪の意を表するわ。
+monogatari-27-ch009.s074 他の女の子と、幸せになってください」

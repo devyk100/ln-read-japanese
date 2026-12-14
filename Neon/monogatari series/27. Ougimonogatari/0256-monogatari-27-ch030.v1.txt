@@ -1,0 +1,27 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+高校生の僕が、ひたぎや老倉や、あるいは神原や千石や八九寺に対して、そこまで力になっていたわけじゃない。
+だから衰えたわけじゃない。
+年相応に、成長していないだけだ。
+進学はできても、進化はできない……、自分は自分だ。
+法律は、僕が僕であることまでは変えられない。
+四角四面な法律が記載された六法全書を、丸めて吞み込むような咀嚼音を背後に聞きながら、僕はナビに、日傘ちゃんから聞いていた落葉ちゃんの自宅の住所をぽちぽち入力する。
+道を誤れ。
+挫折した少女の悲嘆をぎゅっと濃縮したような、そんな微笑ましい願いにさえ、今宵の僕は応じてあげることができないのだった。
+Batch 1
+monogatari-27-ch030.s001 「長い話になったわね。
+monogatari-27-ch030.s002 「いろいろ説教めいたことも、釈明めいたことも言ったけれど、あれもこれも、それもどれも、すべて昔の話でしかないのよ──謝るのが嫌いで、人に頭を下げることを屈辱的に感じていた私なんて、実のところ、もういない。
+monogatari-27-ch030.s003 「妖魔令だっけ？
+monogatari-27-ch030.s004 「たとえそんな怪異がいてもいなくても、いつかは私は、暦に謝っていたんだと思うわよ──怪異現象は所詮はきっかけに過ぎなかったっていう、その程度のことじゃない？
+monogatari-27-ch030.s005 「病弱だったロリ時代の私も、陸上部で幅を利かせていた中学時代の私も、深窓の令嬢だった高校一・二年生の私も、更生した高校三年生の私も、結局は私でしかないのだから。
+monogatari-27-ch030.s006 「私が私であることは変えられない。
+monogatari-27-ch030.s007 「大学生になった今の私なら、蟹さんではなく、お母さんに謝れるのかもしれないとさえ思うけれど、そんな感傷を、四年後、社会人になった私は、きっと恥ずかしく思い、のたうち回って、なかったことにしたがるのかもしれないわ。
+monogatari-27-ch030.s008 「そういう黒歴史みたいな話は、仲良しの斧乃木余接さんとやらとするんだっけ？
+monogatari-27-ch030.s009 「それとも──表裏一体の忍野扇さんかしら。
+monogatari-27-ch030.s010 「黒ではなく、闇ならば。
+monogatari-27-ch030.s011 「では、くだらない別れ話はこれでしゃんしゃんとおしまいということで──てきぱきと、次の議題に移りましょうか。
+monogatari-27-ch030.s012 「こっちのほうが、私には本題だもの。
+monogatari-27-ch030.s013 「暦が育ちゃんのお隣に引っ越したってエピソード、私、聞いてなかったと思うんだけど……、私でよかったら、話、聞くわよ？」

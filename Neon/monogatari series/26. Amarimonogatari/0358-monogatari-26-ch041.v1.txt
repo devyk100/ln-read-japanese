@@ -1,0 +1,24 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「ほら、私は一度蛇切縄に呪われているわけだし、耐性がついていると思うんだよ。
+免疫って言うのかな」「お前、アナフィラキシーショックを知らないのか？」
+蜂で聞く奴ですけれど、蛇毒でもそういうの、あるんですかね？
+　蛇切縄の毒は、吸血鬼にも効果的でしたけれど……。
+「とにかく、死人が出る前に解決したいっていうのがクライアントの意向だから、お前はそれに従うんだ。
+お前自身の命を危険に晒すなんて、もってのほか」「はあい」
+では、サードアプローチを閃きましょうか。
+私はいったんスケッチブックの次のページをめくりました。
+Batch 1
+monogatari-26-ch041.s001 Ａ家（居住歴三年）
+monogatari-26-ch041.s002 父（アルファ）　母（発見者）娘
+monogatari-26-ch041.s003 首吊りに使用したのはタオル。
+monogatari-26-ch041.s004 Ｂ家（居住歴二ヵ月）
+monogatari-26-ch041.s005 彼氏（発見者）　彼女（ブラボー）
+monogatari-26-ch041.s006 首吊りに使用したのは電気コード。
+monogatari-26-ch041.s007 Ｃ家（居住歴三週間）
+monogatari-26-ch041.s008 父　母（チャーリー）
+monogatari-26-ch041.s009 息子（発見者）
+monogatari-26-ch041.s010 首吊りに使用したのは荒縄。

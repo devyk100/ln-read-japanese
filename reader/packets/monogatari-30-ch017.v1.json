@@ -1,0 +1,687 @@
+{
+  "id": "monogatari-30-ch017",
+  "version": 1,
+  "schema": 1,
+  "title": "017",
+  "source": "monogatari series/30. Ikusamonogatari.pdf",
+  "sha256": "751abaa3c82386265193a7d511884d9988d9eaa2055e95083ea4ad6ed488d057",
+  "pages": [
+    226
+  ],
+  "sentences": [
+    {
+      "id": "monogatari-30-ch017.s001",
+      "block": 1,
+      "writingMode": "vertical-rl",
+      "text": "地獄のような春休み、僕は死に物狂いで頑張ったから生き残れたのだと思っていた。",
+      "pages": [
+        226
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "地獄",
+          "start": 0,
+          "end": 2,
+          "id": "monogatari-30-ch017.s001.w01",
+          "candidates": [
+            {
+              "lemma": "地獄",
+              "reading": "ジゴク",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 2,
+          "end": 3,
+          "id": "monogatari-30-ch017.s001.w02",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "よう",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-30-ch017.s001.w03",
+          "candidates": [
+            {
+              "lemma": "よう",
+              "reading": "ヨウ",
+              "pos": "名詞,非自立,助動詞語幹,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "な",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-30-ch017.s001.w04",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ナ",
+              "pos": "助動詞,*,*,*",
+              "form": "体言接続"
+            }
+          ]
+        },
+        {
+          "surface": "春休み",
+          "start": 6,
+          "end": 9,
+          "id": "monogatari-30-ch017.s001.w05",
+          "candidates": [
+            {
+              "lemma": "春休み",
+              "reading": "ハルヤスミ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "surface": "僕",
+          "start": 10,
+          "end": 11,
+          "id": "monogatari-30-ch017.s001.w07",
+          "candidates": [
+            {
+              "lemma": "僕",
+              "reading": "ボク",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 11,
+          "end": 12,
+          "id": "monogatari-30-ch017.s001.w08",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "死に",
+          "start": 12,
+          "end": 14,
+          "id": "monogatari-30-ch017.s001.w09",
+          "candidates": [
+            {
+              "lemma": "死ぬ",
+              "reading": "シニ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "物狂い",
+          "start": 14,
+          "end": 17,
+          "id": "monogatari-30-ch017.s001.w10",
+          "candidates": [
+            {
+              "lemma": "物狂い",
+              "reading": "モノグルイ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 17,
+          "end": 18,
+          "id": "monogatari-30-ch017.s001.w11",
+          "candidates": [
+            {
+              "lemma": "で",
+              "reading": "デ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "頑張っ",
+          "start": 18,
+          "end": 21,
+          "id": "monogatari-30-ch017.s001.w12",
+          "candidates": [
+            {
+              "lemma": "頑張る",
+              "reading": "ガンバッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 21,
+          "end": 22,
+          "id": "monogatari-30-ch017.s001.w13",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 22,
+          "end": 24,
+          "id": "monogatari-30-ch017.s001.w14",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "生き残れ",
+          "start": 24,
+          "end": 28,
+          "id": "monogatari-30-ch017.s001.w15",
+          "candidates": [
+            {
+              "lemma": "生き残れる",
+              "reading": "イキノコレ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 28,
+          "end": 29,
+          "id": "monogatari-30-ch017.s001.w16",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 29,
+          "end": 30,
+          "id": "monogatari-30-ch017.s001.w17",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "だ",
+          "start": 30,
+          "end": 31,
+          "id": "monogatari-30-ch017.s001.w18",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "ダ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "と",
+          "start": 31,
+          "end": 32,
+          "id": "monogatari-30-ch017.s001.w19",
+          "candidates": [
+            {
+              "lemma": "と",
+              "reading": "ト",
+              "pos": "助詞,格助詞,引用,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "思っ",
+          "start": 32,
+          "end": 34,
+          "id": "monogatari-30-ch017.s001.w20",
+          "candidates": [
+            {
+              "lemma": "思う",
+              "reading": "オモッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "start": 34,
+          "end": 35,
+          "id": "monogatari-30-ch017.s001.w21",
+          "candidates": [
+            {
+              "lemma": "て",
+              "reading": "テ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "start": 35,
+          "end": 36,
+          "id": "monogatari-30-ch017.s001.w22",
+          "candidates": [
+            {
+              "lemma": "いる",
+              "reading": "イ",
+              "pos": "動詞,非自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 36,
+          "end": 37,
+          "id": "monogatari-30-ch017.s001.w23",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 37,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "monogatari-30-ch017.s002",
+      "block": 1,
+      "writingMode": "vertical-rl",
+      "text": "しかし僕達が朝ご飯に作ったピッツァの材料は、頑張らなかったから食べられたわけではない。",
+      "pages": [
+        226
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "しかし",
+          "start": 0,
+          "end": 3,
+          "id": "monogatari-30-ch017.s002.w01",
+          "candidates": [
+            {
+              "lemma": "しかし",
+              "reading": "シカシ",
+              "pos": "接続詞,*,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "僕達",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-30-ch017.s002.w02",
+          "candidates": [
+            {
+              "lemma": "僕達",
+              "reading": "ボクタチ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "が",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-30-ch017.s002.w03",
+          "candidates": [
+            {
+              "lemma": "が",
+              "reading": "ガ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "朝",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-30-ch017.s002.w04",
+          "candidates": [
+            {
+              "lemma": "朝",
+              "reading": "アサ",
+              "pos": "名詞,副詞可能,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ご飯",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-30-ch017.s002.w05",
+          "candidates": [
+            {
+              "lemma": "ご飯",
+              "reading": "ゴハン",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-30-ch017.s002.w06",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "作っ",
+          "start": 10,
+          "end": 12,
+          "id": "monogatari-30-ch017.s002.w07",
+          "candidates": [
+            {
+              "lemma": "作る",
+              "reading": "ツクッ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 12,
+          "end": 13,
+          "id": "monogatari-30-ch017.s002.w08",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "ピッツァ",
+          "start": 13,
+          "end": 17,
+          "id": "monogatari-30-ch017.s002.w09",
+          "candidates": [
+            {
+              "lemma": "ピッツァ",
+              "reading": "ピッツァ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 17,
+          "end": 18,
+          "id": "monogatari-30-ch017.s002.w10",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "助詞,連体化,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "材料",
+          "start": 18,
+          "end": 20,
+          "id": "monogatari-30-ch017.s002.w11",
+          "candidates": [
+            {
+              "lemma": "材料",
+              "reading": "ザイリョウ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 20,
+          "end": 21,
+          "id": "monogatari-30-ch017.s002.w12",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "、",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "surface": "頑張ら",
+          "start": 22,
+          "end": 25,
+          "id": "monogatari-30-ch017.s002.w14",
+          "candidates": [
+            {
+              "lemma": "頑張る",
+              "reading": "ガンバラ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "なかっ",
+          "start": 25,
+          "end": 28,
+          "id": "monogatari-30-ch017.s002.w15",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナカッ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用タ接続"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 28,
+          "end": 29,
+          "id": "monogatari-30-ch017.s002.w16",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "から",
+          "start": 29,
+          "end": 31,
+          "id": "monogatari-30-ch017.s002.w17",
+          "candidates": [
+            {
+              "lemma": "から",
+              "reading": "カラ",
+              "pos": "助詞,接続助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "食べ",
+          "start": 31,
+          "end": 33,
+          "id": "monogatari-30-ch017.s002.w18",
+          "candidates": [
+            {
+              "lemma": "食べる",
+              "reading": "タベ",
+              "pos": "動詞,自立,*,*",
+              "form": "未然形"
+            }
+          ]
+        },
+        {
+          "surface": "られ",
+          "start": 33,
+          "end": 35,
+          "id": "monogatari-30-ch017.s002.w19",
+          "candidates": [
+            {
+              "lemma": "られる",
+              "reading": "ラレ",
+              "pos": "動詞,接尾,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 35,
+          "end": 36,
+          "id": "monogatari-30-ch017.s002.w20",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "わけ",
+          "start": 36,
+          "end": 38,
+          "id": "monogatari-30-ch017.s002.w21",
+          "candidates": [
+            {
+              "lemma": "わけ",
+              "reading": "ワケ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "start": 38,
+          "end": 39,
+          "id": "monogatari-30-ch017.s002.w22",
+          "candidates": [
+            {
+              "lemma": "だ",
+              "reading": "デ",
+              "pos": "助動詞,*,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 39,
+          "end": 40,
+          "id": "monogatari-30-ch017.s002.w23",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ない",
+          "start": 40,
+          "end": 42,
+          "id": "monogatari-30-ch017.s002.w24",
+          "candidates": [
+            {
+              "lemma": "ない",
+              "reading": "ナイ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 42,
+          "end": 43
+        }
+      ]
+    }
+  ]
+}

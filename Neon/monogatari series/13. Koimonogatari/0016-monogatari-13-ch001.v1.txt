@@ -1,0 +1,57 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-13-ch001.s001 ００１
+monogatari-13-ch001.s002 　戦場ヶ原ひたぎの語りで物語が幕を開けると思ってこの本を開いた読者諸君、お前達はひとり残らず騙された。
+monogatari-13-ch001.s003 この件からお前達が得るべき教訓は、本に書いてある文章なんてすべてがペテンだということだ。
+monogatari-13-ch001.s004 　何も小説に限ったことではない。
+monogatari-13-ch001.s005 　紙に書かれた文字は総じて嘘だ。
+monogatari-13-ch001.s006 　ノンフィクションと帯で謳っていようと、ドキュメントだのレポートだのルポだの銘打っていようと、すべてが嘘だ。
+monogatari-13-ch001.s007 　嘘以外の何であるものか。
+monogatari-13-ch001.s008 　営業文句を鵜呑みにするな。
+monogatari-13-ch001.s009 　俺に言わせれば本など、文章など、言葉など、信じるほうがどうかしている──ここで言う俺とは、つまり俺、詐欺師の貝木泥舟ということになるが、それだって真実だとは限らない。
+monogatari-13-ch001.s010 　もっとも、疑うべきものを信じようという、人間の人間らしい気持ちが、俺にはまったく、毛ほども理解できないわけではないのである──俺はその気持ちとやらにつけ込むことを生業にしているのだから。
+monogatari-13-ch001.s011 　人は真実を知りたがる。
+monogatari-13-ch001.s012 　あるいは、自分の知っているものを真実だと思いたがる──つまり真実が何かなどは、二の次なのだ。
+monogatari-13-ch001.s013 最近の話だが、アインシュタイン博士の相対性理論によって保証されていた『質量を持つ物質は光速を超えることがない』という、まあ圧倒的な『真実』が崩れ去った。
+monogatari-13-ch001.s014 　ニュートリノなる、恐らくは善良なる市民の大半は知らなかったであろう物質は、光速よりもほんの少しだけ、十億分の一秒だか百億分の一秒だか速いという『事実』が公表されたのだ──その驚くべき『事実』に、その恐るべき『事実』に、多くの者は、パニックに陥ったという。
+monogatari-13-ch001.s015 　しかし俺に言わせれば、どうしてアインシュタイン博士の提唱する相対性理論を、今まで、そしてそこまで信じることができていたのかが謎であり、底抜けに興味深い点だ──もちろん俺も、浅学非才の身である俺も、相対性理論を一行だって理解しているわけではないが、それこそ善良なる市民の大半は、ニュートリノと同じくらい、相対性理論を知らないはずだ。
+monogatari-13-ch001.s016 　なのにどうして、『質量を持つ物質は光速を超えることがない』という法則を頭から、あたかも『真実』のように思い込めていたのか──それは多分、疑うことが面倒だからだ。
+monogatari-13-ch001.s017 　疑うことが。
+monogatari-13-ch001.s018 　ストレスだからだ。
+monogatari-13-ch001.s019 『光より速い物質があるかもしれない』なんて、瑣末なことを疑いながら日々を過ごすことは、ストレスになる──人間はストレスに弱い。
+monogatari-13-ch001.s020 　要するに疑わない、信じるというより、人は『疑いたくない』のだ──自分の過ごしている世界が、周囲が、信用するに足る、安心するに足るものだと信じたい。
+monogatari-13-ch001.s021 　安心したい。
+monogatari-13-ch001.s022 　だから疑心暗鬼に陥らずに、信じる。
+monogatari-13-ch001.s023 　疑うくらいなら騙されるほうがいいと、馬鹿馬鹿しいことに、そして不思議なことに、多くの者が考えているのだ。
+monogatari-13-ch001.s024 　俺のような人間にとっては過ごしやすいことこの上ない社会である。
+monogatari-13-ch001.s025 いや、社会ではなく、システムの問題でもなく、あくまでも人か。
+monogatari-13-ch001.s026 　人の話か。
+monogatari-13-ch001.s027 　人を信じるのも、理論を信じるのも、そして妖怪変化──怪異を信じるのも、やはり人の性なのだから。
+monogatari-13-ch001.s028 　世界が社会がどう変わろうと、人は変わらない。
+monogatari-13-ch001.s029 　人は人。
+monogatari-13-ch001.s030 　人間は人間。
+Batch 2
+monogatari-13-ch001.s031 　変わらないし、変われない。
+monogatari-13-ch001.s032 　だからもし、安易に、この物語が戦場ヶ原の一人語りから始まると思っていたのならば、俺はその点において、諸君に猛省を促す。
+monogatari-13-ch001.s033 　抜け抜けと促す。
+monogatari-13-ch001.s034 　損したくなければ、疑え。
+monogatari-13-ch001.s035 損して得とれという言葉を、疑え。
+monogatari-13-ch001.s036 　真実を知りたければまず嘘を知れ。
+monogatari-13-ch001.s037 　それで精神を病んでもいいではないか。
+monogatari-13-ch001.s038 　当然、光より速いニュートリノの存在だって疑い尽くすべきだし、この俺が、本当に詐欺師、貝木泥舟なのかどうかも、やっぱり疑うべきだ。
+monogatari-13-ch001.s039 　案外俺は、貝木泥舟の振りをした戦場ヶ原ひたぎかもしれないぞ──男もすなる日記というものを女のわたしも、なんて出だしから始まる日記文学を記した男が、千百年くらい前にいたはずだ。
+monogatari-13-ch001.s040 　しかもそれも嘘かもしれない。
+monogatari-13-ch001.s041 　だからもし、騙されたことに短腹を起こして本を閉じていない、根気強い読者がもしいるのなら、その根性に敬意を表して、冒頭における通例の自己紹介に代えて、俺は忠告をする。
+monogatari-13-ch001.s042 　粛々と忠告をする。
+monogatari-13-ch001.s043 　覚悟をしろ、と。
+monogatari-13-ch001.s044 　覚悟を決めろ、と。
+monogatari-13-ch001.s045 　俺は同じ嘘つき、同じ詐欺師とは言っても、気弱で根暗な戯言遣いや、女装趣味の陰湿な中学生とは違って、物語を語る上での最低限のフェアプレイという奴さえ、守る気は更々ない。
+monogatari-13-ch001.s046 　卑怯千万ライアーマン精神にのっとりアンフェアに語ることを誓う。
+monogatari-13-ch001.s047 　好きなように嘘をつくし、都合よく話をでっち上げるし、意味もなく真実を隠したり、真相を誤魔化したりする。
+monogatari-13-ch001.s048 　奴らが呼吸をするように嘘をつくのだとすれば、俺は皮膚呼吸をするように嘘をつく。
+monogatari-13-ch001.s049 　何が真実で、何が嘘なのか、気をつけながら、つまりは常に疑いながら、心に鬼を飼いながら、読むことをお勧めする──もっともその時点で、俺の罠に嵌っているのかもしれないと、付け加えておくことを忘れる俺でもないが。
+monogatari-13-ch001.s050 　ではでは。

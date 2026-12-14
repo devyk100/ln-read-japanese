@@ -1,0 +1,39 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　言えないことが多過ぎるがゆえにかなりざっくりした質問になってしまったが、変わり果てているとは言ってもさすがは老倉、左右が逆とか、そんな通り一遍の答は返してこなかった。
+「鏡は決して、像を正確に映さないって話があったかな、そう言えば──」
+　眠そうな口調で、老倉は言った。
+「──ほら、鏡って光のいわゆる反射だけれど、光を全部反射するのは無理だから。
+一般的な鏡で、反射率が八十パーセントくらいなんだっけ？
+ いくらかはどうしても、鏡面が吸着しちゃうのよね。
+だから──鏡像は、現物よりも、ぼやけて見える」「…………」「私達は鏡で自分の姿を認識するけれども、でも、ぼんやりとしか見ることはできない……、ぼんやりとしか知ることができない。
+輪郭がぼやけて、正確さに、欠ける……」
+Batch 1
+monogatari-19-ch014.s001 ……
+monogatari-19-ch014.s002 　興味深い話だったので、もっと聞きたかったけれど、しかしその辺で老倉は眠ってしまったようだった。
+monogatari-19-ch014.s003 　鏡は像を精密には反映しない。
+monogatari-19-ch014.s004 　その情報は解決の糸口になるかもしれなかったし、ならないかもしれなかった──ボロを出したくないのであれば、ただ単に迂闊な質問だったかもしれない。
+monogatari-19-ch014.s005 　しかし、限界を感じているというのもある……、八九寺おねーさんやクチナワさんという神頼みも、行き過ぎるとまずいという気もするし、この際、明日は老倉と一緒に、神原家を訪ねるとか……、いや、それはやっぱりまずいか。
+monogatari-19-ch014.s006 　相棒を探せ。
+monogatari-19-ch014.s007 　ブラック羽川はそう言っていた──だけどそのパートナーが、この世界にはいないのだ。
+monogatari-19-ch014.s008 ……
+monogatari-19-ch014.s009 　こういう状況で、何も考えずに、相手の迷惑さえ考えずに頼れる相手は、結局僕にとってはあいつしかいないんだと、改めてそんなことを感じているうちに、ほどなく、僕も眠りについた。
+monogatari-19-ch014.s010 　僕はもう忘れていて、思い出すことはできないのだろうけれど、小学生の頃、一時期阿良々木家に預けられていたという老倉と、ひょっとするとこんな風に穏やかに寝たこともあったのかもしれないと──そんな夢みたいなことを思いながら。
+monogatari-19-ch014.s011 ０１６
+monogatari-19-ch014.s012 　すぐ起こされた。
+monogatari-19-ch014.s013 　寝入った瞬間を狙い澄ましたかのように。
+monogatari-19-ch014.s014 　一瞬寝たんだか起きたんだか、夢かうつつか、何がなんだかわけがわからなくなるあれだが、しかし今回は、一瞬が過ぎ、目がさえたあとでもわけがわからなかった。
+monogatari-19-ch014.s015 「しー」
+monogatari-19-ch014.s016 　と、口の前でひとさし指を立てて、電気をつけないまま、ベッド脇に立っていたのは、誰あろう、目下行方が知れなくなっていた式神童女・斧乃木余接だった。
+monogatari-19-ch014.s017 　斧乃木ちゃん。
+monogatari-19-ch014.s018 　いや、それだけだったら、ここまで混乱はしなかっただろう──このくらいの奇行（そして嫌がらせ）は、普通にする子だ。
+monogatari-19-ch014.s019 出かけていたのが無事に帰ってきたようでよかったよかったと、思うくらいの余裕も、普段だったらすぐに生まれたかもしれない──けれど。
+monogatari-19-ch014.s020 　そうならなかったのは、「鬼のお兄ちゃん、こっそり、音を立てずに起きて。
+monogatari-19-ch014.s021 育のお姉ちゃんを起こさないように。
+monogatari-19-ch014.s022 出かけられるよう、着替えて」
+monogatari-19-ch014.s023 　という斧乃木ちゃんの口調が、抑揚なく、感情もない、棒読みで発せられたからだ──電気の消された暗い部屋の中でもはっきりわかるほどに、無表情で口にされたからだ。
+monogatari-19-ch014.s024 　無表情、無感情、棒読み、棒立ち。
+monogatari-19-ch014.s025 　服装こそ例のパンツルックのままだけれども、それはまごうことなく、僕のよく知る斧乃木余接のありかただった。

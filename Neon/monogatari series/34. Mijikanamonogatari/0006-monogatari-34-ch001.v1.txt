@@ -1,0 +1,26 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-34-ch001.s001 本書に収録されているうちの三十三編は『ひたぎクラブ』から始まる一連の小説群、『物語シリーズ』をアニメ化していただいていた頃に、関連して各所に執筆させてもらった掌編である、通称『短々編』です。
+monogatari-34-ch001.s002 本編よりも更に、個々のキャラクター同士のちょっとした対話やちょっとした出来事に重きを置いた、軽妙なやりとりと言ったところでしょうか。
+monogatari-34-ch001.s003 二〇一八年、『続・終物語』で一度完結を迎えたアニメ物語シリーズが、このたび、オフ＆モンスターシーズンという形で再始動の運びになりましたので、これを機会に、モンスターシーズンの第一弾である『忍物語』の前日譚とも言える一編『まよいウェルカム』までを、このような形にまとめて、お届けさせていただきます。
+monogatari-34-ch001.s004 最初に書いた『ひたぎブッフェ』は、もう十五年近く前のショートショートになりますので、懐かしいを通り越してもはや新鮮ですらあります。
+monogatari-34-ch001.s005 まとめるにあたって作中の時系列順に並べ変えてみようかとか、キャラクター別に並べ変えてみようかとか、色々考えたものの、基本的にそのまま執筆順で収録させてもらいました。
+monogatari-34-ch001.s006 内容もほぼ当時の通りな感じです。
+monogatari-34-ch001.s007 発表時の情勢みたいなものを感じずにはいられませんが、時の流れを読めるのも小説なのでしょう。
+monogatari-34-ch001.s008 あるいは、アニメ物語シリーズと、原作小説の間にあるような世界観で書き続けてきた歩みが見られると言って言えなくはないのかもしれません。
+monogatari-34-ch001.s009 よければ巻末の初出一覧と照らし合わせながらお楽しみください。
+monogatari-34-ch001.s010 ちなみに短々編はその後も、漫画『化物語』（全二十二巻！）
+monogatari-34-ch001.s011 の特装版において書かせていただいておりますし、今後もなんらかの形で書き続けていけたらと思っております。
+monogatari-34-ch001.s012 本書にも『よつぎスノードーム』『おうぎロードムービー』『そだちペナルティ』『しのぶトゥナイト』と、初心に返った四編を収録していただきました。
+monogatari-34-ch001.s013 それぞれ、直江津高校在学中の阿良々木くん、卒業直後の阿良々木くん、曲直瀬大学在学中の阿良々木くん、社会人になった阿良々木くんと言った感覚です。
+monogatari-34-ch001.s014 また、『なでこパスト』『しのぶフューチャー』は、オフ＆モンスターシーズンのＥＤテーマ曲を製作していただくにあたって書き下ろした二編です。
+monogatari-34-ch001.s015 そのことだけでも感謝と感激は尽きないのですが、この二編の執筆がきっかけとなって本書を出版できたと言っても過言ではないので、感謝と感激は益々尽きません。
+monogatari-34-ch001.s016 表紙の斧乃木余接もまた、この二編からイメージしてＶＯＦＡＮさんに描いていただきました。
+monogatari-34-ch001.s017 いつの間にか彼女もすっかり物語シリーズに欠かせないキャラクターになりましたね。
+monogatari-34-ch001.s018 ありがとうございました！
+monogatari-34-ch001.s019 　というわけで短々編を書き続けるためにも本編の次回作、ファミリーシーズン第二弾『接物語』を、執筆できればと思っています。
+monogatari-34-ch001.s020 主役は誰かな？

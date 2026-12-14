@@ -1,0 +1,24 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-15-ch001.s001 ００１
+monogatari-15-ch001.s002 　羽川翼と知り合い、彼女と同じクラスになったばかりの四月初旬頃、僕がどんな気持ちで学校に通っていたかと言えば、僕がどんな気持ちで通学路を、どんな気持ちで道を歩んでいたかと言えば、まあ、どんな気持ちでもなかったと言うしかない。
+monogatari-15-ch001.s003 　道を歩む気持ちを。
+monogatari-15-ch001.s004 　道を具体的なものだと思えていなかった。
+monogatari-15-ch001.s005 　学校に通う理由を具体的に見出せていなかった。
+monogatari-15-ch001.s006 　妹達に起こされて、学生服に着替えて、自転車に乗って、僕には分不相応な進学校である私立直江津高校に向かう──そんなルーチンを、ホームワークのごときルーチンワークを既に二年、僕は繰り返しているわけだけれど、しかし、そんな繰り返しにどんな意味があるのかを、どんな意味がないのかを、考えたこともなかった。
+monogatari-15-ch001.s007 　いや、考えても考えても、それはまるっきり答の出ない問題だから、とっくの昔に考えるのをやめたと言うべきかもしれない。
+monogatari-15-ch001.s008 　ただまあそれは、日本というこの国の、高校生という肩書きを持つ少年少女の大半がそうであり、そうであるはずで、何も僕が特別であるということにはなるまい──義務教育を終えて、必ずしも通う必要がない、つまりは少なくとも建前の上では、『自分の意志で通っている』はずの高校教育を受ける生活に、具体的どころか、抽象的な意味さえ茫洋として見出せていないというのが、おおよその少年少女の本音ではないだろうか。
+monogatari-15-ch001.s009 　極少数の、はっきりと地に足のついている、充実した高校生からすれば妖怪のごときアウトサイダーであるこの僕が、だから学校に向かうにあたって、毎日のように首を傾げているのも、きょとんとしているのも、しからばむべなるかなというものだ。
+monogatari-15-ch001.s010 　いや、別に不満があるわけではない。
+monogatari-15-ch001.s011 　迂闊にもそういうことを一旦思ってしまうと、心がちょっぴり不穏になるだけで、不満があるわけではない──もしも学校に通っていなければ、その分何かしたいことがあるかと言えばそんなことはないし、何かできることがあるかと言えばそんなこともないのだが。
+monogatari-15-ch001.s012 　僕なんか何もないのだが──何もない僕だからこそ。
+monogatari-15-ch001.s013 　高校生であることは。
+monogatari-15-ch001.s014 　学校という場所は。
+monogatari-15-ch001.s015 　僕を僕として保証してくれるのだ。
+monogatari-15-ch001.s016 　特に、取り立てて言うなら高校三年生の一学期が始まる、その直前の春休み──僕は地獄のような春休みを経験していたのだった。
+monogatari-15-ch001.s017 　自分が一介の高校生であることを忘れてしまいかねないような、もう二度と学校に通えなくなってしまいかねないような、地獄の底を見たのだった。
+monogatari-15-ch001.s018 　普通が一番幸せとか、平凡な日常こそが至上とか、そういうありふれた文言の正しさを、由緒正しさを、嫌というほど思い知ることになった、そんな春休みだった──だから、その保証は、

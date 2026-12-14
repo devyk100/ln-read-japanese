@@ -1,0 +1,30 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-23-ch001.s001 周防全歌が人魚になったのは、高校一年生の頃だという。
+monogatari-23-ch001.s002 本人いわく、『人魚ではなく半魚人』らしいけれど、まあ、ここは人魚で通しておこう。
+monogatari-23-ch001.s003 それらしくクトゥルフ神話を引用するより、清楚で凜とした雰囲気の彼女には、どちらかと言えばどちらかと言うまでもなく、そちらのほうが名称として相応しいと思うから。
+monogatari-23-ch001.s004 信号を無視して横断歩道を渡る小学生を避けようと急ハンドルを切った大型トラックに、歩行者専用道路を歩いているところを轢かれ、用水路に落下するという不運に見舞われた彼女は、全身を強く打って瀕死の重傷を負ったものの、霊験あらたかな『人魚の肉』を食べることで、一命を取り留めたのだそうだ。
+monogatari-23-ch001.s005 食べることで不死となった彼女と、食べられることで不死となった僕とでは、ある意味好対照ではあるけれど、しかしながら、その後の人生に大きな不具合をきたしたという意味では、まったく同じだった。
+monogatari-23-ch001.s006 何事も代償なしでは得られない。
+monogatari-23-ch001.s007 得ることは失うことでもあり、得たものを失うことはあっても、失ったものは戻ってこない。
+monogatari-23-ch001.s008 それが命や不死ともなると、尚更である。
+monogatari-23-ch001.s009 将来を嘱望される水泳選手だった彼女は、それ以来、泳げなくなった──事故の後遺症ではない。
+monogatari-23-ch001.s010 そちらは『人魚の肉』のおかげで傷ひとつ残らず、何の後遺症もなく回復した。
+monogatari-23-ch001.s011 用水路に落ちたことによる、精神的なトラウマでもない。
+monogatari-23-ch001.s012 トラウマを負うのは──むしろ事故後のことだった。
+monogatari-23-ch001.s013 　霊験あらたかな『人魚の肉』を食したことによる罰が当たったとでもいうのだろうか、それともこれも食中毒と言うべきだろうか、回復したのちの彼女は、水に浸かれば人魚に変身する身体となったのだ──『人魚に変身』と聞けば、なんだかロマンチックな響きもあるけれど、ここはまあ最後まで聞いて欲しい。
+monogatari-23-ch001.s014 要するにそれは、生命の進化を逆行するという意味だ。
+monogatari-23-ch001.s015 ジュースをこぼして肌が濡れれば鱗がにょきにょきと生えて、手を洗えば綺麗になりつつ鰭となり、お風呂に入れば両脚がびっちびっちと失われるという意味だ──肺呼吸さえ危うくなり、道端で窒息しかねないので、雨の日には外を出歩けないくらいである。
+monogatari-23-ch001.s016 死んだほうがマシ。
+monogatari-23-ch001.s017 何度もそう思ったそうだ──僕がそう思ったように。
+monogatari-23-ch001.s018 折り合いをつけるまで、相当時間がかかったと聞くが、しかしそれから十年を経て、そんな体質との付き合いかたもある程度見えてきた彼女は、今ではどうにか、「死ぬよりはマシ」
+monogatari-23-ch001.s019 と、そう思えるようになったそうだ。
+monogatari-23-ch001.s020 「あのとき、信号無視をしてた小学生のほうが轢かれていればよかったのにって、ようやく、考えなくなったからね──そのうち、『生きてるだけで幸せ』って、思えるようになりたいものだわ」
+monogatari-23-ch001.s021 ……なんにせよ、二十六歳の女性から、そんなプライベートでデリケートな思い出を聞き出すのに、さぞかし時間がかかったことだろうと思われるかもしれないけれど、ところがさにあらず、以上はすべて、初対面のときに聞いた話である。
+monogatari-23-ch001.s022 もちろん、お返しというわけではないけれど、こちらからも、高校二年生から高校三年生にわたる春休みに、僕がどのように吸血鬼に血を吸われ、僕がどのように吸血鬼の血を吸い返し、僕がどのように吸血鬼となったのか──なり損なったのか、それをおおむねのところ、つまびらかにしている。
+monogatari-23-ch001.s023 二十三歳の阿良々木暦が勤めることになったのは、そんなオープンな職場である。
+monogatari-23-ch001.s024 その名を直江津署風説課という。

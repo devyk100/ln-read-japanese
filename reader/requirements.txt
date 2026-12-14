@@ -1,0 +1,5 @@
+janome==0.5.2
+PyMuPDF==2.2
+fonttools==4.69.1
+playwright==1.65.3
+

@@ -1,0 +1,60 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「追ってこようが追ってこまいが、とにかく正体不明であることに変わりはない──とは言え、しかし臨戦態勢でい続けるのも難しい。
+「いずれは気を抜かねばならんかった。
+「ので、もう早めに抜いた。
+「だから適当と責めるな、その頃の儂はそういう性格じゃったのじゃから仕方あるまい──どうせいつかは抜く気なら、早めに抜いても変わらんと思ったのじゃよ。
+──「気を抜いていようと気を入れていようと、どうせやることは変わらんしなまあこういう経緯で、儂は日本を離れた。
+「そしてそのまま戻らなかった。
+「儂が次に日本に来るのは──半年前のことになる。
+そして儂はお前様に出会うことになる」
+Batch 1
+monogatari-12-ch019.s001 ０１９「…ん？
+monogatari-12-ch019.s002 　ちょっと待て」
+monogatari-12-ch019.s003 　僕は忍の語りに、いよいよ現れた『くらやみ』に、思わず聞き入ってしまったが、しかしそのしんみりとした空気を、止めざるを得なかった。
+monogatari-12-ch019.s004 　だって、大事な情報が欠けている。
+monogatari-12-ch019.s005 「初代怪異殺しはどうなったんだ？」
+monogatari-12-ch019.s006 「ん？
+monogatari-12-ch019.s007 　じゃから言ったじゃろう。
+monogatari-12-ch019.s008 儂と諸共に『くらやみ』に呑まれたよ──『怪異殺し』も『怪異生かし』も、抜く時間はなかった。
+monogatari-12-ch019.s009 儂は四分の三で済んだが、先に呑まれたあやつは四分の三どころでは済まんかったな──ほぼ全身、いかれたわい」「いかれたって……お前、それを黙って見てたのかよ」「厳密には見ておらんかった──気が付いたら現れた『くらやみ』は、気が付く前に儂らを呑みにかかっておったのじゃから」
+monogatari-12-ch019.s010 …………「」
+monogatari-12-ch019.s011 　まあ、その状況で、初代怪異殺しのことを気に掛けろというのは無茶な話か──大体、忍にはそうやって、僕の先代を庇わなければならない理由はなかったのだから。
+monogatari-12-ch019.s012 　その時点ではその男は、忍の眷属ですら、つまり僕の先代でさえない、ただの人間なのだから──ん？
+monogatari-12-ch019.s013 　いやいや、違う違う。
+monogatari-12-ch019.s014 そうじゃなくって。
+monogatari-12-ch019.s015 「おかしいだろ、忍。
+monogatari-12-ch019.s016 そこで『くらやみ』にそいつが呑まれてしまったっつーんなら、そこで話が終わっちゃうじゃないか。
+monogatari-12-ch019.s017 まさかお前、とぼけた語りをしているように見せて、実は巧みな叙述トリックを仕込んでいたのか？
+monogatari-12-ch019.s018  専門家集団のリーダーこそが僕の先代だと思わせておいて、そう誘導しておいて、実は、みたいな……」
+monogatari-12-ch019.s019 　だとすれば見直したぜ。
+monogatari-12-ch019.s020 　最近真っ当な叙述トリックを駆使する推理小説って、なくなってきたからな──つーか、それは無限の泉にも思われた叙述トリックも、さすがに使い尽くされたということかもしれないが。
+monogatari-12-ch019.s021 　だが、そこに今！
+monogatari-12-ch019.s022 　僕のパートナー、忍野忍が一石を投じたのか！
+monogatari-12-ch019.s023 「成仏トリック？
+monogatari-12-ch019.s024 　なんじゃそりゃ、知らんのう。
+monogatari-12-ch019.s025 えらく使う幅の狭そうな仕掛けじゃが」「…………」
+monogatari-12-ch019.s026 　そんなわけがなかった。
+monogatari-12-ch019.s027 「まあそんなわけでな、その女、いや男が、四年前、いや四百年前に、『くらやみ』を襲って──
+monogatari-12-ch019.s028 いや襲われて」「……叙述トリックっていうか、ただの言い間違いが仕込まれていたという落ちじゃねえだろうな」「いやいや、そうじゃなくっての。
+monogatari-12-ch019.s029 心配するな、そんな仕掛けもなければ間違いもない──今まで話して来た初代怪異殺しが、お前様の先代であり、儂にとっても先代の男であることは間違いがない──よく聞けよ。
+monogatari-12-ch019.s030 そやつが『くらやみ』に呑まれたのは、ほぼ全身と言ったはずじゃぞ、儂は」「言ったよ。
+Batch 2
+monogatari-12-ch019.s031 だから疑問を呈しているんだろうが。
+monogatari-12-ch019.s032 それじゃあ──」「ほぼ。
+monogatari-12-ch019.s033 つまり一部は残った」
+monogatari-12-ch019.s034 　忍はそう言って、自分の右腕の袖をまくるようにした──ノースリーブのワンピースなので、袖なんてもとよりないけれど。
+monogatari-12-ch019.s035 「右手首が残った」「ん？」
+monogatari-12-ch019.s036 　手首？
+monogatari-12-ch019.s037 「先にそやつのほうが呑まれたと言ったろう──そして呑まれる際に、そやつはまるで助けを求めるように、儂の手首をつかんだのじゃ。
+monogatari-12-ch019.s038 こんな風に、がちっと」
+monogatari-12-ch019.s039 　言って忍は、右手で僕の手をつかむ。
+monogatari-12-ch019.s040 　がっちりと、鍵をかけるように。
+monogatari-12-ch019.s041 ──「助けを求めるようにと言ったものの、実際は反射的な動作だったのじゃとは思う。
+monogatari-12-ch019.s042 そこに
+monogatari-12-ch019.s043 ──あったのが蔦なら蔦を、藁なら藁をつかんでおったじゃろう本能的な動作」「溺れるものは──って奴か」「うむ、じゃから責めるのも酷じゃ。
+monogatari-12-ch019.s044 そんなときこそ、腰の刀に手を伸ばすべきじゃないのか──と、責めるのも酷じゃ。
+monogatari-12-ch019.s045 たとえそうできておったところで、意味があったとは思えんしの

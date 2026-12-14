@@ -1,0 +1,30 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+地獄から火を借りに来た、もとい、醬油を借りに来たわけもない幼馴染は佇んだまま、いつもながらの狂気が溢れるまなざしで、呪詛のように言い放った。
+「私が悪かったわ……、どうしてだかわからないけれど、お前にとても申し訳なく思っている0の……、高校生の学級会のときも、中学生の勉強会のときも、小学生の居候のときも、常に1：０で私の責任で私に非があったのよ……、阿良々木は何も悪くない。
+大学生になってからも、ずっと私のことを思って引っ越してきてくれたのに辛くあたって、私のせいで阿良々木の人生、滅茶苦茶よね！
+　二度と姿を見せないからどうか許して！
+　ああもう、ああもう、ああもう、こんな私、嫌いと嫌いが嫌いで嫌いの嫌いへ嫌いな嫌いは嫌いを嫌い！」
+「……はいはい」
+怪異現象だ。
+よし、解決しよっと。
+Batch 1
+monogatari-27-ch012.s001 「悪意について喋りましょうか。
+monogatari-27-ch012.s002 「犯意と言ってもいいのだけれど──つまり、『ごめんなさい、そんなつもりじゃなかったのよ』という謝罪は果たして成立するのかどうか？
+monogatari-27-ch012.s003 　という問いね。
+monogatari-27-ch012.s004 「阿良々木暦にありがちな謝罪とも言える、のかしら？
+monogatari-27-ch012.s005 「ふふふ。
+monogatari-27-ch012.s006 「否定しないところは好感が持てるわね。
+monogatari-27-ch012.s007 「わざとやったんじゃなければ、罪は軽くなるのかと言えば、これが軽くなる──故意か過失かで、量刑が変化するのは、致し方ない。
+monogatari-27-ch012.s008 「被害者の痛みも変わってくる。
+monogatari-27-ch012.s009 「同じ交通事故に遭うのでも、向こうが法定速度を遵守していたかどうか、信号無視をしていなかったかどうか、チャイルドシートを適切に設置しているかどうかでさえ、轢かれる気持ちも変わってくる──信号無視に関して言えば、向こうが守っているときは、こっちが無視しているわけだから、責めあぐねるというのはあるにしても。
+monogatari-27-ch012.s010 「そんなつもりじゃなかったのなら、どんなつもりだったのやら──『あなたのためを思って』は、謝らなくなった母の口癖ではあったし、それは噓じゃなかったとは思うけれど、動機によって情状酌量の余地が生まれるのは、致し方ないと認めるしかないわ。
+monogatari-27-ch012.s011 「そこは認めないと。
+monogatari-27-ch012.s012 「許すしかない。
+monogatari-27-ch012.s013 「『悪いことしたとは思っている、でもこうするしかなかったんだ』って、アクロバットな謝罪のパターンもあるから、一概には言えないけれど、やはり悪意を持って殴られたときには、殴られたことは元より、悪意を持たれたこと自体に傷ついたりもするのよね。
+monogatari-27-ch012.s014 「詐欺の被害に遭ったとき、金銭的なダメージを負うのはもちろんのこと、『騙していいカモだと鑑定された』のが、致命的に辛いのよね──悪意がなければ他人を傷つけていいなんてことにはならないし、逆に、悪意なく他人を傷つける善男善女もいらっしゃるけれど、許しやすさという意味では、雲泥の差があるわ。
+monogatari-27-ch012.s015 「ただし、『わざとじゃなかったんだから謝らない。
+monogatari-27-ch012.s016 謝ったら、わざとだったみたいになるから』という思想もある──わざと言ってるんじゃないでしょうけれど、その死相の出ている思想は、さすがにちょっと許しがたいわよね」

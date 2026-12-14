@@ -1,0 +1,65 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-17-ch001.s001 ００１
+monogatari-17-ch001.s002 　忍野扇さえいなければ。
+monogatari-17-ch001.s003 高校三年生としての僕の一年間の、後半戦を総括して語ろうとするときに、とてもそう思わずにはいられない──そう思いたくてたまらない。
+monogatari-17-ch001.s004 直江津高校の第一学年に、二学期から転校してきた彼女の振る舞いによって、僕の青春がどのようにかき回されたかは、どれくらいひっかき回されたかは、あえて多くの言葉を尽くすまでもないだろう。
+monogatari-17-ch001.s005 それについては一言こう言えばいい──忍野扇さえいなければ。
+monogatari-17-ch001.s006 　ただし僕は、これが手前勝手で禁物な、みっとも格好悪い責任逃れであることを重々承知している──わかってて言っている。
+monogatari-17-ch001.s007 何が忍野扇さえいなければだと、考えた瞬間自殺したくなるような、異論をまたない愚論暴論であることは、言われるまでもなく自覚済みだ。
+monogatari-17-ch001.s008 だいたい、仮に彼女がいなかったところで、僕の高校三年生の後半戦は、まったく一緒とは言わないまでも、さして違うものになっていたとは考えにくい。
+monogatari-17-ch001.s009 元々無理があったのだ、僕のスタイルには──いつか限界が来ることは明らかだった。
+monogatari-17-ch001.s010 それは散々、各方面の専門家から指摘されていたことじゃあないか。
+monogatari-17-ch001.s011 なあなあで誤魔化して、中途半端で切り上げて、覚悟を持って踏み出さず、どっちつかずの曖昧を貫いてきた優柔不断な僕は、どうせどこかで、手痛く手酷いしっぺ返しを食らわなければならなかったのだ──因果応報が僕の身に起こることは、必然性があり、超自然ではなく、決まりきった完全性を伴う事柄だったのだ。
+monogatari-17-ch001.s012 　忍野扇のせいじゃない。
+monogatari-17-ch001.s013 　阿良々木暦のせいなのだ。
+monogatari-17-ch001.s014 　じゃあ、だからと言って僕がいなければ、僕が存在しなければ、あれこれ何もかもが、いい方向へ正しい方向へ進行したのかと言えば、それもまた、まったくそんなことはないだろう。
+monogatari-17-ch001.s015 いい方向、正しい方向って、そもそもなんだ？
+monogatari-17-ch001.s016  なんだそりゃあ？
+monogatari-17-ch001.s017  阿良々木暦さえいなければ──と、もしもそんな願いを唱えたところで、それで何かが変わっていたかと問われても、きっと僕は首を横に振ることになる。
+monogatari-17-ch001.s018 僕がいなくとも、戦場ヶ原ひたぎは、きっと他の誰かに救われていただろう──八九寺真宵は、きっと他の誰かに導かれていただろう──神原駿河も、千石撫子も、羽川翼も、誰も彼も、他の誰かに救われていただろう、あるいは僕がするよりも、よっぽどスマートな手際でだ。
+monogatari-17-ch001.s019 僕は確かに彼女達の運命に関与したけれど、しかしそれが僕である必要はまったくなかった──ああも強く、ああもたくましく、ああもしたたかな彼女達である。
+monogatari-17-ch001.s020 彼女達の人生には、本当は、僕なんか必要なかったんだ。
+monogatari-17-ch001.s021 　たまたま行き遭ったのが──僕だっただけ。
+monogatari-17-ch001.s022 　それは夜道で妖怪に出会ったようなものだろう──たとえば春休み、僕が歩いていた道先で、四肢を千切られた金髪金眼の吸血鬼と出会ったようなものだ。
+monogatari-17-ch001.s023 ならばなんのことはない。
+monogatari-17-ch001.s024 吸血鬼になる前から──僕は妖怪みたいなものだった。
+monogatari-17-ch001.s025 　そういう意味では、僕が彼女達の運命に関与したというよりは、抜き差しならない僕の運命に、彼女達を巻き込んでしまったという感が、今となっては相当強い。
+monogatari-17-ch001.s026 　阿良々木暦さえいなければ。
+monogatari-17-ch001.s027 　彼女達こそ、実のところそんな風に思っているかもしれない──そう思われても仕方ないくらい、僕は数々の運命をねじ曲げてきたように思う。
+monogatari-17-ch001.s028 　否。
+monogatari-17-ch001.s029 　ねじ曲げたのは運命ではなく──物語か。
+monogatari-17-ch001.s030 　そして、今現在、僕はそのねじ曲げた反動を食らっているというわけだ──言うならば僕は、ぐいっと曲状に反らした定規が、まっすぐの状態に戻ろうとする力で、弾き飛ばされる消しゴムだ。
+Batch 2
+monogatari-17-ch001.s031 どこまで飛んでいくのか見当もつかない消しゴムだ──教室の窓から飛び出して、落下して、花壇に紛れてその後、誰にも見つけられることなく朽ちていく消しゴムだ。
+monogatari-17-ch001.s032 　だから忍野扇は定規なのだろう。
+monogatari-17-ch001.s033 　まっすぐで、正確で。
+monogatari-17-ch001.s034 　杓子定規な定規なのだろう。
+monogatari-17-ch001.s035 　いったい何の目的で、何をするために、彼女が僕の前に現れたのか、ずっと疑問だったけれど──きっと彼女は定規として、線を引きにきたのだ。
+monogatari-17-ch001.s036 　一線を引きにきたのだ。
+monogatari-17-ch001.s037 　ここからは駄目、ここまではＯＫと、一ミリの誤差も許さない明瞭な基準を示しに来た──八九寺真宵や千石撫子はラインの向こう側にいて、羽川翼や老倉育は、ラインのこちら側にいた。
+monogatari-17-ch001.s038 それだけのことなのだ。
+monogatari-17-ch001.s039 　ボーダーライン？
+monogatari-17-ch001.s040 　違う、ゴールラインだ。
+monogatari-17-ch001.s041 　だから判定のあやふやな線上なんてありえない──あるとすれば、それは戦場なのだ。
+monogatari-17-ch001.s042 「戦場というより、私の場合は扇状ですけれどねえ──扇だけに」
+monogatari-17-ch001.s043 　と。
+monogatari-17-ch001.s044 　今回、僕の唯一の見せ場とも言える前説の中にまで抜け抜け割り込んでくる忍野扇がどういう存在なのかを、ある程度説明したところで、僕が終わりの終わりの終わりのために今から開示しようとする物語は、残念ながら、八九寺真宵と再会を果たした北白蛇神社の境内からは始まらない。
+monogatari-17-ch001.s045 終局を始める前に──終極に至る前に、開示しなければならない物語が、もうひとつだけ残されていることを、読者諸兄もまさか忘れてはいないだろう。
+monogatari-17-ch001.s046 　白状すれば、僕としては忘れていて欲しかったところだし、それ以上に忘れていたかったところなのだが──それについては伏せたまま、こっそりとしおしおと、なかったことにしたままに、僕の物語を閉じたかったところだが。
+monogatari-17-ch001.s047 「そうは問屋が卸しませんよ、阿良々木先輩──私の前で隠し事をしようだなんて、そんな無謀はおよしください。
+monogatari-17-ch001.s048 私は嘘や誤魔化しの天敵です。
+monogatari-17-ch001.s049 先延ばしや後回しの捕食者です。
+monogatari-17-ch001.s050 卓越した詐欺師、貝木泥舟の顛末を、あなただって知らないわけじゃあないでしょう？
+monogatari-17-ch001.s051  ああなりたくな
+monogatari-17-ch001.s052 ──いのであれば、語ってくださいよ。
+monogatari-17-ch001.s053 あなたが頑なに、これまでひた隠しにしてきたあのときの話を」
+monogatari-17-ch001.s054 　と、忍野扇は僕に密着してくる。
+monogatari-17-ch001.s055 精神的に。
+monogatari-17-ch001.s056 その様子を見る限りにおいて、彼女は、あのときの出来事について既に知り尽くしているようにも思えたが、そう問うたとしても、空とぼけるだけだろう。
+monogatari-17-ch001.s057 「私は何も知りませんよ──あなたが知っているんです、阿良々木先輩」
+monogatari-17-ch001.s058 　その通り。

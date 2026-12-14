@@ -1,0 +1,66 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+違う猫を迎えるときに、先住猫をあだやおろそかにしてはならないのと同じように。
+阿良々木くんひとりの身体じゃないなんて、ものすごく今更なんだから。
+あなたはずっと、金髪幼女を胚胎していた」「…………」「私は内なる羽川であり、阿良々木くんが思う理想の羽川翼だから、いくらでも恥ずかしくって偽善的なことも平気で言っちゃうけれど、ひたぎちゃんにだって、二度とそういう思いをさせちゃ駄目だよ。
+横入りして、夜討ち朝駆けをして、ズルをしたなんて罪悪感と共に、新しい夫婦生活を営ませるなんて、とんでもない。
+忍ちゃんから阿良々木くんを奪っただなんて、ひたぎちゃんに少しでも思わせちゃならない──でしょう？」
+「……やっぱり、お前は何でも知ってるよ」「だから──何でもは知らないわよ」
+振られた子の気持ちを、教えてもらっただけ。
+誰かさんから。
+Batch 1
+monogatari-30-ch021.s001 覚悟はしていたものの、思ったよりも手厳しいことを言われたし、状況が悪化したとまでは言わないまでも、混乱に拍車がかかったことは間違いなかった。
+monogatari-30-ch021.s002 眠り猫の前での沈思黙考だったからか、いつもよりも深入りしてしまった。
+monogatari-30-ch021.s003 端から見れば、左甚五郎の彫刻作品に心から感じ入っているように見えたかもしれない──ガイドブックを読み込んでいる人からすれば、左甚五郎の手によるものかどうかはおろか、左甚五郎が実在したかどうかもわからないのにと、嘲笑の対象になっているかもしれないと思うと、こそばゆいほど気恥ずかしい。
+monogatari-30-ch021.s004 本当は誰が作ったのか、彫った彫刻が動き出すような名人は実在したのか──その点も含めて、これだけの人が、文字通りに門前市を成して訪れるような作品には、それだけの想いがこもるものであると理解しよう。
+monogatari-30-ch021.s005 殺生石も然りと言いたいところだが、あの史跡はここまで観光地化されていないことで、怪談味が増しているところもありそうである──一様にはいかない。
+monogatari-30-ch021.s006 まあしかし、単なる閃きで、思いつきでこじつけた割には、僕にしては深い思索ができたし、啓蒙もされたし、新たな気付きもあった──実在しようと非実在であろうと、左甚五郎さんに感謝だ。
+monogatari-30-ch021.s007 そうだな。
+monogatari-30-ch021.s008 もう僕もいい歳だし、三つ編み眼鏡委員長の助言に、すべて納得し、すべて従うということはないのだけれど、それでも──幼女が妖女だからといって、すっぱり君子豹変し、養女にすることを諦めるというのも、それこそ、倫理に反するか。
+monogatari-30-ch021.s009 　豹であろうと狐であろうと。
+monogatari-30-ch021.s010 　現代社会ではなく倫理を選ぶならば。
+monogatari-30-ch021.s011 　諦めるんじゃなく、考え直そう。
+monogatari-30-ch021.s012 もう一度。
+monogatari-30-ch021.s013 あの春休みにできなかったことをしようじゃないか──みんなが不幸になる方法を考えるのではなく、今こそ、みんなが幸せになる方法を、考えようじゃないか。
+monogatari-30-ch021.s014 でなければ、歳を取った意味がない。
+monogatari-30-ch021.s015 高校三年生をループすることなく、卒業し、大学に入り、就職し、渡米し、結婚し、阿良々木暦が二十四歳になったのは、十七歳や十八歳じゃ無理だったことをするためだろう。
+monogatari-30-ch021.s016 今しかできないことをするためだ。
+monogatari-30-ch021.s017 アップデートされた僕にしか、できないデートがある。
+monogatari-30-ch021.s018 「そんなわけだ、忍。
+monogatari-30-ch021.s019 悪いがもうちょっと付き合ってもらうぞ──顔と膝を突き合わさねばならない。
+monogatari-30-ch021.s020 お前との話は、まだ終わっていないんだから」
+monogatari-30-ch021.s021 忍と認識を共有し切れないままに、ハネムーンの、そして家族のロードマップをスタートしてしまったことが、そもそもの問題だった。
+monogatari-30-ch021.s022 名前を一緒にする前から、あまりに一体になり過ぎて、ある意味、扱いがぞんざいになってしまっていたのかもしれない……、奴隷を養女にしたいのなら、まず娘のように愛でなければならなかったのに。
+monogatari-30-ch021.s023 ドーナツの穴もドーナツの一部であるように、大きな傷も。
+monogatari-30-ch021.s024 いつの間にか自分自身になっていた。
+monogatari-30-ch021.s025 どんな生傷も、いつかは古傷になる。
+monogatari-30-ch021.s026 それを惜しんではいられない。
+monogatari-30-ch021.s027 「あるいはもう、家族のようにお前を、ぞんざいにしてしまったということかもしれないけれど──考察をやめずに考え続ければ、あるかもしれないぜ、お前の望みを叶えたままで、阿良々木忍になる方法が。
+monogatari-30-ch021.s028 なんなら、この先の縁結びの神様に願っても──」
+monogatari-30-ch021.s029 ん……、反応がないな。
+monogatari-30-ch021.s030 眠っていても、僕の呼びかける声は届くはずなのだが。
+Batch 2
+monogatari-30-ch021.s031 いいことを言っているつもりなのに、結局僕という奴は、いつも通りの的外れなコメントを述べてしまったか？
+monogatari-30-ch021.s032 幼女を呆れさせてしまっているのか？
+monogatari-30-ch021.s033 「忍……、おい、忍？」
+monogatari-30-ch021.s034 無視されている──と言うより、感覚的には、影の中にあるはずの忍の存在が、こちらからばっさりと不可視になっているかのような……、降りしきる雨の中、僕はよもやとしゃがみ込んで地面をさすってみる。
+monogatari-30-ch021.s035 「………………」
+monogatari-30-ch021.s036 感じない。
+monogatari-30-ch021.s037 幼女を。
+monogatari-30-ch021.s038 まだしも徳川家康の威光を感じるくらいだ──日光東照宮を建てるよう言ったのが徳川家康っていうのは、史実でいいんだよな？
+monogatari-30-ch021.s039 　何を信じていいかわからない不確かな世の中だけれど、しかし現状、確かなのは、いったいいつからだろう、僕の影の中にいるはずの、金髪の吸血鬼がお留守だということだ。
+monogatari-30-ch021.s040 鳴くまで待ってはいられない。
+monogatari-30-ch021.s041 まさか僕が内なる羽川との語り合いに集中しているとき──眠り猫に合わせて瞼を閉じている際に、目を盗んで？
+monogatari-30-ch021.s042 　だったら余裕の脱出だっただろうが……。
+monogatari-30-ch021.s043 でもどこに？
+monogatari-30-ch021.s044 　そしてなんで？
+monogatari-30-ch021.s045 「まさか──」
+monogatari-30-ch021.s046 どこに、は思い当たらない。
+monogatari-30-ch021.s047 身体を起こしてきょろきょろ見渡してみるも、幼女の体格で、人混みに紛れ込まれたら見つけようがない──だが、なんで、のほうに関しては、思い当たる節がないでもなかった。
+monogatari-30-ch021.s048 これは過去にも一度あったことだ。
+monogatari-30-ch021.s049 高校三年生の、文化祭の前日に。
+monogatari-30-ch021.s050 「──忍ちゃん、自分探しの旅に出ちゃった？」
+monogatari-30-ch021.s051 また？

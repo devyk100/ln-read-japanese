@@ -1,0 +1,41 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+……もちろん、現時点ではただの決めつけだ。
+他にも容疑者はわんさかいるだろうし、僕のように、そんな互助会みたいなグループにすら参加していない、参加できないはぐれ者もいるだろう──しかし、だとすれば、落葉ちゃんの容疑を晴らすためにも、僕は彼女に接触しなければならない。
+もはや問題は、僕の周囲だけに収まらない……、ひたぎや老倉、彼クンのみならず、他の直江津高校卒業生──各学部や各学年に及ぶ『加害者』が量産されているとなると、『妖魔令』は、身内で内々に片付けられる範囲を超えつつある。
+今はどうやら、まだ個々人の『奇行』で済まされているようだけれど、曲直瀬大学内で直江津高校の卒業生がこぞって謝罪に走るみたいな現象を、第三者機関から捉えられてしまえば、最悪、大学─高校間の太いパイプが、ぽっきり折れかねない。
+来年以降の推薦枠が消滅してもおかしくない。
+なので、不本意ではあるが、ここは女衒師、もとい、情報屋の推薦に従って、待ち伏せを敢行するしかなさそうだ──日傘ちゃんのレギュラー昇格は真剣に考慮するとして、まさか、僕のような落ちこぼれが、こんな形で母校に貢献することになろうとは思いもしなかったぜ。
+これもおいしいと思うべきなのかね？
+それとも一言、謝るべきなのか。
+Batch 1
+monogatari-27-ch028.s001 「人は変わる。
+monogatari-27-ch028.s002 誰もが変わる。
+monogatari-27-ch028.s003 「変心するし変身する。
+monogatari-27-ch028.s004 「有為転変で、万物流転──怪異の王であるキスショット・アセロラオリオン・ハートアンダーブレードの全盛期は、いつなのかしらね？
+monogatari-27-ch028.s005 「人から鬼に、鬼から幼女に変貌した彼女は。
+monogatari-27-ch028.s006 「私は今の自分が好きだけれど、昔の私のほうが好きだという人もいるでしょう──お母さんにしてみれば、病床で苦しんでいた、何もできなかった、言いたいことも言えなかった頃の私が、一番可愛かったかもしれないわね。
+monogatari-27-ch028.s007 「私に限らず、だいたいズレるわよね。
+monogatari-27-ch028.s008 「己の評価と、周囲の評価。
+monogatari-27-ch028.s009 「そういうときは、周囲の評価に従うべきだってよく言うけれど、それって本当にそうなのかしら？
+monogatari-27-ch028.s010 　私のことは、私が一番よくわかっているんじゃないの？
+monogatari-27-ch028.s011 「私を知りもしない人が言いたいことを言っているだけでは？
+monogatari-27-ch028.s012 「それとも、私が一番、私のことをよくわかっていないのかしら──私は私だという自覚に欠けているのかしら。
+monogatari-27-ch028.s013 「アーティストでもクリエイターでもミュージシャンでも、もっとも評価されてもっとも有名だった時代の作品を、必ずしも本人が誇っているとは限らない──初々しくもセンセーショナルなデビュー作を誉められると、露骨に嫌な顔をする先生方の、なんと多いこと。
+monogatari-27-ch028.s014 「露骨に『忘れた』振りをする。
+monogatari-27-ch028.s015 「ベストアルバムに、本当にベストを入れたがらない感覚──ヒット曲を封印したり、あえて売れ線から外れたりするのは、新路線の模索、チャレンジスピリッツや開拓精神というだけではなく、単純な自己否定の要素も含まれていそう。
+monogatari-27-ch028.s016 「客観的な数字に現れる人生のピークを誇れないのは、先生方に限らず、誰しも『その頃』を、照れるように、恥じるように語るものだけれど、もしかすると、その『誇れない』感覚は、『謝れない』感覚と、近似値なのかもしれないわね。
+monogatari-27-ch028.s017 「私がそうであるよう、単に今の自分が一番いいと思いたいからこそ、過去の自分を、どうあれ否定したくなる傾向は見受けられるわよね──ノスタルジィと拮抗する感情だけれど、決してそれだけでもない。
+monogatari-27-ch028.s018 「過去の過ちを謝罪することで、その頃の自分を、認知してしまうような恐怖は、確かにある──今がいいと思うから、過去を必要以上に嫌悪する。
+monogatari-27-ch028.s019 そういう意味では、昔のことほど、謝りにくくなる側面も存在するわけだわ。
+monogatari-27-ch028.s020 「頑として。
+monogatari-27-ch028.s021 「時間が解決してくれる日にち薬で、いくら相手が許してくれる環境が整ったところで、蒸し返して辛いのは、謝るほうも一緒よね。
+monogatari-27-ch028.s022 「私を一番許せないのは、私。
+monogatari-27-ch028.s023 「だから謝れない。
+monogatari-27-ch028.s024 「だから謝らない。
+monogatari-27-ch028.s025 「私に言わせれば、阿良々木暦の全盛期は、間違いなく高校三年生の頃だけれど、しかしあなたにとっては、地獄だったり悪夢だったりする時代なのよね──だからこそ思う。
+monogatari-27-ch028.s026 「言いたくもなる。
+monogatari-27-ch028.s027 「あなたはそろそろ全盛期の自分を、許してあげてもいいんじゃないかしら──と」

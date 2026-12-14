@@ -1,0 +1,59 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　それはあくまでも可能性に過ぎないのだ。
+　大体、忍が狙われているとして、その理由はなんなんだ？
+「……そうですね。
+そこはランダムなのかもしれない──あの『くらやみ』にとって、標的は誰でもいいのかもしれない。
+四百年前のことだって、厳密に言えば、それが忍をターゲットにしていたものなのかどうかは──」
+──「いや、四百年前のは忍ちゃんを狙った『現象』で間違いないよ。
+それは私が知っているただ、前回と今回とでは違うということだ」「……なんでも」
+　なんだかいいようにはぐらかされているというか、誤魔化され続けているような気分になって、僕はいささか、絡むように臥煙さんに向かった。
+Batch 1
+monogatari-12-ch029.s001 「なんでも知ってるんですね──臥煙さんは」「もちろんだ」「じゃあ、今回の『現象』が誰を標的としたものかも、当然、知っているんですか？」
+monogatari-12-ch029.s002 「もちろんだ」
+monogatari-12-ch029.s003 　てっきり、また何か、誤魔化すようなことを言うと思っていただけに──その断言は予想外だった。
+monogatari-12-ch029.s004 しかしそこで驚いてしまったのは、勇み足だっただろう──本当の衝撃は。
+monogatari-12-ch029.s005 　真の衝撃は、その後に待ち構えていた。
+monogatari-12-ch029.s006 「今回『くらやみ』に狙われているのは、そこで疲れ果てて寝てる子だよ」「……え？」
+monogatari-12-ch029.s007 「つまり八九寺真宵ちゃんだ」「え？」
+monogatari-12-ch029.s008 ０２９「は──八九寺が？」
+monogatari-12-ch029.s009 「そうだよ。
+monogatari-12-ch029.s010 だから忍ちゃんは基本的には安全なんだ──ペアリングを切られたのは偶発的な事故みたいなものだが、さすがは伝説の吸血鬼、大した強運だ。
+monogatari-12-ch029.s011 これで更に運よく、こよみんが死んでくれでもしたら、全盛期の姿に立ち返れるんだからねえ」
+monogatari-12-ch029.s012 　僕は八九寺を見る。
+monogatari-12-ch029.s013 　疲れ果てて寝ている八九寺を──
+monogatari-12-ch029.s014 　一番仲のいい幽霊少女を。
+monogatari-12-ch029.s015 「なるほどね」
+monogatari-12-ch029.s016 　と、そう言ったのは斧乃木ちゃん。
+monogatari-12-ch029.s017 「かもしれないとは──思っていたよ」「……そうなのか？
+monogatari-12-ch029.s018 　斧乃木ちゃん」「まあ、だから僕はお姉ちゃんから、軽く聞いていたからね──でも、可能性はどちらにもあった。
+monogatari-12-ch029.s019 いや、言ってしまえば、鬼のお兄ちゃんにもあった──僕以外の全員にあった。
+monogatari-12-ch029.s020 混乱を避けるために、だから余計なことは言わなかったけれど」
+monogatari-12-ch029.s021 　でも。
+monogatari-12-ch029.s022 　その可能性が一番高いのは八九寺さんだと思っていたよ。
+monogatari-12-ch029.s023 　そう言う斧乃木ちゃんは、あくまでも無表情で、なんの感情も読み取れない──その徹底した態度に、この子はやっぱり怪異なんだなあと思わされる。
+monogatari-12-ch029.s024 　人と、決定的に違う何か。
+monogatari-12-ch029.s025 　分かり合える対象では──ない。
+monogatari-12-ch029.s026 「責めるみたいに見ないでよ、鬼のお兄ちゃん──一応その辺、鬼のお兄ちゃんが気絶している間に、八九寺さんと少しだけ話してみたんだけど……まあそれも所詮は、可能性の議論だし。
+monogatari-12-ch029.s027 確率的には、一割も変わらなかった」「……どういうことなんだ？
+monogatari-12-ch029.s028 　正直、忍が狙われるというのは、わからなくもないんだ──あいつは何があっても不思議じゃないくらい、波乱万丈の人生を送って来てるんだからな。
+monogatari-12-ch029.s029 でも、八九寺はそうじゃないだろう。
+monogatari-12-ch029.s030 人間として十年、幽霊として十一年──間違ってもあんな『くらやみ』に狙われるような立場じゃあ──」
+Batch 2
+monogatari-12-ch029.s031 　いや。
+monogatari-12-ch029.s032 　でも待て。
+monogatari-12-ch029.s033 　確かにあの『くらやみ』はあのとき、八九寺のほうに動いた──ような。
+monogatari-12-ch029.s034 　八九寺の寝ていた机を呑み、八九寺から狙った──ような。
+monogatari-12-ch029.s035 　そんな気が。
+monogatari-12-ch029.s036 「その質問には私が答えよう」
+monogatari-12-ch029.s037 　自然、斧乃木ちゃんを問い詰めるような形になってしまった僕を、臥煙さんが遮った。
+monogatari-12-ch029.s038 「余接は所詮、よくわかっていないんだから。
+monogatari-12-ch029.s039 又聞きなんだから。
+monogatari-12-ch029.s040 そもそも余弦だって、ちゃんとはわかっていなかったはずだ──あいつは私の話を、こともあろうにかなり話半分に聞いていたからね。
+monogatari-12-ch029.s041 話四分の一と言ってもいいくらいだ」「……じゃあ」
+monogatari-12-ch029.s042 　僕は言う。
+monogatari-12-ch029.s043 　緊張感は一気に増していた──忍が狙われていないというのはいい情報だったかもしれないけれど、しかしその代わりに八九寺が狙われているというのでは、何も変わらない。
+monogatari-12-ch029.s044 　否。

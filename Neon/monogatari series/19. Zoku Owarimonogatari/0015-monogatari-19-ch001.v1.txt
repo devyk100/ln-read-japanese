@@ -1,0 +1,39 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-19-ch001.s001 ００１
+monogatari-19-ch001.s002 　阿良々木暦にまつわる物語はご存知の通り、終わりを告げた。
+monogatari-19-ch001.s003 それについてつけ足すことは特にない。
+monogatari-19-ch001.s004 色々解決したし、色々解決しなかった。
+monogatari-19-ch001.s005 将来へと持ち越したものもあるけれど、それだって一区切りついたことに変わりはない。
+monogatari-19-ch001.s006 光があれば影が差すよう、始まりがあれば終わりがある。
+monogatari-19-ch001.s007 そして終わりがあるから、また始まりもあるのだ──影があるとき、必ずしもそこに光があるとは限らないけれど。
+monogatari-19-ch001.s008 その場合は影ではなく、あるいは闇と言うべきか？
+monogatari-19-ch001.s009  まあ、いずれにせよ一寸先が闇であるなら、既にそこは闇だろう。
+monogatari-19-ch001.s010 　とは言え、始めるよりも終わるほうが難しいというのも世の習いで、一旦気軽に始めてしまったものを、終わらせるために払わなければならない労力はなかなか生半ではない。
+monogatari-19-ch001.s011 実際僕も、春休み、死にかけの吸血鬼を気軽に助けてしまったところから始まる数々の物語に終止符を打つために、死ぬような思いをした──と言うか、本当に、何度となく死んだ。
+monogatari-19-ch001.s012 決して要領よく振る舞えたとは言えないし、まったく綺麗にまとめたとも言えないけれど、でもまあ、阿良々木暦のひとつの時代を閉じたことだけは間違いない。
+monogatari-19-ch001.s013 　数々間違えたけれど、それだけは。
+monogatari-19-ch001.s014 　間違いない。
+monogatari-19-ch001.s015 　間違えなかった。
+monogatari-19-ch001.s016 　というわけで、これから始まるのは終わりの続きだ。
+monogatari-19-ch001.s017 　本来なかったはずの世界観。
+monogatari-19-ch001.s018 ありえなかった未来。
+monogatari-19-ch001.s019 　吸血鬼のなれの果て、忍野忍。
+monogatari-19-ch001.s020 　猫に魅せられた委員長、羽川翼。
+monogatari-19-ch001.s021 　蟹に挟まれた少女、戦場ヶ原ひたぎ。
+monogatari-19-ch001.s022 　蝸牛に迷った幽霊、八九寺真宵。
+monogatari-19-ch001.s023 　猿に願った後輩、神原駿河。
+monogatari-19-ch001.s024 　蛇に巻き憑かれ蛇を呑んだ蛇、千石撫子。
+monogatari-19-ch001.s025 　蜂に刺された妹、阿良々木火憐。
+monogatari-19-ch001.s026 　不死鳥そのもの、阿良々木月火。
+monogatari-19-ch001.s027 　死体人形、斧乃木余接。
+monogatari-19-ch001.s028 　帰って来た幼馴染、老倉育。
+monogatari-19-ch001.s029 　専門家連中──放浪中年・忍野メメ、詐欺師・貝木泥舟、暴力陰陽師・影縫余弦、元締め・臥煙伊豆湖、人形使い・手折正弦。
+monogatari-19-ch001.s030 　そして忍野扇。
+Batch 2
+monogatari-19-ch001.s031 　彼ら彼女らの物語の──続き。
+monogatari-19-ch001.s032 　言うならオマケみたいなものだけれど、しかしオマケというのもなかなか馬鹿にできないものだ──人は勝利よりも敗北から、より多くを学ぶものだから。

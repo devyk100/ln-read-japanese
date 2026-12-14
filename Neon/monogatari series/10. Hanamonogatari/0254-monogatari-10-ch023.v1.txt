@@ -1,0 +1,57 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　だけど思う。
+　案外あの子は、私とバスケットボールをするためだけに──今日、私を訪ねて、この学校に来たのではないかと。
+　確かこの間、そんなことを言ってたじゃないか。
+コートの中で再会したいと──少なくともその願いを、彼女は叶えたのだ。
+　願いを。
+　叶えた。
+　たとえ故障が無効化されたところで、あんな左足になってしまって、それだけじゃなく、身体のあっちこっちが悪魔になって──それでも彼女と同じレベルでバスケットボールができる、しかも事情を知りながらバスケットボールができる人間なんて、私の他にはそうそういないだろうから。
+　私しかいないと思うから。
+Batch 1
+monogatari-10-ch023.s001 　……だけど私は、そんな彼女の思いに十分に応えることができたのだろうか？
+monogatari-10-ch023.s002 　私は沼地に、なにができた？
+monogatari-10-ch023.s003 　話を聞いてやることで──沼地を少しでも楽にできただろうか？
+monogatari-10-ch023.s004 「じゃあね、神原選手。
+monogatari-10-ch023.s005 もう二度と会うことはないと思うけど、そうだね、精々元気でやってくれ。
+monogatari-10-ch023.s006 なんかこう……、受験したり、友達を作ったり、彼氏を作ったり、就職したり、結婚したり、子供を育てたり、親子喧嘩をしたり、そういう人間っぽいことをしてくれよ」
+monogatari-10-ch023.s007 　それは私にはできなかったことだから。
+monogatari-10-ch023.s008 　何か言いかけた私の機先を制するようにそう言って、沼地蝋花はひらひらと、ジャージにくるまれた左手をふりながら、松葉杖を右手に持って、特に急ぐこともなく、例のゆっくりとした動作で──私の視界から姿を消した。
+monogatari-10-ch023.s009 　体育館を使う運動部員達がこぞって遅刻してきたのは、その直後のことである。
+monogatari-10-ch023.s010 ０２６
+monogatari-10-ch023.s011 　小さな頃好きだった漫画を大きくなって嫌いになったり、逆に、昔は意味のわからなかった小説を、今は味わい深く読んでいたりする。
+monogatari-10-ch023.s012 　好きな人を嫌いになったり、嫌いな人を好きになったり、価値があったものがどうでもよくなったり、捨ててきたものを惜しんだりする──そんなあれこれの繰り返しこそが、人生であり、また生きていくことなんだとすると、それが空しくないと言えば嘘になる。
+monogatari-10-ch023.s013 　だからこそ一瞬一瞬を大切に生きていくべきなんだという文言の、なんと仰々しく、また空々しいこと。
+monogatari-10-ch023.s014 　思い出だと思っていたものを忘れてしまい、くだらないと切り捨てたものが必要になって──そんなことを考え出したら、人生には後悔しかなくなってしまうではないか。
+monogatari-10-ch023.s015 　果たして私は沼地に何と言えばよかったのだろう──やっぱり、その左手を返してくれと言うべきだったのだろうか？
+monogatari-10-ch023.s016  そうやって格好つけるべきだったのだろうか？
+monogatari-10-ch023.s017  自ら不利益を被る、一本筋が通った奴の振りをするべきだったんだろうか？
+monogatari-10-ch023.s018 　だけど私には言えなかった。
+monogatari-10-ch023.s019 　お礼も言えなかった。
+monogatari-10-ch023.s020 　私は結局されるがままで、流されるがままで、当然彼女に何かをすることはできなかったし、あれだけ探していた彼女にようやく会えたというのに、彼女のほうから会いに来てくれたというのに、なにひとつできなかった。
+monogatari-10-ch023.s021 　彼女の話を聞いて。
+monogatari-10-ch023.s022 　落ち込んだだけだ──暗い気持ちになっただけだ。
+monogatari-10-ch023.s023 　それなりに過酷な人生を送ってきたつもりの私だったけれど──沼地に比べて、なんと浅薄だったことだろう。
+monogatari-10-ch023.s024 いや、もちろんそんなのは、比べるようなことじゃあないけれど。
+monogatari-10-ch023.s025 　しかし家に帰っても、私は何をする気にもなれず、自堕落に、散らかった自分の部屋の、敷きっぱなしの布団の上にうつ伏せに倒れるだけだった。
+monogatari-10-ch023.s026 　制服を脱ぐのすらもどかしい。
+monogatari-10-ch023.s027 　ただ、制服に皺をつけるわけにはいかないという常識、ルーチンワーク以前の何かはどうやら無意識に働くらしく、うつ伏せに寝転がったまま、私はのそのそと動いて制服をはだけていった。
+monogatari-10-ch023.s028 　途中で身体がもつれそうになるも。
+monogatari-10-ch023.s029 　両手を使えば、その姿勢でも服を脱ぐことくらいはできる──両手を使えば。
+monogatari-10-ch023.s030 「そうなんだ……そうなんだ。
+Batch 2
+monogatari-10-ch023.s031 私はもう、何でもできるんだ。
+monogatari-10-ch023.s032 この左手で……服を脱ぐことも、バスケットボールも──」
+monogatari-10-ch023.s033 　呟きながら──私はそのまま寝入るつもりだった寝て起きて、すべてを忘れられたら、すべてを夢のように思えたらどれだけいいだろう──そう思いながら。
+monogatari-10-ch023.s034 　だけどそんな願いも叶わなかった。
+monogatari-10-ch023.s035 　悪魔を失った私の願いは、何も叶わないのかもしれない。
+monogatari-10-ch023.s036 うと、としかけたところで、脱いだスカートのポケットの中から、携帯電話の着信音が鳴り響いたのだ。
+monogatari-10-ch023.s037 「…………」
+monogatari-10-ch023.s038 　手を伸ばして取ってみれば、液晶画面に表示されているのは、誰あろう、火憐ちゃんの電話番号だった。
+monogatari-10-ch023.s039 「あ、駿河さん？
+monogatari-10-ch023.s040 　えーと、ごめん、ひょっとして寝てた？」
+monogatari-10-ch023.s041 「いや、大丈夫……ちょっと休んでただけだから」「ごめん、じゃあ手短に」
+monogatari-10-ch023.s042 　火憐ちゃんは神妙な声で言った。

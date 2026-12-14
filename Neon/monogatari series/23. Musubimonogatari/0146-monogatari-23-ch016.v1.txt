@@ -1,0 +1,70 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+後頭部が見えるなら──そりゃあ背中だって見えるだろう。
+そう。
+この真相は、『僕が知っていること』だった。
+「兆間先輩。
+少しいいでしょうか」
+セッティング中の兆間先輩に、僕は呼びかけた。
+扇ちゃんを見習って。
+「こういう言いかたをすると、実に愚かしいんですが──」
+Batch 1
+monogatari-23-ch016.s001 後日談と言うか、本事案のオチ。
+monogatari-23-ch016.s002 実際、愚かしかった。
+monogatari-23-ch016.s003 確かに盲点だった、しかしながら、もしもこれが、僕にとって人生で最初に解いた謎々だったとしても、はしゃぐことは許されなかっただろう。
+monogatari-23-ch016.s004 この通学路は、事件現場ではなく、あくまでも、事件の発見現場だったのだ──被害者はここで被害に遭ったのではなく、ここで被害に気付いただけだった。
+monogatari-23-ch016.s005 鏡を見ることで。
+monogatari-23-ch016.s006 合わせ鏡を見ることで。
+monogatari-23-ch016.s007 否応なく、自分の背中を見ることで。
+monogatari-23-ch016.s008 ──気付いてしまっただけだった。
+monogatari-23-ch016.s009 それがわかってしまえば、あとの謎解きは芋蔓式だった。
+monogatari-23-ch016.s010 ここが事件現場でないというなら、被害者の制服はどこで切り裂かれたのか？
+monogatari-23-ch016.s011 　もしも登校中の生徒も被害者に含まれるというのであれば、そりゃあ特定は難しいけれど、被害者が下校中の生徒に限られるというのなら、こんなわかりやすい話はない──事件現場は学校だ。
+monogatari-23-ch016.s012 直江津高校だ。
+monogatari-23-ch016.s013 そう、閉鎖的な校内に、『通り魔』は出現した──すると同時に、容疑者も特定される。
+monogatari-23-ch016.s014 警察官でさえ、所定の手続きを踏まないとそうたやすくは這入れない場所が犯行現場なら、犯人は内部犯に決まっている。
+monogatari-23-ch016.s015 　怪異に原因を求めるまでもない。
+monogatari-23-ch016.s016 　下校中、つまり対象が歩いている最中でもなければ、本人に気付かれずに、そして本人を傷つけずに制服だけを切ることなんて容易だろう──なにせ高校には、体育の授業があるのだから。
+monogatari-23-ch016.s017 僕は所属していなかったけれど、部活動だってある。
+monogatari-23-ch016.s018 脱いだ制服なら、妖刀なんてなくっても、カッターでだってハサミでだって、無理をすれば爪切りでだって切れるだろう。
+monogatari-23-ch016.s019 「要するに生徒間の悪戯ってことですか？
+monogatari-23-ch016.s020 　それが時機悪く、こんなおおごとになったってことですか？
+monogatari-23-ch016.s021 　私も高校生の頃、背中に『KICK ME』って張り紙をされたことがありましたけれど、それと同じですか？」
+monogatari-23-ch016.s022 「……兆間先輩、ハイスクール出身だったんですか？」
+monogatari-23-ch016.s023 「直江津高校出身ですよ」「でしたっけ」
+monogatari-23-ch016.s024 まあ『KICK ME』だってそうだろうが、制服を切られて、悪戯では済まない──『通り魔』なんて話にならなくとも、十分におおごとである。
+monogatari-23-ch016.s025 まして、そこに被害者が、ひとりで下校するタイプの高校生だったという情報を付け足すと、とても嫌な構図が浮かび上がる。
+monogatari-23-ch016.s026 悪戯ではなく嫌がらせ。
+monogatari-23-ch016.s027 嫌がらせどころか、ほぼいじめである。
+monogatari-23-ch016.s028 本人達が兆間先輩と話していたときの印象から見る限り、そんな酷いことをされた自覚はないようだったから、ぎりぎりでいじめの一歩手前と言えるのかもしれないけれど……。
+monogatari-23-ch016.s029 扇ちゃんが、『現在、ちょっかいをかけている』と言っていた。
+monogatari-23-ch016.s030 つまりそれは、そういう子供達だということなのだろう。
+Batch 2
+monogatari-23-ch016.s031 闇に吞み込まれそうな子供達──『数名』どころか、あるいは全員、扇ちゃんに『ちょっかい』をかけられているのかもしれない。
+monogatari-23-ch016.s032 彼女は、まるで学校の守り神のように──あるいは迷える生徒の背後霊のように、被害を未遂で終わらせていたのかもしれない。
+monogatari-23-ch016.s033 そうだ、明らかになったケースだけがピックアップされて、このように『通り魔』の噂と化したけれど、普通に考えて、別の形で気付いたり、帰宅するまで気付けずに、わけがわからず、泣き寝入りした被害者だっているだろう。
+monogatari-23-ch016.s034 エスカレートしたら、じゃない。
+monogatari-23-ch016.s035 エスカレートはもうしている。
+monogatari-23-ch016.s036 現状で十分に臨界点だ──事態がこれ以上、悪化する余地がない。
+monogatari-23-ch016.s037 　兆間先輩は、眉を寄せて、「だとすると、被害者には真相を教えない形で、虱を潰すしかなさそうですね……、先生がたに正式に通告すれば、今後の被害は、未然に防げるでしょう」
+monogatari-23-ch016.s038 と、童顔を険しくして、言った。
+monogatari-23-ch016.s039 うん、そう思う。
+monogatari-23-ch016.s040 隠蔽工作はお手の物だ、被害者に知らせず、加害者を丸め込んで、まとめてくれるだろう──それが最高の解決だとは思わないけれど、『ほぼいじめ』が、あと一歩踏み込んで、いじめそのものになる前に事態を収拾できるのであれば、それに越したことはあるが、それでよしとするしかない。
+monogatari-23-ch016.s041 被害者を保護するために加害者をいなかったことにするなんて、見様によっちゃあとんだ依怙贔屓だが、これが風説課の仕事だ。
+monogatari-23-ch016.s042 加害者不在。
+monogatari-23-ch016.s043 怪談を、そして事件を、なかったことにする。
+monogatari-23-ch016.s044 水に流すのではなく──風に流す。
+monogatari-23-ch016.s045 しかし、それにしても……。
+monogatari-23-ch016.s046 「進学校ゆえのぎすぎすで片付けるには、いささか重い風説です。
+monogatari-23-ch016.s047 どうやらノルタルジーにとらわれていたのは私のほうでしたね、阿良々木警部補。
+monogatari-23-ch016.s048 謝ります」
+monogatari-23-ch016.s049 兆間先輩は、すっかり乾いて、元通りのヘアスタイルに形成された頭を、僕に向かって、深々と下げた。
+monogatari-23-ch016.s050 謝罪というより、それは懺悔のような姿勢だった。
+monogatari-23-ch016.s051 「愛校心にとらわれて、すっかり思い出を美化していましたよ。
+monogatari-23-ch016.s052 そうでした、学校はストレス空間でした。
+monogatari-23-ch016.s053 『KICK ME』は冗談にしても、私の高校生活も、必ずしもいいことばかりではありませんでした──いい思い出ばかりではありませんでした」「……でも、いい思い出も、楽しい青春も、間違いなくあったはずですよ」
+monogatari-23-ch016.s054 あったはずなんだ。
+monogatari-23-ch016.s055 きっときらきら輝いていた、どれだけどろどろしていても。

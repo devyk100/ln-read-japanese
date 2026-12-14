@@ -1,0 +1,50 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「儂はそうなっても、適当な性格じゃから、気楽なものじゃったが──初代怪異殺しの、そのときの落ち込みようといったら、なかったの。
+「怪異が原因ならまだしも──そして人間が犯人ならまだしも、そうではない場合の対応なんぞ、儂も初代怪異殺しも、心得ておらんかった。
+「専門外じゃ。
+「儂は怪異を食らい、人間の血を吸うが──それだけの吸血鬼であって、しかもそのときには神を演じていて、初代怪異殺しは、専門知識を有しながらも手足となる四十九人の部下を既に失っており、頼りである妖刀、『心渡』と『夢渡』は、確かに神格を持つ高貴なるアイテムではあったが、しかし『怪異殺し』に『怪異生かし』というその名の通り、怪異しか相手取れんそれじゃ。
+「ついでに言えば初代怪異殺しは、権力者でもあったがの──その権力も人間相手にしか発揮されんわけじゃ。
+「怪異相手ならば、あるいは人間相手ならば、これ以上なく、遺憾なくパフォーマンスを発揮できる儂らではあったが──この状況では何もできんかった。
+というか、やることがなかった。
+「やることが──なくなった。
+Batch 1
+monogatari-12-ch017.s001 「まあ、何度も言うが、儂はそんなに懸命ではなかったから、『やることがない』というその状況に対して、そんなに落ち込むことも凹むこともなかったが──初代怪異殺しは、落ち込んで……、しかも上がってこんかったの。
+monogatari-12-ch017.s002 「エリートは挫折に弱いわい。
+monogatari-12-ch017.s003 「実際、そんな風に落ち込んでおる暇なんぞなかったのじゃがな──儂はともかく、初代怪異殺しには、そんな、自分の精神の千変万化を楽しんでおる暇なんぞ、なかった。
+monogatari-12-ch017.s004 「だって──人間が次々消えていく、煙のように消滅していく中、自分だけは例外だと考えることなんて、できないじゃろう──まあ。
+monogatari-12-ch017.s005 「それができてしまうのが人間なんじゃがな」０１７「できてしまうって……」「要するに、初代怪異殺しは、気が付けば部下が全員消えていたという現象に怯えてはおったが、しかし次は自分が消滅してしまうのではないかという類の不安感とは無縁じゃったということじゃよ」「はあ……でも、それを責めるみたいな言い方をするけれど、それはお前だって同じだろう？
+monogatari-12-ch017.s006 お前がそこにいるのに負のオーラ、いわゆる怪異の元が集まって来ていない──それを『怪異の消滅』としてとらえるんだったら、お前の消滅も可能性としてはありえただろう」「…………」
+monogatari-12-ch017.s007 　僕はただ、素朴な印象を述べただけのつもりで、言うならば忍からの論理的なリプライを期待していたのだが、彼女はびっくりしたような顔をして、僕を見ていた。
+monogatari-12-ch017.s008 　その顔は雄弁にこう語っていた。
+monogatari-12-ch017.s009 　あ。
+monogatari-12-ch017.s010 　それはあったわ。
+monogatari-12-ch017.s011 　……、こいつ、本当に人生を適当に生きてるなあ……、危機感とか恐怖感とか、あとは不安感とか、そんな単語が色々と出てきたけれど、忍（の全盛期）くらいまでぶっ飛んで、そして吹っ飛んでしまうと、そういうの、なくなっちゃうんだなあ。
+monogatari-12-ch017.s012 　野性の勘という言葉があるけれど、しかしその野性の勘って、基本的に弱い動物の持つものなんだろうな……。
+monogatari-12-ch017.s013 　忍みたいな例は極端過ぎるが、しかし強い奴っていうのは、案外ごろごろ寝ているだけなのかもしれない。
+monogatari-12-ch017.s014 　人間が野性を失ったように──「ま、まあ。
+monogatari-12-ch017.s015 まあまあまあ」
+monogatari-12-ch017.s016 　忍は露骨に誤魔化した。
+monogatari-12-ch017.s017 話し下手な彼女は、誤魔化し下手でもあって、それにあたって『まあ』以外の何も言わなかった──取り繕う気もねーもんな、こいつは。
+monogatari-12-ch017.s018 「儂くらいの存在になると、どんな事態にも対応できるからの。
+monogatari-12-ch017.s019 そんなことは心配せんでも平気の平左なのじゃ」「だからそれと同じことを、初代怪異殺しは思ってたわけだよな……？
+monogatari-12-ch017.s020  それを今お前は、責めるような口調で……」「別に責めてはおらんよ──ところで」
+monogatari-12-ch017.s021 　強引に話題を変える忍だった。
+monogatari-12-ch017.s022 「お前様じゃったら、どうする？」
+monogatari-12-ch017.s023 「あ？」
+monogatari-12-ch017.s024 「たとえば、そんな状況になったら──同じ立場に置かれたら、どうするのじゃ？」
+monogatari-12-ch017.s025 「どうするもこうするも……、僕は初代怪異殺しと違って専門家ではないし、お前みたいな怪物でもないからな。
+monogatari-12-ch017.s026 同じ立場に置かれたら、普通に打ち震えるというか……、たぶん、本気で逃げるんじゃねえかな。
+monogatari-12-ch017.s027 境界線の向こう側に」「まあ賢明じゃの。
+monogatari-12-ch017.s028 しかし境界線という言い方は結果的に生じた便宜的なもので、実際の区別は地域差ではなく知識差じゃぞ。
+monogatari-12-ch017.s029 つまり、『神』としての『儂』を知っておったらもうアウトなのじゃぞ──そこに思い至ったら、どうする？」
+monogatari-12-ch017.s030 「頑張って、お前のことを忘れるとか、か……？
+Batch 2
+monogatari-12-ch017.s031  脳でもなんでも弄繰り回して……」
+monogatari-12-ch017.s032 　この発言は半ば冗談だったのだが、しかしそれに対して忍は、「じゃな。
+monogatari-12-ch017.s033 そうするべきじゃろう」
+monogatari-12-ch017.s034 　と、むしろ我が意を得たりとばかりに、深々と頷いた。
+monogatari-12-ch017.s035 「そうするしか──方法はなかったじゃろう」「…………？」

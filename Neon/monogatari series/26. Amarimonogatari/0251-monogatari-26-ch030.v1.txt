@@ -1,0 +1,105 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+まあ、親が思うようには、子供は育たないものだよね。
+クールジャパンの文化で言うところの、キャラクターが勝手に動くって奴かな？
+「で、ウチの親の話。
+「我が家の話、我が檻の話。
+「私はふたりのテディベア……、クマちゃんがすくすく育つことを、あのふたりは嫌がったの。
+とてもとても嫌がったの──いつまでも愛らしい、手のかかる赤ちゃんでいてほしかった。
+「だから。
+「私を育てようとはしなかった」
+Batch 1
+monogatari-26-ch030.s001 「まずふたりは手作りの檻の中に、私を放り込んだわ。
+monogatari-26-ch030.s002 ベビーベッドからケージへと、丁寧な手つきで移し替えた。
+monogatari-26-ch030.s003 「金魚はあまり大きな水槽で飼っちゃ駄目っていうでしょう？
+monogatari-26-ch030.s004 　水槽の大きさまで、大きくなってしまうから。
+monogatari-26-ch030.s005 「金魚のサイズを維持したいなら、それ以上のサイズの水槽で飼っちゃ駄目って……、まあ、都市伝説みたいなものなんだと思うけれど、あの人たちは、それをやった。
+monogatari-26-ch030.s006 　専門家として、両親として。
+monogatari-26-ch030.s007 「我が子に。
+monogatari-26-ch030.s008 「綿密に計算された檻に、私を収監したのは、赤ちゃんがあちこち動き回って家を汚すからとか、まとわりついてくるのが鬱陶しいからとかじゃなくて、鉄柵の長さ、檻の縦横高さ以上に、私の背が伸びたり、私の体重が増えたりしないようにだった。
+monogatari-26-ch030.s009 「愛が込められていた。
+monogatari-26-ch030.s010 「願いが込められていた。
+monogatari-26-ch030.s011 「羽衣ちゃんがいつまでも大きくなりませんように、っていう。
+monogatari-26-ch030.s012 「いつまでも可愛い羽衣ちゃんでいてねっていう。
+monogatari-26-ch030.s013 「赤子のときの記憶なんてあるわけがないけれど、もちろんそんな不自由、当時の私は泣きわめいたでしょうね。
+monogatari-26-ch030.s014 「甲高い声を上げたでしょう。
+monogatari-26-ch030.s015 「だけど、赤ちゃんは泣くのが仕事だし。
+monogatari-26-ch030.s016 「そんな私を、ふたりはいとおしいって思った──私に対する虐待は、しつけでさえなかった。
+monogatari-26-ch030.s017 「あれで甘やかしているつもりだったんだ。
+monogatari-26-ch030.s018 「本当、返す返すも考えちゃうよね。
+monogatari-26-ch030.s019 「いったいどんな育ちかたをしたら、あんな親になってしまうのか……、親の顔が見たいって思うのは、滑稽なのかな？
+monogatari-26-ch030.s020 「この国に、四人いるはずのおじいちゃんとおばあちゃんに、今更会いたいとは思わないけれど……、たぶん生きてないだろうね。
+monogatari-26-ch030.s021 「まあ、物心つく前からずっと閉じ込められ続けていると、そのうち、それが当たり前なんだって思っちゃうよ。
+monogatari-26-ch030.s022 「いつからか私は泣かなくなった。
+monogatari-26-ch030.s023 「泣くのは水分の無駄だから。
+monogatari-26-ch030.s024 「水分は大事だよ。
+monogatari-26-ch030.s025 生きるために。
+monogatari-26-ch030.s026 私が自発的に、生きるためにできる努力は、『泣かないこと』だけだったわけ。
+monogatari-26-ch030.s027 「で、フォアグラのガチョウみたいに、身動きできないように閉じ込められた私が、やはりフォアグラのガチョウみたいに、常時食べ物を詰め込まれ続けた──とは思わないよね？
+monogatari-26-ch030.s028 「むしろその逆だって、想像はつくよね。
+monogatari-26-ch030.s029 「パパとママは、私に、栄養を摂らせようとはしなかった。
+monogatari-26-ch030.s030 だって、そんなことをしたら、成長しちゃうかもしれないじゃない。
+Batch 2
+monogatari-26-ch030.s031 「母乳なんてもってのほか。
+monogatari-26-ch030.s032 「赤ちゃんの頃の記憶なんてないって言ったけれど、キッチンで自分のおっぱいを搾乳して、私が成長するための栄養素を、ばかばか捨ててるママの姿を、なんとなく覚えている。
+monogatari-26-ch030.s033 「気がする。
+monogatari-26-ch030.s034 これは噓の記憶かもしれない。
+monogatari-26-ch030.s035 もったいないからパパが飲んでいたのかもしれないね。
+monogatari-26-ch030.s036 大人のジョーク。
+monogatari-26-ch030.s037 「私が飲むのは、ただの水だった。
+monogatari-26-ch030.s038 「もっとも、『ただの水』なんて言っても、悪く言うつもりはない……、それで私は、露命を繫いだんだから。
+monogatari-26-ch030.s039 「ただの露命を。
+monogatari-26-ch030.s040 「でも、飲み物がそうなんだから、食べ物なんて、推して知るべしだよね。
+monogatari-26-ch030.s041 クイズにするから当ててみる？
+monogatari-26-ch030.s042 　九十七パーセントの赤ちゃんが正解する問題だけど。
+monogatari-26-ch030.s043 「少なくとも離乳食なんて必要ないよね。
+monogatari-26-ch030.s044 離れるまでもなく、まず乳を飲んでいないんだから。
+monogatari-26-ch030.s045 「基本的には何も食べていなかった。
+monogatari-26-ch030.s046 「食べなければ太らない。
+monogatari-26-ch030.s047 『食べないダイエット』って本を出そうかしら。
+monogatari-26-ch030.s048 「本当、なんて言うのかな、ほぼ乾物みたいな気分だったからね。
+monogatari-26-ch030.s049 骨と皮でぺらぺらの木乃伊みたいな──なめされた革のような。
+monogatari-26-ch030.s050 だから、水分で戻してもらっていたようなものだったよ。
+monogatari-26-ch030.s051 「その水分だって、ずっと際限なく摂取できていたわけじゃないから、飲まず食わずが通常なんだけれど、それでも、三日に一食か、五日に一食か、一週間に一食か、一ヵ月に一食か、とにかく、たまに果物を食べていたわ。
+monogatari-26-ch030.s052 「林檎とか、梨とか、バナナとか、ミカンとか、メロンとか、アボカドとか、ドリアンとか。
+monogatari-26-ch030.s053 「パパがね、果物ナイフで剝いて、口の大きさに合わせて、切ってくれた。
+monogatari-26-ch030.s054 小さかったからね、口。
+monogatari-26-ch030.s055 おちょぼ口って奴？
+monogatari-26-ch030.s056 　歯だって、ぜんぜん生えてこなかったし。
+monogatari-26-ch030.s057 「意外と栄養のあるものを食べさせてもらってるって思う？
+monogatari-26-ch030.s058 「そうだね。
+monogatari-26-ch030.s059 「私が食べたのは皮だけど。
+monogatari-26-ch030.s060 林檎とか、梨とか、バナナとか、ミカンとか、メロンとか、アボカドとか──の、皮。
+Batch 3
+monogatari-26-ch030.s061 「なめされた革のような私が、なめされた皮をぺろぺろなめていた。
+monogatari-26-ch030.s062 早口言葉みたい？
+monogatari-26-ch030.s063 「皮の付近にはフルーツのうま味が凝縮しているって言うけれど、どうなんだろうね？
+monogatari-26-ch030.s064 　少なくともそんなものしか食べていなかった私の、手足がぐんぐん伸びるなんてことはなかった。
+monogatari-26-ch030.s065 「パパとママの願いは完全に成就していた。
+monogatari-26-ch030.s066 「彼らは夢を叶えたわ。
+monogatari-26-ch030.s067 「私は育たない赤ちゃんだったの。
+monogatari-26-ch030.s068 「生まれたばかりの頃の体重を、ずっとキープしていた。
+monogatari-26-ch030.s069 「もちろん、慢性的に栄養不足だったから、病気にはかかりやすくて、普通の赤ちゃん以上に、手のかかる子供だったと思うわ。
+monogatari-26-ch030.s070 パパは自宅ではずっと、私を治療しているようなものだった……、小児科医としてのパパの技術は、案外、自宅で磨かれたものだったのかもしれないな。
+monogatari-26-ch030.s071 「ママは私を着せ替え人形にした。
+monogatari-26-ch030.s072 「私の服をいっぱい作ってくれた。
+monogatari-26-ch030.s073 愛情いっぱいのお洋服を。
+monogatari-26-ch030.s074 私はマネキンみたいなものだった……、身動きできないしね。
+monogatari-26-ch030.s075 マネキンよりも微動だにしない私だった。
+monogatari-26-ch030.s076 檻の中でももがくくらいの動きはできるけれど、そんな無意味なことをして、体力を消耗したくないし。
+monogatari-26-ch030.s077 「スタチューごっこなら、今でもいい線いくと思うわ。
+monogatari-26-ch030.s078 「寝返りを打ったという理由で、死ぬかもしれないって危機感、体験したことある？
+monogatari-26-ch030.s079 　はらはらして、やみつきになるよ。
+monogatari-26-ch030.s080 「そんな虚弱体質だから、ママの服を着るのは、実はしんどかったな……、服のほうが私よりもずっしり重かったんじゃないかしら。
+monogatari-26-ch030.s081 「まあ、私の名前が羽衣だからね。
+monogatari-26-ch030.s082 「飛ぶように軽くても、不思議じゃないのかもしれない……、ところで、羽衣伝説って、どういう話なんだっけ？
+monogatari-26-ch030.s083 「森の中の湖で水浴びをしていた天女を見つけた男が、木の枝にかけられていた羽衣を盗んで、返して欲しければ結婚しろと彼女に迫ったんだっけ？
+monogatari-26-ch030.s084 「すごいね、犯罪の要素しかない。
+monogatari-26-ch030.s085 「天女と、窃視症で窃盗犯で脅迫者の彼の間に、赤ちゃんは儲けられたのかしら。
+monogatari-26-ch030.s086 オチは知らないけれど、『一家はいつまでも幸せに暮らしましたとさ』でないことを、心から祈るわ。
+monogatari-26-ch030.s087 「とにかく、私は親がつけてくれた名前の通りに育ったってわけ……、ぺらぺらで、布みたいに軽く、布みたいに薄い人生。
+monogatari-26-ch030.s088 「この辺で一回総括すると。
+monogatari-26-ch030.s089 「私は部屋の隅の檻の中で、ずっと、育つことなく、赤ちゃん人形として、生存し続けたってわけ──約二十年に亘って」

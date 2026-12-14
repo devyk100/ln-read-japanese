@@ -1,0 +1,28 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+あるいは、忍野忍が僕の影に縛られることを選んだように──忍野扇は、直江津高校に縛られることを選んだのだろうか。
+それができなくなった僕の代わりに。
+少年少女に寄り添うことを選んだのか。
+心の闇を照らす、暗闇になることを──だとすれば。
+「きみとはいつまでも表裏一体だって信じていたのに──なんとも心寂しい裏切りだぜ」
+そんな切ない思いを振り払うように、僕は母校の後輩達に向けて、「お気の毒さま」と、頼まれもしないのに口遊むのだった……、でも大丈夫、何も心配はいらない。
+時には嫌がらせみたいにつきまとうけれど。
+暗闇は愛情の裏返しだから。
+Batch 1
+monogatari-27-ch032.s001 洗人迂路子について、表向き、判明していることはほとんどありません。
+monogatari-27-ch032.s002 これは、単に私が無知蒙昧の輩だからということではなく、ほとんどの人にとって、彼女は正体不明の岐路亡羊であるらしいのです。
+monogatari-27-ch032.s003 彼女かどうかと言ったところからさえ、岐路亡羊です。
+monogatari-27-ch032.s004 いわく、蛇遣い。
+monogatari-27-ch032.s005 　いわく、欲望渦巻く蜷局。
+monogatari-27-ch032.s006 　いわく、五つの頭を持つ大蛇。
+monogatari-27-ch032.s007 かすかにある情報と言えば、そんな、どこまで鵜吞みに──どこまで丸吞みにしていいのかわからない、真偽の怪しい噂話ばかりです。
+monogatari-27-ch032.s008 ひとたび実体をつかんだと思えば、鰻のようにぬるりと滑り、手の内に残るのは脱皮後のかさかさな皮だけ──答もなければ手応えもありません。
+monogatari-27-ch032.s009 残るのは、肌に残る鱗の痕や、毒のある牙の、歯形ばかりなり。
+monogatari-27-ch032.s010 這うように探したところで、迂路子は槌子よりも藪の中。
+monogatari-27-ch032.s011 手がかりも足がかりもなく、頭を隠して尻尾も出さない、徹頭徹尾な蛇頭蛇尾。
+monogatari-27-ch032.s012 それでも私達は発見せねばなりません。
+monogatari-27-ch032.s013 蛇の巣ならぬ蛇の総本山を。
+monogatari-27-ch032.s014 蛇の道とも言えない彼女の非道を、知っていながら知らぬ顔の半兵衛を決め込むことは、謝って謝り切れるものではありませんし──およそ許されることではありません。

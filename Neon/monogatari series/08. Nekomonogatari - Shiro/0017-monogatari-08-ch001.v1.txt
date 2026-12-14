@@ -1,0 +1,58 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-08-ch001.s001 　００１
+monogatari-08-ch001.s002 　羽川翼という私の物語を、しかし私は語ることができない。
+monogatari-08-ch001.s003 というのも、私にとって私とは、どこまでが私なのかをまずもって定義できないからだ。
+monogatari-08-ch001.s004 ふと伸ばした足の爪先までが自分であるとはとても思えないと記した文豪がいたはずだが、私だったら足を伸ばすまでもない、心そのものが、自分のものであるかどうかが疑わしい。
+monogatari-08-ch001.s005 　私は私なのか？
+monogatari-08-ch001.s006 　私とは何なのか？
+monogatari-08-ch001.s007 　私とは誰なのか？
+monogatari-08-ch001.s008 　誰とは──私で。
+monogatari-08-ch001.s009 　何が──私なのか。
+monogatari-08-ch001.s010 　たとえばこんな風に益体もないことをつらつら考えている思考は、果たして私と言えるだろうか？
+monogatari-08-ch001.s011  言えるのかもしれない、言うだけなら。
+monogatari-08-ch001.s012 だけれどこれはただの思いであり、考えであり、ひょっとすると記憶かもしれないけれど、言うならば知識の積み重ねでしかない。
+monogatari-08-ch001.s013 経験こそが私と言うなら、ならば私とまったく同じ経験をした人間は、ひょっとすると私だと言ってしまってよいのだろうか。
+monogatari-08-ch001.s014 　私以外に私がいても、それは私で。
+monogatari-08-ch001.s015 　だったら私らしくない私は、私ではなくなってしまうのか──どう考え、どう思う？
+monogatari-08-ch001.s016 　そもそも羽川翼という名前が既に不安定だ。
+monogatari-08-ch001.s017 　私は幾度か苗字が変わっている。
+monogatari-08-ch001.s018 　だから名前にアイデンティティを求められないのである、少しも、まったく。
+monogatari-08-ch001.s019 名前なんてただの記号だという発想を、かなり根深い意味で私は理解してしまっている、言うならば体感レベルで。
+monogatari-08-ch001.s020 　怪異と向き合うにあたっては、対象の名称を把握することが何より大事──少なくとも第一歩ではあるそうなのだが、ならばこれまで私が私と向き合って来られなかった大きな理由は、私が自分の名前を自分のものとして認識していなかったからなのかもしれない。
+monogatari-08-ch001.s021 　ならば私はまず自分の名前を知るべきだ。
+monogatari-08-ch001.s022 　羽川翼を自分として知るべきだ。
+monogatari-08-ch001.s023 　それでこそ、初めて私は私を定義できるだろう。
+monogatari-08-ch001.s024 　もっとも、阿良々木くんはこんなことでいちいち悩んだり立ち止まったりしないんだろうなと思うと、私は自分がしているのであろう足踏みの滑稽さがおかしくなってしまう。
+monogatari-08-ch001.s025 吸血鬼になろうと、人間でなくなってしまおうと、様々な怪異にあちらの世界へ引き摺り込まれかけようと、それでもずっと阿良々木暦であり続けられる彼の、確固とした自分、確固とした己自身のことを思うと、私は恥ずかしい。
+monogatari-08-ch001.s026 　彼に自覚はないのかもしれない。
+monogatari-08-ch001.s027 　周りから見れば明らかで、それはもう火を見るよりも明らかで、どんなときでもどんな場所でも彼は彼であり続けているのだけれど、案外自覚はないのかもしれない。
+monogatari-08-ch001.s028 　自覚するまでもなく。
+monogatari-08-ch001.s029 　自信を持って、阿良々木暦は阿良々木暦で。
+monogatari-08-ch001.s030 　彼はいつも、彼自身の物語を語ることができるのだろう。
+Batch 2
+monogatari-08-ch001.s031 　だから私は彼が好きなのだ。
+monogatari-08-ch001.s032 　羽川翼は阿良々木暦が好きなのだ。
+monogatari-08-ch001.s033 　結局、私が語れる私とは、その辺りからスタートするしかなさそうだ。
+monogatari-08-ch001.s034 私の中で確実な部分は、おかしなことにそこしかない。
+monogatari-08-ch001.s035 たとえば図書館の机で、ひとり勉強しているときに、不意に思いついて、ノートの隅に『阿良々木翼』なんて名前を書いてにやけてしまうときのように。
+monogatari-08-ch001.s036 　私の物語は、それで十分。
+monogatari-08-ch001.s037 0
+monogatari-08-ch001.s038 　サー・アーサー・コナン・ドイルの生み出した名探偵、シャーロック・ホームズの6編の冒険譚の中にたった二編だけ、助手のワトソン博士ではなく、シャーロック・ホームズその人が語り部となる短編小説が存在する。
+monogatari-08-ch001.s039 シャーロキアンの間では偽書扱いされたりもする問題作だが、その内の一編、『白面の騎士』の冒頭でホームズ氏はこんなことを言っている。
+monogatari-08-ch001.s040 　The ideas of my friend Watson, though limited, are exceedingly pertinacious. For along time he has worried me to write an experience of my own. Perhaps I have ratherinvited this persecution, since I have often had occasion to point out to him howsuperficial are his own accounts and to accuse him of pandering to popular tasteinstead of confining himself rigidly to fact and figures. 'Try it yourself, Holmes!
+monogatari-08-ch001.s041 'he has retorted, and I am compelled to admit that, having taken may pen in my hand, Ido begin to realize that the matter must be presented in such a way as may interestthe reader.
+monogatari-08-ch001.s042 　ご多分に漏れず私はシャーロック・ホームズの超人さ加減に魅せられて、わくわくしながら彼の活躍を読んでいたものだから、突然語られた彼のこの『本音』に、面食らってしまったものだ。
+monogatari-08-ch001.s043 　有体に言えばがっかりした。
+monogatari-08-ch001.s044 　散々超人っぷりを披露してきた彼が、どうして今更そんな人間っぽいことを言い出すのかと、裏切られたような気分になったのだ。
+monogatari-08-ch001.s045 　だけど今ならわかる。
+monogatari-08-ch001.s046 ワトソン博士の語る『超人』としての自分と、本人としての自分、そのギャップに耐えられなくなった彼の人間らしさが。
+monogatari-08-ch001.s047 　言い訳をしたくなった彼の気持ちが。
+monogatari-08-ch001.s048 　結局、名探偵は助手から、『だったら自分で書いてみろ』と言い返されてしまい、それで発表されたのがその二編ということなのだが──まあ、私にとってこの物語は、そういう物語であるということを最初に述べておこう。
+monogatari-08-ch001.s049 　阿良々木くんが大袈裟に、さながら歴史上の聖人や聖母のように語る私が、ただのひとりの人間であることを知ってもらうための物語だ。
+monogatari-08-ch001.s050 　私が猫であり、虎であることを。
+monogatari-08-ch001.s051 　そして人であることを知ってもらうための、軒並みがっかりしてもらうための、裏切りの物語。

@@ -1,0 +1,80 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「そんな心配は無用だよ。
+「阿良々木くんが一番気にしているのは、『どうして自分だったか』だと思うし、それ以外はどうでもいいかもしれないけれど、その答は勿体ぶって、最後に話そう。
+「楽しみは後にとっておこう。
+「阿良々木くんにとっては楽しい答じゃきっとないけど、手紙を最後まで読んでほしいので。
+「ひとつ言っておくと、老倉さんはそんなに関係ないってこと……、あの子のせいじゃないのはわかってあげて。
+「優しくしてあげてね。
+「じゃあ授業を始めまーす。
+エンジョイ」
+Batch 1
+monogatari-26-ch029.s001 「尊敬する人は父で、愛する人は母です。
+monogatari-26-ch029.s002 「面接官からの質問に、迷いなくそんな風に答えられる就職活動中の大学四年生こそを、私は尊敬するし、愛するわ。
+monogatari-26-ch029.s003 「敬愛ってこと。
+monogatari-26-ch029.s004 「家族愛を素晴らしいと思う感覚は私の中にもある。
+monogatari-26-ch029.s005 だけどね、それは私の中にしかなかったの。
+monogatari-26-ch029.s006 「家の中にはなかったし。
+monogatari-26-ch029.s007 「檻の中にもなかった。
+monogatari-26-ch029.s008 「虐待の連鎖、みたいな話をしたよね？
+monogatari-26-ch029.s009 　親に愛されなかったから、子を愛せないって奴……、でも、その意味じゃあ、私の両親は立派な人だった。
+monogatari-26-ch029.s010 ご立派なふたりだった。
+monogatari-26-ch029.s011 「夢見ていた職に就いて、異国で活躍し、国籍まで取得していた……、周囲の人達からも、尊敬されていたし、愛されていたと思う。
+monogatari-26-ch029.s012 「ご立派なふたりであって、ふたりはご立派な三人にはなれなかったってだけなのよ。
+monogatari-26-ch029.s013 「パパは小児科医で、ママは子供服のファッションデザイナー……、あんまりそんな風に考えたことはなかったけれど、ある意味で、ふたりとも子供の専門家よね。
+monogatari-26-ch029.s014 「専門家。
+monogatari-26-ch029.s015 「腕はよかったんだと思う。
+monogatari-26-ch029.s016 パパは私を死なせなかったし、ママは私に、ずっとお洋服を作り続けてくれたもの。
+monogatari-26-ch029.s017 「羽衣って、私の世代じゃ、珍しい名前よね？
+monogatari-26-ch029.s018 　この名前はママがつけてくれたの。
+monogatari-26-ch029.s019 羽の衣。
+monogatari-26-ch029.s020 「羽衣伝説。
+monogatari-26-ch029.s021 「あの人達がどういう経緯で渡瑞して、かの地で成功したのか、あるいはふたりにどんな出会いがあったのかっていう武勇伝を、ここで延々と記述してもいいんだけれど、うん、よしておきましょう。
+monogatari-26-ch029.s022 「親を自慢する気はないからね。
+monogatari-26-ch029.s023 そんな恥ずかしいことはしないよ。
+monogatari-26-ch029.s024 恥ずかしいから以外の理由で。
+monogatari-26-ch029.s025 「でもまあ、我が身を振り返ってみれば、ほら、私も似たようなことをして、似たような立場にいるわけだし？
+monogatari-26-ch029.s026 「あの人達も、酷い目に遭ってきたのかしら。
+monogatari-26-ch029.s027 だから私を酷い目に遭わせたのかしら。
+monogatari-26-ch029.s028 「蛙の子は蛙。
+monogatari-26-ch029.s029 「日本の諺じゃ、そういうのよね。
+monogatari-26-ch029.s030 「三つ子の魂百までっていうのもあったかしら──この諺は、あとでもう一度引用するから覚えておいて。
+Batch 2
+monogatari-26-ch029.s031 「私が忘れていたら注意してほしいので。
+monogatari-26-ch029.s032 「授業を始めますとか言ったし、つい、癖で講義をするときと同じような語調になっちゃうけれど、まあ、本来、私にはものを教える資格はない……、癖って言うなら私の癖に、よ。
+monogatari-26-ch029.s033 これは比喩で言っているんだけれど、同時に、そのまんまな意味でもある。
+monogatari-26-ch029.s034 「私が正直者だったら、国立大学に勤務することなんてできていない。
+monogatari-26-ch029.s035 阿良々木くんがこの手紙を解読できなかったとしても、いずれバレるでしょう。
+monogatari-26-ch029.s036 私がニセ教師だってことは。
+monogatari-26-ch029.s037 「誤解を恐れずに言えば、両親は私を愛してくれたわ。
+monogatari-26-ch029.s038 こういう風に考えてしまうことが、一種のストックホルムシンドロームで、親子の共犯関係だって責められるのかもしれないけれど、でも、歪んではいても、あれは愛だったんだと思う。
+monogatari-26-ch029.s039 「虐待されていようと子にとって親は親って考えかたには、吐き気を催すんだけどねえ。
+monogatari-26-ch029.s040 「少なくとも私は、どんな種類の学校にも、生徒として一日だって通ったことがないけれど、異国の大学で教鞭を執れるくらいの教養は与えられた。
+monogatari-26-ch029.s041 学校への憧れが、私を大学教員にしたのだと思うと、ちょっと皮肉でもあるけれど。
+monogatari-26-ch029.s042 「愛してはくれた。
+monogatari-26-ch029.s043 「でも、敬意は払ってくれなかった。
+monogatari-26-ch029.s044 「わかる？
+monogatari-26-ch029.s045 　人間扱いされなかったって意味。
+monogatari-26-ch029.s046 「人形のように、ぬいぐるみのように。
+monogatari-26-ch029.s047 「玩具みたいにかわいがってくれた。
+monogatari-26-ch029.s048 「私はふたりのテディベアだったの。
+monogatari-26-ch029.s049 「クマって可愛いよね。
+monogatari-26-ch029.s050 なんであんなに可愛いんだろう？
+monogatari-26-ch029.s051 「だけど、可愛いのは子グマだけ。
+monogatari-26-ch029.s052 「親クマは恐い。
+monogatari-26-ch029.s053 『ちゃん付け』では呼べないよね、『サー』とか『マダム』とかつけたくなる。
+monogatari-26-ch029.s054 「成長しても可愛いのはパンダだけ……、と言いたいところだけれど、パンダだって、子供時代のほうが可愛いはず。
+monogatari-26-ch029.s055 「阿良々木くんも、言われたことはない？
+monogatari-26-ch029.s056 　『昔はあんなに可愛かったのに』とか。
+monogatari-26-ch029.s057 まあ、親が思うようには、子供は育たないものだよね。
+monogatari-26-ch029.s058 クールジャパンの文化で言うところの、キャラクターが勝手に動くって奴かな？
+monogatari-26-ch029.s059 「で、ウチの親の話。
+monogatari-26-ch029.s060 「我が家の話、我が檻の話。
+Batch 3
+monogatari-26-ch029.s061 「私はふたりのテディベア……、クマちゃんがすくすく育つことを、あのふたりは嫌がったの。
+monogatari-26-ch029.s062 とてもとても嫌がったの──いつまでも愛らしい、手のかかる赤ちゃんでいてほしかった。
+monogatari-26-ch029.s063 「だから。
+monogatari-26-ch029.s064 「私を育てようとはしなかった」

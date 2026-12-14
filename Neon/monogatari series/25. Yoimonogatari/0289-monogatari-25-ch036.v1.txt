@@ -1,0 +1,61 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+逃亡先。
+ひばりお姉ちゃんに迷惑がかかるかもしれない以上、ここにはいつまでもいられませんし……、どこかに逃げなきゃ。
+でも、わたしはどこに行けばいいんでしょうましょう？
+　わたしはどこに帰ればいいんでしょうましょう。
+わたしには、もう、行く当ても、帰る家も、ありませんでしたました。
+大人になってしまったわたしには、もう、なれるものがありませんでしたました。
+大人になってしまったので。
+わたしはもう、おしまいですます。
+Batch 1
+monogatari-25-ch036.s001 「はい、確かにおしまいですとも、あなたの人生の、つらい部分はね！」
+monogatari-25-ch036.s002 神社中に響き渡るような大音声で、力強くそう叫んで、未明方に参拝にやってきたリクルートスーツさんこと、紅雲雀こと、紅口雲雀こと、紅雲雀もどきこと、紅孔雀ちゃんこと、トランジスタスレンダーこと、紅口孔雀ちゃんを、新しい神様にして迷子の神様、八九寺真宵は、声と同じくらい強く、抱き締めた。
+monogatari-25-ch036.s003 　見た目は十歳の神様が、見た目は十八歳の女児を抱き締めた形なので、かなりアンバランスな構図にはなる──ぎりぎり、後ろで手が届くかどうかみたいなハグだ。
+monogatari-25-ch036.s004 「さあ、これからは楽しいことが目白押しですよ！
+monogatari-25-ch036.s005 　やりたいことをひとつ残らずやりましょう！
+monogatari-25-ch036.s006 　なんでもできますとも、だって紅孔雀さん、あなたはまだ生きているんですから！」
+monogatari-25-ch036.s007 死ななくて本当によかったです！
+monogatari-25-ch036.s008 よく来てくれました、わたしの家へ！
+monogatari-25-ch036.s009 八九寺は、話の途中から境内に頽れていた紅孔雀ちゃんの顔に、自分の顔をぎゅうぎゅうに押しつけた──ずっとそうしたかったのを、話が終わる今の今まで、待っていたという風に。
+monogatari-25-ch036.s010 「友達を作りましょう、恋人を作りましょう、家族を作りましょう！
+monogatari-25-ch036.s011 　これから好きな人がいっぱいできますよ！
+monogatari-25-ch036.s012 　その全員に執着しましょう！
+monogatari-25-ch036.s013 　欲しいものをすべて抱き締めましょう、今、わたしがしているように！
+monogatari-25-ch036.s014 　あなたは、なにひとつ諦めなくていいんです！
+monogatari-25-ch036.s015 　最高ですね、羨ましいなあ！
+monogatari-25-ch036.s016 　どこへだって行けますし、どんな料理だって食べられます！
+monogatari-25-ch036.s017 　甘いものもあまさずたいらげて、虫歯も治しまくれます！
+monogatari-25-ch036.s018 　いくらでも幸せになれますよ、あなたの人生には、今から当たり前じゃないことばかりが起こります！
+monogatari-25-ch036.s019 　奇想天外な生涯を送る覚悟が決まったら、出発進行ですよ！
+monogatari-25-ch036.s020 　なりすましたりしなくても、あなたは誰にだってなれるんです！
+monogatari-25-ch036.s021 　歌手にだって、漫画家にだって、俳優にだって、アスリートにだって、政治家にだって、宇宙飛行士にだって、きっとプリキュアにだって仮面ライダーにだってなれますよ！
+monogatari-25-ch036.s022 　さあ、選ぶのが大変だ！
+monogatari-25-ch036.s023 あなたはどの道を進みますか？」
+monogatari-25-ch036.s024 「わ──わたしは」
+monogatari-25-ch036.s025 息もつかせぬ八九寺のまくし立てに、かろうじて、紅孔雀ちゃんは応える──泣ければ泣いていただろうが、涙はとっくに、尽きていた。
+monogatari-25-ch036.s026 だから、半笑いみたいな表情だった。
+monogatari-25-ch036.s027 大人には見えない。
+monogatari-25-ch036.s028 「ひばりお姉ちゃんに──会いたい」「会いましょう」「あのうちを出たい」「出ましょう。
+monogatari-25-ch036.s029 はい、もう出ました。
+monogatari-25-ch036.s030 そこはあなたの家ではありません」「お母さんを──嫌いたい」「嫌ってもいいんですよ」「一緒に住んでいるおじさん──」「のことを、考えなくてもいいんです」「服が欲しい……」
+Batch 2
+monogatari-25-ch036.s031 そう言う紅孔雀ちゃんは、裸だった。
+monogatari-25-ch036.s032 新入生のスーツを脱いで、何かに着替えたのだと思ったけれど、姉にこれ以上迷惑をかけたくなかった彼女が、もう、姉の服を着るわけもなかった──裸で、裸足で。
+monogatari-25-ch036.s033 紅孔雀ちゃんはこの山に登ったのだ。
+monogatari-25-ch036.s034 「すぐに準備しますとも。
+monogatari-25-ch036.s035 なんと欲のない。
+monogatari-25-ch036.s036 どんな服が着たいですか？」
+monogatari-25-ch036.s037 「可愛い──子供みたいな服」
+monogatari-25-ch036.s038 わたしは、と。
+monogatari-25-ch036.s039 紅孔雀ちゃんは願った──神に願った。
+monogatari-25-ch036.s040 「わたしは、子供に戻りたいですます」「戻りましょう」
+monogatari-25-ch036.s041 八九寺は、より一層強く、自分の顔を、紅孔雀ちゃんに押しつけた。
+monogatari-25-ch036.s042 「そしてゆっくりたっぷり、じっくりのんびり、時間をかけて丁寧に、なりたい大人になりましょう」
+monogatari-25-ch036.s043 急ぐことなんてないんです。
+monogatari-25-ch036.s044 あなたはまだ、生きているんですから。
+monogatari-25-ch036.s045 最後にもう一度、そう繰り返した。
+monogatari-25-ch036.s046 何度でも繰り返した──渦巻くように。

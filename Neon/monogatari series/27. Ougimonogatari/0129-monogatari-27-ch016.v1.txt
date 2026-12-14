@@ -1,0 +1,38 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「謝罪の姿勢を取る人には、ナイスポーズ！
+　って言ってあげたらいいんじゃないッスか？
+　キレてますよ！
+　じゃなくて。
+誉めて伸ばしましょうよ、背中を丸めたその姿勢を」
+煽っているだけにしか聞こえない日傘クリスティからの答は、この聞き取り調査によって僕がほしかった答ではまったくなかったけれど、しかし、参考になる知見では、あるいは治験ではあったし、また、どちらにしてもここがディスカッションの切り上げどきだった──部屋の掃除がまだ半分も終わっていないにもかかわらず、縁側の方向、神原屋敷を囲む塀の向こう側から、アスファルトを削り取るような怒濤の足音と共に、自転車のブレーキ音が聞こえてきたからだ。
+ＢＭＸのブレーキ音。
+お待ちかね、タイトルロールのお帰りである。
+Batch 1
+monogatari-27-ch016.s001 「謝るタイミングも重要よね。
+monogatari-27-ch016.s002 「相手の機嫌がいいときを見計らってとか、おいしいものを食べているときとか、第三者がその場にいるときとか、そういうタイミングを狙い澄まさないと──逆に、機嫌が悪いとき、おなかがすいているとき、夜道で二人きりで相手がその手に硬くて尖ったものを持っているときとかなんかに謝るのは、賢いとは言えないわ。
+monogatari-27-ch016.s003 「でも、これこそが逆なのかもしれない。
+monogatari-27-ch016.s004 「そんな計算を感じさせない、タイミングの悪い愚直な謝罪こそ、存外、心を打つのかも──『ああこいつ、自分本位ないいタイミングを見計らって謝って来やがったな』と思われてしまってはおしまいだもの。
+monogatari-27-ch016.s005 「自分が許されることしか考えていないと、誤解されてしまうのは、はなはだ辛いわ──そういう気持ちもゼロじゃなくとも、これ以上相手の気分を害さないために、よきときを見計らっていると言うのにね。
+monogatari-27-ch016.s006 「許されようとすることが、そんなに悪いのかしら──悪いのでしょうね、罪を犯した上に、それを許されようとするなんて。
+monogatari-27-ch016.s007 「やって謝罪するよりも、やって謝罪しないほうがいい──というのも違って、たぶん、謝罪をした上で、更に許されないことが、騒がされた世間様のベストなのでしょうね。
+monogatari-27-ch016.s008 「許してくれないのなら謝る意味がないという勝手な気持ちの、これは対極とも言えるわ──ただ、どれだけ許さないと気持ちを固めていても、日にち薬が、その傷を癒やしてくれたりもする。
+monogatari-27-ch016.s009 「端的に言えば、怒りを忘れる。
+monogatari-27-ch016.s010 「我を忘れた怒りを忘れる。
+monogatari-27-ch016.s011 「そのタイミングで謝るのは、果たして適切なのかどうか──『今更、そんなことで謝られても、正直、どうでもいい』と、戸惑わせてしまうのか、それとも、『今頃謝るなんて、馬鹿にしているのか』と、お怒りを再燃させてしまうのか。
+monogatari-27-ch016.s012 「折角忘れていてあげたのに。
+monogatari-27-ch016.s013 「今になって蒸し返すとは。
+monogatari-27-ch016.s014 「でも、『忘れる』と『許す』は、根本的にぜんぜん違うわよね──上位互換でさえないという気がする。
+monogatari-27-ch016.s015 「もう忘れたよと言うのは、許しの文句としてはものすごく強いんだけれど、でも、どれだけ綺麗さっぱり忘れていても、一旦思い出してしまえば、やっぱり許せないという思いがふつふつと湧いてくるもの。
+monogatari-27-ch016.s016 「怒りも恨みも、忘れたからと言って、打ち消されたりしない。
+monogatari-27-ch016.s017 例外もあるにせよ。
+monogatari-27-ch016.s018 「意地の悪い見方をすれば、貯めとも思えるわ。
+monogatari-27-ch016.s019 忘れただけで決して許したわけではないというのは、換言すれば、いつでも怒り直すことができるわけだから。
+monogatari-27-ch016.s020 「怒りをキープするという考えかた。
+monogatari-27-ch016.s021 「対人関係における、一種の切り札よね。
+monogatari-27-ch016.s022 「今更ではなく、今だから切る、ジョーカー。
+monogatari-27-ch016.s023 「それに逆もある。
+monogatari-27-ch016.s024 「許したことを、忘れてしまうこともある」

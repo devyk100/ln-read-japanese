@@ -1,0 +1,89 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+十九年もやってりゃ、すっかり慣れたもんだ。
+僕の人生って奴にもな。
+「駿河をノーガードにしてしまったこの私が言うのもなんだけれど、こよみんに失念して欲しくないのは」
+と、臥煙さんはタブレットを手元にしまいながら言う。
+「スーサイドマスターの沙汰はともかく──彼女がどうして忍ちゃんに会いに来たのか、その問いもいまだ解決していないということだ。
+見栄を張ってまで会おうとした理由、六百年近く続けてきた断食を、こじつけてまで取りやめて、会おうとした理由は、本当に心配だったからなのかな？」
+本人の弁は。
+どこまで信じていいんだろう。
+Batch 1
+monogatari-24-ch045.s001 ?
+monogatari-24-ch045.s002 「阿良々木先輩だ！」
+monogatari-24-ch045.s003 「噓、阿良々木先輩!」
+monogatari-24-ch045.s004 「本当だ、阿良々木先輩だ！」
+monogatari-24-ch045.s005 「阿良々木先輩って、あの阿良々木先輩！」
+monogatari-24-ch045.s006 「そうだよ、あの阿良々木先輩だよ！
+monogatari-24-ch045.s007 　他にどの阿良々木先輩がいるっていうんだい！」
+monogatari-24-ch045.s008 「羽川先輩の友達の！」
+monogatari-24-ch045.s009 「戦場ヶ原先輩の彼氏さんの！」
+monogatari-24-ch045.s010 「老倉先輩の幼なじみの！」
+monogatari-24-ch045.s011 「そして何より神原のご主人様の！」
+monogatari-24-ch045.s012 「直江津高校を卒業した唯一の不良生徒、阿良々木先輩！」
+monogatari-24-ch045.s013 「阿良々木先輩！」
+monogatari-24-ch045.s014 「阿良々木先輩！」
+monogatari-24-ch045.s015 「阿良々木先輩！」
+monogatari-24-ch045.s016 　大人気だった。
+monogatari-24-ch045.s017 僕が。
+monogatari-24-ch045.s018 　未だかつて無い阿良々木コールが起こってしまっている──女子高生のパジャマパーティに乱入して、まさかこんな手厚いもてなしを受けることになるとは思わなかった。
+monogatari-24-ch045.s019 阿良々木先輩も堕落したものだ。
+monogatari-24-ch045.s020 「あーららぎ！
+monogatari-24-ch045.s021 　それ、あーららぎ！
+monogatari-24-ch045.s022 　どしたあーららぎ！」
+monogatari-24-ch045.s023 「神原、お前が音頭を執るな」
+monogatari-24-ch045.s024 ぜんぜん元気じゃねえか。
+monogatari-24-ch045.s025 お前がどうした。
+monogatari-24-ch045.s026 まあ、ニュービートルに飛び乗る前、電話して無事を確認するくらいには、現代科学の恩恵にはあずかっていたけれどな。
+monogatari-24-ch045.s027 「そしてなんだ、お前のそのパジャマは」「なんだ、阿良々木先輩。
+monogatari-24-ch045.s028 阿良々木先輩ともあろうおかたが、常時情事の邪魔にならないパジャマこと、ネグリジェを知らんのか」「お前みたいな後輩を知らないよ。
+monogatari-24-ch045.s029 初めまして」
+monogatari-24-ch045.s030 　こんな挨拶代わりの掛け合いが、女子高生に大受けだった──日傘家の二階、その一室である。
+Batch 2
+monogatari-24-ch045.s031 本来はそう狭くはないはずの八畳間に、しかし所狭しと、女子高生がひしめいていた。
+monogatari-24-ch045.s032 ぎゅうぎゅうにひしめいていた。
+monogatari-24-ch045.s033 犇くだからぎゅうぎゅうかな。
+monogatari-24-ch045.s034 直江津高校女子バスケットボール部ＯＧの皆さんである──神原のネグリジェは（なぜボーイッシュな彼女が、そんな女性的な寝間着を身にまとっているのかを問い詰めてみると、『普段は裸だから、今日のために借りた』とのことだった。
+monogatari-24-ch045.s035 誰だ、貸したの）極端にしても、みな一様に、マジでパジャマ姿だった。
+monogatari-24-ch045.s036 そんなところに乗り込んでしまった。
+monogatari-24-ch045.s037 ただでさえ、昨日会ったばかりの日傘ちゃんの家に乗り込むのには、ちっちゃいほうの妹を見習わなきゃならないほどの精神的タフネスが必要だったというのに、なぜこのような事態に。
+monogatari-24-ch045.s038 さっきまでのクライマックス感はどこへ行ったと言いたくなるような落差だった──何？
+monogatari-24-ch045.s039 　この本、あと５００ページくらいあるの？
+monogatari-24-ch045.s040 そういう風にはなるまいと自制していたはずなのに、これじゃあ、受験勉強の箍が外れて合コン三昧の大学一年生と何が違うんだよ。
+monogatari-24-ch045.s041 まあ、何にしても、無事でよかったとだけは言えるか……、臥煙さんに報告しておかないとな。
+monogatari-24-ch045.s042 「ところで阿良々木先輩」
+monogatari-24-ch045.s043 と、八畳間の主である日傘ちゃんが挙手をした。
+monogatari-24-ch045.s044 「女子バスケットボール部の現状について、どうしても緊急に話さなくちゃいけないことがあると仰るので、本女子会への乱入を例外的に許可しましたけれど、いかに阿良々木先輩と言いましても、ドレスコードは守っていただかないと」「ドレスコード？」
+monogatari-24-ch045.s045 「パジャマですとも。
+monogatari-24-ch045.s046 パジャマパーティなのですから」
+monogatari-24-ch045.s047 安心してください、お持ちでないようでしたらレンタルも受け付けておりますと、立て板に水のごとく、矢継早に日傘ちゃんは言う──いや、お持ちなわけがないだろう。
+monogatari-24-ch045.s048 まあでも、その辺は電話をかけた時点で、神原から言われていたことでもあった──承諾せざるを得なかったから適当に頷いておいたけれど、あれは冗談じゃなかったのか。
+monogatari-24-ch045.s049 「ええ。
+monogatari-24-ch045.s050 当ＯＧ会は厳格なエチケットに基づき運営されております。
+monogatari-24-ch045.s051 たとえ老倉先輩の幼なじみであろうとも」「そうね、老倉先輩の幼なじみであろうとも」
+monogatari-24-ch045.s052 日傘ちゃんの物言いに、他の会員（？）
+monogatari-24-ch045.s053 も同意した──なんで老倉の知名度も高いんだよ。
+monogatari-24-ch045.s054 あいつが直江津高校に登校していた期間って、合計してもそんなに長くないだろ。
+monogatari-24-ch045.s055 「わかったよ──でも、挨拶もまだのご父兄のパジャマを借りるなんて、さすがに気が咎めるな……」
+monogatari-24-ch045.s056 ずかずか上がり込んでおいて、ルールには従えないとは言えない……、さりとて、帰るわけにもいかない。
+monogatari-24-ch045.s057 ここは流儀に従おう。
+monogatari-24-ch045.s058 臨機応変、阿良々木暦だ。
+monogatari-24-ch045.s059 と思った矢先、神原から註釈が入った。
+monogatari-24-ch045.s060 「阿良々木先輩、日傘に父兄はいないぞ」「え？」
+Batch 3
+monogatari-24-ch045.s061 「昨日言いませんでしたっけ？
+monogatari-24-ch045.s062 　私のママ、シングルマザーなんです。
+monogatari-24-ch045.s063 母ひとり、子ひとりです。
+monogatari-24-ch045.s064 女手ひとつで私を大事に育ててくれました。
+monogatari-24-ch045.s065 今も私の大学進学費用をまかなうために、仕事に出てくれています」
+monogatari-24-ch045.s066 僕、そんなご家庭に踏み込んでるの？
+monogatari-24-ch045.s067 マジで？
+monogatari-24-ch045.s068 死んで詫びてもまだ足りなくない？
+monogatari-24-ch045.s069 「というわけで、我が家には今現在、女物のパジャマしかありませんが、ご心配なく！
+monogatari-24-ch045.s070 　女子バスケットボール部ＯＧ会はご覧の通り、身長には自信があるのです！」
+monogatari-24-ch045.s071 うんうん。
+monogatari-24-ch045.s072 あるから何？
+monogatari-24-ch045.s073 　あるから何かな？

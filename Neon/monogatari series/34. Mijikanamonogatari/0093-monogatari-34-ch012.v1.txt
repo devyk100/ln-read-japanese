@@ -1,0 +1,83 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+何でもあるはず、ないじゃない。
+でも確かに、羽川さん、あなたはいささか、その身に知識を詰め込み過ぎなのかもしれないわね」と、戦場ヶ原さんは言った。
+呆れ混じりを隠そうともせず。
+「『２００１年宇宙の旅』に続編が三冊もあることなんて、普通の人は知らないわよ。
+羽川さん、あなたは何でも知っているのね」その指摘を受けて、私は応える。
+いずれにしてもこの辺りが、今のところの私のバランスなのだろうと思いつつ。
+「何でもは知らないわよ。
+知ってることだけ」
+Batch 1
+monogatari-34-ch012.s001 ルーシー・モード・モンゴメリと言えば、言わずとしれた『赤毛のアン』の作者ですけれど、今朝は『赤』ではなく『青』の話をしましょう──つまり、ヴァランシー・スターリングを主役とする『青い城』の話をです。
+monogatari-34-ch012.s002 「読んでませんか？
+monogatari-34-ch012.s003 　阿良々木さん」「『青い城』？
+monogatari-34-ch012.s004 　……いや八九寺、不勉強で申し訳ないが、今の今まで書名さえ知らなかった」
+monogatari-34-ch012.s005 　阿良々木さんは少し考えるようにしてから、そう答えました。
+monogatari-34-ch012.s006 まあ、『赤毛のアン』のネームバリューがいかんせん強過ぎるので、本邦においては、『青い城』の認知度はこんなものかもしれません。
+monogatari-34-ch012.s007 「僕はモンゴメリの作品は、恥ずかしながら『赤毛のアン』しか読んでないんだ。
+monogatari-34-ch012.s008 あの濫読家の戦場ヶ原でさえ、確かモンゴメリの作品は、まだ『アンの友達』しか読んでいないと言っていた」「どんな読者ですか」
+monogatari-34-ch012.s009 　変わった濫読家もいたものです。
+monogatari-34-ch012.s010 　わたしは阿良々木さんに『青い城』のあらすじを説明しました。
+monogatari-34-ch012.s011 「ヴァランシー・スターリングという二十九歳の女性が主人公なのですが、このかたは、アン・シャーリーにも匹敵する空想力の持ち主です」「二十九歳でアン・シャーリーと同じ空想力を持っていたらヤバくないか……？」
+monogatari-34-ch012.s012 「ある日、ミス・ヴァランシーはお医者様から余命一年と宣告されました。
+monogatari-34-ch012.s013 これまで親類縁者に抑圧されながら生きてきた女性が、残りの限られた人生を、どう生きるかが主題となるストーリーです」阿良々木さんの指摘は無視しました（まあまあ、実際少なからずヤバいです）。
+monogatari-34-ch012.s014 さて、書評欄ではないので、『青い城』の紹介はこのくらいに留めるとしまして（タイトルがなぜ『青い城』なのかも説明しません）、わたしはここで阿良々木さんに質問します。
+monogatari-34-ch012.s015 「阿良々木さんだったら、もしも自分の余命が一年だって宣告されたら、どうします？」
+monogatari-34-ch012.s016 「え？
+monogatari-34-ch012.s017 　どういうことだ？」
+monogatari-34-ch012.s018 「明日死ぬかもしれないあなたですけれど、もしも一年間は生き延びることができるとしたらどうしますと訊いたんです」「質問の趣旨が変わってんじゃねえか。
+monogatari-34-ch012.s019 んー」どうだろうなあ、と阿良々木さんは腕組みです。
+monogatari-34-ch012.s020 どんな質問にもとりあえず取り合ってくれるのが、阿良々木さんのいいところです。
+monogatari-34-ch012.s021 そんな彼の殊勝さに心打たれ（虚言です。
+monogatari-34-ch012.s022 念為）、わたしはガイドラインを示しました。
+monogatari-34-ch012.s023 「世界一周したいとか、大きな買い物をしたいとか、ずっと好きだったかたに思いを伝えたいとか、そういうの、色々あるじゃないですか」「確かにそういう風に、無念を残したくないって気持ちは、当然出てくるだろうけれど──うーむ、案外、何もしないんじゃないかなって思う」「何もしない？」
+monogatari-34-ch012.s024 予想外の答です。
+monogatari-34-ch012.s025 変わったことを言って注目を浴びようという目論見でしょうか。
+monogatari-34-ch012.s026 そのような自己アピール精神が蛇蝎のごとく嫌いなわたしは、すかさず鋭く切り込みました。
+monogatari-34-ch012.s027 「それは心が折れてしまってということですか？
+monogatari-34-ch012.s028 　あと一年しか生きられないなら、何をしてもどうせ意味なんかないと、あなたごときは自暴自棄におなりに？
+monogatari-34-ch012.s029 　まったく、なんという育ち過ぎた自意識でしょう」「そうじゃなくって。
+monogatari-34-ch012.s030 ほら、生きてるとさ、人間やらなきゃなんねーことばっかしじゃん。
+Batch 2
+monogatari-34-ch012.s031 生きている以上、絶対になんらかの活動はしなきゃいけないわけであって」「活動。
+monogatari-34-ch012.s032 労働という意味ですか？」
+monogatari-34-ch012.s033 「労働に限らず。
+monogatari-34-ch012.s034 『遊ぶ』のも『休む』のも、言ってしまえば生きるために必要な活動だろ？
+monogatari-34-ch012.s035 　明日を生きるために、おいしいものを食べなきゃいけないし、心地よく眠らなきゃいけないし──余命一年ってことがはっきりしたら、そういう義務から、僕達は解放されるんじゃねーの？」
+monogatari-34-ch012.s036 「むう」結局のところ、自暴自棄と大差ないことを言っているようにも思います。
+monogatari-34-ch012.s037 思いますが、しかし一理ありました──千里の道も一理から。
+monogatari-34-ch012.s038 確かに、何もしない──活動しないというのは、生物にとって何よりの贅沢かもしれません。
+monogatari-34-ch012.s039 夢を追う。
+monogatari-34-ch012.s040 希望を求める。
+monogatari-34-ch012.s041 目標を追う。
+monogatari-34-ch012.s042 それは明るくポジティブな自己実現のようにも聞こえますけれど、その活動には相当する努力や頑張りという代価が必要なわけであって。
+monogatari-34-ch012.s043 　人生が限られたからこそ、世界一周しなくていい。
+monogatari-34-ch012.s044 大きな買い物をしなくていい。
+monogatari-34-ch012.s045 思いを伝えなくていい──という考えかたには、そこそこ検討の余地があるかもしれません。
+monogatari-34-ch012.s046 「僕達は生きる上で、自分って奴を最大限に楽しませてやらなきゃいけないけれど──最後くらいは、その縛りから解き放たれてもいいんじゃないかな。
+monogatari-34-ch012.s047 やりたいことをやらなきゃいけないっていう決まりごとから、解放されても。
+monogatari-34-ch012.s048 だっていささか疲れるぜ。
+monogatari-34-ch012.s049 こんな世の中で、人生を楽しみ続けるっていうのも」
+monogatari-34-ch012.s050 　悟ったようなことを言いますねえ──とは言え、数々の死を経験してきた、阿良々木さんらしくはあります。
+monogatari-34-ch012.s051 わたしはぽかぽかした気持ちになりました。
+monogatari-34-ch012.s052 「ところで八九寺。
+monogatari-34-ch012.s053 今朝は『赤』ではなく『青』の話をすると言ってたけれど、原題は『グリーンゲイブルズのアン（ANNE OF GREEN GABLES）』だから、『赤毛のアン』って、どちらかと言えば『緑』じゃないのか？」
+monogatari-34-ch012.s054 　不勉強で申し訳なく恥ずかしい人が、思わぬ文句をつけてきました。
+monogatari-34-ch012.s055 　ぽかぽか気分が台無しです。
+monogatari-34-ch012.s056 「日本じゃ『緑』のことを『青』と言ったりするけど、だったら結局、同じ話をしているんじゃないか。
+monogatari-34-ch012.s057 えーおい。
+monogatari-34-ch012.s058 謝罪して訂正したほうがいいんじゃないのか」
+monogatari-34-ch012.s059 　ぽかぽか殴りたくなります。
+monogatari-34-ch012.s060 「やれやれ……いいじゃないですか、日本じゃ『赤ちゃん』のことを『みどりご』って言ったりするんですから。
+Batch 3
+monogatari-34-ch012.s061 まったく例によって例のごとく、細かいことばかり気にしますねえ──ｆ分の１の揺ら木さんは」「人を癒しの波動みたいに言ってんじゃねえよ。
+monogatari-34-ch012.s062 それも含めて謝罪して訂正しろ。
+monogatari-34-ch012.s063 僕の名前は阿良々木だ」でしたね。
+monogatari-34-ch012.s064 まあ、阿良々木さんには弱音を吐かず、もうしばらく、もう長らく、人生を楽しんでいただくことにしましょう。
+monogatari-34-ch012.s065 なのでわたし、八九寺真宵は、阿良々木さんのご長寿を祈願して、いつものやり取りを繰り返すのです。
+monogatari-34-ch012.s066 「失礼。
+monogatari-34-ch012.s067 嚙みました」

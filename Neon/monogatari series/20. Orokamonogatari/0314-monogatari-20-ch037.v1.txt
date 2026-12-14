@@ -1,0 +1,22 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+私は、他にやることができたから。
+気持ちの整理を、私はつけよう──ストレスも、願いも、溜め込むのは、もう終わりだ」「…………」「阿良々木先輩みたいになりたいと思った──あの人みたいに、人に優しい人になりたいと、人を助けられる人になりたいと思っていた。
+だけど、それはやっぱり、違うんだ。
+どれだけ憧れても、私は阿良々木暦じゃない。
+沼地蠟花でも、臥煙遠江でも、まして戦場ヶ原ひたぎでもない──私は私にならないと。
+阿良々木先輩が、目が届き、手の届く誰かのために、いつも戦う愚か者なら──私は、顔も知らない誰かのために、どこかで迂闊にも失敗しそうな手に負えない誰かのために、いつも戦う愚か者になるよ」
+そうやって私は、阿良々木暦を超えよう。
+私にとって望ましい、神原駿河になろう。
+Batch 1
+monogatari-20-ch037.s001 翌日、扇くんと二人で、地図に書かれた場所へと赴き、まさしく一大スペクタルとも言うべき暴虎馮河の冒険活劇を繰り広げた末に、なんとか目的の木乃伊を確保することができた。
+monogatari-20-ch037.s002 残念ながら、不用意な不心得者に先鞭をつけられてこそいなかったものの、そこにあった木乃伊のパーツは、思ったよりも少ない一部分だった──五十音で言えばそのうちの二音くらいの、ひと欠片だった。
+monogatari-20-ch037.s003 　労多くして功少なしとまでは言わないにせよ、ただ、先の長さを思うと、うんざりもした。
+monogatari-20-ch037.s004 いっそ投げ出したくもなるが、後輩相手にあれだけ気炎を吐いたのだ、そこはぐっと我慢である。
+monogatari-20-ch037.s005 まあ、始まりなんてこんなものだ。
+monogatari-20-ch037.s006 これをとっかかりに、ちまちまと根気よく、悪魔を全身、揃えていくとしよう──『未開封』のふすまも、まだ私の部屋に、なんと七枚もあることだし。
+monogatari-20-ch037.s007 私の高校生活最後の夏休みは、どうやら今までで一番、長い夏になりそうだった。
+monogatari-20-ch037.s008 身体がいくつあっても、足りないな。

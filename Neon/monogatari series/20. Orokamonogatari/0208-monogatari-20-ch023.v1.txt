@@ -1,0 +1,21 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+架電の主は、箱邊夫人だった──なんでも、私と入れ違いになるように、箱邊家のインターホンを鳴らした来客があったのだと言う。
+私を訪ねてきたそうだ──どきっとする。
+そ、それは……、私と同い年くらいの男の子？
+小柄で、数学が得意そうな？
+恥ずかしくなるくらいに勢い込んで、私は訊いてしまった──箱邊夫人は言下にいいえ全然違うわと否定した。
+その来訪者は、どうやらこんな朝っぱらからべろべろに酔っている風の中年男性で、その上、呂律の回らない声でがなりたて、私の父親を名乗っているそうだ。
+はーい、わかりました、すぐ帰りまーす。
+だって私、そんなの全然、平気だから。
+Batch 1
+monogatari-20-ch023.s001 忍野扇という後輩が、いったいいつからいたのか、上手に思い出せない。
+monogatari-20-ch023.s002 彼が転校してきて以来、ずっと一緒にいたような気もするし、しかしそんなに仲良くなるようなきっかけがあったとは思えない──仲良くなんて、気付いたらなっているものだと言えば、そうなのかもしれない。
+monogatari-20-ch023.s003 いや、私の一番のファンを自称する彼との出会いは、頑張ればぼんやりとは思い出せるのだけれど、しかし思い出すたび、ぼんやりとした思い出は、ちょっとずつ、あるいは全然、違うエピソードとすり替わっているようだ。
+monogatari-20-ch023.s004 　電撃的な出会いがあった感じもするし、羽川先輩あたりに仲介されてなんとなく知り合ったような風でもあるし、最初はメールのやり取りから始まったデジタルな関係だったと言われても違和感はないし、バスケットボール部がらみで何かがあったような記憶もある──熟考を繰り返すうちに、知り合ったのは、ほんの昨日だったというのが、ことの真相のようだと、そんな確信も胸に宿る。
+monogatari-20-ch023.s005 いっそ本人を問いつめればいいのかもしれないけれど、真っ暗な瞳で真っ黒に笑う彼を見ていると、疑おうという気も不思議も失せるので、なあなあのまま、今日という日に至っている。
+monogatari-20-ch023.s006 まあいい、大事なのは過去ではなく今だし。
+monogatari-20-ch023.s007 忍野扇という実在に、何か実害があるというわけでもないのだから。

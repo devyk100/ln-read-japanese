@@ -1,0 +1,2475 @@
+{
+  "id": "bookworm-02-afterword",
+  "version": 1,
+  "schema": 1,
+  "sha256": "6305bc4faa9fb078eb3183260a9ac8d7e56a85bd2014dc10b5f910564e4fa403",
+  "sentences": [
+    {
+      "id": "bookworm-02-afterword.s001",
+      "translation": "With back-to-back monthly publication, seeing you again only one month later—this is Miya Kazuki.",
+      "explanation": "二ヶ月連続刊行 = two consecutive months' release.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s001.w01",
+          "gloss": "two / 2"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w02",
+          "gloss": "counter for months",
+          "reading": "かげつ"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w03",
+          "gloss": "continuation / succession"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w04",
+          "gloss": "publication / issue"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w05",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w06",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w07",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w09",
+          "gloss": "last month"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w10",
+          "gloss": "way / manner"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w11",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w12",
+          "gloss": "audience (with a lord, dignitary, etc.)"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w13",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w14",
+          "gloss": "right? / isn't it"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w16",
+          "gloss": "Kazuki (author Miya Kazuki's surname)",
+          "reading": "かづき"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w17",
+          "gloss": "beauty"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w18",
+          "gloss": "night / evening"
+        },
+        {
+          "id": "bookworm-02-afterword.s001.w19",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s002",
+      "translation": "Thank you very much for picking up *Ascendance of a Bookworm: Part 1 — Daughter of a Soldier II*.",
+      "explanation": "お手に取る = pick up a book.",
+      "citations": [
+        "bookworm-02-afterword.s001"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s002.w01",
+          "gloss": "this"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w02",
+          "gloss": "time (three times, each time, etc.) / times"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w05",
+          "gloss": "book / volume"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w06",
+          "gloss": "liking / being fond of"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w08",
+          "gloss": "juniors dominating seniors"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w11",
+          "gloss": "librarian"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w12",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w13",
+          "gloss": "to become / to get"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w14",
+          "gloss": "in order to / because of"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w15",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w16",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w17",
+          "gloss": "means / way"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w18",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w19",
+          "gloss": "to choose / to select",
+          "inflection": "Past/te-stem (音便) of 選ぶ"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w20",
+          "gloss": "te-form linker (voiced)"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w21",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w22",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of られる"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w23",
+          "gloss": "polite verb suffix",
+          "inflection": "Imperative/irrealis stem of ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w24",
+          "gloss": "yes / yeah"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w27",
+          "gloss": "prefix for forming ordinal numbers"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w28",
+          "gloss": "one part / one portion"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w30",
+          "gloss": "soldier"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w31",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w32",
+          "gloss": "daughter"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w33",
+          "gloss": "II (Roman numeral two)",
+          "reading": "つー"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w35",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w36",
+          "gloss": "polite prefix"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w37",
+          "gloss": "hand / arm"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w38",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w39",
+          "gloss": "to take / to pick up",
+          "inflection": "Past/te-stem (音便) of 取る"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w40",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w41",
+          "gloss": "to receive / to get",
+          "inflection": "Inflected form of いただく"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w43",
+          "gloss": "thank you / thanks"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w44",
+          "gloss": "to be"
+        },
+        {
+          "id": "bookworm-02-afterword.s002.w45",
+          "gloss": "polite verb suffix",
+          "inflection": "Polite auxiliary ます"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s003",
+      "translation": "At the moment I'm writing this afterword, Volume 1 hasn't even gone on sale yet.",
+      "explanation": "Tight publishing schedule!",
+      "citations": [
+        "bookworm-02-afterword.s002"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s003.w01",
+          "gloss": "this"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w02",
+          "gloss": "afterword / postscript"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w03",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w04",
+          "gloss": "to write / to compose",
+          "inflection": "Past/te-stem (音便) of 書く"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w05",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w06",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w07",
+          "gloss": "point in time / occasion"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w08",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w09",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w11",
+          "gloss": "still / as yet"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w12",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w13",
+          "gloss": "volume (of book) / reel (of film)"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w14",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w15",
+          "gloss": "sale / offering for sale"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w16",
+          "gloss": "to do / to carry out",
+          "inflection": "Inflected stem of する"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w17",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of れる"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w18",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w19",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w20",
+          "gloss": "polite verb suffix",
+          "inflection": "Imperative/irrealis stem of ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s003.w21",
+          "gloss": "yes / yeah"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s004",
+      "translation": "With only one week left, every day I keep updating while feeling super nervous.",
+      "explanation": "ドキドキ = pounding heart anticipation.",
+      "citations": [
+        "bookworm-02-afterword.s003"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s004.w01",
+          "gloss": "behind / rear"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w02",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w03",
+          "gloss": "week"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w05",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w06",
+          "gloss": "time / season"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w07",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w09",
+          "gloss": "emergency"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w10",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w11",
+          "gloss": "thump-thump / bang-bang",
+          "reading": "どきどき"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w12",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w13",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w15",
+          "gloss": "renewal / update"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w16",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w17",
+          "gloss": "to continue / to keep up",
+          "inflection": "Inflected stem of 続ける"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w18",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w19",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w20",
+          "gloss": "every day / daily"
+        },
+        {
+          "id": "bookworm-02-afterword.s004.w21",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s005",
+      "translation": "Now then, having gained a merchant connection in Volume 1, Myne finally got started on making paper in Volume 2.",
+      "explanation": "着手 = set hand to / begin.",
+      "citations": [
+        "bookworm-02-afterword.s002"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s005.w01",
+          "gloss": "well / now"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w03",
+          "gloss": "one roll"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w04",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w05",
+          "gloss": "merchant / trader"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w06",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w08",
+          "gloss": "means of making contact / intermediary"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w09",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w10",
+          "gloss": "hand / arm"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w11",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w12",
+          "gloss": "to put in / to let in",
+          "inflection": "Inflected stem of 入れる"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w13",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w14",
+          "gloss": "Myne",
+          "reading": "まいん"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w15",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w17",
+          "gloss": "two / 2"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w18",
+          "gloss": "volume (of book) / reel (of film)"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w19",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w20",
+          "gloss": "finally / at last"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w21",
+          "gloss": "paper"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w22",
+          "gloss": "making / forming"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w23",
+          "gloss": "toward / to"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w24",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w25",
+          "gloss": "starting work (on) / setting to work (on)"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w26",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w27",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w28",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w29",
+          "gloss": "can / be able",
+          "inflection": "Continuative/irrealis stem of できる"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w30",
+          "gloss": "polite verb suffix",
+          "inflection": "Continuative stem of polite ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s005.w31",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s006",
+      "translation": "Once she gained an adult backer, her have-nothing environment changed completely *spin*.",
+      "explanation": "後ろ盾 = backer/patron; ガラリと = completely.",
+      "citations": [
+        "bookworm-02-afterword.s005"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s006.w01",
+          "gloss": "back / behind"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w02",
+          "gloss": "shield / buckler"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w03",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w04",
+          "gloss": "to become / to get",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w05",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w06",
+          "gloss": "do for me/us",
+          "inflection": "Plain non-past of auxiliary くれる"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w07",
+          "gloss": "adult / grown-up"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w08",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w09",
+          "gloss": "can / be able",
+          "inflection": "Continuative/irrealis stem of できる"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w10",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w11",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w12",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w14",
+          "gloss": "private / confidential"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w15",
+          "gloss": "to use up / to exhaust",
+          "inflection": "Inflected form of 尽くす"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w16",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w17",
+          "gloss": "environment / surroundings"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w18",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w19",
+          "gloss": "(opening a door) with a clatter / noisily",
+          "reading": "がらり"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w20",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w21",
+          "gloss": "to change / to be transformed",
+          "inflection": "Inflected form of 変わる"
+        },
+        {
+          "id": "bookworm-02-afterword.s006.w22",
+          "gloss": "polite verb suffix",
+          "inflection": "Polite auxiliary ます"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s007",
+      "translation": "A huge step toward bookmaking.",
+      "explanation": "Story arc milestone.",
+      "citations": [
+        "bookworm-02-afterword.s006"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s007.w01",
+          "gloss": "book / volume"
+        },
+        {
+          "id": "bookworm-02-afterword.s007.w02",
+          "gloss": "making / forming"
+        },
+        {
+          "id": "bookworm-02-afterword.s007.w03",
+          "gloss": "toward / to"
+        },
+        {
+          "id": "bookworm-02-afterword.s007.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s007.w05",
+          "gloss": "big / large"
+        },
+        {
+          "id": "bookworm-02-afterword.s007.w06",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "bookworm-02-afterword.s007.w07",
+          "gloss": "step / stride"
+        },
+        {
+          "id": "bookworm-02-afterword.s007.w08",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s008",
+      "translation": "And amid making paper, facing Lutz's accusation 'You're not Myne' and being accepted with 'My Myne is fine being you,' Urano finally became able to live as Myne.",
+      "explanation": "Emotional climax of Vol. 2!",
+      "citations": [
+        "bookworm-02-afterword.s005"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s008.w01",
+          "gloss": "and / and then"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w03",
+          "gloss": "paper"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w04",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w05",
+          "gloss": "to make / to produce"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w06",
+          "gloss": "inside / midst"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w07",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w09",
+          "gloss": "you (casual/blunt)"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w10",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w11",
+          "gloss": "Myne",
+          "reading": "まいん"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w12",
+          "gloss": "well / isn't it (contracted では)"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w13",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w15",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w16",
+          "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+          "reading": "るっつ"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w17",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w18",
+          "gloss": "censure / denunciation"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w19",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w20",
+          "gloss": "to receive / to get",
+          "inflection": "Inflected stem of 受ける"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w23",
+          "gloss": "I / me",
+          "reading": "おれ"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w24",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w25",
+          "gloss": "Myne",
+          "reading": "まいん"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w26",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w27",
+          "gloss": "you (casual/blunt)"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w28",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w29",
+          "gloss": "good / fine / okay"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w31",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w32",
+          "gloss": "to accept / to receive",
+          "inflection": "Inflected stem of 受け入れる"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w33",
+          "gloss": "passive / potential suffix",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w34",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w35",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w37",
+          "gloss": "Urano (protagonist's former name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w38",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w39",
+          "gloss": "at last / finally"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w40",
+          "gloss": "Myne",
+          "reading": "まいん"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w41",
+          "gloss": "as / in the role of"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w42",
+          "gloss": "to live / to exist",
+          "inflection": "Inflected stem of 生きる"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w43",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w44",
+          "gloss": "continue / go on doing",
+          "inflection": "Plain non-past of auxiliary いく"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w45",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w46",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w47",
+          "gloss": "can / possible",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w48",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w49",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w50",
+          "gloss": "become",
+          "inflection": "Continuative stem of なる"
+        },
+        {
+          "id": "bookworm-02-afterword.s008.w51",
+          "gloss": "polite verb suffix",
+          "inflection": "Polite auxiliary ます"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s009",
+      "translation": "By asking Lutz or having him point out things she doesn't get or where she's off-kilter, she grew able to align her common sense with this world.",
+      "explanation": "すり合わせる = reconcile/align.",
+      "citations": [
+        "bookworm-02-afterword.s008"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s009.w01",
+          "gloss": "oneself"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w02",
+          "gloss": "for / from the standpoint of"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w03",
+          "gloss": "to understand / to comprehend",
+          "inflection": "Inflected form of わかる"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w04",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w05",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w07",
+          "gloss": "to slide / to slip off",
+          "inflection": "Inflected stem of ずれる"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w08",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w09",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w10",
+          "gloss": "portion / section"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w11",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w12",
+          "gloss": "Lutz (neighborhood boy, Tuuli's childhood friend)",
+          "reading": "るっつ"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w13",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w14",
+          "gloss": "to ask / to enquire",
+          "inflection": "Inflected stem of 尋ねる"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w15",
+          "gloss": "doing things like (alternating)"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w17",
+          "gloss": "pointing out / identification"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w18",
+          "gloss": "to do / to carry out",
+          "inflection": "Inflected stem of する"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w19",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of れる"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w20",
+          "gloss": "doing things like (alternating)"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w21",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w22",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w23",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w24",
+          "gloss": "common sense / good sense"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w25",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w26",
+          "gloss": "to do / to carry out",
+          "inflection": "Inflected form of する"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w27",
+          "gloss": "to match (rhythm, actions, clothes, etc.)",
+          "inflection": "Inflected stem of 合わせる"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w28",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w29",
+          "gloss": "to arrange (flowers) / to plant"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w30",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w31",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w32",
+          "gloss": "to become / to get",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w33",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w34",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s009.w35",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s010",
+      "translation": "You don't notice unless someone points it out, right—",
+      "explanation": "Author aside.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s010.w01",
+          "gloss": "pointing out / identification"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w02",
+          "gloss": "to do / to carry out",
+          "inflection": "Inflected stem of する"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w03",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of れる"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w04",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w05",
+          "gloss": "when / if (natural result)"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w06",
+          "gloss": "to understand / to comprehend",
+          "inflection": "Inflected form of わかる"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w07",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w08",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w09",
+          "gloss": "you know / emphasis"
+        },
+        {
+          "id": "bookworm-02-afterword.s010.w10",
+          "gloss": "right? / isn't it"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s011",
+      "translation": "where you yourself are out of sync.",
+      "explanation": "Completes s010.",
+      "citations": [
+        "bookworm-02-afterword.s010"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s011.w01",
+          "gloss": "oneself"
+        },
+        {
+          "id": "bookworm-02-afterword.s011.w02",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s011.w03",
+          "gloss": "to slide / to slip off",
+          "inflection": "Inflected stem of ずれる"
+        },
+        {
+          "id": "bookworm-02-afterword.s011.w04",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s011.w05",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s011.w06",
+          "gloss": "portion / section"
+        },
+        {
+          "id": "bookworm-02-afterword.s011.w07",
+          "gloss": "topic / contrast marker"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s012",
+      "translation": "Especially since Myne was slightly—no, VERY off-kilter even back in her Urano days, all the more so.",
+      "explanation": "尚更 = all the more!",
+      "citations": [
+        "bookworm-02-afterword.s011"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s012.w01",
+          "gloss": "particularly / especially"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w02",
+          "gloss": "Myne",
+          "reading": "まいん"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w04",
+          "gloss": "Urano (protagonist's former name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w05",
+          "gloss": "period / epoch"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w06",
+          "gloss": "from"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w07",
+          "gloss": "a little / a bit"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w09",
+          "gloss": "say / speak",
+          "inflection": "Potential/hypothetical stem of いう"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w11",
+          "gloss": "considerably / fairly"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w12",
+          "gloss": "to slide / to slip off",
+          "inflection": "Inflected stem of ずれる"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w13",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w14",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w15",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w16",
+          "gloss": "because / since"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w18",
+          "gloss": "still more / even more"
+        },
+        {
+          "id": "bookworm-02-afterword.s012.w19",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s013",
+      "translation": "In this second volume, continuing from Volume 1, I wrote two side stories.",
+      "explanation": "ss1 & ss2.",
+      "citations": [
+        "bookworm-02-afterword.s005"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s013.w01",
+          "gloss": "this"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w02",
+          "gloss": "two / 2"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w03",
+          "gloss": "volume (of book) / reel (of film)"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w04",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w05",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w07",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w08",
+          "gloss": "volume (of book) / reel (of film)"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w09",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w10",
+          "gloss": "to continue (for a long time)",
+          "inflection": "Inflected form of 引き続く"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w12",
+          "gloss": "short story / short film"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w13",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w14",
+          "gloss": "two"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w15",
+          "gloss": "to write / to compose",
+          "inflection": "Inflected form of 書く"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w16",
+          "gloss": "polite verb suffix",
+          "inflection": "Continuative stem of polite ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s013.w17",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s014",
+      "translation": "The story of marrying Otto seen from Corinna's side, and the story of Myne & co. plus Gunther's courtship seen from Mother Effa's perspective.",
+      "explanation": "馴れ初め = how a couple got together.",
+      "citations": [
+        "bookworm-02-afterword.s013"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s014.w01",
+          "gloss": "Corinna (Benno's younger sister, seamstress)",
+          "reading": "こりんな"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w02",
+          "gloss": "side (of something, or taking someone's side)"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w03",
+          "gloss": "from"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w04",
+          "gloss": "to see / to look",
+          "inflection": "Inflected stem of 見る"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w05",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w06",
+          "gloss": "Otto (gate soldier and former traveling merchant)",
+          "reading": "おっとー"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w07",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w08",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w09",
+          "gloss": "marriage"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w10",
+          "gloss": "talk / speech"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w11",
+          "gloss": "and (exhaustive)"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w13",
+          "gloss": "Effa (Myne's mother)",
+          "reading": "えーふぁ"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w14",
+          "gloss": "mother"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w15",
+          "gloss": "from"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w16",
+          "gloss": "to see / to look",
+          "inflection": "Inflected stem of 見る"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w17",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w18",
+          "gloss": "Myne",
+          "reading": "まいん"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w19",
+          "gloss": "pluralizing suffix (people)",
+          "reading": "たち"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w20",
+          "gloss": "and (exhaustive)"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w21",
+          "gloss": "Gunther (Myne's father)",
+          "reading": "ぎゅんたー"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w22",
+          "gloss": "father / dad"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w23",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w24",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w25",
+          "gloss": "start of a romance / beginning of love"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w26",
+          "gloss": "talk / speech"
+        },
+        {
+          "id": "bookworm-02-afterword.s014.w27",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s015",
+      "translation": "I picked these by taking requests from *Shousetsuka ni Narou* readers—did you enjoy them?",
+      "explanation": "募集 = solicit/collect requests.",
+      "citations": [
+        "bookworm-02-afterword.s014"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s015.w01",
+          "gloss": "this / this one"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w04",
+          "gloss": "novel / story"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w05",
+          "gloss": "-ist / -er"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w06",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w07",
+          "gloss": "to become / to get",
+          "inflection": "Inflected form of なる"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w08",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w10",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w11",
+          "gloss": "reader"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w12",
+          "gloss": "Mr / Mrs"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w13",
+          "gloss": "from"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w14",
+          "gloss": "request",
+          "reading": "りくえすと"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w15",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w16",
+          "gloss": "to become stronger / to grow in intensity",
+          "inflection": "Past/te-stem (音便) of 募る"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w17",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w18",
+          "gloss": "to decide / to choose",
+          "inflection": "Inflected stem of 決める"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w19",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w20",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w21",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w22",
+          "gloss": "but / although"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w24",
+          "gloss": "polite prefix"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w25",
+          "gloss": "enjoyment / pleasure"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w26",
+          "gloss": "to be able to receive / to be able to take",
+          "inflection": "Inflected stem of いただける"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w27",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w28",
+          "gloss": "right? / probably (polite)",
+          "inflection": "Polite conjectural でしょう (shortened)"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w29",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "bookworm-02-afterword.s015.w30",
+          "gloss": "question / or / whether"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s016",
+      "translation": "In particular, I had never written an Effa POV side story even on *Narou* before.",
+      "explanation": "LN-original bonus!",
+      "citations": [
+        "bookworm-02-afterword.s015"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s016.w01",
+          "gloss": "particularly / especially"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w02",
+          "gloss": "Effa (Myne's mother)",
+          "reading": "えーふぁ"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w03",
+          "gloss": "point of view / viewpoint"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w05",
+          "gloss": "short story / short film"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w06",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w07",
+          "gloss": "this / this one"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w08",
+          "gloss": "until / even"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w10",
+          "gloss": "novel / story"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w11",
+          "gloss": "-ist / -er"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w12",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w13",
+          "gloss": "to become / to get",
+          "inflection": "Inflected form of なる"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w14",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w16",
+          "gloss": "even / or something"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w17",
+          "gloss": "to write / to compose",
+          "inflection": "Past/te-stem (音便) of 書く"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w18",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w19",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w20",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w21",
+          "gloss": "to be / to exist",
+          "inflection": "Inflected form of ある"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w22",
+          "gloss": "polite verb suffix",
+          "inflection": "Imperative/irrealis stem of ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w23",
+          "gloss": "yes / yeah"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w24",
+          "gloss": "be / is"
+        },
+        {
+          "id": "bookworm-02-afterword.s016.w25",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s017",
+      "translation": "Because of that there were heaps of requested items, so to fulfill as many as possible I packed in lots of background lore I'd kept in my setting notes.",
+      "explanation": "設定ネタ = worldbuilding lore tidbits.",
+      "citations": [
+        "bookworm-02-afterword.s016"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s017.w01",
+          "gloss": "that / the"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w02",
+          "gloss": "in order to / because of"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w04",
+          "gloss": "request",
+          "reading": "りくえすと"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w05",
+          "gloss": "to do / to carry out",
+          "inflection": "Inflected stem of する"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w06",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of れる"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w07",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w08",
+          "gloss": "item / heading"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w09",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w10",
+          "gloss": "a lot / lots"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w11",
+          "gloss": "to be / to exist",
+          "inflection": "Inflected form of ある"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w13",
+          "gloss": "as (much) as possible / as (much) as one can"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w14",
+          "gloss": "many / much"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w15",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w16",
+          "gloss": "request",
+          "reading": "りくえすと"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w17",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w18",
+          "gloss": "to respond / to answer",
+          "inflection": "Inflected stem of 応える"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w19",
+          "gloss": "passive / potential suffix",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w20",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w21",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w23",
+          "gloss": "establishment / creation"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w24",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w25",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w26",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w27",
+          "gloss": "to be / to exist",
+          "inflection": "Inflected form of ある"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w28",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w29",
+          "gloss": "material (for a story, article, etc.)",
+          "reading": "ねた"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w30",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w31",
+          "gloss": "various / a variety of"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w32",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w33",
+          "gloss": "to stuff into / to jam",
+          "inflection": "Inflected stem of 詰める"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w34",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w35",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "bookworm-02-afterword.s017.w36",
+          "gloss": "polite verb suffix",
+          "inflection": "Polite auxiliary ます"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s018",
+      "translation": "With back-to-back monthly releases I was super busy too, yet everyone involved must've had it far harder.",
+      "explanation": "Production crunch.",
+      "citations": [
+        "bookworm-02-afterword.s001"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s018.w01",
+          "gloss": "two / 2"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w02",
+          "gloss": "counter for months",
+          "reading": "かげつ"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w03",
+          "gloss": "continuation / succession"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w04",
+          "gloss": "publication / issue"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w05",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w06",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w07",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w09",
+          "gloss": "I / me"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w10",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w11",
+          "gloss": "very / awfully"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w12",
+          "gloss": "busy / occupied",
+          "inflection": "Past stem of 忙しい"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w13",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w14",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w15",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w16",
+          "gloss": "but / although"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w18",
+          "gloss": "each / every"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w19",
+          "gloss": "relation / relationship"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w20",
+          "gloss": "person who"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w21",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w22",
+          "gloss": "everyone"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w23",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w24",
+          "gloss": "(some) more / even more"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w25",
+          "gloss": "very / greatly"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w26",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w27",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w28",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w29",
+          "gloss": "to think / to consider",
+          "inflection": "Past/te-stem (音便) of 思う"
+        },
+        {
+          "id": "bookworm-02-afterword.s018.w30",
+          "gloss": "polite verb suffix",
+          "inflection": "Polite auxiliary ます"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s019",
+      "translation": "Everyone at TO Books, thank you so very much.",
+      "explanation": "Thanks publisher.",
+      "citations": [
+        "bookworm-02-afterword.s018"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s019.w01",
+          "gloss": "TO (TO Books, Japanese publisher)",
+          "reading": "てぃーおー"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w02",
+          "gloss": "Books (in publisher name TO Books)",
+          "reading": "ぶっくす"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w03",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w04",
+          "gloss": "everyone"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w06",
+          "gloss": "really / truly"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w07",
+          "gloss": "thank you / thanks"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w08",
+          "gloss": "to be"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w09",
+          "gloss": "polite verb suffix",
+          "inflection": "Continuative stem of polite ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s019.w10",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s020",
+      "translation": "And despite that packed schedule, toward You Shiina-sama who responded at breakneck express speed to fussy requests on character roughs and cover art like 'I'd be happy if it could look like this,' I can never sleep with my feet pointed your way!",
+      "explanation": "足を向けて眠れない = owe a deep debt of gratitude.",
+      "citations": [
+        "bookworm-02-afterword.s019"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s020.w01",
+          "gloss": "and / and then"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w03",
+          "gloss": "such / that sort of"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w04",
+          "gloss": "busy / occupied"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w05",
+          "gloss": "schedule / program",
+          "reading": "すけじゅーる"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w06",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w07",
+          "gloss": "inside / midst"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w09",
+          "gloss": "(fictional) character",
+          "reading": "きゃら"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w10",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w11",
+          "gloss": "rough",
+          "reading": "らふ"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w12",
+          "gloss": "and / or (non-exhaustive)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w13",
+          "gloss": "cover (of a book, magazine, etc.) / binding"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w14",
+          "gloss": "illustration / picture",
+          "reading": "いらすと"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w15",
+          "gloss": "etc. / things like"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w16",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w18",
+          "gloss": "this sort of / this kind of"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w19",
+          "gloss": "seal"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w20",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w21",
+          "gloss": "to be able to do / to be possible",
+          "inflection": "Inflected form of できる"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w22",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w23",
+          "gloss": "happy / glad"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w24",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w26",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w27",
+          "gloss": "small"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w28",
+          "gloss": "order (for an item)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w29",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w30",
+          "gloss": "super- / ultra-"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w31",
+          "gloss": "limited express (train for which a limited-express ticket is required)"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w32",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w33",
+          "gloss": "polite prefix"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w34",
+          "gloss": "to respond / to answer",
+          "inflection": "Inflected stem of 応える"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w35",
+          "gloss": "to give / to confer",
+          "inflection": "Inflected form of くださる"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w36",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w37",
+          "gloss": "Shiina (illustrator You Shiina's surname)",
+          "reading": "しいな"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w38",
+          "gloss": "Excellent (grade) / A"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w39",
+          "gloss": "Mr / Mrs"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w40",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w41",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w42",
+          "gloss": "foot / paw"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w43",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w44",
+          "gloss": "to turn (towards) / to face",
+          "inflection": "Inflected stem of 向ける"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w45",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w46",
+          "gloss": "sleeping / asleep",
+          "inflection": "Inflected stem of 眠れる"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w47",
+          "gloss": "polite verb suffix",
+          "inflection": "Imperative/irrealis stem of ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s020.w48",
+          "gloss": "yes / yeah"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s021",
+      "translation": "Thank you sincerely.",
+      "explanation": "Heartfelt thanks.",
+      "citations": [
+        "bookworm-02-afterword.s020"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s021.w01",
+          "gloss": "really / truly"
+        },
+        {
+          "id": "bookworm-02-afterword.s021.w02",
+          "gloss": "thank you / thanks"
+        },
+        {
+          "id": "bookworm-02-afterword.s021.w03",
+          "gloss": "to be"
+        },
+        {
+          "id": "bookworm-02-afterword.s021.w04",
+          "gloss": "polite verb suffix",
+          "inflection": "Continuative stem of polite ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s021.w05",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s022",
+      "translation": "Lastly, I offer my utmost gratitude to everyone who picked up this book.",
+      "explanation": "Thanks readers.",
+      "citations": [
+        "bookworm-02-afterword.s021"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s022.w01",
+          "gloss": "end / conclusion"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w04",
+          "gloss": "this"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w05",
+          "gloss": "book / volume"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w06",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w07",
+          "gloss": "polite prefix"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w08",
+          "gloss": "hand / arm"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w09",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w10",
+          "gloss": "to take / to pick up",
+          "inflection": "Past/te-stem (音便) of 取る"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w11",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w12",
+          "gloss": "to give / to confer",
+          "inflection": "Inflected form of くださる"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w13",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w14",
+          "gloss": "everyone"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w15",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w16",
+          "gloss": "highest grade / finest quality"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w17",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w18",
+          "gloss": "thanks / gratitude"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w19",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w20",
+          "gloss": "to lift up / to hold up",
+          "inflection": "Inflected stem of 捧げる"
+        },
+        {
+          "id": "bookworm-02-afterword.s022.w21",
+          "gloss": "polite verb suffix",
+          "inflection": "Polite auxiliary ます"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s023",
+      "translation": "The continuing Volume 3 is slated for early summer.",
+      "explanation": "Teases Part 1 Vol. 3.",
+      "citations": [
+        "bookworm-02-afterword.s022"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s023.w01",
+          "gloss": "continuation"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w03",
+          "gloss": "three / 3"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w04",
+          "gloss": "volume (of book) / reel (of film)"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w05",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w06",
+          "gloss": "early summer"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w07",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w08",
+          "gloss": "to become / to get"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w09",
+          "gloss": "plans / arrangement"
+        },
+        {
+          "id": "bookworm-02-afterword.s023.w10",
+          "gloss": "is (polite copula)",
+          "inflection": "Polite non-past"
+        }
+      ],
+      "expressions": []
+    },
+    {
+      "id": "bookworm-02-afterword.s024",
+      "translation": "Let's meet again there!",
+      "explanation": "Sign-off.",
+      "citations": [
+        "bookworm-02-afterword.s023"
+      ],
+      "words": [
+        {
+          "id": "bookworm-02-afterword.s024.w01",
+          "gloss": "that way / that direction"
+        },
+        {
+          "id": "bookworm-02-afterword.s024.w02",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-02-afterword.s024.w03",
+          "gloss": "moreover / also / again"
+        },
+        {
+          "id": "bookworm-02-afterword.s024.w04",
+          "gloss": "polite prefix"
+        },
+        {
+          "id": "bookworm-02-afterword.s024.w05",
+          "gloss": "to meet / to encounter",
+          "inflection": "Past/te-stem (音便) of 会う"
+        },
+        {
+          "id": "bookworm-02-afterword.s024.w06",
+          "gloss": "to do",
+          "inflection": "Inflected form of いたす"
+        },
+        {
+          "id": "bookworm-02-afterword.s024.w07",
+          "gloss": "let's / polite volitional (before う)",
+          "inflection": "Volitional stem of ます"
+        },
+        {
+          "id": "bookworm-02-afterword.s024.w08",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        }
+      ],
+      "expressions": []
+    }
+  ]
+}

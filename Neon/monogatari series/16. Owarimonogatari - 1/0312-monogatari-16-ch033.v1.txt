@@ -1,0 +1,64 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　阿良々木暦は、どこまで愚かなのだろうか。
+　僕の愚かに──限りはないのか。
+　──私がお前のことを忘れるはずがないじゃない。
+　老倉はそう言っていた。
+だとすれば、彼女はきっと覚えているのだ。
+二年前の、五年前の、そしてそれ以前の愚か者を。
+──
+　僕は教室の前に到着したこの扉の向こうに老倉育がいるのかどうかは、さてもまったく不可能な証明だった。
+Batch 1
+monogatari-16-ch033.s001 ００１
+monogatari-16-ch033.s002 　忍野扇の話題に、それでは改めて戻ろう──と言ってもやはり彼女は彼女であり、彼女は彼女でしかないのは、始めたところで改めたところで戻ったところで、根本的な話題は、それでおしまいである。
+monogatari-16-ch033.s003 もしも忍野扇という存在を小説として描くのならば、たった一行で完結してしまうというわけだ。
+monogatari-16-ch033.s004 なるほど、ともすれば話が長くなりがちな僕にとっては、ならば彼女は至極ありがたいヒロインであると言わざるを得ない。
+monogatari-16-ch033.s005 　忍野扇は忍野扇だった──めでたしめでたし。
+monogatari-16-ch033.s006 　一行だ。
+monogatari-16-ch033.s007 　そしてやはり、極論を述べれば、究極論を述べれば、誰だって彼だって、こうまとめられてしまうのである──人生は一行のボードレールにもしかないと言ったのは言わずと知れた芥川龍之介だが、そのボードレールの人生だって、芥川龍之介の人生だって、語ろうと思えば一行で語れる。
+monogatari-16-ch033.s008 語れてしまう。
+monogatari-16-ch033.s009 偉人の人生も凡人の人生も、行にすれば一行だ。
+monogatari-16-ch033.s010 などと言うと、そんな私見はただの悲観主義、卑屈なスタイルだと責められるかもしれない──人間は、どんな人間であろうと、その人生を一行で語れるような薄っぺらなものではないと言われるかもしれない。
+monogatari-16-ch033.s011 ああ、もちろん僕もそう思いたい──僕が一行で語り終えられてしまうなんてまっぴらだ。
+monogatari-16-ch033.s012 語られるのなら、語るのならば、せめて一冊の本でありたいものである。
+monogatari-16-ch033.s013 電子書籍？
+monogatari-16-ch033.s014  あれは駄目だ、僕は表紙を欲する──紙でなくて、なにが表紙か。
+monogatari-16-ch033.s015 そして表紙よりも強く、背表紙を欲する。
+monogatari-16-ch033.s016 本棚に並べられたとき、己を背中で語りたい。
+monogatari-16-ch033.s017 背中で語れる本でありたい。
+monogatari-16-ch033.s018 だから間違いであって欲しい、人を一行で語り終えることができるなんて──忍野扇という生きた証拠を前にしても、僕ははなはだそう思う。
+monogatari-16-ch033.s019 　なんて言うと、「いやいや阿良々木先輩──阿良々木先輩のロマンチシズムは実に正しいですよ。
+monogatari-16-ch033.s020 どんな人でも、一冊の本になるくらいの厚みはあるものです」
+monogatari-16-ch033.s021 　きっと張本人である彼女は、にこにこ笑ってそう答えるのだろう──真っ黒な瞳で僕を見据えて、射抜くようにそう言うのだろう。
+monogatari-16-ch033.s022 「ま、もっとも、そんな本が読んでもらえるかどうかは別ですが」
+monogatari-16-ch033.s023 　読まれない本には価値がないと言うのか？
+monogatari-16-ch033.s024 「読まれない本には値段がつけられないと言うのですよ──私は。
+monogatari-16-ch033.s025 むろん、値段と価値は違うものです。
+monogatari-16-ch033.s026 価値を問うのと値段を問うのじゃまるで意味が違う」
+monogatari-16-ch033.s027 　それを聞いて、僕はかつて『ハウマッチ』と呼ばれていた少女を思い出す──少女はいったい、どちらを訊いていたのだろう。
+monogatari-16-ch033.s028 値段と価値、どちらを訊いていたのだろう。
+monogatari-16-ch033.s029 需要と供給とのバランスによって決定する『値段』なのか──それとも固有の『価値』なのか。
+monogatari-16-ch033.s030 重さなのか、質量なのか。
+Batch 2
+monogatari-16-ch033.s031 もっとも今となってはその価値だって、多数決で決めてしまえることを知っている少女には、それはあまりに酷な質問とも言える。
+monogatari-16-ch033.s032 「おこがましいんですよ。
+monogatari-16-ch033.s033 現代社会で、本を一冊読んでもらおうって考えが──本はあるだけで十分だって考えなきゃ。
+monogatari-16-ch033.s034 私は読書好きの文系女子ですが、未読本で本棚が埋まることに満足感を覚えるようでなきゃ、書痴なんてやってられませんしね」
+monogatari-16-ch033.s035 　それでも、と彼女は言った。
+monogatari-16-ch033.s036 　それでも誰かに読んで欲しいなら。
+monogatari-16-ch033.s037 「一秒でまとめるべきなのでしょう──一言で言うべきなのでしょう、どんな知識も、どんな物語も、一秒で語るべきなのでしょう。
+monogatari-16-ch033.s038 それができないのであれば──あなたの話なんて、誰も聞いてくれません」
+monogatari-16-ch033.s039 　誰も読んでくれません。
+monogatari-16-ch033.s040 　なるほど。
+monogatari-16-ch033.s041 　近年散見する、タイトルがそのまま文章になっているような小説や、帯の惹句が印象的な小説は、案外その理屈に基づいて制作されているのかもしれない──一行。
+monogatari-16-ch033.s042 一言。
+monogatari-16-ch033.s043 いや、究極的には一文字で伝わる文意こそが、今もっとも求められる物語なのだ──というわけで。
+monogatari-16-ch033.s044 　数学のお勉強が続いたけれど、最後は国語の授業と行こう──国語の問題だ。
+monogatari-16-ch033.s045 もちろんこれについても身構える必要はない──ほら、誰もが知ってるよくある奴だ。
+monogatari-16-ch033.s046 　何々について、何字以内で答えよ。
+monogatari-16-ch033.s047 　小学生の頃によく行き遭ったあの手の問題は、子供心にも文字数を限定する意味がわからなかったものだが、しかし今にして思えばよくわかる──短くまとめるスキルは、国語を語る上では必須なのだ。
+monogatari-16-ch033.s048 突き詰めたところ、文字の役割とは、文字の役目とは、『伝える』──ただそれだけなのだから。
+monogatari-16-ch033.s049 　もちろん伝わらないこともある。

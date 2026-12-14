@@ -1,0 +1,106 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+羽川さんと本当に打ち解けるためには」「ひとつ間違ったら清が深まりそうだけれど……」
+　チャレンジャーだなあ。
+　でもまあ、そうやって踏み入ってきてくれるのが、嬉しくもある──私のほうからは、どうしたって踏み入りがたいことではあるのだから。
+「じゃあ戦場ヶ原さん、いっそ思いきって、お互いに、阿良々木くんのどこが好きかって話でもする？」
+「いえ、その思い切りかたは万一この会話が外に漏れたときに、奴が調子に乗りかねないから、しないほうがいいわ」「そうなんだ……」
+　彼氏に対して厳しい戦場ヶ原さんである。
+　褒めて伸ばす気はないらしい。
+「じゃあ何の話をする？」
+Batch 1
+monogatari-08-ch014.s001 「そうね、阿良々木くんのどこが嫌いかという話をしましょう」「乗った！」
+monogatari-08-ch014.s002 　その後私達は三時間にわたり、思いのたけをぶつけあった。
+monogatari-08-ch014.s003 　人の悪口で盛り上がってしまった……
+monogatari-08-ch014.s004 　０１６「もう夕食の準備をしてもいいくらいの時間になってしまったけれど、そろそろ今後の話をしましょうか、羽川さん」
+monogatari-08-ch014.s005 　宴もたけなわではございますが、とでも言いたげに、名残惜しそうな感じで戦場ヶ原さんは話題を切った。
+monogatari-08-ch014.s006 　お互い、心なし若返ったような気がする。
+monogatari-08-ch014.s007 　つやつやしている。
+monogatari-08-ch014.s008 　なんだろう、この連帯感。
+monogatari-08-ch014.s009 「今後の話と言うと？」
+monogatari-08-ch014.s010 「だから羽川さんの今後よ。
+monogatari-08-ch014.s011 今晩は、私の家に泊まってもらうとして、明日からどうする？
+monogatari-08-ch014.s012  なにかアテはあるのかしら」「アテは──」
+monogatari-08-ch014.s013 　ここで「そうだね、じゃああの学習塾跡に戻るよ」なんて、冗談にでも言ったらまた叩かれそうだ。
+monogatari-08-ch014.s014 いや、蹴られてもおかしくない。
+monogatari-08-ch014.s015 ──「ない」「そう」
+monogatari-08-ch014.s016 　神妙そうに頷く戦場ヶ原さん。
+monogatari-08-ch014.s017 　さっきまで、彼氏の悪行を全身全霊で批判していた人と同一人物とは思えないほどの、真面目な表情である。
+monogatari-08-ch014.s018 　表情が豊かというか、これでは二面性だ。
+monogatari-08-ch014.s019 「本音を言えば、明日以降も泊まっていって欲しいんだけど……私の管理下においておきたいんだけれど」「管理下？」
+monogatari-08-ch014.s020 「監視下」「言い直しても、あんまり……」
+monogatari-08-ch014.s021 　変わってないような気がする。
+monogatari-08-ch014.s022 　まあ、要するに心配だということを言いたいのだろうから、確かに本音なのだろうけれど。
+monogatari-08-ch014.s023 ──「でも、戦場ヶ原家は見ての通りの手狭さだからさすがに羽川さんに、明日帰ってくるお父さんと、同じ部屋で寝起き、お着替えしてもらうわけにはいかないわよね」「うん、確かにそれは」
+monogatari-08-ch014.s024 　どうかと思う。
+monogatari-08-ch014.s025 　お父さんとしても、同じ部屋で娘の同級生が寝泊りするというのは、かなりありえない迷惑だと思うし。
+monogatari-08-ch014.s026 「もしもそれでお父さんが羽川さんのことを好きになっちゃったら大変だもの」「そんな心配をしてるの？」
+monogatari-08-ch014.s027 「羽川さんのことをお母さんと呼ばなくてはならない日が来るかもしれない」「来ない来ない」「何？
+monogatari-08-ch014.s028 　私のお父さんじゃ不足だって言うの？」
+monogatari-08-ch014.s029 　結構マジな感じで私を睨む戦場ヶ原さんだった。
+monogatari-08-ch014.s030 　なんて厄介な性格。
+Batch 2
+monogatari-08-ch014.s031 　ファザコンというのはどうやら本当らしい。
+monogatari-08-ch014.s032 　ふむ。
+monogatari-08-ch014.s033 　その点を含めても、まあ含めなくても、さすがに明日以降も、続けてここに泊めてもらうというわけにはいかないだろう。
+monogatari-08-ch014.s034 　ならばどうしたものか。
+monogatari-08-ch014.s035 「一日二日くらいなら、それでも無理は利くと思うわ。
+monogatari-08-ch014.s036 着替えの間は、お父さんに部屋の外に出てもらうとか」「よそのお父様に、まさかそんなことはさせられない……」
+monogatari-08-ch014.s037 　どんな客だ。
+monogatari-08-ch014.s038 「ちなみに、羽川さんの読みでは、羽川家の今後ってどうなるの？」
+monogatari-08-ch014.s039 「あの人達も」
+monogatari-08-ch014.s040 　戦場ヶ原さんの前で、もう無理に『お父さん』『お母さん』と呼ぶ必要はないと思って、私はあえて『あの人達』という表現を選ぶ。
+monogatari-08-ch014.s041 「あの人達も、いつまでもホテル暮らしというわけにはいかないでしょうから、近く、借家を探すことになると思うわ。
+monogatari-08-ch014.s042 そちらのほうが絶対に安上がりだから。
+monogatari-08-ch014.s043 火災保険が降りるから、そのお金で家を建て直している間、借家で生活することになるでしょうね」「家を建て直すのって、どれくらいかかるものなのかしら」「同じ規模の家だとしたら、三千万円くらいかな」「いやいや、お金じゃなくって、期間の話」「ああ」
+monogatari-08-ch014.s044 　恥ずかしい勘違い。
+monogatari-08-ch014.s045 　まずお金の話をしてしまった。
+monogatari-08-ch014.s046 「うーん。
+monogatari-08-ch014.s047 工法にもよるけれど、色々な手続きの時間も含めたら、半年ってところかな」
+monogatari-08-ch014.s048 ……「半年」
+monogatari-08-ch014.s049 　つまり、と戦場ヶ原さん。
+monogatari-08-ch014.s050 「その頃には羽川さんは、高校も卒業し、世界に向けて旅立っているわけね」「──そうだね」
+monogatari-08-ch014.s051 ──
+monogatari-08-ch014.s052 　間に合わないのだ。
+monogatari-08-ch014.s053 　いや、何に対して間に合う、間に合わない、なのかは、この場合わからない。
+monogatari-08-ch014.s054 ──
+monogatari-08-ch014.s055 　私が十五年暮らした家はもう燃えてしまったのだ建て直したところで、それはもう別の家なのだから。
+monogatari-08-ch014.s056 　全ては失われた。
+monogatari-08-ch014.s057 　それだけのこと。
+monogatari-08-ch014.s058 　間に合うも間に合わないもない──間が悪いのだ、結局。
+monogatari-08-ch014.s059 「まあ半年後のことはともかく、取り急ぎ借家先が決まれば、羽川さんの寝泊りできる場所は確保できるわけよね？」
+monogatari-08-ch014.s060 「うん。
+Batch 3
+monogatari-08-ch014.s061 廊下だけど」「廊下？
+monogatari-08-ch014.s062 　ああ、そうだっけ」
+monogatari-08-ch014.s063 　前に言ったそのことを忘れていたようで、戦場ヶ原さんはそんな反応を見せる。
+monogatari-08-ch014.s064 　しかし反応はそれだけだった。
+monogatari-08-ch014.s065 「まあ、色々あるわよね──家には」「そうだね。
+monogatari-08-ch014.s066 家には」「となると」
+monogatari-08-ch014.s067 　戦場ヶ原さんはすっと手を伸ばし、携帯電話を充電スタンドから取り外し、画面にカレンダーを表示させる。
+monogatari-08-ch014.s068 「その借家が決まるまでの間の寝泊りよね──教科書とかノートとかも燃えちゃった？」
+monogatari-08-ch014.s069 「燃えちゃった」
+monogatari-08-ch014.s070 　頷く。
+monogatari-08-ch014.s071 「無事なのはあの日持ち出していた、筆記具と財布くらいのものだよ。
+monogatari-08-ch014.s072 でも、教科書は、先生に言えば貸してもらえると思う」「そう。
+monogatari-08-ch014.s073 じゃ、そっち方面の心配もさしあたってはいらない、と」
+monogatari-08-ch014.s074 ──
+monogatari-08-ch014.s075 　言いながら戦場ヶ原さんは、携帯電話を片手で操作しているこの角度からでは見えないけれど、あの打鍵の速度から判断するに、もうカレンダー表示ではないのだろう。
+monogatari-08-ch014.s076 　メールを作っているのかな？
+monogatari-08-ch014.s077 「羽川さん。
+monogatari-08-ch014.s078 いいアイディアがあるんだけれど、聞きたい？」
+monogatari-08-ch014.s079 「いいアイディア？」
+monogatari-08-ch014.s080 「秘策と言ってもいいわ。
+monogatari-08-ch014.s081 秘策士ひたぎよ。
+monogatari-08-ch014.s082 世界観を越えた夢のコラボ」「…………」
+monogatari-08-ch014.s083 　コラボというより、どちらかというと使い回しっぽかった。
+monogatari-08-ch014.s084 「ご両親が借家先を決めるまで、かかっても一週間というところでしょう──それくらいの間なら、まあ、なんとかできると思うの」「ふむ」
+monogatari-08-ch014.s085 　正直な気持ちを言うと、そのアイディア、秘策とやらに、そこまで心惹かれたわけではない──私の寝泊り先など、最悪を言えば、あの二人の泊まるホテルを訪ねれば、それで済んでしまうことなのだから。
+monogatari-08-ch014.s086 　つまるところ私のわがままの問題であり、戦場ヶ原さんに心労をかけ、知恵を絞ってもらうようなことではないのだから。
+monogatari-08-ch014.s087 　だから、アイディアの内容ではなく。
+monogatari-08-ch014.s088 　それを考えてくれる戦場ヶ原さんが嬉しくって、私は、「聞きたい。
+monogatari-08-ch014.s089 是非聞かせて」
+monogatari-08-ch014.s090 　と言ったのだった。

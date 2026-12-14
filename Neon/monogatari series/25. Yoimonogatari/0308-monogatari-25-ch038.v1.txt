@@ -1,0 +1,36 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+その際、僕が童女と共に不法侵入したことが、バレなければいいのだが──とは言え、改めてお礼と言われても。
+「言ったろ？
+　礼には及ばないよ。
+当たり前のことをしただけだ──もとい、当たり前じゃないことを、しただけだ」「そういう世界は、素晴らしいと思いますです」
+紅孔雀ちゃんがそう応えたところで、ウエイターが注文を取りに来た──もう大人ぶる必要のない彼女が注文するのは、オレンジジュースだろうか、それともミルクセーキだろうか。
+どちらにせよ、彼女の新たな門出を祝うためにも、またおごらせてもらおうと、僕が女児の動向を見守っていると、果たして、紅孔雀ちゃんは緊張した面持ちで、「コーヒーを、ブラックでお願いしますです」
+と言ったのだった。
+……ま、それくらいの背伸びをしてなきゃ、子供じゃないってもんだよな？
+Batch 1
+monogatari-25-ch038.s001 八九寺真宵なる新しい神様が君臨する以前に、北白蛇神社に住んでいたのは千石撫子でした──すなわちこの私でした。
+monogatari-25-ch038.s002 私。
+monogatari-25-ch038.s003 私！
+monogatari-25-ch038.s004 そう胸を張って言えるほど、しかし私は神様らしいことをしてはいません。
+monogatari-25-ch038.s005 まあ数字の上では中学三年生になって（不登校です）、最近は身長も伸び、とみにバストサイズもアップしてきた私ではありますけれど、それでも胸は張れません──晴れがましくありません。
+monogatari-25-ch038.s006 　当時のことを思い出すと、今でも猫背になってしまいますね。
+monogatari-25-ch038.s007 蛇が首をもたげるように。
+monogatari-25-ch038.s008 くねくねしてしまいます。
+monogatari-25-ch038.s009 しかし、そうは言っても、もうあの神社のことも、まして後任者のことも、一切考えもしないほど、無責任にもなれません──私の後を引き継ぐことになった、つまり私が散々引っかき回したあとを引き継ぐことになってしまった、要するに不良債権を押しつけられた新しい神様のことは、そこはかとない罪悪感と共に、気になってはいました。
+monogatari-25-ch038.s010 なんでもでんでんむしだそうですね。
+monogatari-25-ch038.s011 蛇と蝸牛では、フラメンコとフラダンスくらい違うと思いますが、そこはどうやら、三竦みの理屈でこじつけたらしいです。
+monogatari-25-ch038.s012 蛙は蛇に竦み、蛇は蛞蝓に竦み、蛞蝓は蛙に竦む──つまり、蛞蝓と近縁である蝸牛は、蛇の脅威を吞み込む力があるとか、そういうこと。
+monogatari-25-ch038.s013 　なるほどと納得しそうになりますけれど、しかし去年の一時期、十万本の髪の毛が一本残らず蛇と化していた身の上から言わせていただきますと、正直、この三竦み理論は、成り立っていないと思います。
+monogatari-25-ch038.s014 　だって、蛇は食べますよ。
+monogatari-25-ch038.s015 蛞蝓も──つまり蝸牛も。
+monogatari-25-ch038.s016 むしゃむしゃ食べます、吞み込みます。
+monogatari-25-ch038.s017 中には（山の中には）イワサキセダカヘビなんて、蝸牛を主食とする蛇だっているくらいです──蛇の前には、蛙も蛞蝓も蝸牛も、一連のコース料理みたいなものなのです。
+monogatari-25-ch038.s018 だからというわけではないのですけれど、ちょっと心配でしたし、ちょっと不安でした──私が放棄してしまった責任を、一身に背負うことになった彼女、八九寺真宵ちゃんが、ちゃんとやっていけるのかどうか。
+monogatari-25-ch038.s019 　自分のことで手一杯で従容と、ずるずる機会を逃し続け、先送り先送りにしてきましたけれど、私の叶わなかった初恋にも一段落ついて、そろそろ、時は来たようです。
+monogatari-25-ch038.s020 暦さんのことは卒業しました。
+monogatari-25-ch038.s021 次は、神様を卒業しましょう。
+monogatari-25-ch038.s022 そうでないと、私は中学校を卒業できません。

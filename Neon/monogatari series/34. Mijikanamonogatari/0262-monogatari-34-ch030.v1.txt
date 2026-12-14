@@ -1,0 +1,80 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+物質具現化をする──フルコースを食らえ。
+不死力と贅を、尽くしてやる」「ボナペティ」「ボナペティ」
+　その後のことは、儂も語るまい。
+……儂は勝ったし、あやつは負けなかった。
+　儂は斬ったし、あやつは切れておった。
+儂は喰ったし、あやつは喰えなかった。
+　ギロチンカッターは最後までわからん男じゃったし、そして最期まで抵抗した人として。
+──
+Batch 1
+monogatari-34-ch030.s001 「ああ、よかった」「なにが？」
+monogatari-34-ch030.s002 　私が心から安堵のため息をつくと、忍野さんが訊いてきた。
+monogatari-34-ch030.s003 「きみは『あれ』を見て、本当にそう思えるのかい？
+monogatari-34-ch030.s004 　あんな世にもおぞましき惨状を見て、迷いなくよかったと言えるのかい？
+monogatari-34-ch030.s005 　だとすればそれは──異常だよ」「…………」言うことはわからないでもなかった。
+monogatari-34-ch030.s006 惨状。
+monogatari-34-ch030.s007 私達の前で繰り広げられている光景は、まさしく惨状だった──阿良々木くんが、キスショット・アセロラオリオン・ハートアンダーブレードの首筋に嚙みついている。
+monogatari-34-ch030.s008 人が鬼を食べている。
+monogatari-34-ch030.s009 鬼が鬼を食べている。
+monogatari-34-ch030.s010 鬼が人を食べている。
+monogatari-34-ch030.s011 抱き合うような姿勢で、ほとんど一体化しているようなふたりのことを、なんと言ってもいいけれど、実際はそのどれでもないのだろう──彼らはこれから人でなしになり、彼女達はこれから鬼でさえなくなるのだから。
+monogatari-34-ch030.s012 「だけど、これでよかったんじゃないんですか？
+monogatari-34-ch030.s013 　だから忍野さんも、こんなバッドエンドを提案したんでしょう？」
+monogatari-34-ch030.s014 「そんなわかりきったことみたいに言われても戸惑うよ。
+monogatari-34-ch030.s015 わかりきったことじゃなくて、これは割り切ったことなんだ。
+monogatari-34-ch030.s016 僕はプロとして、プランを提示しただけだよ。
+monogatari-34-ch030.s017 これでも、いろんなプランを提示したつもりだよ。
+monogatari-34-ch030.s018 その中でも、もっとも意味不明な方法を阿良々木くんは選んだ。
+monogatari-34-ch030.s019 理解に苦しむというのが、正直なところさ──だが、顧客の選択に文句をつけないのも、プロとして大切なことだ」悪ぶって、憎まれ口をきいている──わけでもないのだろう。
+monogatari-34-ch030.s020 だけでもないのだろう。
+monogatari-34-ch030.s021 忍野さんは、たぶん本当に阿良々木くんの選択に戸惑っているし、それに、キスショット・アセロラオリオン・ハートアンダーブレードにも戸惑っているのだろう──理解に苦しんでいるのだろう。
+monogatari-34-ch030.s022 どう整理すればいいのか、決めかねている。
+monogatari-34-ch030.s023 むべなるかな。
+monogatari-34-ch030.s024 気持ちはわかるとしても、その気持ちがわかったらおしまいという風にも思える──でも、私だったらどうしていただろう？
+monogatari-34-ch030.s025 今じゃなく、もっと前。
+monogatari-34-ch030.s026 選択の余地があるうちなら。
+monogatari-34-ch030.s027 吸血鬼に会えるんじゃないかと、ほのかに期待してお散歩をしていたとき、四肢をもがれた吸血鬼と遭遇していたなら──私はいったい、どんな判断をしていただろう？
+monogatari-34-ch030.s028 あまり愉快な結論が出そうな設問じゃなかった。
+monogatari-34-ch030.s029 案外、あっさり見捨てていたかも……。
+monogatari-34-ch030.s030 『うーん、でもこれが自然の摂理だから、仕方ないよね』なんて諦めて、後味の悪いストレスを、どこかにポイしていたかもしれない。
+Batch 2
+monogatari-34-ch030.s031 そんな不法投棄を、野良猫が食べたらどうなるのかを、考えもせず。
+monogatari-34-ch030.s032 少なくとも、泣き叫ぶ死にかけの吸血鬼は、優しさなんかじゃ長らえさせられなかっただろうな。
+monogatari-34-ch030.s033 「阿良々木くんは、この先、どうなるんだろうねえ」と、忍野さんが冷ややかな口調で言った。
+monogatari-34-ch030.s034 「人類の敵である吸血鬼を、退治しないことを選んでしまった──選べてしまった阿良々木くんは、この先、どうなるんだろう。
+monogatari-34-ch030.s035 誰のことも見捨てられなくなるんじゃないだろうか。
+monogatari-34-ch030.s036 誰のことも諦められなくなるんじゃないだろうか。
+monogatari-34-ch030.s037 誰のことも──助けられなくなるんじゃないだろうか」「…………」助けない。
+monogatari-34-ch030.s038 力を貸すだけ。
+monogatari-34-ch030.s039 人はひとりで勝手に助かるだけ──それが忍野さんのモットーだそうだ。
+monogatari-34-ch030.s040 だけど今、話題にのぼっているのは、阿良々木くんの将来だった。
+monogatari-34-ch030.s041 「重さのない少女も、道に迷う少女も、ひたすら願う少女も、被害者の少女も──阿良々木くんは、助けられなくなるんじゃないだろうか」少女、少女、少女、少女？
+monogatari-34-ch030.s042 誰のことを言っているのだろう。
+monogatari-34-ch030.s043 たとえ話か？
+monogatari-34-ch030.s044 　メタファーか？
+monogatari-34-ch030.s045 それともこれが、阿良々木くんの言うところの、『見透かしたようなこと』なのかもしれない。
+monogatari-34-ch030.s046 そう。
+monogatari-34-ch030.s047 阿良々木くんの人としての未来は、これで断たれた。
+monogatari-34-ch030.s048 ぷつんと。
+monogatari-34-ch030.s049 　みんなで不幸をわけあったようでいて、やはり一番不幸になったのは、文句なく阿良々木くんだ──受けた被害の大きさは人間が一番多いし、受けた損害の大きさは吸血鬼が一番多いだろうけれど、なぜか彼が一番多くの罰を受けた。
+monogatari-34-ch030.s050 　阿良々木くんは何も悪いことをしていないのに。
+monogatari-34-ch030.s051 　見捨てられなかっただけなのに。
+monogatari-34-ch030.s052 　諦められなかっただけなのに。
+monogatari-34-ch030.s053 　助けようとしただけなのに──助けられなかっただけなのに。
+monogatari-34-ch030.s054 「これから阿良々木くんが、どうなるかはわかりませんけれど」
+monogatari-34-ch030.s055 　私は言う。
+monogatari-34-ch030.s056 決意というほどのニュアンスもなく。
+monogatari-34-ch030.s057 いつも通りに言った。
+monogatari-34-ch030.s058 「どうにかします。
+monogatari-34-ch030.s059 私が」「……どうかしてるよ」言いながら忍野さんは、火のついていない煙草をくわえ直した。
+monogatari-34-ch030.s060 「知ってたかい？」
+Batch 3
+monogatari-34-ch030.s061 「何でもは知りません。
+monogatari-34-ch030.s062 知ってることだけ」
+monogatari-34-ch030.s063 　そしてそれは、まだ知らないことだった。
+monogatari-34-ch030.s064 　どうかしてるなんて、恋をしてるなんて。

@@ -1,0 +1,40 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「おたくの意見には反対だが、おたくが意見を述べる権利は死んでも守る──マジで死んでも」
+視線が一気に低くなったことで、ずっと頭を下げっぱなしだった彼クンの表情がほぼ正面から見える形になったが、彼クンは、人目を憚ることなく座り込んだ僕に、『先に座られてしまった』というような、強い衝撃を受けた顔をしていた……、タイミングを見て土下座でもするスケジュールを組んでいたのかな。
+だとすればおあいにく様だ。
+金髪幼女に夜っぴて土下座した、僕に一日の長がある──朝駆けの不意打ちに対して、ようやくカウンターを一発返せたかな。
+殴ることのないカウンターを。
+それでもまだ始まったばかりだ。
+なんなら六百年、座り込もう。
+「僕でよかったら、話、聞くよ──悪しからず」
+Batch 1
+monogatari-27-ch022.s001 「法律はもちろん万能じゃない。
+monogatari-27-ch022.s002 「穴だらけだし、抜け穴だらけ。
+monogatari-27-ch022.s003 「あな穴だらけよ。
+monogatari-27-ch022.s004 「解釈する者次第でどうとでも解釈できるというのは、先刻述べた通りであって、そもそも不変でもないから、絶対じゃない。
+monogatari-27-ch022.s005 「どころか、無法地帯よりも酷い法治もある。
+monogatari-27-ch022.s006 「目を覆いたくなるようなルールに、唯々諾々と従うしかない状況はそこかしこにあるし、あるからと言って、それを是とすることは難しい。
+monogatari-27-ch022.s007 「意に添わない謝罪を強制させられるのは、やはり屈辱でしょう──ただ、生命や食材にぜんぜん感謝していなくとも、テーブルについたとき『いただきます』と、抵抗なく、噓をついているつもりもなく言えるのは、結局、それが伝統的なしきたりだからだわ。
+monogatari-27-ch022.s008 「『ごちそうさま』はマナーかしらね。
+monogatari-27-ch022.s009 「感謝していなくても『ありがとう』が言えるのならば、悪いと思っていなくとも『ごめんなさい』は言える。
+monogatari-27-ch022.s010 「むしろ、いいことをしている気分になれるかも──規律に則った、正しいことをしているんだという自覚は、自身を高揚させてくれるんじゃないかしら。
+monogatari-27-ch022.s011 「悪いことをしたから謝ると言うより。
+monogatari-27-ch022.s012 「正しいから、謝る。
+monogatari-27-ch022.s013 「謝ることが正しいのなら、私は正しい。
+monogatari-27-ch022.s014 「むしろ謝らせてくれてありがとうってなもの。
+monogatari-27-ch022.s015 「極めてポジティブな自己肯定感よね──自己否定も自己批判も気持ちいいけれど、それでも、自分は正しい、自分は間違っていない、自分は悪くないという正義感は、万能感に通じるもの。
+monogatari-27-ch022.s016 「法は万能じゃなくとも、私達に万能感は与えてくれる。
+monogatari-27-ch022.s017 「たとえ頭を下げていても、内心では、胸を張っているようなものよ──正しいルールに従っているという、誇りがある。
+monogatari-27-ch022.s018 「謝っても、誇りは傷つかない。
+monogatari-27-ch022.s019 「そうなると、いっそ謝りやすいわよね。
+monogatari-27-ch022.s020 謝ったほうが得なのであれば、むしろばんばん謝りたくもなるでしょう──謝らずにはいられないわ。
+monogatari-27-ch022.s021 「むしろ謝るために、わざと過失を犯してしまいそうになったりもして──わざと過失。
+monogatari-27-ch022.s022 こうなると、ミュンヒハウゼン症候群のごとしだけれど、正義に酔うというのは、どうしても危険よね。
+monogatari-27-ch022.s023 「今はなき栂の木二中のファイヤーシスターズを妹に持つあなたならば、それは常々、実感してきたことでしょう──正義を標榜する危うさは、ご承知のはず。
+monogatari-27-ch022.s024 「でも、そんな危うい、法という化物の力を借りなければ、謝ることのできない人間もいる。
+monogatari-27-ch022.s025 「そんな人間こそが化物だと言われれば、なるほど、返す言葉もないわ──こんな私に、かける言葉がないように。
+monogatari-27-ch022.s026 「かける魔法もないように」

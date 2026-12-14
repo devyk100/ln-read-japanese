@@ -1,0 +1,37 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　それでこの件は、ようやく一件落着するようだった。
+「しかし……」
+　僕は掘った穴を見て、思う。
+「確かに──的外れな議論かもな。
+怪異よりも人間のほうが怖いとか、人間よりも怪異のほうが
+──怖いとかそんなの、まったく的外れな議論だったな」
+　もっとも怖く、そして平和的でないのは、怪異でも人為でもなく、どうやら自然のようだった。
+　鬼のように怖く、人のように怖い。
+Batch 1
+monogatari-15-ch016.s001 ００１
+monogatari-15-ch016.s002 　神原駿河にとっては、道とはきっと、歩くものではなく走るものなのだろうと思う──どんな道であれ、どんな状況であれ、天候風向きにかかわらず、常に全力疾走することを旨としていると思しきあの後輩は、ペースを落とすとか、ゆっくり進むとか、そういうことが苦手なのだから。
+monogatari-15-ch016.s003 　そう、苦手。
+monogatari-15-ch016.s004 　不得手。
+monogatari-15-ch016.s005 　いつも駆け足の彼女にとって、ハイペースが得意ということは実は特になく、まったくなく、ローペースというのは、手が届かないほどに難しいことなのかもしれない──手も足も出ないとは言わないまでも。
+monogatari-15-ch016.s006 　もっともそういう意味では、無駄足を決して恐れない神原は、あえてゆっくり歩こうとなんて思っていないだろうが──道。
+monogatari-15-ch016.s007 　歩む道ならぬ、走る道。
+monogatari-15-ch016.s008 　学内の注目を一身に集めていた、スターと呼ばれていた頃から──バスケットボール部を引退した今でも、決してその輝きが失せたわけではない彼女が持っているのは、僕とはまったく違う路線が描かれたロードマップなのだろう。
+monogatari-15-ch016.s009 「ふむ。
+monogatari-15-ch016.s010 道、というのは少し違うかもしれないな、阿良々木先輩──」
+monogatari-15-ch016.s011 　あるとき、そんな話を振ってみると、神原は僕に対してそう答えた。
+monogatari-15-ch016.s012 いつも通り、真っ直ぐ僕を見ての発言だった。
+monogatari-15-ch016.s013 「私のように、走ることが日常の一部になっている人間にとっては、走る場所というのは、ロードではなくコースなのだ」
+monogatari-15-ch016.s014 　コース？
+monogatari-15-ch016.s015 　確かに陸上競技では、それぞれのランナーが走る『道』のことを、そんな風に訳すのだろうが──が、しかし言うなれば僕のように、走ることが日常の一部になっていない人間にとっては、走ることが一大イベントになってしまっている人間にとっては、『道』を『コース』と訳すのは、どうにも据わりが悪いものがある。
+monogatari-15-ch016.s016 　なんというか。
+monogatari-15-ch016.s017 　コースというと、それが定まりきっていて、外れることを許されない、絶対的なルートであるかのような印象が強いではないか。
+monogatari-15-ch016.s018 「何を言うのだ、阿良々木先輩らしくもない。
+monogatari-15-ch016.s019 道というのは──つまり『ロード』と訳すときでさえ、それは通常、定まりきっていて、外れることを許されないものだろう。
+monogatari-15-ch016.s020 隣のレーンに移ったら、交通事故に繋がりかねない。
+monogatari-15-ch016.s021 車線変更というのは、どんな道においても簡単なことではない」
+monogatari-15-ch016.s022 　確かに。
+monogatari-15-ch016.s023 『ロード』と言っても『コース』と言っても、それは単なる文脈上の違いであって、あくまでも言語上の問題でしかない。

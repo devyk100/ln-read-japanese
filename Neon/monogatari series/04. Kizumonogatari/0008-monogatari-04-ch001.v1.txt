@@ -1,0 +1,61 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-04-ch001.s001 キスショット・アセロラオリオン・ハートアンダーブレードのことを、そろそろ語らなくてはならない頃だと思う。
+monogatari-04-ch001.s002 僕にはきっと、その義務がある。
+monogatari-04-ch001.s003 高校二年生から高校三年生の狭間である春休み──僕は彼女に出会った。
+monogatari-04-ch001.s004 それは衝撃的な出会いであったし、また壊滅的な出会いでもあった。
+monogatari-04-ch001.s005 いずれにしても、僕は運が悪かったのだと思う──勿論、僕がその不運をたまたま避けられなかったのと同じような意味で、その不運をたまたま避けられていたとしても──僕ではないほかの誰かが同じ目に遭っていたかと言えば、多分、そんなことはないのだろう。
+monogatari-04-ch001.s006 運が悪かったなどというのはあるいは非常に無責任な物言いであり、僕が悪かったと、素直にそう言うべきなのかもしれない。
+monogatari-04-ch001.s007 結局あれは、僕が僕であったがゆえに起きた、そういう一連の事件だったのだと思う。
+monogatari-04-ch001.s008 一連の事件。
+monogatari-04-ch001.s009 迂闊なことに大した思い入れもなく、そう表現してしまったものの──仮にそんな風に『一連の事件』と言ったとき、どこからどこまでの事象が含まれるべきなのか、実のところ僕にはよくわからない。
+monogatari-04-ch001.s010 一体どこから事件は始まっていて、そしてどこでどういう経緯を辿り、そしてどのように終わったのか──その正確なところは、僕には断言できない。
+monogatari-04-ch001.s011 ひょっとすると、それは今をもって終わっていないのかもしれないし、あるいはまだ始まってさえいないのかもしれないと──ただの外連味や言葉遊びで言うのではなく、僕は真剣にそう思うのだ。
+monogatari-04-ch001.s012 結局、僕は僕の視点からでしか事件を観測することはできないし、だから僕以外の人間にとって、あの一連の事件が本当はどのような意味を持っていたのか──そして、どのような意味を持っていなかったのか、それを知ることは永久にできない。
+monogatari-04-ch001.s013 『彼ら』に話を聞くことができれば、ある程度の事情を把握することはできるのかもしれないが──それだって、それが本当のことなのかどうか、わかるはずがないのだった。
+monogatari-04-ch001.s014 　あるのは真実ではなく認識なのだ。
+monogatari-04-ch001.s015 そしてそれで十分なのかもしれない。
+monogatari-04-ch001.s016 しかし、そもそも（それだけは間違いなく断定できる）、ことの中心であった彼女──キスショット・アセロラオリオン・ハートアンダーブレードは、そういう存在なのだ。
+monogatari-04-ch001.s017 観測者にとってのみ意味を持つ。
+monogatari-04-ch001.s018 観測者によって意味が違う。
+monogatari-04-ch001.s019 観測者同士にとっての意味が一致しない。
+monogatari-04-ch001.s020 それが──吸血鬼である。
+monogatari-04-ch001.s021 とは言え、吸血鬼という存在についての詳しい説明は、多分不要だろう。
+monogatari-04-ch001.s022 漫画であれ映画であれゲームであれ、それはもう散々に掘り尽くされた鉱脈だ。
+monogatari-04-ch001.s023 この国で生まれた文化でこそないものの──大半の日本人にとってはとても馴染み深い存在だろう。
+monogatari-04-ch001.s024 一周半して、今はちょっと古い概念と言ったところか。
+monogatari-04-ch001.s025 しかし、春休み。
+monogatari-04-ch001.s026 僕はその、一周半して古い概念であるところの吸血鬼に襲われた。
+monogatari-04-ch001.s027 間が抜けていると言える。
+monogatari-04-ch001.s028 実際、間抜けだったと思う。
+monogatari-04-ch001.s029 そしてその、他の誰でもない、僕自身の間抜けさのせいで──僕は二週間の地獄を体験することになった。
+monogatari-04-ch001.s030 春休みを端から端まで、目一杯使った──地獄だった。
+Batch 2
+monogatari-04-ch001.s031 地獄のような冗談で、冗談のような地獄だった。
+monogatari-04-ch001.s032 一連の事件がどこから始まり、どこでどういう経緯を辿り、そしてどのように終わったのか──先にも言ったように、それは僕にとっては永遠の謎、決して解けないパラドックスのようなものだけれど、たったひとつのあの地獄がいつから始まりいつ終わったのかは、僕にとってははっきりしている。
+monogatari-04-ch001.s033 三月二十六日から四月七日まで。
+monogatari-04-ch001.s034 春休み──である。
+monogatari-04-ch001.s035 　キスショット・アセロラオリオン・ハートアンダーブレード──後に僕は、彼女のような存在を怪異と呼ぶのだと知ることになる。
+monogatari-04-ch001.s036 怪異。
+monogatari-04-ch001.s037 化物。
+monogatari-04-ch001.s038 人外者。
+monogatari-04-ch001.s039 ならばやはり、僕があのとき、あの場所で、そういう風に彼女を観測してしまったことが──僕が地獄を経験した、最大の要因なのだと思う。
+monogatari-04-ch001.s040 観測者としての僕は、はなはだ不適合で。
+monogatari-04-ch001.s041 そしてやっぱり、間抜けだった。
+monogatari-04-ch001.s042 彼女のことを話そうと思えば、それは必然的に自分の間抜けさをあますところなく晒さなければならないのだけれど──ともすればその行為は自虐的に見えるかもしれないけれど、それでも僕は、やっぱりあの吸血鬼のことを、語らなければならないのだろう。
+monogatari-04-ch001.s043 彼女から受けた傷の物語を。
+monogatari-04-ch001.s044 僕が彼女を傷つけた物語を。
+monogatari-04-ch001.s045 語らなければならないのだろう。
+monogatari-04-ch001.s046 語る義務があるのだろう。
+monogatari-04-ch001.s047 それが僕の責任だ。
+monogatari-04-ch001.s048 ……前置きが随分と長くなったように思うが、これについては勘弁を願いたいところである──責任だ何だと偉そうに言ったところで、所詮それは間抜けな道化の責任だ。
+monogatari-04-ch001.s049 どこで挫けるのかわかったものではない──弱気なことを言ってしまえば、正直なところ、僕にはまるで、この物語を話し終える自信がない。
+monogatari-04-ch001.s050 だから僕はこんな風にうだうだと、もっともらしい前振りを並べているのだ。
+monogatari-04-ch001.s051 それもさすがに限界で、それにいざ語り始めてしまえばその後はもう石が坂道を転がるがごとしで、途中で止めるほうが難しいだろうけれど、しかし念のため、万が一、僕の覚悟が足りなかったときのために、この物語の結末をあらかじめ、最初に宣言しておこうと思う。
+monogatari-04-ch001.s052 吸血鬼にまつわるこの物語はバッドエンドだ。
+monogatari-04-ch001.s053 みんなが不幸になることで終わりを迎える。
+monogatari-04-ch001.s054 それだって地獄の終わりというだけであって、一連の事件はやっぱりまだ終わっていないのかもしれないし、いずれにしたところで、僕の彼女に対する責任は、一生かかっても終わることがないのだけれど。

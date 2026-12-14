@@ -1,0 +1,50 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+遥か高みの絶巓。
+僕を前に臆面もなくそんな話をすることを、無神経だと思えない無神経さ──もっとも、スーサイドマスターについて言うなら、ここで僕達を前に自白という名の演説を打つことは、無神経であるばかりか、自殺行為でもある。
+自殺行為。
+自殺志願の吸血鬼。
+それもまた、覚えがある。
+記憶に新しい──古びない。
+一年くらいじゃ、千年経っても、古びない。
+悪びれることもなく、恥じることもなく、むしろ誇らしげに──デストピア・ヴィルトゥオーゾ・スーサイドマスターの語りは続いた。
+Batch 1
+monogatari-24-ch041.s001 「神様の暮らす山を下りて、夜道をひとり歩く女子高生に、俺様は目星をつけた──はっきり言って、誰でもよかった。
+monogatari-24-ch041.s002 「非常食だ。
+monogatari-24-ch041.s003 「ああ、ああ、もちろんわかっている。
+monogatari-24-ch041.s004 こんな発想こそ日和っていた──本当、歳は取りたくないもんだ。
+monogatari-24-ch041.s005 そうやって黙っちまうのもわかるぜ、キスショット──そんな発想のほうに失望するよな？
+monogatari-24-ch041.s006 「美食家としてのポリシーを曲げてまで、見栄を張りたかったのかって訊かれりゃあ、そのときはそうだったと答えるしかねえ。
+monogatari-24-ch041.s007 「だから罰があたった。
+monogatari-24-ch041.s008 「ポリシーを捨てるならいっそ捨て切っちまえばよかったのに、俺様にはグルメとしての矜恃も、こびりついていた。
+monogatari-24-ch041.s009 「あくまで緊急措置としての非常食だって考えが強く念頭にあったから、あえて食材の吟味をしなかった。
+monogatari-24-ch041.s010 「適当に、いい加減に、選別することなく食べようと思った──選別したら、その食材が、まるで俺様にとって『特別』だったみたいになるだろう？
+monogatari-24-ch041.s011 「それが嫌だった。
+monogatari-24-ch041.s012 「嫌だからと言って、嫌々食べるのもどうかだしな──理想的には、俺様が口を開けているところに、食材のほうから飛び込んできてくれれば、意に沿わず、眼鏡に適わない、信念に反する食材を食べる言い訳にもなる。
+monogatari-24-ch041.s013 「そう、元ハートアンダーブレードの元眷属くん、貴様が俺様に、血の池地獄のスープをご馳走してくれたときのように──そうやって俺様を『戻し』てくれたと聞いたが、違うのかい？
+monogatari-24-ch041.s014 　なんか微妙な表情だな。
+monogatari-24-ch041.s015 「ま、土台、六百年前のような甘露を、一度でも味わっちまえば、もうそれ以上の食材なんて望めねえ──何を食っても味気ねえに決まってるんだ。
+monogatari-24-ch041.s016 「最高の美食を知っちまったら、あとはそれ以下に甘んじるしかねえ──わかってはいるんだが、それでもこだわり続けちまうのは、どうしようもない俺様のサガだわな。
+monogatari-24-ch041.s017 「でも、たとえドレスアップのためとは言え、ここで選別するような真似をしたら、その食材が『うつくし姫』に並んじまうことになる。
+monogatari-24-ch041.s018 「ポリシーを曲げる角度を最小限にしたいと願うのも、やっぱり見栄なのかね？
+monogatari-24-ch041.s019 　歳を取って、曲がった腰を、しゃんと伸ばしたいみたいなものなのかねえ？
+monogatari-24-ch041.s020 「まあ、なんにしても今から思えば、食材に対する敬意がねーよな。
+monogatari-24-ch041.s021 「この国のテーブルマナーに、『いただきます』と『ごちそうさま』ってのがあるだろう？
+monogatari-24-ch041.s022 　あれが俺様には、よくわかんなくてよ。
+monogatari-24-ch041.s023 「『いただきます』って挨拶ほど、いただけねえ文句はねえよなあ──『ごちそうさま』って挨拶なんて、まるでお粗末だぜ。
+monogatari-24-ch041.s024 「そんな風に思っていた。
+monogatari-24-ch041.s025 「食材への感謝って、なんだそりゃ、わけがわからんと──感謝しながら食ったら偉いとか、食べ残しは礼を失しているとか、食べる以外の理由で生き物を殺すべきじゃねえとか。
+monogatari-24-ch041.s026 「食べるってのは、元々、最高に、命をおもちゃにする行為のはずなんだがね──娯楽だよ。
+monogatari-24-ch041.s027 「しかし、だからこそ俺様にとって。
+monogatari-24-ch041.s028 「食べることは、生きることではなく。
+monogatari-24-ch041.s029 「食べることは、愛することだった。
+monogatari-24-ch041.s030 「あのとき俺様は、『いただきます』を言うべきだったんだろう、郷に入っては郷に従って──それが俺様の業だったはずだ。
+Batch 2
+monogatari-24-ch041.s031 「にもかかわらず無節操に。
+monogatari-24-ch041.s032 「試食みてーな、『これは食べたうちに入らないから』なんていうダイエッターみたいなノリで、女子高生に食らいついた──罰があたった。
+monogatari-24-ch041.s033 「その結果が食中毒だ。
+monogatari-24-ch041.s034 「女子高生の毒にあたって。
+monogatari-24-ch041.s035 「俺様は──どうやら、また死んでしまったらしい」

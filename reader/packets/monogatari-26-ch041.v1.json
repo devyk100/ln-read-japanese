@@ -1,0 +1,1107 @@
+{
+  "id": "monogatari-26-ch041",
+  "version": 1,
+  "schema": 1,
+  "title": "006",
+  "source": "monogatari series/26. Amarimonogatari.pdf",
+  "sha256": "b95f6a85cc63e8744f67ddbe948df8a5d3f2cb2369d3fe37333362866dcaf72a",
+  "pages": [
+    358
+  ],
+  "sentences": [
+    {
+      "id": "monogatari-26-ch041.s001",
+      "block": 1,
+      "writingMode": "vertical-rl",
+      "text": "Ａ家（居住歴三年）",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "Ａ",
+          "start": 0,
+          "end": 1,
+          "id": "monogatari-26-ch041.s001.w01",
+          "candidates": [
+            {
+              "lemma": "Ａ",
+              "reading": "エイ",
+              "pos": "記号,アルファベット,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "家",
+          "start": 1,
+          "end": 2,
+          "id": "monogatari-26-ch041.s001.w02",
+          "candidates": [
+            {
+              "lemma": "家",
+              "reading": "カ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "surface": "居住",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-26-ch041.s001.w04",
+          "candidates": [
+            {
+              "lemma": "居住",
+              "reading": "キョジュウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "歴",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-26-ch041.s001.w05",
+          "candidates": [
+            {
+              "lemma": "歴",
+              "reading": "レキ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "三",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-26-ch041.s001.w06",
+          "candidates": [
+            {
+              "lemma": "三",
+              "reading": "サン",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "年",
+          "start": 7,
+          "end": 8,
+          "id": "monogatari-26-ch041.s001.w07",
+          "candidates": [
+            {
+              "lemma": "年",
+              "reading": "ネン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 8,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s002",
+      "block": 2,
+      "writingMode": "vertical-rl",
+      "text": "父（アルファ）　母（発見者）娘",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "父",
+          "start": 0,
+          "end": 1,
+          "id": "monogatari-26-ch041.s002.w01",
+          "candidates": [
+            {
+              "lemma": "父",
+              "reading": "チチ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "surface": "アルファ",
+          "start": 2,
+          "end": 6,
+          "id": "monogatari-26-ch041.s002.w03",
+          "candidates": [
+            {
+              "lemma": "アルファ",
+              "reading": "アルファ",
+              "pos": "名詞,固有名詞,組織,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "surface": "　",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "surface": "母",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-26-ch041.s002.w06",
+          "candidates": [
+            {
+              "lemma": "母",
+              "reading": "ハハ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "surface": "発見",
+          "start": 10,
+          "end": 12,
+          "id": "monogatari-26-ch041.s002.w08",
+          "candidates": [
+            {
+              "lemma": "発見",
+              "reading": "ハッケン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "者",
+          "start": 12,
+          "end": 13,
+          "id": "monogatari-26-ch041.s002.w09",
+          "candidates": [
+            {
+              "lemma": "者",
+              "reading": "シャ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 13,
+          "end": 14
+        },
+        {
+          "surface": "娘",
+          "start": 14,
+          "end": 15,
+          "id": "monogatari-26-ch041.s002.w11",
+          "candidates": [
+            {
+              "lemma": "娘",
+              "reading": "ムスメ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s003",
+      "block": 3,
+      "writingMode": "vertical-rl",
+      "text": "首吊りに使用したのはタオル。",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "首吊り",
+          "start": 0,
+          "end": 3,
+          "id": "monogatari-26-ch041.s003.w01",
+          "candidates": [
+            {
+              "lemma": "首吊り",
+              "reading": "クビツリ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-26-ch041.s003.w02",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "使用",
+          "start": 4,
+          "end": 6,
+          "id": "monogatari-26-ch041.s003.w03",
+          "candidates": [
+            {
+              "lemma": "使用",
+              "reading": "シヨウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-26-ch041.s003.w04",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "シ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 7,
+          "end": 8,
+          "id": "monogatari-26-ch041.s003.w05",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-26-ch041.s003.w06",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-26-ch041.s003.w07",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "タオル",
+          "start": 10,
+          "end": 13,
+          "id": "monogatari-26-ch041.s003.w08",
+          "candidates": [
+            {
+              "lemma": "タオル",
+              "reading": "タオル",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 13,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s004",
+      "block": 3,
+      "writingMode": "vertical-rl",
+      "text": "Ｂ家（居住歴二ヵ月）",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "Ｂ",
+          "start": 0,
+          "end": 1,
+          "id": "monogatari-26-ch041.s004.w01",
+          "candidates": [
+            {
+              "lemma": "Ｂ",
+              "reading": "ビー",
+              "pos": "記号,アルファベット,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "家",
+          "start": 1,
+          "end": 2,
+          "id": "monogatari-26-ch041.s004.w02",
+          "candidates": [
+            {
+              "lemma": "家",
+              "reading": "カ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "surface": "居住",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-26-ch041.s004.w04",
+          "candidates": [
+            {
+              "lemma": "居住",
+              "reading": "キョジュウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "歴",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-26-ch041.s004.w05",
+          "candidates": [
+            {
+              "lemma": "歴",
+              "reading": "レキ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "二",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-26-ch041.s004.w06",
+          "candidates": [
+            {
+              "lemma": "二",
+              "reading": "ニ",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ヵ月",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-26-ch041.s004.w07",
+          "candidates": [
+            {
+              "lemma": "ヵ月",
+              "reading": "カゲツ",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s005",
+      "block": 4,
+      "writingMode": "vertical-rl",
+      "text": "彼氏（発見者）　彼女（ブラボー）",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "彼氏",
+          "start": 0,
+          "end": 2,
+          "id": "monogatari-26-ch041.s005.w01",
+          "candidates": [
+            {
+              "lemma": "彼氏",
+              "reading": "カレシ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "surface": "発見",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-26-ch041.s005.w03",
+          "candidates": [
+            {
+              "lemma": "発見",
+              "reading": "ハッケン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "者",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-26-ch041.s005.w04",
+          "candidates": [
+            {
+              "lemma": "者",
+              "reading": "シャ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "surface": "　",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "surface": "彼女",
+          "start": 8,
+          "end": 10,
+          "id": "monogatari-26-ch041.s005.w07",
+          "candidates": [
+            {
+              "lemma": "彼女",
+              "reading": "カノジョ",
+              "pos": "名詞,代名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "surface": "ブラ",
+          "start": 11,
+          "end": 13,
+          "id": "monogatari-26-ch041.s005.w09",
+          "candidates": [
+            {
+              "lemma": "ブラ",
+              "reading": "ブラ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "ボー",
+          "start": 13,
+          "end": 15,
+          "id": "monogatari-26-ch041.s005.w10",
+          "candidates": [
+            {
+              "lemma": "ボー",
+              "reading": "ボー",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 15,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s006",
+      "block": 5,
+      "writingMode": "vertical-rl",
+      "text": "首吊りに使用したのは電気コード。",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "首吊り",
+          "start": 0,
+          "end": 3,
+          "id": "monogatari-26-ch041.s006.w01",
+          "candidates": [
+            {
+              "lemma": "首吊り",
+              "reading": "クビツリ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-26-ch041.s006.w02",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "使用",
+          "start": 4,
+          "end": 6,
+          "id": "monogatari-26-ch041.s006.w03",
+          "candidates": [
+            {
+              "lemma": "使用",
+              "reading": "シヨウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-26-ch041.s006.w04",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "シ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 7,
+          "end": 8,
+          "id": "monogatari-26-ch041.s006.w05",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-26-ch041.s006.w06",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-26-ch041.s006.w07",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "電気",
+          "start": 10,
+          "end": 12,
+          "id": "monogatari-26-ch041.s006.w08",
+          "candidates": [
+            {
+              "lemma": "電気",
+              "reading": "デンキ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "コード",
+          "start": 12,
+          "end": 15,
+          "id": "monogatari-26-ch041.s006.w09",
+          "candidates": [
+            {
+              "lemma": "コード",
+              "reading": "コード",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 15,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s007",
+      "block": 5,
+      "writingMode": "vertical-rl",
+      "text": "Ｃ家（居住歴三週間）",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "Ｃ",
+          "start": 0,
+          "end": 1,
+          "id": "monogatari-26-ch041.s007.w01",
+          "candidates": [
+            {
+              "lemma": "Ｃ",
+              "reading": "シー",
+              "pos": "記号,アルファベット,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "家",
+          "start": 1,
+          "end": 2,
+          "id": "monogatari-26-ch041.s007.w02",
+          "candidates": [
+            {
+              "lemma": "家",
+              "reading": "カ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "surface": "居住",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-26-ch041.s007.w04",
+          "candidates": [
+            {
+              "lemma": "居住",
+              "reading": "キョジュウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "歴",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-26-ch041.s007.w05",
+          "candidates": [
+            {
+              "lemma": "歴",
+              "reading": "レキ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "三",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-26-ch041.s007.w06",
+          "candidates": [
+            {
+              "lemma": "三",
+              "reading": "サン",
+              "pos": "名詞,数,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "週間",
+          "start": 7,
+          "end": 9,
+          "id": "monogatari-26-ch041.s007.w07",
+          "candidates": [
+            {
+              "lemma": "週間",
+              "reading": "シュウカン",
+              "pos": "名詞,接尾,助数詞,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s008",
+      "block": 6,
+      "writingMode": "vertical-rl",
+      "text": "父　母（チャーリー）",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "父",
+          "start": 0,
+          "end": 1,
+          "id": "monogatari-26-ch041.s008.w01",
+          "candidates": [
+            {
+              "lemma": "父",
+              "reading": "チチ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "　",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "surface": "母",
+          "start": 2,
+          "end": 3,
+          "id": "monogatari-26-ch041.s008.w03",
+          "candidates": [
+            {
+              "lemma": "母",
+              "reading": "ハハ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "surface": "チャーリー",
+          "start": 4,
+          "end": 9,
+          "id": "monogatari-26-ch041.s008.w05",
+          "candidates": [
+            {
+              "lemma": "チャーリー",
+              "reading": "*",
+              "pos": "名詞,固有名詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 9,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s009",
+      "block": 7,
+      "writingMode": "vertical-rl",
+      "text": "息子（発見者）",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "息子",
+          "start": 0,
+          "end": 2,
+          "id": "monogatari-26-ch041.s009.w01",
+          "candidates": [
+            {
+              "lemma": "息子",
+              "reading": "ムスコ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "（",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "surface": "発見",
+          "start": 3,
+          "end": 5,
+          "id": "monogatari-26-ch041.s009.w03",
+          "candidates": [
+            {
+              "lemma": "発見",
+              "reading": "ハッケン",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "者",
+          "start": 5,
+          "end": 6,
+          "id": "monogatari-26-ch041.s009.w04",
+          "candidates": [
+            {
+              "lemma": "者",
+              "reading": "シャ",
+              "pos": "名詞,接尾,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "）",
+          "start": 6,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "monogatari-26-ch041.s010",
+      "block": 8,
+      "writingMode": "vertical-rl",
+      "text": "首吊りに使用したのは荒縄。",
+      "pages": [
+        358
+      ],
+      "ruby": [],
+      "tokens": [
+        {
+          "surface": "首吊り",
+          "start": 0,
+          "end": 3,
+          "id": "monogatari-26-ch041.s010.w01",
+          "candidates": [
+            {
+              "lemma": "首吊り",
+              "reading": "クビツリ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "に",
+          "start": 3,
+          "end": 4,
+          "id": "monogatari-26-ch041.s010.w02",
+          "candidates": [
+            {
+              "lemma": "に",
+              "reading": "ニ",
+              "pos": "助詞,格助詞,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "使用",
+          "start": 4,
+          "end": 6,
+          "id": "monogatari-26-ch041.s010.w03",
+          "candidates": [
+            {
+              "lemma": "使用",
+              "reading": "シヨウ",
+              "pos": "名詞,サ変接続,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "start": 6,
+          "end": 7,
+          "id": "monogatari-26-ch041.s010.w04",
+          "candidates": [
+            {
+              "lemma": "する",
+              "reading": "シ",
+              "pos": "動詞,自立,*,*",
+              "form": "連用形"
+            }
+          ]
+        },
+        {
+          "surface": "た",
+          "start": 7,
+          "end": 8,
+          "id": "monogatari-26-ch041.s010.w05",
+          "candidates": [
+            {
+              "lemma": "た",
+              "reading": "タ",
+              "pos": "助動詞,*,*,*",
+              "form": "基本形"
+            }
+          ]
+        },
+        {
+          "surface": "の",
+          "start": 8,
+          "end": 9,
+          "id": "monogatari-26-ch041.s010.w06",
+          "candidates": [
+            {
+              "lemma": "の",
+              "reading": "ノ",
+              "pos": "名詞,非自立,一般,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "start": 9,
+          "end": 10,
+          "id": "monogatari-26-ch041.s010.w07",
+          "candidates": [
+            {
+              "lemma": "は",
+              "reading": "ハ",
+              "pos": "助詞,係助詞,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "荒縄",
+          "start": 10,
+          "end": 12,
+          "id": "monogatari-26-ch041.s010.w08",
+          "candidates": [
+            {
+              "lemma": "荒縄",
+              "reading": "アラナワ",
+              "pos": "名詞,一般,*,*",
+              "form": "*"
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "start": 12,
+          "end": 13
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+新本格以前の、エログロ伝奇時代のな。
+二段組もいよいよ風前の灯火だぜ。
+「ただし、男女の機微がわからないお子様扱いされるのは心外だ、命日子。
+だから、同情でこそないにしても、今の話……、今の物語には、大いに共感できる点があった」「共感ー？」
+「テレパシーと言うほどではないシンパシーさ。
+つまり他人事じゃないってことだ」
+僕はせめて気取ってから、要するに弱く強がってから、「ところで、高校時代から一途に付き合い続けてきた彼女とは、つい先日、別れ話があったばかりなのだ」
+そう言った。
+Batch 1
+monogatari-27-ch006.s001 「吸血鬼を『ナイトウォーカー』と言ったりするけれど、これを瀟洒に訳せば、『夜這い』になったりするのかしらね──いえ、ただの雑談よ。
+monogatari-27-ch006.s002 「何も含むところなどないわ。
+monogatari-27-ch006.s003 「もっとも、処女の血を好むとか、血を吸うことで眷属を増やす──繁殖するとか、吸血鬼という妖怪変化自体が、どこか暗示的であることは否定しにくいわよね。
+monogatari-27-ch006.s004 「夜這い。
+monogatari-27-ch006.s005 「私なら契りを交わすというかしら。
+monogatari-27-ch006.s006 「これも暗示的よね。
+monogatari-27-ch006.s007 「ディールとは言わないまでも、約束ではある──双方の同意なくしては成立しない。
+monogatari-27-ch006.s008 少なくとも合法的には。
+monogatari-27-ch006.s009 「合法──合意。
+monogatari-27-ch006.s010 「悪いことをしたらごめんなさいというフレーズの、肝はここになるのよね。
+monogatari-27-ch006.s011 さっき、警察官の仕事は悪人を取り締まることだけじゃないとも言ったけれど、あれも厳密には、悪人ではない。
+monogatari-27-ch006.s012 「取り締まるのは、違反者よ。
+monogatari-27-ch006.s013 「悪であることは、罪ではない。
+monogatari-27-ch006.s014 「どんな悪人であろうと、法に抵触しなければ、取り締まられることはない──きっと、大企業の取締役にだってなれるわ。
+monogatari-27-ch006.s015 「なので、悪いことをしたらごめんなさい、と言うのは、赤を入れると、法律に違反したらごめんなさい、なのよね──子供に教えるには、ちょっと複雑な標語になるかしら。
+monogatari-27-ch006.s016 「高学年向けね。
+monogatari-27-ch006.s017 「法とは何かを解説しなくちゃいけなくなるわ。
+monogatari-27-ch006.s018 「解説じゃなくて、釈明かしら。
+monogatari-27-ch006.s019 「まるでこっちが悪いことをしている気分よね──だって、誰もがよくわかっていない、大昔に決められた、恣意的に運用されるあやふやな文言を、絶対的な概念として説明することになるのだから、法治国家では。
+monogatari-27-ch006.s020 「読む者によって解釈がころころ変わってくるという点においては、読書家としては、なんとも挑み甲斐のある文章なのでしょうけれど──かき立てられるわよね、リーダビリティが高いとは言えない一冊ほど。
+monogatari-27-ch006.s021 「つまり、解説でも解釈でもない、解読が必要とされる──解答のない法律には。
+monogatari-27-ch006.s022 「でも、そんなのは面倒だって思う人もいて、そういう人のほうが、世の中には多い。
+monogatari-27-ch006.s023 多くて、強くて、しかも正しい。
+monogatari-27-ch006.s024 「だからみんな、簡単に謝っちゃう。
+monogatari-27-ch006.s025 「足を踏んだ程度の気軽さで。
+monogatari-27-ch006.s026 「はいはい、こういうときは謝っておけばいいんでしょ？
+monogatari-27-ch006.s027 　なんてマニュアルに則ったルーチン謝罪を繰り返す──私はそんな安易には流れない。
+monogatari-27-ch006.s028 流されない。
+monogatari-27-ch006.s029 「検証する。
+monogatari-27-ch006.s030 検事のように。
+Batch 2
+monogatari-27-ch006.s031 「弁護する。
+monogatari-27-ch006.s032 弁護士のように。
+monogatari-27-ch006.s033 「解釈する。
+monogatari-27-ch006.s034 裁判長のように。
+monogatari-27-ch006.s035 「間違っても流されて謝ったりしないし、事実、間違えていても謝らない」「いてもたっても、謝らない」

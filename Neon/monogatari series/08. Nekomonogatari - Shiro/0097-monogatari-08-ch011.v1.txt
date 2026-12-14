@@ -1,0 +1,54 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「じゃ、仲艮くお胸の洗いっことかしましょうね」「背中の流しっことかじゃないの？」
+「ねえ、羽川さん」
+　これ以上引き伸ばしていると会話がやばいと思って、そそくさと制服を脱ぎ始めた私に、戦場ヶ原さんは唐突に訊いてきた。
+　笑顔とも真顔ともつかない表情で。
+「阿良々木くんのこと、今でも好き？」
+「うん。
+今でも好きだよ」
+　私はすぐに答えた。
+Batch 1
+monogatari-08-ch011.s001 　０１２
+monogatari-08-ch011.s002 　いいタイミングなのでここで少し阿良々木くんの話をしようと思う。
+monogatari-08-ch011.s003 　阿良々木暦くんの話。
+monogatari-08-ch011.s004 　戦場ヶ原さんの彼氏で私の友達、阿良々木暦くんの話だ。
+monogatari-08-ch011.s005 ──
+monogatari-08-ch011.s006 　実は私は阿良々木くんのことを、春休み以前から知っていた何でもは知らないけれど、阿良々木くんのことは知っていた。
+monogatari-08-ch011.s007 　どうやら彼にその自覚はないようだけれど、阿良々木くんは、直江津高校において結構な有名人なのだ。
+monogatari-08-ch011.s008 　目立っていた、というか。
+monogatari-08-ch011.s009 　有休に言って、悪目立ちしていた。
+monogatari-08-ch011.s010 　彼は私を有名人扱いしたがるけれど、どっこい阿良々木くんにしたって、それとどっこいどっこいという感じなのだ。
+monogatari-08-ch011.s011 　怖がられているというのが正しいけれど。
+monogatari-08-ch011.s012 　そう、彼は恐れられている。
+monogatari-08-ch011.s013 　私が優等生扱いされるのを嫌っていたように、彼は不良扱いされることを嫌うけれど、しかしまあ、好き勝手に学校をサボって、授業も試験もいい加減に受けている、いや受けてさえいない生徒がいたら、そりゃあそんな風に思うのは決して私だけではないだろう。
+monogatari-08-ch011.s014 　仲良くなってから詳しく訊いてみたら、というかさりげなく探りを入れてみたら、学校をサボって、授業や試験をおざなりにして阿良々木くんが何をしていたのかと言えば、どうも、春休みやらゴールデンウィークやらと、似たり寄ったりのことをしていたようだ。
+monogatari-08-ch011.s015 　何のことはない、彼は春休みに吸血鬼になり、怪異とかかわった所為で人生が一変したわけではなく、根っこのところから、そもそもが阿良々木暦だったということなのだ。
+monogatari-08-ch011.s016 　阿良々木くんがさんざ顔を渋くして苦言を呈している、火憐ちゃんや月火ちゃんのファイヤーシスターズの活動だって、それと同じように何のことはない、阿良々木くんの中学時代の焼き直しに過ぎないのだった。
+monogatari-08-ch011.s017 　否、彼女たちから話を聞いてみれば、阿良々木くんの中学時代のほうがよっぽど際どい。
+monogatari-08-ch011.s018 法律ぎりぎりの課外活動、否、それどころか法律を向こうに回して戦っていたと言っても、さほど過言ではなさそうである。
+monogatari-08-ch011.s019 よくもまあ、生きて高校生になれたものだと、呆れを通り越して感心してしまう。
+monogatari-08-ch011.s020 　もっとも、中学時代の阿良々木くんと、高校時代の阿良々木くんとでは、やっていることは同じでも、そのモチベーションには大きな差異があったことは、どうやら事実のようだ。
+monogatari-08-ch011.s021 　何があったのか、その点については春休み以上に頑なに語りたがらないし、また、私を含めた、今、彼の周囲にいる友人の誰も知らないけれど、阿良々木くんは高校一年生の頃に、何らかの精神的な転機があったらしい。
+monogatari-08-ch011.s022 　彼曰く、『落ちこぼれる』原因とでも言うのか。
+monogatari-08-ch011.s023 ……
+monogatari-08-ch011.s024 　わざと大袈裟に言ったけれど、単に勉強についていけなくなった、というだけのことなのかもしれない。
+monogatari-08-ch011.s025 何か大きな事件がないと、人の精神に変化があってはならないという法もないし。
+monogatari-08-ch011.s026 　それに変わろうが変わるまいが阿良々木くんは阿良々木くんなわけで。
+monogatari-08-ch011.s027 　出会った頃はクールだった阿良々木くんが今となっては変わり果てたと言っても、それでも彼は彼であり。
+monogatari-08-ch011.s028 　いかに変わろうと、彼は阿良々木暦。
+monogatari-08-ch011.s029 　だからこれは、単純に、阿良々木くんは中学生の頃は、もっとテンションの高い、アッパーな
+monogatari-08-ch011.s030 ──熱血的コンディションの持ち主だったというだけの思い出話である彼自身ももう忘れている、思い出話。
+Batch 2
+monogatari-08-ch011.s031 その意味では、高校生になって多少は落ち着いたという、普通の出来事なのかもしれない。
+monogatari-08-ch011.s032 　普通で。
+monogatari-08-ch011.s033 　ありふれた。
+monogatari-08-ch011.s034 　彼の出来事。
+monogatari-08-ch011.s035 　あるいは、と思う。
+monogatari-08-ch011.s036 　春休みも。
+monogatari-08-ch011.s037 ゴールデンウィークも。
+monogatari-08-ch011.s038 　戦場ヶ原さんのことも、八九寺ちゃんのことも、神原さんのことも、千石ちゃんのことも、火憐ちゃんのことも、彼にとっては、中学時代に経験したあれこれほどのことはなかったかもしれないと、あるいはそんな風に思う。
+monogatari-08-ch011.s039 　そして今日も今日とて何やら動いているようで。

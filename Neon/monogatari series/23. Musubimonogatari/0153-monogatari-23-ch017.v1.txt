@@ -1,0 +1,40 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+謝ります」
+兆間先輩は、すっかり乾いて、元通りのヘアスタイルに形成された頭を、僕に向かって、深々と下げた。
+謝罪というより、それは懺悔のような姿勢だった。
+「愛校心にとらわれて、すっかり思い出を美化していましたよ。
+そうでした、学校はストレス空間でした。
+『KICK ME』は冗談にしても、私の高校生活も、必ずしもいいことばかりではありませんでした──いい思い出ばかりではありませんでした」「……でも、いい思い出も、楽しい青春も、間違いなくあったはずですよ」
+あったはずなんだ。
+きっときらきら輝いていた、どれだけどろどろしていても。
+Batch 1
+monogatari-23-ch017.s001 再埼みとめは人狼の末裔である。
+monogatari-23-ch017.s002 一般的には人狼と言うより狼男と言ったほうが馴染みはあるだろうけれど、その場合、彼女は女性なので、狼女と言うべきだろう。
+monogatari-23-ch017.s003 ともかく、人でありながら狼であり、狼でありつつも人である──僕が吸血鬼になったように、あるいは周防全歌が人魚になったように、それとも兆間臨がゴーレムになったように、人生の途中から怪物になったのではなく、生まれついてにして生まれながら、もしくは生まれる前から、彼女は狼の資質を備えていた。
+monogatari-23-ch017.s004 　大雑把な性格ゆえに、彼女自身、きちんとは把握していないようだけれど、どうやらそういう一族の出身らしい……、彼女の両親も、祖父母も、叔父叔母も、従兄弟も、みんな、多かれ少なかれ、そういう体質だったそうだ──満月の日に、人から狼に変貌する体質だったそうだ。
+monogatari-23-ch017.s005 中でも再埼みとめは狼の遺伝子が強いようで、月の光を浴びなくとも、それらしい丸っこい物体を見れば変身可能らしい──その逆で、たとえスーパームーンの日だって、狼化を自制することができるそうだ。
+monogatari-23-ch017.s006 完全に体質をコントロール下に置いている。
+monogatari-23-ch017.s007 「私に言わせれば、『変身できない』って感覚のほうが、からっきしわからねーけどね。
+monogatari-23-ch017.s008 ずっと、三十年以上こういう風に生きているから」
+monogatari-23-ch017.s009 もっとも、『狼に変身できる』という、それ以外の点においては、再埼みとめは、おおむね当たり前の人間である──人よりもちょっとパワーが強くて、人よりもちょっと足が速くて、人よりもちょっと鼻が利き、人よりもちょっと生肉が好きな、当たり前の人間である。
+monogatari-23-ch017.s010 　そんな彼女が、警察官の道を選んだのは、極めて自然なことだった。
+monogatari-23-ch017.s011 　自分の能力を最大限に活かせる社会貢献だと、単純にそう考えたからだ──とは言え、彼女がそう決意したそのときは、まだ風説課は、臥煙さんの頭の中にしかなかった。
+monogatari-23-ch017.s012 だから彼女が歩もうとしたのは、あくまでも真っ当な警察官の道だった。
+monogatari-23-ch017.s013 「警察犬になりたかったんだ。
+monogatari-23-ch017.s014 あれは格好いいからな。
+monogatari-23-ch017.s015 狼が狼として生きられる時代は、もう終わってる」
+monogatari-23-ch017.s016 私はラストウルフなのさと、自虐的ではなく、むしろ自慢するように、彼女は誇るのだった──実際、彼女の警察官としての経歴は誇らしいもので、何度も表彰を受けている。
+monogatari-23-ch017.s017 しなやかなボディラインでありながら、屈強な男をもやすやす超えるその身体能力を買われ、就任直後から、数々の特殊部隊に組み込まれている──どころか、僕と同じ歳の頃には、彼女は一個部隊を率いて、大規模な犯罪捜査や全国各地での災害救助に当たっていたそうだ。
+monogatari-23-ch017.s018 そんな英雄を引き抜いたというのだから、臥煙さんも滅茶苦茶をする……、ただ、臥煙さんにしてみれば、風説課には再埼みとめというメンバーは不可欠だったそうだ。
+monogatari-23-ch017.s019 それを聞いたとき、僕はてっきり、『ははーん、つまり戦闘要員が必要だったという意味だな』と理解した──たとえ噂の段階であっても、無防備に怪異と戯れるのは賢いとは言えない。
+monogatari-23-ch017.s020 最低限、自分の身を守れるだけの備えはあるべきだ。
+monogatari-23-ch017.s021 ただ、これは僕の早とちりだった。
+monogatari-23-ch017.s022 臥煙さんが欲したのは、人狼のフィジカルではなく、人狼のメンタルだった。
+monogatari-23-ch017.s023 与えられた命令は絶対に遂行するという、およそ大雑把な性格からは考えられない鋼の意志を、見本として求めたのだ。
+monogatari-23-ch017.s024 生まれついてのラストウルフを気取る彼女の生き様を、秘密を分かち合えるチームに反映させようとした──滅びゆく人狼の志を、世界に繁栄させようとしたのだ。
+monogatari-23-ch017.s025 そしてそんな肝煎りの狼は。
+monogatari-23-ch017.s026 此度、猫を包囲する。

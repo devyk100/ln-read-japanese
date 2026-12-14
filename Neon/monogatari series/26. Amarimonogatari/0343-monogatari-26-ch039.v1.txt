@@ -1,0 +1,54 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ほっとしました。
+家賃云々もありますけれど、建築基準法を守っているとは思えないこの建物に、住みたいという気持ちは今のところゼロです。
+たとえ将来的に、百万部作家になったとしても。
+「で、この非常識なマンションに関して、友人は現在、ちょっとした悩みを抱えていてね──」
+熱中症には気をつけてね、と臥煙さんは斜めにかぶっていた野球帽を脱いで、そのまま私のベリーショートにかぶせました。
+人たらしですね。
+「……それをぱぱっと解消してやってくれ。
+そうすれば、友人が所有している中でも比較的常識的なアパートを、格安で斡旋してあげるって手筈なのさ」
+Batch 1
+monogatari-26-ch039.s001 試すつもりはないみたいなことを言っていましたけれど、思いっきりテストだと思います、これ──引きこもりなのになぜこうも立て続けに、千石撫子は条件や試験を、各方面から課せられ続けるのでしょうか。
+monogatari-26-ch039.s002 問題の一室は、住人が引っ越していった直後という感じでした──なるほど、中に這入ってみると臥煙さんの仰っていた通り、内装はまともなマンションです。
+monogatari-26-ch039.s003 　現代アートならぬ、デザイナーズマンションと言ったところでしょうか……、中でもこの部屋はラグジュアリーな一室らしいのですが、ただ、入室前に臥煙さんから伺った事情を加味して嚙み締めると、空っぽの部屋からは別の味わいが生じます。
+monogatari-26-ch039.s004 なんでもこの一室。
+monogatari-26-ch039.s005 住人が三人連続で首を吊っているそうです。
+monogatari-26-ch039.s006 ……なるほど、取材になるかどうかは、確かに私次第ですね。
+monogatari-26-ch039.s007 ここで私が怖がって逃げ出してしまえば取材にはなりませんし、一石二鳥にもならないのでしょう。
+monogatari-26-ch039.s008 一石を投じておしまいです──改めて覚悟しなくてはなりません。
+monogatari-26-ch039.s009 生活の糧を得るために私が選んだセカンドワークの現場は、怪談の世界です──そりゃあ、恐い現場に遭遇しますとも。
+monogatari-26-ch039.s010 試用期間だけあって加減されているほうです、首を吊ったと言っても、今のところまだ、死人は出ていませんから。
+monogatari-26-ch039.s011 　とことん気遣いの人なのですね、臥煙さんは──と、そう思いつつ、私は高い天井を見上げます。
+monogatari-26-ch039.s012 そこにはシャンデリアがぶら下がっていて、そのシャンデリアに更に三人、ぶら下がったそうです。
+monogatari-26-ch039.s013 　幸いどのかたも、家族、もしくは同居人に発見され、ことなきを得たらしいのですが……、三人連続、というところが味噌です。
+monogatari-26-ch039.s014 最初に住んでいたＡ家のアルファさんが首を吊って、次に入居したＢ家のブラボーさんが首を吊って、その次に入居したＣ家のチャーリーさんが首を吊った──という流れで、今はこの部屋、空き部屋だそうです。
+monogatari-26-ch039.s015 どの世帯も、一家のひとりが首を吊った直後に、引っ越しています──まるで何かから遠くに逃げるように。
+monogatari-26-ch039.s016 ふむ。
+monogatari-26-ch039.s017 誰かが首を吊るということは、あるでしょう。
+monogatari-26-ch039.s018 たとえ自殺の名所でなくとも、偶然、他の誰かがそれに続くことも……、でも、三人連続となると、奇妙ですよね。
+monogatari-26-ch039.s019 奇妙であり、奇怪です。
+monogatari-26-ch039.s020 それに、今のところ死人は出ていませんが、『次』もそうとは限りません……、実際、三人目なんてかなり危ないところだったそうなので。
+monogatari-26-ch039.s021 一時は心肺停止状態にまでなったらしく……。
+monogatari-26-ch039.s022 「あわや事故物件になるところだったわけだ。
+monogatari-26-ch039.s023 で、入居する人間が次々自殺未遂を果たす部屋に困り果てたオーナーは、専門家に相談を持ちかけたというわけさ」
+monogatari-26-ch039.s024 自殺未遂を果たすというのも、変な言いかたですけれど……、入居者が次々首吊りを図るなんて、確かに怪異現象です。
+monogatari-26-ch039.s025 呪いの部屋ですね。
+monogatari-26-ch039.s026 手に余ると言いますか……、まだ専門家の世界に片足を踏み入れたばかりの私には、かように人命のかかった仕事を手がけるのは早過ぎると思いましたし、実際、臥煙さんにはそう言いました。
+monogatari-26-ch039.s027 私は自分の夢のために、周囲を不当に傷つけたり、危険に晒すつもりはないのだと。
+monogatari-26-ch039.s028 「お利口さんだねえ、なでっこは。
+monogatari-26-ch039.s029 反省の色が見えるのはいいことだよ──でも、私も友達に無茶を押しつけたいわけじゃない」
+monogatari-26-ch039.s030 あなたはこの私に神様の座を押しつけましたけれど……、いえいえ、言いますまい。
+Batch 2
+monogatari-26-ch039.s031 あれは決して、臥煙さんの理想図ではなかったのですから。
+monogatari-26-ch039.s032 　臥煙さんは言います。
+monogatari-26-ch039.s033 「この事件がなでっこに相応しいと思うからこそ、私はお願いするんだよ。
+monogatari-26-ch039.s034 未成年で初心者のきみを見込んでね──不適切な依頼には、適切な理由があるんだ」
+monogatari-26-ch039.s035 察しの悪い私は、そう言われてもきょとんとするばかりでしたが、具体的にその理由を聞いて、「確かに」と得心しました。
+monogatari-26-ch039.s036 既に述べたように、アルファさん、ブラボーさん、チャーリーさんの三人は、シャンデリアから首を吊られたわけですが……、住んだ部屋が同じというだけで、無関係のこの三名には、しかし共通点がありました。
+monogatari-26-ch039.s037 ロープなり、タオルなり、電気コードなりで首を吊った結果、からがら命は助かろうとも、当然、首回りにくっきり、その痕跡が刻まれることになるわけですけれど──その痕跡は。
+monogatari-26-ch039.s038 鱗のような痣だったそうです。
+monogatari-26-ch039.s039 まるで、蛇に巻き憑かれたような。

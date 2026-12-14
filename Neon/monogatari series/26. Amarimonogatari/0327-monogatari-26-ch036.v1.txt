@@ -1,0 +1,29 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「チョイスＡ。
+ひたぎちゃんの不在時に、私とこっそり、後腐れのないデートをする。
+チョイスＢ。
+これから一緒に家住准教授のお見舞いにいって、毛布の有無を確認する。
+どっちが正しい？」
+「……何かと思えば、難易度はＣだな」
+助かったよ。
+そんな二択は、さすがの僕でも間違えようがない。
+Batch 1
+monogatari-26-ch036.s001 斧乃木余接との付き合いはまだまだ始まったばかりなのですが、それでも彼女のことは、だいぶんわかってきました。
+monogatari-26-ch036.s002 見た目は十二歳の童女。
+monogatari-26-ch036.s003 その実体は百年使われた死体の付喪神。
+monogatari-26-ch036.s004 無表情で棒読み、しかし雄弁。
+monogatari-26-ch036.s005 　アイスクリームなどの冷菓がお好き。
+monogatari-26-ch036.s006 　ドライアイスも好んで食べそう。
+monogatari-26-ch036.s007 不死身のゾンビにして、不死身の怪異の専門家。
+monogatari-26-ch036.s008 性格は気まぐれ、皮肉屋、上から目線。
+monogatari-26-ch036.s009 必殺技は『例外のほうが多い規則』。
+monogatari-26-ch036.s010 式神として仕える主人は陰陽師の影縫余弦さん。
+monogatari-26-ch036.s011 もしくはその先輩にあたる臥煙伊豆湖さん。
+monogatari-26-ch036.s012 いきなり窓から不法侵入してきたときはそりゃあ面食らいましたけれど、こわごわ接してみると、下馬評ほど意味不明な子でもないというのが、今のところの私の感想です──『わけがわからない』ことが彼女のアイデンティティであるなら、あえてそれを崩そうとは思いませんけれど、もしもそうなれるのであれば、彼女が私にとってそうであるように、私が彼女の理解者になりたいな、なんて、最近は思ったりもします。
+monogatari-26-ch036.s013 そんなことを言うと豹変して、わかったつもりにならないでと、アイスのように、あるいは死体のように、冷たく突き放されるかもしれませんが、なんてことはありません、蛇って生き物は執念深いんですよ。
+monogatari-26-ch036.s014 　呪いのようにね。
+monogatari-26-ch036.s015 　阿良々木家を出ることになった彼女は、必然的に私の部屋で過ごす時間が多くなりましたけれど、はてさて、これからいったいどうなりますことやら、乞うご期待。

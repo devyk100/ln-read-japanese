@@ -1,0 +1,39 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　そして、もしも侵入者の正体が僕だとばれたら──僕の身は退学では済まないだろう。
+むろ
+……ん、それを促した戦場ヶ原の身も、ただでは。
+「……阿良々木くん」「わかってる、この件は二人だけの秘密だ」「いえ……、秘密じゃあ少し足りないわね」「足りなきゃいったいどうするんだよ」「もちろんこれまで通りにするのよ」「これまで通り？」
+「忘れましょ」
+──
+　とは言え忍野さんへの十万円だけは、忘れない内になんとかしなくちゃねと。
+　戦場ヶ原ひたぎは感情を感じさせない、例の平坦な口調で言ったのだった。
+Batch 1
+monogatari-15-ch011.s001 ００１
+monogatari-15-ch011.s002 　八九寺真宵と知り合ったのは──互いの事情を知り合ったのは、名前も読めない公園でのことだったけれど、それ以降彼女と会う場所は、いつも道の上だった。
+monogatari-15-ch011.s003 　元々、公園にいたときも彼女は、母親を訪ねようとして迷子になっていたのだが、まあそれゆえに、いわゆる道に関しては一家言あるのではないかと思って、僕はいつだったか、八九寺に訊いてみたことがある。
+monogatari-15-ch011.s004 　お前は。
+monogatari-15-ch011.s005 　お前は自分の歩む道を、いったいどんな風にとらえているのかと──それは換言すると、お前は自分の人生をどのようにとらえているのかという質問に他ならない。
+monogatari-15-ch011.s006 　念のために断っておくと、僕はとりたてて、自分にそんなことを訊く資格があると思っていたわけではないし──彼女がどんな思いで生きていようと、それは僕とはまったく無関係だと思っていた。
+monogatari-15-ch011.s007 　無関係という言いかたが無神経なのだったら、まあ、どんな生きかたをしていようと八九寺の勝手だとか──それも勝手な言い分だと言うのなら、八九寺の自由だと思っていたと言い直そう。
+monogatari-15-ch011.s008 　たとえ友達であろうと。
+monogatari-15-ch011.s009 　それこそ羽川のような、無私無二の友達であろうと──生きかたにまで干渉する権利はないのだから。
+monogatari-15-ch011.s010 　死にかたには、もちろん関与するにしても……。
+monogatari-15-ch011.s011 「道、というのはわたしにとって」
+monogatari-15-ch011.s012 　と。
+monogatari-15-ch011.s013 　八九寺はそんな僕の質問に、こんな風に答えたのだった。
+monogatari-15-ch011.s014 「歩く場所、それだけですけれど」
+monogatari-15-ch011.s015 　いやいや。
+monogatari-15-ch011.s016 　それは単純に、道路という意味での道だろう──そうじゃなくって、いやそうでもあるんだけれど、もっと概念的な意味での道について、僕は訊きたかったのだが。
+monogatari-15-ch011.s017 「いえいえ、阿良々木さん。
+monogatari-15-ch011.s018 それだって同じですよ。
+monogatari-15-ch011.s019 道は歩く場所です」
+monogatari-15-ch011.s020 　僕がした訂正にも八九寺は、揺るがなかった。
+monogatari-15-ch011.s021 いつものように彼女は、にこにこしたまま、愛想よく続けたのだった。
+monogatari-15-ch011.s022 「道というのは、たとえどんな道でも、どこかとどこかを繋ぐ場所です──スタートがどこだったとしても、ゴールがどこだったとしても、それは変わりません。
+monogatari-15-ch011.s023 普通、行き止まりのことを、道とは言わないでしょう？」
+monogatari-15-ch011.s024 　つまり、と八九寺は言った。
+monogatari-15-ch011.s025 「この道はどういう道だろうとか、どこに続いているんだろうとか、不安定な道で今にも崩れそうだとか、他の道に移りたいとか、そういうことを考えるのは構いませんけれど──それでも、

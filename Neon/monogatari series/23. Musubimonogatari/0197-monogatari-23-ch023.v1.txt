@@ -1,0 +1,110 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+今も臥煙さんと付き合いがあるとは思えないけれど……、どちらにしても、ここはあの台詞を言うタイミングか。
+「羽川。
+お前は何でも知ってるな」「何でもは知らないわよ。
+知ってることだけ」
+へらっと笑って、羽川はそう応じた。
+昔のように──しかし、今の羽川は、こう付け加えた。
+「知れば知るほど、知らないことが増えていく」
+知ってる人も、いつか知らない人になる。
+Batch 1
+monogatari-23-ch023.s001 食事が終わったあと、一緒に風呂に入った。
+monogatari-23-ch023.s002 いやもちろん、僕と羽川がではなく、僕と月火がでもなく、火憐と月火の、仲良し姉妹がだ──元同級生として積もる話もあるでしょうと、妹達に気を遣われた形だ。
+monogatari-23-ch023.s003 まあ、あっちにもあっちで、元『栂の木二中のファイヤーシスターズ』として、積もる話もあるのだろう。
+monogatari-23-ch023.s004 「ご馳走になりっぱなしじゃ悪いから」
+monogatari-23-ch023.s005 　と、羽川は食器洗いに名乗り出た。
+monogatari-23-ch023.s006 「食器洗おか、人とって食おかー」
+monogatari-23-ch023.s007 それは小豆洗いだが、ともかく、客人ひとりを働かせておくわけにもいかないので、僕はキッチンのシンク台に、羽川と並んで、スポンジと洗剤を使って戯れる段取りになった。
+monogatari-23-ch023.s008 「あはは。
+monogatari-23-ch023.s009 こうしてると、なんだか夫婦みたいだねー」
+monogatari-23-ch023.s010 際どいジョークだ。
+monogatari-23-ch023.s011 羽川がくつろいだパジャマ姿であることも含めると、尚更。
+monogatari-23-ch023.s012 ただ、そんなふざけたそぶりを見せながらも、洗い物の手際は、僕とはまるで比較にならなかった──僕も独り立ちしてから長いのだけれど、そうもきびきび、お皿を捌けない。
+monogatari-23-ch023.s013 基本的に僕が洗った食器を、羽川がもう一度洗うという流れになった──これでは僕がいる意味はほぼなかったが。
+monogatari-23-ch023.s014 　どんなダブルチェック態勢だ。
+monogatari-23-ch023.s015 「夫婦で思い出したけれど、ひたぎちゃんとはうまくやってるの？」
+monogatari-23-ch023.s016 「夫婦で思い出されると面はゆいけれど、しかし羽川、それも知ってるんじゃないのか？」
+monogatari-23-ch023.s017 「うん。
+monogatari-23-ch023.s018 本人から聞いてる」「だろうよ」「阿良々木くんも海外に移住すれば？
+monogatari-23-ch023.s019 　ひたぎちゃんと一緒にいる時間、もっと増やしたほうがいいと思うよ」「これでも国家公務員なんでね。
+monogatari-23-ch023.s020 国に忠誠を誓っている」「そ」
+monogatari-23-ch023.s021 はぐらかしただけのつもりだったけれど、しかし、羽川の反応は素っ気なかった……、確かに、国という概念と戦っている今の彼女には、国家公務員なんて、敵中の敵かもしれない。
+monogatari-23-ch023.s022 少し気まずい。
+monogatari-23-ch023.s023 形の上では同じ作業をしているだけに、より気まずい。
+monogatari-23-ch023.s024 僕はついつい、羽川の、昔と同じところ、昔と違うところ、変わったところや変わらないところを探ってしまうけれど──羽川翼と『ツバサ・ハネカワ』を比較するような見方をしてしまうけれど、羽川から見れば、僕のほうが変わってしまっているのだろう。
+monogatari-23-ch023.s025 そりゃあそうだよなあ。
+monogatari-23-ch023.s026 高校三年生の頃は、僕が忠誠を誓っていたのは、羽川だけだった。
+monogatari-23-ch023.s027 吸血鬼を除けばという意味だが。
+monogatari-23-ch023.s028 「……何時までにホテルに戻らなくちゃならないんだ？」
+monogatari-23-ch023.s029 沈黙が続くのも、更に気まずかったので、僕は話を変えた。
+monogatari-23-ch023.s030 何時までにというのなら、一秒でも早く帰るべきなのだろうが、来客に対して、早く帰ったほうがいいとは言えない。
+Batch 2
+monogatari-23-ch023.s031 なんだかんだ言ったけれど、羽川が帰国のついでに、警備の目をかいくぐって会いに来てくれたことを、僕は嬉しく思ってはいるのだ。
+monogatari-23-ch023.s032 戸惑いのほうが大きいのは、単に僕が歳を取って分別らしいものがついたというだけで、もしも阿良々木暦が高校生だったら、飛び跳ねて喜んでいただろう。
+monogatari-23-ch023.s033 それも職業意識か。
+monogatari-23-ch023.s034 「何時までってわけじゃないけど。
+monogatari-23-ch023.s035 シンデレラじゃないし。
+monogatari-23-ch023.s036 私、眠れる森の王女だし」「王女なのか。
+monogatari-23-ch023.s037 革命家だと聞いていたぜ」
+monogatari-23-ch023.s038 　茶化すように言った僕を無視して、羽川はきゅっきゅと、音を立てながらお皿を磨き、「実は、抜け出すよりも戻るほうが難しいんだよねえ。
+monogatari-23-ch023.s039 私が使ったのは密室トリックじゃなくて、脱出トリックだから」と言った。
+monogatari-23-ch023.s040 「扇ちゃんに解決してもらうのがいいんじゃないのかな。
+monogatari-23-ch023.s041 扇ちゃんは、元気？」
+monogatari-23-ch023.s042 「んー……、元気と言えば元気だぜ。
+monogatari-23-ch023.s043 生き生きしている」「神原さんとは会った？
+monogatari-23-ch023.s044 　老倉さんって、その後どうしてる？
+monogatari-23-ch023.s045 　千石ちゃんとは？
+monogatari-23-ch023.s046 　真宵ちゃんのところには、もう行った？」
+monogatari-23-ch023.s047 「おいおい。
+monogatari-23-ch023.s048 どうした。
+monogatari-23-ch023.s049 懐かしい名前をごろごろと出してくるじゃないか」
+monogatari-23-ch023.s050 こっちが先に話を変えたのだから、更に話を変えられても文句は言えなかったけれど、妙に矢継ぎ早だ。
+monogatari-23-ch023.s051 僕の答を待っていない──まとめて答えろと言うことだろうか。
+monogatari-23-ch023.s052 「神原には会った。
+monogatari-23-ch023.s053 病院で偶然……、老倉とはまたもや絶縁状態だよな……、ほら、例の一件以来。
+monogatari-23-ch023.s054 千石はもう、この町にはいないよ。
+monogatari-23-ch023.s055 その前から会ってないけど。
+monogatari-23-ch023.s056 八九寺のところは……、まあ、初詣にでも行こうと思ってる」
+monogatari-23-ch023.s057 なんだか、己の不義理がぼろぼろと浮き彫りになっていく感じだな。
+monogatari-23-ch023.s058 人付き合いが苦手過ぎるぜ。
+monogatari-23-ch023.s059 本当に僕は、あの妹達の兄上か？
+monogatari-23-ch023.s060 千石だって、僕が対応を誤らなければ、まだこの町にいたのだろうし……、いや、それは自意識過剰か。
+Batch 3
+monogatari-23-ch023.s061 しかし、自意識過剰と言うなら、羽川に対してこそ、そう思う。
+monogatari-23-ch023.s062 もしもあの春休み、僕と知り合っていなければ、半裸のことはともかく、羽川は海外で、和製ジャンヌ・ダルクなんて呼ばれることはなかったんじゃないだろうか？
+monogatari-23-ch023.s063 そりゃあ、『完全無欠の委員長』のままだったら、二十歳を前に彼女は破綻していただろうけれど、ブラック羽川や苛虎に頼らなくても、いずれはあの無茶苦茶な才能も、コントロールできるようになっていたかもしれないじゃないか。
+monogatari-23-ch023.s064 みとめさんの狼性のように。
+monogatari-23-ch023.s065 そっちのほうがよっぽど彼女は、あれだけ望んでいた『普通の女の子』になれたんじゃないだろうか──ただ、不義理に関して言及すると、今の羽川は、その極致と言えるのかもしれない。
+monogatari-23-ch023.s066 未来のために、過去を抹消しようだなんて。
+monogatari-23-ch023.s067 ……まあ、過去よりも未来を生きているのは、僕も同じで、みんな同じか。
+monogatari-23-ch023.s068 『どうしてこうなったのか』なんて、考えても考えても、人のせいにするか、自分のせいにするかしかない。
+monogatari-23-ch023.s069 神さまのせいにも、怪異のせいにもするべきじゃない。
+monogatari-23-ch023.s070 「随分と昔の仲間を気にするな。
+monogatari-23-ch023.s071 いざ、過去を抹消しようって段になって、あいつらに未練が生まれたのか？
+monogatari-23-ch023.s072 　お前のほうこそ……」「んー、どうかな。
+monogatari-23-ch023.s073 誤解を恐れずに言うと、気になって訊いたわけじゃないかな。
+monogatari-23-ch023.s074 みんなの『その後』も気になるけれど、今は他のことで頭がいっぱいだから」
+monogatari-23-ch023.s075 　そうだろうとも。
+monogatari-23-ch023.s076 僕だって、人類愛よりも地元愛を優先すべきだなんて思わない……、世界平和、万歳だ。
+monogatari-23-ch023.s077 「まあ、僕や火憐のクビもかかっちゃってるから。
+monogatari-23-ch023.s078 なんとかうまいこと戻ってくれよ。
+monogatari-23-ch023.s079 それくらいは、頭のすみっこで考えてくれ」
+monogatari-23-ch023.s080 話の変え合い、戻し合いをしているみたいだが、これは真面目に、僕は言った──僕や火憐はともかく、せめて、先輩のみとめさんには迷惑をかけたくない。
+monogatari-23-ch023.s081 僕の今の人付き合いだ。
+monogatari-23-ch023.s082 「いくらお前でも、簡単なことじゃないだろ、経歴抹消なんて。
+monogatari-23-ch023.s083 いわば、別の人間になるみたいな感じなのか？」
+monogatari-23-ch023.s084 「ん。
+monogatari-23-ch023.s085 んん。
+monogatari-23-ch023.s086 阿良々木くんは、ひょっとしたら勘違いしているかもしれないけれど、私、帰国のついでにここに来たわけじゃないよ？」
+monogatari-23-ch023.s087 「え？」
+monogatari-23-ch023.s088 「経歴抹消なんて、ただの建前だよ──あんな作業は、別にどうでもいい。
+monogatari-23-ch023.s089 私の出自なんて、活動のウィークポイントにこそなるけど、それくらいの弱点はあったほうがいいもの。
+monogatari-23-ch023.s090 強いて言えば、そっちのほうがついで」
+Batch 4
+monogatari-23-ch023.s091 羽川は言った。
+monogatari-23-ch023.s092 洗い物を続けたままで。
+monogatari-23-ch023.s093 「私は阿良々木くんに会うために、帰国したの」

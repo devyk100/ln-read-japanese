@@ -1,0 +1,79 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+指一本で僕を支えたまま。
+「その顔も、まだ諦めてないって顔だけれど──そういう約束だったよね？
+　『ここだけの話』が誘拐事件だったとはっきりしたときには、③警察に任せて、潔く身を引く──んだよね？
+　あとは通報して、おしまい。
+でしょ？」
+「でも、斧乃木ちゃん──」「でしょ？」
+「…………」
+僕は──何も言えなかった。
+Batch 1
+monogatari-25-ch018.s001 「それで？
+monogatari-25-ch018.s002 　何があったの、暦。
+monogatari-25-ch018.s003 私でよかったら、話、聞くわよ？」
+monogatari-25-ch018.s004 「早いな！
+monogatari-25-ch018.s005 　今回は！」
+monogatari-25-ch018.s006 翌日、国立曲直瀬大学構内のカフェテリア。
+monogatari-25-ch018.s007 僕は高校時代からの付き合いである恋人の戦場ヶ原ひたぎと、ランチを共にしていた──命日子を誘おうと思っていたが、見当たらなかったので、仕方なく今日はひとりで食べようと思っていたところに、ひたぎさんから着信があったのだ。
+monogatari-25-ch018.s008 「だから、私より先に命日子さんを誘おうとするのをやめなさい。
+monogatari-25-ch018.s009 どれだけ友達に飢えているのよ、あなたは。
+monogatari-25-ch018.s010 老倉さんの下宿に足繁く通っていることも、私は決して、快くは思ってないからね？」
+monogatari-25-ch018.s011 最近は神原の元チームメイトともよく遊んでいるそうじゃない──と、ひたぎさんは、口を尖らせて言う。
+monogatari-25-ch018.s012 ぬう。
+monogatari-25-ch018.s013 その様子からすると、神原がチクったな。
+monogatari-25-ch018.s014 たぶん、僕の家で、日傘ちゃんとふたり、女子バスケットボール部の問題を解決するためのミーティングを開いたことまで。
+monogatari-25-ch018.s015 なるほど、それで本日、僕は呼び出しを受けたわけか。
+monogatari-25-ch018.s016 ちゃんと怒られてしまうと返す言葉もない……、更にそのあと、八九寺や斧乃木ちゃんとも遊んだことは、伏せておいたほうがよさそうだ。
+monogatari-25-ch018.s017 　あらぬ誤解を招くからというのもあるけれど、箝口令を敷かれているので……、捜査当局から。
+monogatari-25-ch018.s018 　てっきり、蜂の巣をつついたような大騒ぎになるかと思ったけれど、しかし僕の、斧乃木ちゃんに促されての通報を受けても、世間はおとなしいものだった──『大騒ぎ』。
+monogatari-25-ch018.s019 と言うより、新聞やテレビニュースでも、この件はまだ取り上げられていない……、日傘ちゃんから話を聞いたとき、最初に思った通りの、これが『報道協定』という奴なのか。
+monogatari-25-ch018.s020 まあ、身の回りの品──や、肉体の一部しか発見できておらず、言ってみれば本人の所在が不明なのだから、どうあれ『大騒ぎ』になるのはまずいという判断なのだろう。
+monogatari-25-ch018.s021 僕も賛成だ。
+monogatari-25-ch018.s022 紅孔雀ちゃんがまだ生きているのだと……、まだ生かされているのだとすれば、凶悪であること比類なき犯人に、わずかな刺激だって与えるべきではない。
+monogatari-25-ch018.s023 あれだけの数の証拠品が発見されたのだから、遠からず誘拐犯は捕まるだろう……、あとは時間との闘いであり、女児の生死に関わる問題である。
+monogatari-25-ch018.s024 情報の封鎖に成功したのは、はばかりながら、第一発見者が僕だったからというのもあるだろう──正確に言うと、両親が警察組織の、しかも幹部クラスの僕だったから。
+monogatari-25-ch018.s025 そこは渋々、認めざるを得ない……、そうでなければ、僕が犯人扱いされてもおかしくない状況だった。
+monogatari-25-ch018.s026 封鎖されるのは情報ではなく僕だった。
+monogatari-25-ch018.s027 現場を荒らして、指紋を残してしまっていたし、しかも、わざわざ隣町までやってきて、およそ人が這入りそうにもない立体駐車場の非常階段で、女児の痕跡を発見したというのだから──いっそのこと匿名で通報して、現場を離れようかとも思ったのだが、そちらの道はどう考えても泥沼だった。
+monogatari-25-ch018.s028 最悪、八九寺や斧乃木ちゃん、忍にまで累が及ぶ──捜索に協力してくれたあの三人組のことを、どう説明すればいいのだ？
+monogatari-25-ch018.s029 少女で童女で幼女で、全員人間じゃない。
+monogatari-25-ch018.s030 「僕から臥煙さんに話を通しておくから、ちゃんと名乗って通報したほうがいいよ」
+Batch 2
+monogatari-25-ch018.s031 斧乃木ちゃんがそう言っていたので、臥煙さんの口添えもあったのかもしれない……、四年間姿を見せないという約束が、早くも形骸化しつつある。
+monogatari-25-ch018.s032 　と言うか、情けない話だった。
+monogatari-25-ch018.s033 両親の威光を借り、臥煙さんに助けられ──こんなの、まるっきり、高校時代と変わらないじゃないか。
+monogatari-25-ch018.s034 いや、不良生徒扱いされていた高校時代と言うよりは、無軌道な『正義の味方ごっこ』に興じていた中学時代に、逆戻りしたようなものである。
+monogatari-25-ch018.s035 栂の木二中のファイヤーシスターズだって、もう解散したというのに。
+monogatari-25-ch018.s036 何が成長を実感したい、だ。
+monogatari-25-ch018.s037 ともかく、証拠品に勝手に触れたことに関しても、深夜に出歩いていたことに関しても、特にこれと言ったお咎めはなく、僕は発見時の状況と連絡先だけ訊かれて、地元の警察署から、未明には解放された──今日は一限から授業がありますから、なんて、真面目な大学生の振りをしたのは、まあご愛敬の範囲内だろう。
+monogatari-25-ch018.s038 ……しかし、前回の『木乃伊事件』のときも思ったけれど、臥煙さんのネットワークは、警察内部にも繫がっているのか？
+monogatari-25-ch018.s039 　この誘拐事件に関しては、特に怪異絡みってわけでもないのに、その絶大な影響力……、まさか僕を助けるために、着々と準備していたというわけでもあるまい。
+monogatari-25-ch018.s040 変なことを企んでなきゃいいのだが……。
+monogatari-25-ch018.s041 「悪いな、ひたぎ。
+monogatari-25-ch018.s042 ちょっとまだ言えないんだ。
+monogatari-25-ch018.s043 真面目な話、人の命がかかっているもんで」「？
+monogatari-25-ch018.s044 　ふうん。
+monogatari-25-ch018.s045 例の金髪のロリ奴隷が絡んでいるのかしら？」
+monogatari-25-ch018.s046 「ロリ奴隷関係のジョークは、ちょっと今、笑える気分じゃない」「ロリ奴隷が笑えないなんてよっぽどね。
+monogatari-25-ch018.s047 確かに、私の出番にはまだ早かったみたいだわ。
+monogatari-25-ch018.s048 私としたことが、勇み足だったかしら」
+monogatari-25-ch018.s049 そう言ってひたぎは、澄ました顔で席を立った──危険を感じ取ったのか、深追いしてこないところは、さすがである。
+monogatari-25-ch018.s050 女子高校生だった頃、二年以上にわたって、神経を四方八方に尖らせながら生きてきただけのことはある……、今は花の女子大生と言った様子で、青春を謳歌しているようだが。
+monogatari-25-ch018.s051 「次の講義があるから、お先に失礼。
+monogatari-25-ch018.s052 遠いのよね、古典金融学の教室って。
+monogatari-25-ch018.s053 どうぞごゆっくり。
+monogatari-25-ch018.s054 解決したら教えて頂戴。
+monogatari-25-ch018.s055 気をつけてね」
+monogatari-25-ch018.s056 そう言ってひたぎは、右手で作ったピースサインをまず自分の目に、それから僕へと向けた──『見張ってるぞ』のハンドジェスチャーである。
+monogatari-25-ch018.s057 海外ドラマの見過ぎだよ。
+monogatari-25-ch018.s058 第一、僕に見張りはもういるのだ。
+monogatari-25-ch018.s059 「ん……、でも、気をつけてねって言われても。
+monogatari-25-ch018.s060 僕の身に危険が及ぶような話じゃないんだけれど」「でも」
+Batch 3
+monogatari-25-ch018.s061 と、ひたぎ。
+monogatari-25-ch018.s062 「このまま、何もしないでいるつもりはないのでしょう？
+monogatari-25-ch018.s063 　だって、あなたは阿良々木暦なのだから」

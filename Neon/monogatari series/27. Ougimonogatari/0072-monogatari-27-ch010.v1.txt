@@ -1,0 +1,40 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「初詣には老倉さんと行ってあげて」「地獄の一丁目に住んでいるあの女が、神頼みなんてするわけないだろう……」
+その一丁目に、僕も今は住んでいるわけだが、しかしことは、それで済みそうもない範疇に移行している……、引っ越したのは、僕ではなく、彼女の心だった。
+だがその変心は、異変だった。
+「私はもう大丈夫だから」
+かつて蟹に挟まれた少女、戦場ヶ原ひたぎは、まとめるように、切り上げるように、そう言ったのだった。
+「今まで本当にごめんなさい。
+戦場ヶ原ひたぎは心より謝罪の意を表するわ。
+他の女の子と、幸せになってください」
+Batch 1
+monogatari-27-ch010.s001 「謝りたいと謝意を表明することで、実際の謝罪を避けるというのもテクニックよね──思えば人類は、どのようにして、謝ることなく、事実上の謝罪を済ませるかという点に、叡智を絞ってきたようにも思えるわ。
+monogatari-27-ch010.s002 「感心、感心。
+monogatari-27-ch010.s003 「屈服することなく負けを認める手段を講じてきた──もしも傷ついたかたがいたなら謝罪しますというような、際どい仮定法を用いた物言いなんて、その代表例よね。
+monogatari-27-ch010.s004 「もしも、とは。
+monogatari-27-ch010.s005 「謝って済むことじゃないから謝りませんという言い草も、だとすればなしじゃないのかもしれないわ……、ただし、『産んでくれなんて頼んでいない』私の母は、そんな回りくどい文法を駆使する人間ではなかったわ。
+monogatari-27-ch010.s006 「直截的に謝る人間だった。
+monogatari-27-ch010.s007 「もっと言えば、執拗に謝る人間だった。
+monogatari-27-ch010.s008 「しつこかったわ。
+monogatari-27-ch010.s009 「許すと言われても、もういいと言われても、もう謝るなと言われても、それでは自分の気が済まないと、いつまでも食い下がって謝り続ける人間だった──病弱だった私に、母は、四六時中、こう謝罪し続けていたのよ。
+monogatari-27-ch010.s010 「『健康に産んであげられなくてごめんなさい』って──つきっきりで看病・介護をされながら、そう謝られるたびに幼少の私は、己の不健康さを心身に刻まれていくようだった。
+monogatari-27-ch010.s011 「病気よりも、その傷のほうが痛かったわ。
+monogatari-27-ch010.s012 「不健康で文化的に成熟していない最低限度の人間だと言い聞かされているようで。
+monogatari-27-ch010.s013 「だから、あるとき、たまりかねて私はこう返したの──『そんなこと言わないで』って。
+monogatari-27-ch010.s014 「『健康に産んでくれなんて頼んでない』って──ええ、仰る通り、言葉足らずよね。
+monogatari-27-ch010.s015 それに、私も苛々していたから、乱暴な言い草になってしまったことも否定できない──母には、冒頭の三文字は、聞こえなかったんじゃないかしら。
+monogatari-27-ch010.s016 「それくらいショックを受けていたわ。
+monogatari-27-ch010.s017 「なんて言うのが適切なのか、私は母じゃないからわからないけれど……、娘として、あの人の気持ちを察するに、私の既往症について、いくらでも謝ることに抵抗はなかったけれど、まさか責めるようなことを言われるとは、思ってもみなかったというところかしら。
+monogatari-27-ch010.s018 「謝っている人間を責めるなんて、かしら？
+monogatari-27-ch010.s019 「責められないための自責の念だったというのは、さすがに穿ち過ぎでしょうけれど……、だからこそ、私の舌っ足らずな言葉足らずを、深読みしてしまった。
+monogatari-27-ch010.s020 「被害妄想と言うか、加害妄想と言うか。
+monogatari-27-ch010.s021 「被加学的よね。
+monogatari-27-ch010.s022 「いやはや、いわんや、『もしも』私の言葉が誤解を招いたのだとしたら、謝罪したいわ。
+monogatari-27-ch010.s023 「要約すればするほど、先手を打つように謝り続けていただけに、私のカウンターパンチが、思いのほか利いてしまったのでしょうね──以来、あの人が、私に謝ることはなくなったわ。
+monogatari-27-ch010.s024 「怒られるかもしれないとわかった途端、謝らなくなった。
+monogatari-27-ch010.s025 「看病も介護も、変わらず甲斐甲斐しく続けてくれたけれど、今日に至るまで、一言も、謝ることはなかった──責めるのであれば謝らないという思想は、なるほど、私の母親という風にも思えるわね。
+monogatari-27-ch010.s026 「ちゃんと謝るから、怒らないって約束して──なんて、酷い約束もあったものよね」

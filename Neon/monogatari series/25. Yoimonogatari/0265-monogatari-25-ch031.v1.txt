@@ -1,0 +1,62 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+うがいで十分だと、本に書いてあったそうですます。
+でも虫歯になりましたでした。
+すごく痛かったけれど、わたしの歯は乳歯なので、治療しなくても大丈夫だとお母さんは教えてくれましたでした。
+歯医者さんは痛いから嫌いでしょう？
+　お母さんはあなたに嫌な思いをして欲しくないの。
+歯は放っておいたら痛くなくなりましたでした。
+でも何かが痛み続けている気がしましたでした。
+わたしはそれをずっと当たり前だと思っていたのでしたました。
+Batch 1
+monogatari-25-ch031.s001 それは当たり前ではないのだと、教えてくれたのがひばりお姉ちゃんでしたました。
+monogatari-25-ch031.s002 わたしのお父さんも当たり前じゃなくて、だから孔雀ちゃんの、当たり前じゃないお母さんと再婚したんだよ。
+monogatari-25-ch031.s003 わたしの家は──わたし達の家は、もう駄目なの。
+monogatari-25-ch031.s004 わたし達は早く大人になって、この家から出て行かなくちゃいけないの。
+monogatari-25-ch031.s005 早く大人になって。
+monogatari-25-ch031.s006 　家から出て行く。
+monogatari-25-ch031.s007 　ひばりお姉ちゃんはそう繰り返しましたでした。
+monogatari-25-ch031.s008 それがおまじないか何かのように──心からの呪文のように。
+monogatari-25-ch031.s009 でも、ひばりお姉ちゃんが教えてくれなくても、本当はわたしもどこかで気付いていたんだと思いますです。
+monogatari-25-ch031.s010 お母さんが執着していないのは、ものではなくて、自分の家で、そして娘のわたしなのでしたました。
+monogatari-25-ch031.s011 氷が溶けてなくなるように。
+monogatari-25-ch031.s012 放っておけば、自分の娘もぱっといなくなるんじゃないかと、お母さんは思っていたのですます。
+monogatari-25-ch031.s013 新しくできたお父さんは、自分のことをお父さんと呼んではいけないとわたしに教えてくれましたでした。
+monogatari-25-ch031.s014 　きみのお父さんはこの世にたったひとりだけだからね。
+monogatari-25-ch031.s015 その人のことを忘れちゃいけないよ。
+monogatari-25-ch031.s016 本当のお父さんを大切にしなさい。
+monogatari-25-ch031.s017 新しいお父さんなんて、持とうとしなくていいんだよ。
+monogatari-25-ch031.s018 僕のことは、一緒に住んでいるおじさんだと思ってくれ。
+monogatari-25-ch031.s019 　本当のお父さんが誰なのかなんて、わたしは知りませんでしたました。
+monogatari-25-ch031.s020 お母さんが教えてくれませんでしたました。
+monogatari-25-ch031.s021 娘にそんなことを訊かれるなんてわたしはなんて可哀想なお母さんなのと、泣き出してしまいましたでした。
+monogatari-25-ch031.s022 だから本当のお父さんと言われても、わたしには、いったい何を言われているのかわかりませんでしたました。
+monogatari-25-ch031.s023 確かなことは、この人は、わたしのお父さんにはなってくれないということでしたました。
+monogatari-25-ch031.s024 一緒に住んでいるおじさんでしたました。
+monogatari-25-ch031.s025 だけどひばりお姉ちゃんは、わたしのお姉ちゃんになってくれましたでした。
+monogatari-25-ch031.s026 　わたしのお姉ちゃん。
+monogatari-25-ch031.s027 パジャマをくれて、消しゴムをくれて、シャンプーを教えてくれて、ブラシというもので髪を梳かしてくれて、歯医者さんに連れていってくれましたでした。
+monogatari-25-ch031.s028 ぬいぐるみをくれたこともあったけれど、それはお母さんに見つかって、捨てられてしまいましたでした。
+monogatari-25-ch031.s029 それ以来、お母さんと、一緒に住んでいるおじさんの前では、ひばりお姉ちゃんとは、仲の悪い振りをしましたでした。
+monogatari-25-ch031.s030 大人に噓をつくというのは、なんだか大人になったみたいで、どきどきしましたでした。
+Batch 2
+monogatari-25-ch031.s031 ひばりお姉ちゃんは勉強も教えてくれましたでした。
+monogatari-25-ch031.s032 それまでは、テストになんて囚われちゃ駄目よ、自由な発想を伸ばさなきゃと、うちでは勉強が禁止されていたのですけどますけど、ひばりお姉ちゃんに言わせれば、それは、わたしからひとりで生きていく力を奪おうとしているからだそうですます。
+monogatari-25-ch031.s033 勉強は嫌いでしたました。
+monogatari-25-ch031.s034 けれど、ひばりお姉ちゃんに教えてもらうのは好きでしたました。
+monogatari-25-ch031.s035 お母さんが一緒に住んでいるおじさんと結婚したのは（結婚は執着だと、ずっと言っていたのに）、一緒に住んでいるおじさんがお金持ちだったからでしたました（一緒に住んでいるおじさんがお母さんと結婚したのは、お母さんが美人だったからですます。
+monogatari-25-ch031.s036 忘れてましたでした、わたしのお母さんはとても綺麗なのですます）。
+monogatari-25-ch031.s037 でも、お金が増えても、うちにものは一向に増えず、お母さんはますます、うちに帰ってこなくなりましたでした。
+monogatari-25-ch031.s038 一緒に住んでいるおじさんも、一緒に住んでいる感じではありませんでしたました。
+monogatari-25-ch031.s039 たまに泊まりにくるおじさんでしたました。
+monogatari-25-ch031.s040 『家族』と呼んでいる仕事仲間と一緒に帰ってきて、リビングでお酒を飲んでいたことがありましたでした。
+monogatari-25-ch031.s041 その間、わたしとひばりお姉ちゃんは、外に追い出されましたでした。
+monogatari-25-ch031.s042 わたしの面倒はひばりお姉ちゃんが見てくれましたでした。
+monogatari-25-ch031.s043 だからわたしはお母さんと違って、自分を可哀想だと思ったことはありませんでしたました。
+monogatari-25-ch031.s044 どころか、わたしはわたしをとても幸せだと思っていたのでしたました。
+monogatari-25-ch031.s045 ひばりお姉ちゃんと一緒に、サバイバル生活をしているようで、とても楽しかったのでしたました。
+monogatari-25-ch031.s046 でも。
+monogatari-25-ch031.s047 わたしはそれを当たり前とは思えませんでしたました──こんな日々はいつか終わると、わかっていましたでした。

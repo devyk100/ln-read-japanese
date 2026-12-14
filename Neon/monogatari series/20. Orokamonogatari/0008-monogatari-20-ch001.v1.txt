@@ -1,0 +1,23 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-20-ch001.s001 阿良々木暦を嫌っている。
+monogatari-20-ch001.s002 どれくらい嫌いかと言うと、それはそれは、もう気が遠くなるくらいに嫌いなのだ。
+monogatari-20-ch001.s003 あいつのことを考えただけで、私は胸が締め付けられるほど苦しい。
+monogatari-20-ch001.s004 他のことは何も考えられなくなる。
+monogatari-20-ch001.s005 この世の嫌いを全部集めて花束のようにしても、私の阿良々木に対する、たったひとつの嫌いには及ばない。
+monogatari-20-ch001.s006 私の嫌いは、太陽にだって匹敵する──この嫌悪感を失えば、私は私ではいられなくなるだろう。
+monogatari-20-ch001.s007 私の阿良々木に対する、猖獗を極める憎しみは、もう私個人のアイデンティティであって、私自身の主軸であって、私そのものの真芯なのだ。
+monogatari-20-ch001.s008 あいつを嫌いでいなければ、私は私でありえない。
+monogatari-20-ch001.s009 どんな酷いものを見ても、どんな惨劇や災害に直面しても、それでも『あの男に較べれば』と思うことで、私は逆境を凌いできたのだから。
+monogatari-20-ch001.s010 この嫌いが、目眩や胸やけや吐き気や身震いや鳥肌が、私の中からなくなってしまうことが、私はとても怖い。
+monogatari-20-ch001.s011 少しでも、この『許せない』が目減りしたらと、そんな想像をするだけで、私は死んでしまいそうだ──それくらいに私はか細くて、それくらいにあいつは図太く、私の中にいる。
+monogatari-20-ch001.s012 そこまで嫌われるようなことを、あいつは私にしたのだろうか──そんな常識的な疑問を覚える隙間さえもないほど、私はあの男に嫌悪を感じる。
+monogatari-20-ch001.s013 阿良々木の笑顔を、優しさを、気遣いを、友情感を、仕草のひとつひとつを思い出すだけで私は、しくしくと泣きそうになる。
+monogatari-20-ch001.s014 どんな巨万の富も、どんな凄惨な拷問も、私と阿良々木を和解させることはできない──これだけは許せないし、これだけは譲れない。
+monogatari-20-ch001.s015 嫌いと嫌いが嫌いで嫌いの嫌いへ嫌いな嫌いは嫌いを嫌い。
+monogatari-20-ch001.s016 嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌いだ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ嫌だ！
+monogatari-20-ch001.s017 この気持ちはきっと、恋よりも激しい。

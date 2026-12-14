@@ -1,0 +1,35 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-27-ch001.s001 上洛落葉が、言ってしまえばこの騒動の発起人だったわけだけれど、しかしそんな真相にいまだにしっくり来ないというのが、僕の実感である。
+monogatari-27-ch001.s002 腑に落ちないどころか、喉を通らない。
+monogatari-27-ch001.s003 熱さも冷たさも、喉元を過ぎない。
+monogatari-27-ch001.s004 いつも通りの流れなら、この前説で彼女に関する特記事項を列挙して、いい感じに盛り上げたいところなのだけれど、上洛落葉に関してだけは、何を書いていいのか、何を書くべきなのか、または何を書きたくないのか、見当もつかない。
+monogatari-27-ch001.s005 　特記事項がないからだ。
+monogatari-27-ch001.s006 　特に記すことがない。
+monogatari-27-ch001.s007 特にじゃなくとも、記すことがない。
+monogatari-27-ch001.s008 原稿用紙が埋まらない。
+monogatari-27-ch001.s009 ここだけの話、僕は、いや、僕達は、面白い人間を面白がるし、興味深い人間に興味を持つ──奇人変人を狂おしく思うし、異常な人を異常に恋しがるし、天才が好きで、馬鹿を愛する。
+monogatari-27-ch001.s010 特別な人間を、特別に感じる。
+monogatari-27-ch001.s011 書き記したいと願う。
+monogatari-27-ch001.s012 上洛落葉は、そうじゃなかった。
+monogatari-27-ch001.s013 文房具を振り回す令嬢ではないし、嚙みついてくる迷子でもなく、手の届かないスーパースターでもなく、可愛いだけの中学生でもなく、委員長の中の委員長でもない。
+monogatari-27-ch001.s014 彼女は上洛落葉だった。
+monogatari-27-ch001.s015 もちろんことの原因であり、また元凶でさえあった彼女を突き止めるにあたって、いわゆるプロフィールみたいなものを把握するに至ったが、その情報の薄さゆえに会うのに時間を要したと言うよりも、それがぜんぜん違う内容でも、特に事態に変化はなかったように思う。
+monogatari-27-ch001.s016 　こんな展開は前例がない。
+monogatari-27-ch001.s017 　と、言いたいところだが、今までもこんなことは、わんさかどっさり、たんまりとあったのだろう……、きっと注意力散漫な僕が気付いていなかっただけで。
+monogatari-27-ch001.s018 彼女以外にも、彼女のような人間はいるのだから……、大量にいるのだから。
+monogatari-27-ch001.s019 無量大数にいるのだから。
+monogatari-27-ch001.s020 真犯人であり、凶悪犯だった彼女は、なんなら彼女である必要はなかった──違う誰かが首謀者でもよかった。
+monogatari-27-ch001.s021 彼女は彼でもよかったし、誰でもよかったし、いっそ僕でもよかった。
+monogatari-27-ch001.s022 むしろこう考える……、不思議だ。
+monogatari-27-ch001.s023 どうして僕じゃなかったのだろう？
+monogatari-27-ch001.s024 　怒りがないわけじゃない──僕の周囲を散々かき乱した彼女に対して、頭に血が昇らないわけじゃ決してないが、その怒りに身を任せるには、あまりにもそれは、誰の身にも起こりうる事態だった。
+monogatari-27-ch001.s025 否。
+monogatari-27-ch001.s026 誰の身にも起こりうるミスだった。
+monogatari-27-ch001.s027 だから──許さねばならないのだろう。
+monogatari-27-ch001.s028 どれほど広範囲に甚大な被害を及ぼし、未来に禍根を残し、原状回復の不可能なダメージを与えたのだとしても、その悪意のない罪を、僕達は許さねばならないのだろう。
+monogatari-27-ch001.s029 たとえ彼女が、一言も謝らなくっても。

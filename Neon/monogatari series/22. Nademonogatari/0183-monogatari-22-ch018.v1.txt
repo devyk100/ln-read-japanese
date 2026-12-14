@@ -1,0 +1,61 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+なんたるふてぶてしさ。
+電話でさえもコミュニケーションに難があるのですか、この私は──こうなればもう、これが間違い電話であることを祈るばかりでしたが、しかし、間違い電話どころではありませんでした。
+何かの間違いであって欲しい電話でした。
+「え……？
+　千石さん？」
+聞き覚えのある声でした。
+忘れられない声でした。
+戦場ヶ原ひたぎさんでした。
+Batch 1
+monogatari-22-ch018.s001 ずるりと受話器を取り落としてしまい、しかしそれと同時に電話線を力づくで引っこ抜いて、その後、私は這う這うの体で、阿良々木家から逃げ出しました。
+monogatari-22-ch018.s002 すごく怖い思いをしました！
+monogatari-22-ch018.s003 ショック死するところでした！
+monogatari-22-ch018.s004 クローゼットからゾンビが出てきていたとしても、ここまで怖くはなかっただろうと言うような恐怖体験でした──もはや臨死体験と言ってもいいくらいです。?
+monogatari-22-ch018.s005 　ちゃんと生きてますか、今、私!?
+monogatari-22-ch018.s006 ここ、死後の世界じゃないですよね!
+monogatari-22-ch018.s007 なんですかさっきの、千石撫子の大冒険は。
+monogatari-22-ch018.s008 今、いったい何をしている最中だったのか、全部ぶっ飛んでしまいましたよ。
+monogatari-22-ch018.s009 これまでの出来事はすべて夢だったのではないかと思うくらいの冷や水でした。
+monogatari-22-ch018.s010 まだしも鳴り響いたのは防犯会社の警報だったほうがよかったとさえ思える、恐怖の電話でした。
+monogatari-22-ch018.s011 捜索中のニアミスを恐れてはいましたが、いったいなぜ、戦場ヶ原さんは、阿良々木家の固定電話に、こんな真っ昼間に電話をかけてきたのでしょうか？
+monogatari-22-ch018.s012 いえ、あちらからしてみたら、どうして真っ昼間の阿良々木家に、あの忌まわしい千石撫子がいるんだということになるでしょうし、そもそも、こんな風に忌まわしい私から、まるでモンスターみたいに扱われるのは、はなはだ心外ということになるでしょうが。
+monogatari-22-ch018.s013 だって、あくまでも去年の一連の出来事は、私のほうから一方的に、戦場ヶ原さんに絡んでいたんですからね。
+monogatari-22-ch018.s014 　因縁をつけたのは、私からです。
+monogatari-22-ch018.s015 　神撫子時代のこと、私はあの人に、殺害予告までしたのです──不法侵入や無断借用など、かすんでしまうくらいの大罪です。
+monogatari-22-ch018.s016 謝って済むことではありませんよ。
+monogatari-22-ch018.s017 謝ってさえいませんが。
+monogatari-22-ch018.s018 だからこんな風に、逃げるなんて、あってはならないことなのです──なのですが、でも、怖いものは怖いです。
+monogatari-22-ch018.s019 理屈じゃありませんし、法律でさえもありません。
+monogatari-22-ch018.s020 怖いです。
+monogatari-22-ch018.s021 罪の意識が、感じる怖さを倍化しているのかもしれませんが、それを差し引いても、普通に怖いと思います──あー、怖かった。
+monogatari-22-ch018.s022 　私はもう二度と電話に出ません。
+monogatari-22-ch018.s023 とにもかくにも、逆撫子の捕獲に成功して、ちょっぴり弛緩していたとも言える私のメンタルが、強制的にしゃっきりさせられたのが、強いて言うなら僥倖とも言えました。
+monogatari-22-ch018.s024 ドレスアップしたお洒落気分も台無しですけれど、それもまたよしとしましょう。
+monogatari-22-ch018.s025 あの恐怖体験を忘れるためにも、ここから先も撫子捜しに全力を尽くしましょう──どうせ名乗ってなくても、阿良々木家への侵入そのものは露見していたでしょうしね。
+monogatari-22-ch018.s026 善後策は、月火ちゃんと一緒に練りましょう。
+monogatari-22-ch018.s027 アテにしてますよ、月火ちゃん。
+monogatari-22-ch018.s028 阿良々木家を飛び出して、ここまででたらめに走ってきてしまいましたが（膝が笑っています）、やっぱり体力不足がたたってか、辺りを見渡してみれば、死後の世界どころか、それほど遠くまでは来ていませんでした。
+monogatari-22-ch018.s029 見覚えのある地域です。
+monogatari-22-ch018.s030 我が町です。
+Batch 2
+monogatari-22-ch018.s031 んー……、と言いますか、かつて私はよく、この道を行き来していたと言いますか……、この道をこのまままっすぐ行けば、北白蛇神社を頂く山に、繫がっていますね。
+monogatari-22-ch018.s032 北白蛇神社ですか……。
+monogatari-22-ch018.s033 刺激的な姿で徘徊するルマ撫子を捜すという現在の私の目的からは外れてしまいますけれど、しかし、ここで神撫子のほうに照準を合わせるのであれば、北白蛇神社というのは、大本命みたいな場所ですよね。
+monogatari-22-ch018.s034 鉄板と言っていいです。
+monogatari-22-ch018.s035 媚び撫子が中学校にいたように、神撫子は神社にいるのかもしれません──帰巣本能とは違うとしても、式神の行動原理は、基本的にはキャラクター性に依るところが大きいはずです。
+monogatari-22-ch018.s036 おと撫子が阿良々木家に現れなかったり、そうかと思えば逆撫子がそこで待ち伏せしていたり、既に例外も少なからずありますけれど……、でも、だからと言って、北白蛇神社を捜索しない理由はないでしょう。
+monogatari-22-ch018.s037 セオリーは大切に。
+monogatari-22-ch018.s038 北白蛇神社くらいになるとあまりにも大本命過ぎて、もう斧乃木ちゃんが既に調べているんじゃないかとも思いますけれど……、でもやっぱり、行ってみますか。
+monogatari-22-ch018.s039 それならそれでいいわけですし、仮に山の頂上に、神撫子がいなかったとしても、神頼みくらいはできますからね。
+monogatari-22-ch018.s040 私が山を下りて以降、しばらくはまた空位が続いていたという北白蛇神社には、その後、新しい神様が降臨なされたと聞いています。
+monogatari-22-ch018.s041 前任者として、しずしずと挨拶をしておくのもいいでしょう。
+monogatari-22-ch018.s042 挨拶なんてしている場合じゃない気もしますけれども、阿良々木家とは理由が違いますけれど、こういう機会でもないと、あんまり訪ねる場所でもありませんからね。
+monogatari-22-ch018.s043 そんなわけで、次の捜索地が決まりました。
+monogatari-22-ch018.s044 コマンド確定。
+monogatari-22-ch018.s045 おと撫子の捜索は、一旦、扇さんに委ねるとして、私は神撫子を確保するために、山道にアタックすることにします。
+monogatari-22-ch018.s046 さてはて、あれやこれやで百回以上登ったり下りたりした山ではありますけれど、限界まで衰えきった今の私の体力で、果たして頂上まで登ることができますかね？

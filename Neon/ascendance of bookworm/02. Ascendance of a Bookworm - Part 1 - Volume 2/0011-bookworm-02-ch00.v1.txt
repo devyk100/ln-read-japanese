@@ -1,0 +1,62 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+bookworm-02-ch00.s001 「トゥーリ、カルフェ芋を剥いてちょうだい」
+bookworm-02-ch00.s002 「はぁい」
+bookworm-02-ch00.s003 母親のエーファに頼まれて、トゥーリは椅子に座ってナイフを取り出した。
+bookworm-02-ch00.s004 昼食の準備の手伝いだ。
+bookworm-02-ch00.s005 カルフェ芋の皮をするすると剥きながら、マインが出て行った玄関の扉を見遣る。
+bookworm-02-ch00.s006 マインは父親の同僚にルッツを紹介するらしい。
+bookworm-02-ch00.s007 三の鐘の待ち合わせに間に合うように、とずいぶん早くから家を出て行ったけれど、トゥーリには紹介が成功するとは思えない。
+bookworm-02-ch00.s008 「ずいぶん張り切ってたけど、どう考えても無理でしょ？
+bookworm-02-ch00.s009 　止めなくて良かったの、母さん？」
+bookworm-02-ch00.s010 「ルッツが旅商人になるなんて無理だと思うけど、本人が現実を知らなきゃ意味がないし、マインが頑張っているんだから、それでいいじゃない」
+bookworm-02-ch00.s011 エーファも同じように芋を剥きながら、最初からマインに何とかできるとは思っていない、と明言して肩を竦めた。
+bookworm-02-ch00.s012 完全にマインの失敗を確信している表情だ。
+bookworm-02-ch00.s013 ルッツを父親の同僚に紹介する、という行為が、仕事の見習いになるための紹介だということをマインが知ったのは一昨日のことだった。
+bookworm-02-ch00.s014 慌てたようにマインは準備をして、ルッツの身なりを整えるために昨日は森へ行っていた。
+bookworm-02-ch00.s015 ルッツの髪が驚くほど艶々の金髪になっていたけれど、見習いとして雇われるのに大事なのは紹介する者の信用で、見た目ではない。
+bookworm-02-ch00.s016 マインの信用でルッツを雇ってくれるような人がいるとは、トゥーリには思えない。
+bookworm-02-ch00.s017 ただ、ここ最近の頑張っているマインを見ていると、不思議な気分になる。
+bookworm-02-ch00.s018 一年前のマインはあんな頑張り屋ではなかった。
+bookworm-02-ch00.s019 「……最近のマインはマインじゃないみたい。
+bookworm-02-ch00.s020 すぐに倒れて熱を出すところは変わらないのに、ずるいって泣かなくなった。
+bookworm-02-ch00.s021 まぁ、今でも、できない、できない、でも、自分でやるって、泣いたり怒ったりはするんだけど」
+bookworm-02-ch00.s022 トゥーリばっかり元気で外に遊びに行けるなんてずるい、と恨めしそうに泣いてばかりいた妹の姿がここ最近全く見えなくなった。
+bookworm-02-ch00.s023 マインは相変わらず熱を出してばかりだけれど、自分でやりたいことを見つけて、挑戦しては失敗して、落ち込んでいる。
+bookworm-02-ch00.s024 「あら、子供の成長なんてそんなものよ。
+bookworm-02-ch00.s025 世話をされて当然だった赤ちゃんが、世話をされるのを嫌がって、自分でやりたくなるの。
+bookworm-02-ch00.s026 でも、すぐに上手になんてできないから、イヤイヤって癇癪を起こすのよ。
+bookworm-02-ch00.s027 トゥーリは三歳になる前だったわ」
+bookworm-02-ch00.s028 エーファが昔を思い出すように目を細めてそう言った。
+bookworm-02-ch00.s029 トゥーリは自分の昔のことなど覚えていない。
+bookworm-02-ch00.s030 自分でやりたがって、失敗して、癇癪を起こしていたという話を出されて、ちょっとだけ恥ずかしい気分になった。
+Batch 2
+bookworm-02-ch00.s031 けれど、エーファの話の中の自分と今のマインと比べてみて、あれ？
+bookworm-02-ch00.s032 　と首を傾げる。
+bookworm-02-ch00.s033 「三歳になる前って言ったよね？
+bookworm-02-ch00.s034 　そう考えると、マインの成長って遅くない？」
+bookworm-02-ch00.s035 「遅いわね。
+bookworm-02-ch00.s036 でも、体の成長から考えると、こんなものじゃない？
+bookworm-02-ch00.s037 　やっと少し元気になってきて、成長できる余裕ができたのよ。
+bookworm-02-ch00.s038 トゥーリも面倒に思うかもしれないけど、命に危険がない分はマインのやりたいようにさせてあげてちょうだい。
+bookworm-02-ch00.s039 そのうち、自分でできることが増えたり、自分にできる範囲がわかってきたりして、無茶なことはしなくなるから」
+bookworm-02-ch00.s040 「……そういえば、洗礼式の後でわたしの代わりにお手伝いをするようになるまで、水汲みも採集も普通にできるつもりだったもんね。
+bookworm-02-ch00.s041 全然できなかったって、落ち込んでたけど」
+bookworm-02-ch00.s042 エーファに指摘されてトゥーリはここしばらくのマインの行動を思い返してみた。
+bookworm-02-ch00.s043 マインの要求することは相変わらず意味不明なものが多いけれど、自分で着替えもできるようになってきたし、自分で用を足して片付けることもできるようになった。
+bookworm-02-ch00.s044 いきなり癇癪を起こすようになった頃から考えると、トゥーリの負担は確かに減っている。
+bookworm-02-ch00.s045 採集に関しても、初めて自分の足で森に行った時は、ルッツを巻き込んでこっそりネンドバンを作って、フェイ達に壊されて、目の色を虹色に変えて怒っていた。
+bookworm-02-ch00.s046 けれど、あれからは森に行っても特に問題を起こしていない。
+bookworm-02-ch00.s047 体力も腕力もないので、採集できる量は少ないけれど、森に行き始めたばかりの三歳児だと思えば、こんなものかな、と思える。
+bookworm-02-ch00.s048 「ホントにできること、増えてるね。
+bookworm-02-ch00.s049 このまま元気になってくれればいいけど」
+bookworm-02-ch00.s050 「今日もきっと失敗して落ち込んで帰ってくるわよ。
+bookworm-02-ch00.s051 そうしたら、トゥーリも慰めてあげてちょうだい。
+bookworm-02-ch00.s052 マインなりに頑張った結果なんだから」
+bookworm-02-ch00.s053 エーファはそう言って、剥き終わったカルフェ芋を抱えて立ち上がった。
+bookworm-02-ch00.s054 トゥーリも剥いた皮を集め、昼食の支度を手伝うために立ち上がる。
+bookworm-02-ch00.s055 旅商人になりたいというルッツを紹介に行ったはずのマインが、条件付きとはいえ、商人見習いへの道を切り開いてくるとは、この時のトゥーリは爪の先ほども考えていなかった。

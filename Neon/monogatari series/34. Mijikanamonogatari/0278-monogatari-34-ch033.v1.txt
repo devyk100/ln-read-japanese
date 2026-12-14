@@ -1,0 +1,58 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　生き続けるために、死に続けるために。
+　彼女を退治するためじゃあなく。
+　彼女の退路を断つために。
+「追われているのかい？
+　ハートアンダーブレード。
+だったら、僕はいい隠れ場所を知っているよ」
+　心臓を失ってもなお、心をなくさなかったお姫さまの老後に、せめてひとつくらい、何かいいことでもあるように。
+　死んでもいいことでもあるように。
+Batch 1
+monogatari-34-ch033.s001 女性の左脚を肩に担いだ白ランの少年が、「初めはどうなることかと思ったもんだが、意外とうまくハマッたもんだな、俺達三人のチームワークって奴も」と言うと、それに答える形で、女性の右脚をぶら下げるように持つ巨漢が、「そうでもない。
+monogatari-34-ch033.s002 あそこまで追い込んでおきながら、結局、こうして取り逃がしてしまっている。
+monogatari-34-ch033.s003 私達三人が束になってこのザマとは、むしろ情けないと考える」
+monogatari-34-ch033.s004 　と言い、更にそれに、女性の右腕と左腕を、それぞれ握手をするように持つ、ハリネズミのような髪型の男が、「相変わらず自分に厳しいですねえ。
+monogatari-34-ch033.s005 僕はそこまで謙虚にはなれませんが、しかしあなたの仰ることはわかります。
+monogatari-34-ch033.s006 ただし、それでも、上首尾だったほうだとは思いますよ」と続けた。
+monogatari-34-ch033.s007 　ヴァンパイア・ハーフのエピソード。
+monogatari-34-ch033.s008 　同属狩りのドラマツルギー。
+monogatari-34-ch033.s009 　神を自任するギロチンカッター。
+monogatari-34-ch033.s010 私情と仕事と使命で戦う、三人の専門家の会話である──具体的には、鉄血にして熱血にして冷血の吸血鬼、キスショット・アセロラオリオン・ハートアンダーブレードを、取り逃がした直後の会話である。
+monogatari-34-ch033.s011 　もっとも、狩りの対象からはご覧の通り、その四肢をもぎ取っており、既に仕留めたも同然だ……『仕留めたも同然』。
+monogatari-34-ch033.s012 その『同然』について、しかし、三人の評価がわかれている。
+monogatari-34-ch033.s013 エピソードは楽観的であり、ドラマツルギーは悲観的。
+monogatari-34-ch033.s014 そしてギロチンカッターは──客観的だった。
+monogatari-34-ch033.s015 「上首尾だったほうだとは思いますよ──正直言って、この協調は、三人のうち最低ひとりは犠牲になることが前提のようなものでした。
+monogatari-34-ch033.s016 なのに、こうして三人とも無事でいるのですから」「三人のうちひとりは犠牲？
+monogatari-34-ch033.s017 　おいおい、勘弁してくれよ。
+monogatari-34-ch033.s018 そんなの俺は初耳だぜ、ギロチンカッターの旦那」「私は覚悟をしていた。
+monogatari-34-ch033.s019 元より、ハートアンダーブレードに挑むにあたって、己の命を惜しむつもりなどない」「なんともドラマツルギーさんらしい矜持ですが、エピソードくんとて、それは同様でしょう……、言うまでもなく、この僕も。
+monogatari-34-ch033.s020 三人で挑む最大のメリットは、あの不死身の怪異殺しに対し、ふたりまで死ねるということなのですから」あくまで淡々と、冷静に事実を分析しているだけと見えるギロチンカッターだが、しかし何の危惧もないわけではないようで、チームの成果を評価しつつも、どこか思案顔である。
+monogatari-34-ch033.s021 「なんだよ、旦那。
+monogatari-34-ch033.s022 死人が出なかったことの、何が気に入らない？
+monogatari-34-ch033.s023 　まさかハートアンダーブレードが、俺達相手に手加減してたとでも言うのかよ？」
+monogatari-34-ch033.s024 「手加減とは違うのでしょうが、彼女が戦闘に際して、心ここにあらずだったことは間違いなく確かですよ。
+monogatari-34-ch033.s025 僕達とではなく、まるで自分自身の、心の空白と戦っていたような」「心の空白？
+monogatari-34-ch033.s026 　心臓でも落としたのか？」
+monogatari-34-ch033.s027 ドラマツルギーからの、似合いもしない冗談じみた反駁を、ギロチンカッターは「あるいはね」とがえんじた。
+monogatari-34-ch033.s028 「わかんねーな。
+monogatari-34-ch033.s029 もしもハートアンダーブレードが心ここにあらずで戦っているってんなら、それは俺達にとって、不安材料ではなく好材料だろうよ。
+monogatari-34-ch033.s030 このまま追いかけりゃ、簡単にとどめがさせるってこった。
+Batch 2
+monogatari-34-ch033.s031 後遺症が残らない程度に殺してやれるってこった」「わかっていませんね、エピソードくん。
+monogatari-34-ch033.s032 心ここにあらずのコンディションでも、僕達の不意打ちをかわしてみせたあの吸血鬼が──もしもこの逃走中に、心の空白を埋める何かを見つけてしまえば、形勢は一気に逆転するということですよ」「私達が手足を引き千切るまでもなく、ハートアンダーブレードの存在が、すかすかのハリボテだったというのなら……、私達こそ、彼女の空白と戦っていたようなものか……」神妙なギロチンカッターの議案に、より慎重さを帯びたドラマツルギーの思考だったが、エピソードの進歩的な戦意は、それで微塵も揺らぐことはなかった。
+monogatari-34-ch033.s033 「くだらねえ」
+monogatari-34-ch033.s034 　と、ヴァンパイア・ハーフの少年は大胆に踏み込む。
+monogatari-34-ch033.s035 「埋められねえから空白なんだろ。
+monogatari-34-ch033.s036 すかすかのスカなんだろ。
+monogatari-34-ch033.s037 見つかりっこねえよ、あの吸血鬼の、数百年の空白を埋められるような何かなんて。
+monogatari-34-ch033.s038 あの刀にぴったり合う鞘のような何かなんて」「何かではなく、誰かかもしれませんがね」
+monogatari-34-ch033.s039 　そう構えつつ、基本的には彼も同意見らしく、ギロチンカッターは、「まあ、ゆめゆめ用心を怠らないようにしましょうというだけのことですよ。
+monogatari-34-ch033.s040 用心……、心ここにあらずな獲物に対し、僕達は、しゃきっと心を用意してかかりましょう」
+monogatari-34-ch033.s041 　と、引き締めるようなことを言った。
+monogatari-34-ch033.s042 「うむ。
+monogatari-34-ch033.s043 心してかかろう」最後にドラマツルギーがそうまとめ、そして手足を抱えた三人の狩人は、夜の闇に溶暗したのだそうだ。

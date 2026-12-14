@@ -1,0 +1,59 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+──と言えば、それだけのことだったんにゃん。
+阿良々木くんが、自覚するまでの物語俺達は、彼の気付きを待っていれば、それでよかったんにゃん」
+……「気付き？」
+「相棒の存在に気付けば──もっとも、その相棒が、手違いで閉じ込められちゃったのが、事態をちょっぴりややこしくしたにゃん……そうでにゃければ、初日で終わっていたようにゃ、終わりの続きにゃん。
+だから俺が、うにゃうにゃうにゃ、ちょこまか動くことににゃったんにゃん……ごろごろ」「…………」
+　結構重要なことを言ったようにも思えたけれど、しかしやっぱり要領を得ない──ただ、それでもにゃんとにゃく。
+　もとい、なんとなく──自分の仕事は終わったのだ、と、斧乃木余接はこのとき、直感し、そして実感した。
+　あとはただ、ここで。
+Batch 1
+monogatari-19-ch027.s001 　直江津高校を経由した阿良々木暦が戻ってくるのを、この三人の酔っ払い達と一緒に待っていればいいのだと──理解した。
+monogatari-19-ch027.s002 ──
+monogatari-19-ch027.s003 　その理解は、ひと仕事終えた達成感とはまるっきり縁遠くどころか、獲得しかけた何かを失ったような、喪失感の伴う実感だった。
+monogatari-19-ch027.s004 　まあいい。
+monogatari-19-ch027.s005 　いつかこんな日が来ると思ってはいた。
+monogatari-19-ch027.s006 ０２９
+monogatari-19-ch027.s007 　直江津高校に到着し、自転車置き場にＢＭＸを停め、校内を歩いてみると──なんだか、雰囲気が一変しているように感じた。
+monogatari-19-ch027.s008 　それは単に、左右逆転しているからということではなく──もうここは、僕が来るべき場所ではないと、ゆるやかに拒絶されているような気がした。
+monogatari-19-ch027.s009 　気持ちの問題なのだろうが。
+monogatari-19-ch027.s010 ──
+monogatari-19-ch027.s011 　卒業するというのは、こういうことなのだろうかそう実感する。
+monogatari-19-ch027.s012 僕は高校を卒業して、どこか清々したような心構えでいたけれど、なんだろう、こうしてみると、ところてんみたいに、順番が来たから追い出されたようなものなのかもしれない。
+monogatari-19-ch027.s013 　以前、扇ちゃんと中学校を訪ねたときも似たようなことを考えたけれども、たった中一日でも、こんな風に感じてしまうものらしい──寂しいというのとも違うし、空しいというのとも違うけれど、やっぱりこれは、気持ちの問題なのだろう。
+monogatari-19-ch027.s014 　そんなことを思いながら、僕は校舎の中に這入る──遠江さんは僕の背中に『ナオエツコウコウ』としか書かなかった。
+monogatari-19-ch027.s015 　それでも随分具体的な座標ではあるのだけれど、しかし、直江津高校は決して狭い学校でもな
+monogatari-19-ch027.s016 ──いので、この先の動きを定めかねるとは言え、まず足を向けるべきは、やっぱり僕が最後に使った教室だろう。
+monogatari-19-ch027.s017 　戦場ヶ原ひたぎや羽川翼と過ごした教室。
+monogatari-19-ch027.s018 　そこに何があるのか、あるいは誰がいるのか、わからないけれども──僕は階段を昇って、最上階へと到達する。
+monogatari-19-ch027.s019 　幸い、その間誰ともすれ違わなかった。
+monogatari-19-ch027.s020 ──
+monogatari-19-ch027.s021 　放課後になって、生徒たちは皆はけていったのだろうレイニー・デヴィルこと神原駿河は、出席さえしていないようだが、あいつ、この世界では大丈夫なのか？
+monogatari-19-ch027.s022  そもそも学校に通っ
+monogatari-19-ch027.s023 ……ているのかどうか怪しいけれど、遠江さんの言葉からすると、その辺のつじつまは、合わなくてもいいのか。
+monogatari-19-ch027.s024 ──
+monogatari-19-ch027.s025 　そんなことを思いつつ、僕は、まだ懐かしくもなっていない教室の扉を開けた結論から言うと、その教室には何もなかった。
+monogatari-19-ch027.s026 ──
+monogatari-19-ch027.s027 　綺麗に掃除された教室の雰囲気から、それまで以上の拒絶感を感じたというだけでもちろん、誰もいなかった。
+monogatari-19-ch027.s028 …………「」
+monogatari-19-ch027.s029 　空振り、ということなのだろうか？
+monogatari-19-ch027.s030 　いや、遠江さんが示した場所に、何もないなんてことが
+Batch 2
+monogatari-19-ch027.s031 ──あるはずもないならば、別の場所？
+monogatari-19-ch027.s032 　これまでに使ったことのある教室とか……、体育館とか、土下座した職員室とか──あるいは、何度か怪異バトルの舞台となったグラウンドとか、思い当たる箇所がないでもないけれど、どれもぴんと来ない。
+monogatari-19-ch027.s033 　しっくりこない。
+monogatari-19-ch027.s034 　そもそも遠江さんは、別に、僕にとってなじみのある場所に何かがあるというようなことは
+monogatari-19-ch027.s035 ──言っていなかっただが、相棒を探せという言葉の意味を含めて考えると、やはり阿良々木暦がらみのどこかを、彼女はヒントとして示したのではないかと予想できる……。
+monogatari-19-ch027.s036 ──
+monogatari-19-ch027.s037 　でも、だとしても二年次、一年次に使っていた教室という線はないだろうな既に僕が使わなくなって、後輩達が使って一年二年が経つのでは、僕との因縁は、この教室よりも更に薄い。
+monogatari-19-ch027.s038 ……
+monogatari-19-ch027.s039 　ここが違うのであれば、その辺りもまず違うだろう、可能性が高そうなのは、やはり怪異が絡んだグラウンドか？
+monogatari-19-ch027.s040 　それとも、体育倉庫。
+monogatari-19-ch027.s041 　あそこは怪異と因縁があるというより、羽川と因縁のある場所だけれど……、だとすると、いきなりそこを探索するのは、なんとなくではあるが、ちょっと気後れするな。
+monogatari-19-ch027.s042 　と。
+monogatari-19-ch027.s043 ──
+monogatari-19-ch027.s044 　そこで僕は、まったく違う可能性に気付いた因縁と言うならば、僕にとって、この三年次に過ごした教室よりも、よっぽど因縁深い教室があることに気付いた。

@@ -1,0 +1,54 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「だから戦おうと思う」「ふうん。
+がんばれよ。
+……なにか僕にできることはあるか？」
+「ない」
+　きっと阿良々木先輩には、沼地は見えない。
+　だけどそういうことじゃなく──ここから先は、私にしかできないことだ。
+　そうだ。
+　私も卒業しなければならない。
+Batch 1
+monogatari-10-ch027.s001 　阿良々木先輩からも、戦場ヶ原先輩からも卒業して──ひとりでもやっていける私にならなければならない。
+monogatari-10-ch027.s002 　本当ならばそんな私を、今日、私は阿良々木先輩には見せなければならなかったのだ。
+monogatari-10-ch027.s003 　そういう意味で、私はたったひとりになんて、なっていなかった。
+monogatari-10-ch027.s004 　これからたったひとりになるんだ。
+monogatari-10-ch027.s005 　ならなければならないんだ。
+monogatari-10-ch027.s006 「そっか」
+monogatari-10-ch027.s007 　阿良々木先輩は、用無しと言われた癖に、なぜか嬉しそうに、そんな風に言うのだった。
+monogatari-10-ch027.s008 「そりゃよかった」「うん。
+monogatari-10-ch027.s009 強いて言うなら今度、部屋を片付けに来てくれ」「そこを真っ先に卒業してろ」０３０
+monogatari-10-ch027.s010 　門の前まで送ってもらって、阿良々木先輩はそのまま、ニュービートルから降りることなく帰るつもりだったようだが、しかし私は、さすがに自分で歩けるところまでは恢復しておらず──というかそういう振りをして、阿良々木先輩に、家の中にまで運んでもらうことにした。
+monogatari-10-ch027.s011 　それくらいは戦場ヶ原先輩も許してくれるに違いないという希望的観測の下、もう一度お姫様抱っこを体験してみたかったのだが、さすがに阿良々木先輩はそこまではしてくれず、肩を貸してくれるにとどまった。
+monogatari-10-ch027.s012 　まあこれはこれで密着できるのでいい。
+monogatari-10-ch027.s013 　しかし阿良々木先輩にとって運が悪かったのは、ちょうど玄関の掃除をしていたおばあちゃんと鉢合わせになってしまったことである──阿良々木先輩とおばあちゃんは、いくらか面識があり、しかもおばあちゃんは阿良々木先輩を気に入っているので、あれよあれよと、彼は食卓へ招き上げられてしまった。
+monogatari-10-ch027.s014 　私は一晩走ったあとなので、何も食べる気にはならず、今日は学校を休んで一日眠ると告げ、自分の部屋に戻った。
+monogatari-10-ch027.s015 　と、そこでおじいちゃんから声をかけられた。
+monogatari-10-ch027.s016 　聞けば、何やら今朝早くに、私宛に荷物が届いていたらしい。
+monogatari-10-ch027.s017 「荷物？」
+monogatari-10-ch027.s018 　そう。
+monogatari-10-ch027.s019 荷物、と祖父は頷く。
+monogatari-10-ch027.s020 　門の前に置いてあったものを、もう部屋に運んでおいてくれたそうだ。
+monogatari-10-ch027.s021 「…………」
+monogatari-10-ch027.s022 　なんだそれ、怪し過ぎる。
+monogatari-10-ch027.s023 　門の前に置いてあったって。
+monogatari-10-ch027.s024 　爆弾とかじゃないのか？
+monogatari-10-ch027.s025 　おじいちゃんおばあちゃんは、言ってしまえば昔気質だから、そういうところの警戒心は緩いんだよなあと思いながら、私はずるずると、今度こそひとりで歩き、というかまあ、這うように、自分の部屋に向かった。
+monogatari-10-ch027.s026 　部屋に置かれていたのは真っ白な包装紙にくるまれた箱だった。
+monogatari-10-ch027.s027 届いた荷物という言葉から、なんとなく段ボールをイメージしていたが、触ってみると、そうでなく、包装紙の下は木の箱であることがわかる。
+monogatari-10-ch027.s028 　包装紙をびりびりに破いてみると、それは桐の箱だった。
+monogatari-10-ch027.s029 　なんとなく見覚えがあるような──あるようなないような──いやしかし、それは私が知っている桐の箱より、やや大きい。
+monogatari-10-ch027.s030 　箱の上部に、さながら熨斗紙のごとく、一枚の文が貼り付けられていた。
+Batch 2
+monogatari-10-ch027.s031 『臥煙から預かっていた一品だ。
+monogatari-10-ch027.s032 ゆえに金はいらない。
+monogatari-10-ch027.s033 使いたければ使え。
+monogatari-10-ch027.s034 捨てたければ捨てろ』
+monogatari-10-ch027.s035 　嫌味なくらいの達筆に、記名はなかった。
+monogatari-10-ch027.s036 　しかし訊いてもいない金の話を自らしている点と、何より私の母を臥煙と呼ぶその文章から、この荷物を門前に置いて行った人間の正体は、まあ、概ねつかめた。
+monogatari-10-ch027.s037 　昨日、私がかけた電話の答が──ならばこの、桐の箱なのだろう。
+monogatari-10-ch027.s038 　私はごくりと息を呑んで、箱の蓋をあける。
+monogatari-10-ch027.s039 　果たして、その箱の中に詰められていたのは──悪魔の頭のミイラだった。

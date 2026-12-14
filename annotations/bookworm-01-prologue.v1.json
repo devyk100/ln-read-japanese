@@ -1,0 +1,5648 @@
+{
+  "id": "bookworm-01-prologue",
+  "version": 1,
+  "schema": 1,
+  "sha256": "da31bde5d62d637338e3daa7caf415875590b2863b4239ae40cfa1181f856f49",
+  "sentences": [
+    {
+      "id": "bookworm-01-prologue.s001",
+      "translation": "Motosu Urano loves books.",
+      "explanation": "Introduces the protagonist with authored name readings 本須 (もとす) and 麗乃 (うらの). 好きだ takes が to mark the liked thing (本).",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s001.w01",
+          "gloss": "Motosu Urano (protagonist's full name)",
+          "reading": "もとすうらの",
+          "kanji": "Authored character readings: 本須 (もとす) + 麗乃 (うらの)"
+        },
+        {
+          "id": "bookworm-01-prologue.s001.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s001.w03",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s001.w04",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s001.w05",
+          "gloss": "like / fond of"
+        },
+        {
+          "id": "bookworm-01-prologue.s001.w06",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s002",
+      "translation": "Psychology, religion, history, geography, education, folklore, mathematics, physics, earth science, chemistry, biology, art, physical education, language, fiction... she loves from the bottom of her heart books packed tight with humanity's knowledge.",
+      "explanation": "A long list of subjects modifies 本 via 人類の知識がぎっちり詰め込まれた (passive られる of 詰め込む). 心の底から (\"from the bottom of her heart\") modifies 愛している.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s002.w01",
+          "gloss": "psychology / mind"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w02",
+          "gloss": "-ology / study of"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w04",
+          "gloss": "religion"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w06",
+          "gloss": "history"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w08",
+          "gloss": "geography"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w10",
+          "gloss": "education"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w11",
+          "gloss": "-ology / study of"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w13",
+          "gloss": "folklore / folk customs"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w14",
+          "gloss": "-ology / study of"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w16",
+          "gloss": "mathematics"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w18",
+          "gloss": "physics"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w20",
+          "gloss": "earth science"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w22",
+          "gloss": "chemistry"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w24",
+          "gloss": "biology"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w25",
+          "gloss": "-ology / study of"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w27",
+          "gloss": "art"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w29",
+          "gloss": "physical education"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w31",
+          "gloss": "language"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w33",
+          "gloss": "stories / fiction"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w36",
+          "gloss": "humanity"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w37",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w38",
+          "gloss": "knowledge"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w39",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w40",
+          "gloss": "crammed tight / chock-full",
+          "reading": "ぎっちり"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w41",
+          "gloss": "be packed / crammed",
+          "inflection": "Irrealis stem of 詰め込む (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w42",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w43",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w44",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w45",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w46",
+          "gloss": "heart"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w47",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w48",
+          "gloss": "bottom"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w49",
+          "gloss": "from (bottom of heart)"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w50",
+          "gloss": "love",
+          "inflection": "Continuative stem of 愛する"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w51",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s002.w52",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s002.w46",
+            "bookworm-01-prologue.s002.w47",
+            "bookworm-01-prologue.s002.w48",
+            "bookworm-01-prologue.s002.w49"
+          ],
+          "explanation": "心の底から means \"from the bottom of one's heart / wholeheartedly.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s003",
+      "translation": "Reading a book that gathers all kinds of knowledge into a single volume makes her feel like she has gained something wonderful, and seeing a world she has never seen with her own eyes through photo books lined up in bookstores or libraries feels like her world is expanding and entrancing.",
+      "explanation": "Two parallel reasons linked by し: reading compiled knowledge (読むと...なれるし) and viewing photo books (見るのも...陶酔できる). 見たことがない means \"have never seen.\"",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s003.w01",
+          "gloss": "various"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w02",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w03",
+          "gloss": "knowledge"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w04",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w05",
+          "gloss": "one"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w06",
+          "gloss": "counter for books / volumes"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w07",
+          "gloss": "into (one volume)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w08",
+          "gloss": "gather / compile",
+          "inflection": "Continuative stem of まとめる"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w09",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive られる"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w10",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w11",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w12",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w13",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w14",
+          "gloss": "to read",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w15",
+          "gloss": "whenever / when"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w17",
+          "gloss": "very"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w18",
+          "gloss": "gain / profit"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w19",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w20",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w21",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w22",
+          "gloss": "feeling / mood"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w23",
+          "gloss": "into / become (mood)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w24",
+          "gloss": "can become",
+          "inflection": "Potential of なる, plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w25",
+          "gloss": "and moreover (listing reasons/facts)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w27",
+          "gloss": "oneself"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w28",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w29",
+          "gloss": "this"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w30",
+          "gloss": "eyes"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w31",
+          "gloss": "with (these eyes)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w32",
+          "gloss": "seen",
+          "inflection": "Continuative stem of 見る"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w33",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w34",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w35",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w36",
+          "gloss": "there is no / does not exist",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w37",
+          "gloss": "world"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w38",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w40",
+          "gloss": "bookstore"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w41",
+          "gloss": "and / or (non-exhaustive)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w42",
+          "gloss": "library"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w43",
+          "gloss": "in (bookstores/libraries)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w44",
+          "gloss": "be lined up",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w45",
+          "gloss": "photograph"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w46",
+          "gloss": "collection / book of"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w47",
+          "gloss": "through"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w48",
+          "gloss": "to see",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w49",
+          "gloss": "doing (nominalizes 見る)"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w50",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w52",
+          "gloss": "world"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w53",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w54",
+          "gloss": "expanding / opening up",
+          "inflection": "Te-stem (音便) of 広がる"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w55",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w56",
+          "gloss": "keep going / continue onward",
+          "inflection": "Plain non-past auxiliary after て"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w57",
+          "gloss": "as if / in order that"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w58",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w59",
+          "gloss": "be entranced / absorbed"
+        },
+        {
+          "id": "bookworm-01-prologue.s003.w60",
+          "gloss": "can / possible",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s003.w18",
+            "bookworm-01-prologue.s003.w19",
+            "bookworm-01-prologue.s003.w20"
+          ],
+          "explanation": "得をする means \"to gain / profit / come out ahead.\""
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s003.w32",
+            "bookworm-01-prologue.s003.w33",
+            "bookworm-01-prologue.s003.w34",
+            "bookworm-01-prologue.s003.w35",
+            "bookworm-01-prologue.s003.w36"
+          ],
+          "explanation": "〜たことがない expresses lack of past experience (\"have never seen\")."
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s004",
+      "translation": "Even old foreign tales are richly charming as they give a glimpse into the customs of different eras and countries, and every field has its own history—when you read through it, losing track of time is an everyday occurrence.",
+      "explanation": "だって here means \"even\" (old foreign stories too). 垣間見える (\"be glimpsed\") pairs with 趣深い (\"deeply interesting/charming\"). 紐解いていけば uses 紐解く (literally untying a scroll's cord, i.e., opening and reading books) with conditional ば.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s004.w01",
+          "gloss": "foreign country"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w02",
+          "gloss": "from / of"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w03",
+          "gloss": "old",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w04",
+          "gloss": "stories / fiction"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w05",
+          "gloss": "even / they said (colloquial)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w07",
+          "gloss": "different",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w08",
+          "gloss": "era / age"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w09",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w11",
+          "gloss": "different",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w12",
+          "gloss": "country"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w13",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w14",
+          "gloss": "customs / practices"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w15",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w16",
+          "gloss": "glimpse",
+          "inflection": "Stem of 垣間見る"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w17",
+          "gloss": "can / be seen",
+          "inflection": "Continuative stem of える (potential/passive suffix in 垣間見える)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w18",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w19",
+          "gloss": "charm / flavor"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w20",
+          "gloss": "deep / rich"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w21",
+          "gloss": "and moreover (listing reasons/facts)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w23",
+          "gloss": "every / all"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w24",
+          "gloss": "field / discipline"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w25",
+          "gloss": "in / across (formal)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w26",
+          "gloss": "history"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w27",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w28",
+          "gloss": "to exist / have",
+          "inflection": "Continuative stem (masu-stem) of ある"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w30",
+          "gloss": "that"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w31",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w32",
+          "gloss": "read / unravel",
+          "inflection": "Te-stem (音便) of 紐解く",
+          "kanji": "紐 (cord) + 解く (untie): originally untying a scroll's cord to read"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w33",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w34",
+          "gloss": "keep going (if)",
+          "inflection": "Hypothetical stem of いく (before ば)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w35",
+          "gloss": "if / as one reads"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w37",
+          "gloss": "time"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w38",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w39",
+          "gloss": "to forget",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w40",
+          "gloss": "things like / such as"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w41",
+          "gloss": "always / as usual"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w42",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w43",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w44",
+          "gloss": "being / and",
+          "inflection": "Te-form of copula だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s004.w45",
+          "gloss": "is (formal copula)",
+          "inflection": "Plain non-past of である"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s004.w19",
+            "bookworm-01-prologue.s004.w20"
+          ],
+          "explanation": "趣深い is an idiom/compound meaning \"full of charm / tasteful / deeply evocative.\""
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s004.w41",
+            "bookworm-01-prologue.s004.w42",
+            "bookworm-01-prologue.s004.w43"
+          ],
+          "explanation": "いつものこと means \"the usual thing / nothing out of the ordinary.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s005",
+      "translation": "Urano loves the slightly musty and dusty smells unique to old books in the library stacks where old volumes are kept, so whenever she goes to the library, she deliberately slips into the stacks.",
+      "explanation": "Note that 麗乃 is unmarked here and must keep the authored reading うらの from s001. Both 古い本独特の〜匂い and 埃っぽい匂い modify 匂い linked by や; 図書館に行くと (\"whenever she goes\") states a habitual trigger.",
+      "citations": [
+        "bookworm-01-prologue.s001"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s005.w01",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w04",
+          "gloss": "library"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w05",
+          "gloss": "of (the library)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w06",
+          "gloss": "old",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w07",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w08",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w09",
+          "gloss": "be gathered",
+          "inflection": "Continuative stem of 集める (before passive られる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w10",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive られる"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w11",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w12",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w13",
+          "gloss": "bookroom / stacks"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w14",
+          "gloss": "'s (in the stacks)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w16",
+          "gloss": "old",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w17",
+          "gloss": "book",
+          "reading": "ほん"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w18",
+          "gloss": "distinctive / peculiar"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w19",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w20",
+          "gloss": "slightly / a little"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w21",
+          "gloss": "musty / smelling of mold"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w22",
+          "gloss": "smell / scent"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w23",
+          "gloss": "and / or (non-exhaustive)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w24",
+          "gloss": "dust"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w25",
+          "gloss": "-ish / smelling of"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w26",
+          "gloss": "smell / scent"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w27",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w28",
+          "gloss": "like / fond of"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w29",
+          "gloss": "being / and",
+          "inflection": "Te-form of copula だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w31",
+          "gloss": "library"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w32",
+          "gloss": "to (the library)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w33",
+          "gloss": "to go",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w34",
+          "gloss": "whenever (she goes)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w35",
+          "gloss": "going out of one's way"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w36",
+          "gloss": "bookroom / stacks"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w37",
+          "gloss": "into (the stacks)"
+        },
+        {
+          "id": "bookworm-01-prologue.s005.w38",
+          "gloss": "slip inside",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s006",
+      "translation": "If she breathes in the air carrying that old smell there and looks around at the aged books, Urano gets happy and excited from that alone.",
+      "explanation": "古い匂いのする空気 uses の as the subject marker inside a relative clause (\"air that has an old smell\"). 見回せば (conditional ば) leads into それだけで (\"from that alone\"). 〜てしまう here shows irrepressible excitement.",
+      "citations": [
+        "bookworm-01-prologue.s005"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s006.w01",
+          "gloss": "there / in that place"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w02",
+          "gloss": "slowly / deeply"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w03",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w04",
+          "gloss": "old",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w05",
+          "gloss": "smell / scent"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w06",
+          "gloss": "subject in modifier clause"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w07",
+          "gloss": "give off (a smell)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w08",
+          "gloss": "air"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w09",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w10",
+          "gloss": "breathe in",
+          "inflection": "Continuative stem of 吸い込む"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w12",
+          "gloss": "years"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w13",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w14",
+          "gloss": "passed / aged",
+          "inflection": "Continuative stem of 経る (へる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w15",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w16",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w17",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w18",
+          "gloss": "look around (if)",
+          "inflection": "Hypothetical stem of 見回す (before ば)"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w19",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w21",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w22",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w23",
+          "gloss": "that"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w24",
+          "gloss": "only / just"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w25",
+          "gloss": "with (that alone)"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w26",
+          "gloss": "happy",
+          "inflection": "Adverbial form of 嬉しい (before なる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w27",
+          "gloss": "became",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w28",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w30",
+          "gloss": "excitement"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w31",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w32",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s006.w33",
+          "gloss": "end up / completely",
+          "inflection": "Plain non-past of しまう"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s007",
+      "translation": "Of course, the smell of fresh paper and ink is irresistible too.",
+      "explanation": "たまらない means \"unbearable\" in a positive sense here: \"irresistible / wonderful.\" も ties it to the old-book scents just described.",
+      "citations": [
+        "bookworm-01-prologue.s005"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s007.w01",
+          "gloss": "of course"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w03",
+          "gloss": "new"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w04",
+          "gloss": "paper"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w05",
+          "gloss": "and"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w06",
+          "gloss": "ink",
+          "reading": "いんく"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w08",
+          "gloss": "smell / scent"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w09",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-01-prologue.s007.w10",
+          "gloss": "irresistible / wonderful"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s008",
+      "translation": "Just wondering what is written inside and whether there is new knowledge in it makes her happy.",
+      "explanation": "Two embedded questions (何が書かれているのか and 新しい知識があるか) serve as the things she thinks about before 考えるだけで (\"just by thinking about...\").",
+      "citations": [
+        "bookworm-01-prologue.s007"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s008.w01",
+          "gloss": "there / in it"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w02",
+          "gloss": "in (there)"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w03",
+          "gloss": "what"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w04",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w05",
+          "gloss": "be written",
+          "inflection": "Irrealis stem of 書く (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w06",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w07",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w08",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w09",
+          "gloss": "explanatory nominalizer"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w10",
+          "gloss": "question / whether"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w12",
+          "gloss": "new"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w13",
+          "gloss": "knowledge"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w14",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w15",
+          "gloss": "there is / exist",
+          "inflection": "Plain non-past of ある"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w16",
+          "gloss": "question / whether"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w18",
+          "gloss": "to think about",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w19",
+          "gloss": "only / just"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w20",
+          "gloss": "just by (thinking)"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w21",
+          "gloss": "enjoyable / happy",
+          "inflection": "Adverbial form of 楽しい"
+        },
+        {
+          "id": "bookworm-01-prologue.s008.w22",
+          "gloss": "can become",
+          "inflection": "Potential of なる, plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s009",
+      "translation": "Above all, Urano cannot settle down unless her eyes are following written text.",
+      "explanation": "〜ていないと + negative (落ち着かない) means \"unless she is doing X, she can't feel at ease.\"",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s009.w01",
+          "gloss": "above all"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w03",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w04",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w05",
+          "gloss": "written characters / text"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w06",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w07",
+          "gloss": "eyes"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w08",
+          "gloss": "with (her eyes)"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w09",
+          "gloss": "following / tracing",
+          "inflection": "Te-stem (音便) of 追う"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w10",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w11",
+          "gloss": "progressive / ongoing state",
+          "inflection": "Continuative stem of ている auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w12",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w13",
+          "gloss": "if not / unless"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w14",
+          "gloss": "feel settled / calm down",
+          "inflection": "Irrealis stem of 落ち着く (before ない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s009.w15",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s009.w07",
+            "bookworm-01-prologue.s009.w08",
+            "bookworm-01-prologue.s009.w09"
+          ],
+          "explanation": "目で追う means \"to follow with one's eyes.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s010",
+      "translation": "In the bath, in the bathroom, and even while commuting, Urano cannot let go of a book in order to go on living.",
+      "explanation": "Repeated にも (\"even in...\") emphasizes everywhere she reads. 〜ていく (生きていく) adds the sense of continuing to live onward; ためには marks the purpose.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s010.w01",
+          "gloss": "polite prefix"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w02",
+          "gloss": "bath"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w03",
+          "gloss": "in (the bath)"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w04",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w05",
+          "gloss": "bathroom / toilet",
+          "reading": "といれ"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w06",
+          "gloss": "in (the bathroom)"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w07",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w08",
+          "gloss": "commuting / in transit"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w09",
+          "gloss": "while / in the middle of"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w10",
+          "gloss": "during (transit)"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w11",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w13",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w14",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w15",
+          "gloss": "living",
+          "inflection": "Continuative stem of 生きる"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w16",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w17",
+          "gloss": "keep going / continue onward",
+          "inflection": "Plain non-past auxiliary after て"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w18",
+          "gloss": "in order to / for"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w19",
+          "gloss": "in order to"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w20",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w21",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w22",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w23",
+          "gloss": "can part with",
+          "inflection": "Irrealis stem of potential 手放せる (before ない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w24",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w25",
+          "gloss": "explanatory nominalizer"
+        },
+        {
+          "id": "bookworm-01-prologue.s010.w26",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s011",
+      "translation": "People around her who know Urano—who has lived like this from childhood right up to the eve of university graduation—call her a book-obsessed weirdo.",
+      "explanation": "幼い頃から〜今まで and そんな生活をしてきた麗乃を知る both modify 周囲の者達 (\"those around her\"). 〜のことを〜と呼ぶ means \"call someone X.\"",
+      "citations": [
+        "bookworm-01-prologue.s010"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s011.w01",
+          "gloss": "young / childhood"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w02",
+          "gloss": "around / time of"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w03",
+          "gloss": "from (childhood)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w04",
+          "gloss": "university"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w05",
+          "gloss": "graduation"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w06",
+          "gloss": "just before / verge of"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w08",
+          "gloss": "now"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w09",
+          "gloss": "until / up to"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w11",
+          "gloss": "such / that kind of"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w12",
+          "gloss": "life / lifestyle"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w13",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w14",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w15",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w16",
+          "gloss": "came / became (up to now)",
+          "inflection": "Continuative stem of くる"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w17",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w18",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w19",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w20",
+          "gloss": "to know",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w21",
+          "gloss": "people around her"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w22",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w23",
+          "gloss": "people / folks"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w24",
+          "gloss": "plural suffix"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w25",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w27",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w28",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w29",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w30",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w31",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w32",
+          "gloss": "lover of (suffix)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w33",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w34",
+          "gloss": "eccentric / weirdo"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w35",
+          "gloss": "as (call her)"
+        },
+        {
+          "id": "bookworm-01-prologue.s011.w36",
+          "gloss": "to call",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s012",
+      "translation": "They say she loves books to a degree that interferes with daily life.",
+      "explanation": "生活に支障をきたす modifies レベル (\"a level that disrupts daily life\"). The subject of と言う is the people around her from the previous sentence.",
+      "citations": [
+        "bookworm-01-prologue.s011"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s012.w01",
+          "gloss": "life / lifestyle"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w02",
+          "gloss": "to / in (daily life)"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w03",
+          "gloss": "hindrance / trouble"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w04",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w05",
+          "gloss": "to cause / bring about",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w06",
+          "gloss": "level",
+          "reading": "れべる"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w08",
+          "gloss": "book",
+          "reading": "ほん"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w09",
+          "gloss": "like / fond of"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w10",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w11",
+          "gloss": "they say (quoting)"
+        },
+        {
+          "id": "bookworm-01-prologue.s012.w12",
+          "gloss": "to say",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s012.w03",
+            "bookworm-01-prologue.s012.w04",
+            "bookworm-01-prologue.s012.w05"
+          ],
+          "explanation": "支障をきたす is an idiom meaning \"to cause trouble / interfere with.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s013",
+      "translation": "However, Urano doesn't care no matter what other people say about her.",
+      "explanation": "Volitional passive 言われよう + と means \"no matter what is said to her,\" with 他人に marking the speakers. Earlier lines supply the kind of criticism she ignores.",
+      "citations": [
+        "bookworm-01-prologue.s011",
+        "bookworm-01-prologue.s012"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s013.w01",
+          "gloss": "however / but"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w03",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w04",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w05",
+          "gloss": "other people"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w06",
+          "gloss": "by (others, passive)"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w07",
+          "gloss": "what (whatever is said)",
+          "reading": "なん"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w08",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w09",
+          "gloss": "be told / called",
+          "inflection": "Irrealis stem of 言う (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w10",
+          "gloss": "even if (passive)",
+          "inflection": "Volitional stem of passive れる (before うと)"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w11",
+          "gloss": "even if / no matter",
+          "inflection": "Volitional/conjectural う (with と for concession)"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w12",
+          "gloss": "no matter (concessive)"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w13",
+          "gloss": "mind / attention"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w14",
+          "gloss": "part of 気にしない"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w15",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s013.w16",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s013.w13",
+            "bookworm-01-prologue.s013.w14",
+            "bookworm-01-prologue.s013.w15",
+            "bookworm-01-prologue.s013.w16"
+          ],
+          "explanation": "気にしない means \"not mind / not care about.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s014",
+      "translation": "As long as she has books, that alone makes her happy.",
+      "explanation": "それで sums up the condition 本があれば (\"with just that\"). のだ adds an explanatory, matter-of-fact tone.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s014.w01",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w02",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w03",
+          "gloss": "exist / have",
+          "inflection": "Hypothetical stem of ある (before ば)"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w04",
+          "gloss": "as long as / if"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w06",
+          "gloss": "with just that / that alone"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w07",
+          "gloss": "happy / fortunate"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w08",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w09",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s014.w10",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s015",
+      "translation": "Scattering the smell of exhaust fumes, a large truck drove right past Urano.",
+      "explanation": "ながら marks simultaneous action by the truck. を with 走る (麗乃の横を走っていった) marks the space passed through; 〜ていった shows motion away from her.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s015.w01",
+          "gloss": "exhaust"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w02",
+          "gloss": "gas / exhaust",
+          "reading": "がす"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w03",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w04",
+          "gloss": "smell / scent"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w05",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w06",
+          "gloss": "scattering around",
+          "inflection": "Continuative stem of まき散らす"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w07",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w09",
+          "gloss": "big / large"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w10",
+          "gloss": "truck",
+          "reading": "とらっく"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w11",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w12",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w13",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w14",
+          "gloss": "side / right beside"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w15",
+          "gloss": "along / past (her side)"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w16",
+          "gloss": "running / driving",
+          "inflection": "Te-stem (音便) of 走る"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w17",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w18",
+          "gloss": "went off / away",
+          "inflection": "Past/te-stem (音便) of いく"
+        },
+        {
+          "id": "bookworm-01-prologue.s015.w19",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s016",
+      "translation": "With a whoosh, a tepid gust of wind blew up and tousled Urano's bangs.",
+      "explanation": "The tokenizer splits ぶわっ into ぶ + わっ; read together as ぶわっと (\"whoosh\"). 生温かい (生 + 温かい) describes an unpleasantly warm breeze.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s016.w01",
+          "gloss": "whoosh (part 1 of ぶわっと)",
+          "reading": "ぶ"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w02",
+          "gloss": "intensifier sound (part 2)"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w03",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w04",
+          "gloss": "slightly / unpleasantly (in 生温かい)"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w05",
+          "gloss": "warm"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w06",
+          "gloss": "wind / breeze"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w07",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w08",
+          "gloss": "rose / blew up",
+          "inflection": "Te-stem (音便) of 立つ"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w09",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w11",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w12",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w13",
+          "gloss": "bangs / fringe"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w14",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s016.w15",
+          "gloss": "rustle / shake",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s016.w01",
+            "bookworm-01-prologue.s016.w02",
+            "bookworm-01-prologue.s016.w03"
+          ],
+          "explanation": "ぶわっと is a single mimetic adverb for a sudden gust or burst (split by the tokenizer)."
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s016.w04",
+            "bookworm-01-prologue.s016.w05"
+          ],
+          "explanation": "生温かい means \"lukewarm / unpleasantly warm.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s017",
+      "translation": "Urano didn't mind her bangs getting blown around.",
+      "explanation": "Contrastive は on 前髪が揺れたことは sets up the contrast in the next sentence: she ignores her hair moving (from the truck's wind in s016), unlike her book.",
+      "citations": [
+        "bookworm-01-prologue.s016"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s017.w01",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w04",
+          "gloss": "bangs / fringe"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w05",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w06",
+          "gloss": "swayed / shook",
+          "inflection": "Continuative stem of 揺れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w07",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w08",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w09",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w10",
+          "gloss": "mind / attention"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w11",
+          "gloss": "part of 気にしない"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w12",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s017.w13",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s017.w10",
+            "bookworm-01-prologue.s017.w11",
+            "bookworm-01-prologue.s017.w12",
+            "bookworm-01-prologue.s017.w13"
+          ],
+          "explanation": "気にしない means \"pay no mind to / not care about.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s018",
+      "translation": "But when the book's pages looked like they were about to flip on their own, she panicked and hurriedly held the pages down.",
+      "explanation": "捲れそうになった combines 捲れる (authored ruby めく, \"flip over\") + そうになる (\"nearly happen / be about to\"). 慌てて uses te-form to show sequence.",
+      "citations": [
+        "bookworm-01-prologue.s017"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s018.w01",
+          "gloss": "but / however"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w03",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w05",
+          "gloss": "page",
+          "reading": "ぺーじ"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w06",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w07",
+          "gloss": "on its own / as one pleases"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w08",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w09",
+          "gloss": "flip over / turn up",
+          "reading": "めくれ",
+          "inflection": "Continuative stem of 捲れる",
+          "kanji": "捲 here has authored reading めく (turn/flip over), distinct from まくれる"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w10",
+          "gloss": "seem / look like"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w11",
+          "gloss": "about to (with になる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w12",
+          "gloss": "became",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w13",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w14",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w15",
+          "gloss": "at (the thought of pages flipping)"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w16",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w17",
+          "gloss": "panic / fluster",
+          "inflection": "Continuative stem of 慌てる"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w18",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w20",
+          "gloss": "hurrying",
+          "inflection": "Te-stem (音便) of 急ぐ"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w21",
+          "gloss": "and / te-form linker (after voiced verb)"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w22",
+          "gloss": "page",
+          "reading": "ぺーじ"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w23",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w24",
+          "gloss": "held down",
+          "inflection": "Continuative stem of 押さえる"
+        },
+        {
+          "id": "bookworm-01-prologue.s018.w25",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s018.w09",
+            "bookworm-01-prologue.s018.w10",
+            "bookworm-01-prologue.s018.w11",
+            "bookworm-01-prologue.s018.w12"
+          ],
+          "explanation": "Verb stem + そうになる means \"be on the verge of / almost do.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s019",
+      "translation": "\"Urano, it's dangerous, so step over this way a bit more.\"",
+      "explanation": "An unnamed companion speaks here (his name is not yet revealed). Imperative 寄れ and casual こっち (\"this way\") show close familiarity; から gives the reason after the passing truck.",
+      "citations": [
+        "bookworm-01-prologue.s015"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s019.w02",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s019.w04",
+          "gloss": "dangerous",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s019.w05",
+          "gloss": "because"
+        },
+        {
+          "id": "bookworm-01-prologue.s019.w06",
+          "gloss": "a bit (more)"
+        },
+        {
+          "id": "bookworm-01-prologue.s019.w07",
+          "gloss": "a little"
+        },
+        {
+          "id": "bookworm-01-prologue.s019.w08",
+          "gloss": "this way / over here"
+        },
+        {
+          "id": "bookworm-01-prologue.s019.w09",
+          "gloss": "over (this way)"
+        },
+        {
+          "id": "bookworm-01-prologue.s019.w10",
+          "gloss": "step over / move closer",
+          "inflection": "Imperative of 寄る"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s020",
+      "translation": "\"Mm~\"",
+      "explanation": "A distracted, noncommittal vocal reply from Urano in response to the warning in s019.",
+      "citations": [
+        "bookworm-01-prologue.s019"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s020.w02",
+          "gloss": "mm / uh-huh (absentminded reply)",
+          "reading": "ん"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s021",
+      "translation": "Still tracing the text in front of her eyes, Urano pushed her glasses firmly up her nose and gave a halfhearted reply.",
+      "explanation": "ながら shows she keeps reading while pushing up her glasses and replying absentmindedly (referring to her \"Mm~\" in s020).",
+      "citations": [
+        "bookworm-01-prologue.s020"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s021.w01",
+          "gloss": "field of vision"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w02",
+          "gloss": "into (field of view)"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w03",
+          "gloss": "appear / be reflected",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w04",
+          "gloss": "written characters / text"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w05",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w06",
+          "gloss": "eyes"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w07",
+          "gloss": "with (her eyes)"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w08",
+          "gloss": "following / tracing",
+          "inflection": "Continuative stem of 追う"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w09",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w11",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w12",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w13",
+          "gloss": "glasses"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w14",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w15",
+          "gloss": "firmly (in グッと)",
+          "reading": "ぐっ"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w16",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w17",
+          "gloss": "push up",
+          "inflection": "Continuative stem of 押し上げる"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w18",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w19",
+          "gloss": "halfhearted reply",
+          "kanji": "生 (raw/half-baked) + 返事 (reply)"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w20",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s021.w21",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s022",
+      "translation": "Only afterward did she notice that her bangs had gotten mussed enough to get in the way of reading, and she quickly smoothed them with her fingertips.",
+      "explanation": "Reading from inside out: 本を読むのに邪魔になる (\"become a hindrance to reading\") + ほどに (\"to the extent that\") modifies 乱れてしまった. Tokenizer splits ささっと into さ + さっと.",
+      "citations": [
+        "bookworm-01-prologue.s016"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s022.w01",
+          "gloss": "after that"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w02",
+          "gloss": "after (that)"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w04",
+          "gloss": "bangs / fringe"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w05",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w06",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w07",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w08",
+          "gloss": "to read",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w09",
+          "gloss": "nominalizes 読む"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w10",
+          "gloss": "for / to (reading)"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w11",
+          "gloss": "hindrance / in the way"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w12",
+          "gloss": "into (a nuisance)"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w13",
+          "gloss": "to become",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w14",
+          "gloss": "to the extent that"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w15",
+          "gloss": "to the point that"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w16",
+          "gloss": "get mussed / disordered",
+          "inflection": "Continuative stem of 乱れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w17",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w18",
+          "gloss": "ended up / completely",
+          "inflection": "Past/te-stem (音便) of しまう"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w19",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w20",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w21",
+          "gloss": "of (noticing こと)"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w22",
+          "gloss": "noticing",
+          "inflection": "Te-stem (音便) of 気付く"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w23",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w25",
+          "gloss": "quickly (part 1 of ささっと)",
+          "reading": "さ"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w26",
+          "gloss": "swiftly (part 2 of ささっと)"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w27",
+          "gloss": "fingertips"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w28",
+          "gloss": "with (fingertips)"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w29",
+          "gloss": "smoothed / tidied",
+          "inflection": "Continuative stem of 整える"
+        },
+        {
+          "id": "bookworm-01-prologue.s022.w30",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s022.w11",
+            "bookworm-01-prologue.s022.w12",
+            "bookworm-01-prologue.s022.w13"
+          ],
+          "explanation": "邪魔になる means \"get in the way / become a nuisance.\""
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s022.w25",
+            "bookworm-01-prologue.s022.w26"
+          ],
+          "explanation": "ささっと is a single mimetic adverb meaning \"quickly / briskly\" (split by the tokenizer)."
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s023",
+      "translation": "An exasperated sigh came down from above, and Urano, whose arm was forcefully yanked, knitted her brow.",
+      "explanation": "仕方なさそうな溜息 literally \"a sigh that looked helpless/exasperated\" comes from her still-unnamed companion (who warned her in s019). 引かれた is passive (\"had her arm pulled\").",
+      "citations": [
+        "bookworm-01-prologue.s019",
+        "bookworm-01-prologue.s021"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s023.w01",
+          "gloss": "way / help (in 仕方ない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w02",
+          "gloss": "without / lacking (stem)",
+          "inflection": "Stem of ない (in 仕方なさそう)"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w03",
+          "gloss": "-ness (noun suffix on なさそう)"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w04",
+          "gloss": "seem / look like"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w05",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w06",
+          "gloss": "sigh"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w07",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w08",
+          "gloss": "fell / came down",
+          "inflection": "Te-stem (音便) of 降る"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w09",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w10",
+          "gloss": "came / became (up to now)",
+          "inflection": "Continuative stem of くる"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w11",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w13",
+          "gloss": "with a firm yank"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w14",
+          "gloss": "forcefully / abruptly"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w15",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w16",
+          "gloss": "arm"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w17",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w18",
+          "gloss": "be pulled",
+          "inflection": "Irrealis stem of 引く (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w19",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w20",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w21",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w22",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w23",
+          "gloss": "brow / inner eyebrows"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w24",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s023.w25",
+          "gloss": "knit / furrow (brows)",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s023.w01",
+            "bookworm-01-prologue.s023.w02",
+            "bookworm-01-prologue.s023.w03",
+            "bookworm-01-prologue.s023.w04"
+          ],
+          "explanation": "仕方なさそう comes from 仕方ない (\"can't be helped\") + そう (\"looking\")."
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s023.w23",
+            "bookworm-01-prologue.s023.w24",
+            "bookworm-01-prologue.s023.w25"
+          ],
+          "explanation": "眉根を寄せる is an idiom meaning \"to knit one's brow / frown.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s024",
+      "translation": "\"Shuu-chan, that hurts!\"",
+      "explanation": "First names the companion as 修 (authored ruby しゅう), reacting to him yanking her arm in s023.",
+      "citations": [
+        "bookworm-01-prologue.s023"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s024.w02",
+          "gloss": "Shuu (given name)",
+          "reading": "しゅう"
+        },
+        {
+          "id": "bookworm-01-prologue.s024.w03",
+          "gloss": "affectionate name suffix"
+        },
+        {
+          "id": "bookworm-01-prologue.s024.w05",
+          "gloss": "ouch / it hurts"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s025",
+      "translation": "\"Hey, you complain that it hurts, but it's better than getting hit by a truck and dying, isn't it?\"",
+      "explanation": "Shuu replies to Urano's complaint (s024), referring back to the truck passing beside her (s015). って quotes 痛い; 轢かれて is passive of 轢く (\"get run over\").",
+      "citations": [
+        "bookworm-01-prologue.s015",
+        "bookworm-01-prologue.s024"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s025.w02",
+          "gloss": "you (casual/blunt)"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w03",
+          "gloss": "you know (casual filler)"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w05",
+          "gloss": "ouch / it hurts"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w06",
+          "gloss": "quoting particle (colloquial と)"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w07",
+          "gloss": "complaint"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w08",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w09",
+          "gloss": "to say",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w10",
+          "gloss": "but / although"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w12",
+          "gloss": "truck",
+          "reading": "とらっく"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w13",
+          "gloss": "by (a truck, passive)"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w14",
+          "gloss": "be run over",
+          "inflection": "Irrealis stem of 轢く (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w15",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w16",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w17",
+          "gloss": "to die",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w18",
+          "gloss": "than"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w19",
+          "gloss": "better / preferable",
+          "reading": "まし"
+        },
+        {
+          "id": "bookworm-01-prologue.s025.w20",
+          "gloss": "right? / probably",
+          "inflection": "Conjectural stem of だ (before う, contracted)"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s026",
+      "translation": "\"Yeah, that's true.",
+      "explanation": "Urano agrees with Shuu's point in s025 before pivoting to her own preference in the next line.",
+      "citations": [
+        "bookworm-01-prologue.s025"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s026.w02",
+          "gloss": "so / like that"
+        },
+        {
+          "id": "bookworm-01-prologue.s026.w03",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s026.w04",
+          "gloss": "right? / isn't it"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s027",
+      "translation": "I've already decided I'm going to die buried in books.\"",
+      "explanation": "って is colloquial quoting と; 決めてる contracts 決めている (an already-settled decision). Contrasts dying buried in books with being hit by a truck (s025).",
+      "citations": [
+        "bookworm-01-prologue.s025"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s027.w01",
+          "gloss": "I / me"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w03",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w04",
+          "gloss": "in (books)"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w05",
+          "gloss": "be buried in",
+          "inflection": "Continuative stem of 埋もれる"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w06",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w07",
+          "gloss": "to die",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w08",
+          "gloss": "quoting particle (colloquial と)"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w09",
+          "gloss": "decided",
+          "inflection": "Continuative stem of 決める"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w10",
+          "gloss": "be doing (contracted ている)",
+          "inflection": "Plain non-past of contracted てる"
+        },
+        {
+          "id": "bookworm-01-prologue.s027.w11",
+          "gloss": "because / since"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s028",
+      "translation": "Urano wants to live her whole life surrounded by books.",
+      "explanation": "本に囲まれて (passive of 囲む, \"surrounded by books\") modifies 生きていきたい (\"wants to go on living\").",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s028.w01",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w03",
+          "gloss": "one's whole life"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w04",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w05",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w06",
+          "gloss": "by (books, passive)"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w07",
+          "gloss": "be surrounded",
+          "inflection": "Irrealis stem of 囲む (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w08",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w09",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w10",
+          "gloss": "living",
+          "inflection": "Continuative stem of 生きる"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w11",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w12",
+          "gloss": "going on / continuing",
+          "inflection": "Continuative stem of いく (after て)"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w13",
+          "gloss": "want to",
+          "inflection": "Desiderative auxiliary たい"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w14",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w15",
+          "gloss": "thinking / thought",
+          "inflection": "Te-stem (音便) of 思う"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w16",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s028.w17",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s029",
+      "translation": "If possible, she wants to spend her entire life in a bookroom where direct sunlight doesn't hit—so the books won't be damaged—yet built with good ventilation.",
+      "explanation": "Both 本が傷まないように (\"so books won't spoil\") and 日光の当たらない、しかし、風通し良く作られた (\"shaded yet well-ventilated\") modify 書庫. できることなら means \"if possible.\"",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s029.w01",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w02",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w03",
+          "gloss": "get damaged",
+          "inflection": "Irrealis stem of 傷む (before ない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w04",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w05",
+          "gloss": "as if / in order that"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w06",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w07",
+          "gloss": "direct sunlight"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w08",
+          "gloss": "subject in relative clause"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w09",
+          "gloss": "hit / shine on",
+          "inflection": "Irrealis stem of 当たる (before ない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w10",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w12",
+          "gloss": "however / yet"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w14",
+          "gloss": "ventilation / airflow"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w15",
+          "gloss": "well",
+          "inflection": "Adverbial form of 良い"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w16",
+          "gloss": "be built / made",
+          "inflection": "Irrealis stem of 作る (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w17",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w18",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w19",
+          "gloss": "bookroom / stacks"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w20",
+          "gloss": "in (a bookroom)"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w22",
+          "gloss": "can / possible",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w23",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w24",
+          "gloss": "if it is / if",
+          "inflection": "Conditional なら"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w25",
+          "gloss": "one's whole life"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w26",
+          "gloss": "spend time",
+          "inflection": "Continuative stem of 過ごす"
+        },
+        {
+          "id": "bookworm-01-prologue.s029.w27",
+          "gloss": "want to",
+          "inflection": "Desiderative auxiliary たい"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s029.w22",
+            "bookworm-01-prologue.s029.w23",
+            "bookworm-01-prologue.s029.w24"
+          ],
+          "explanation": "できることなら means \"if at all possible.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s030",
+      "translation": "Even if she's told her skin is pale and creepy, or told she's unhealthy from lack of exercise, or scolded for forgetting meals because she devotes as much time as possible to reading, she thinks she will probably never let go of books in her life.",
+      "explanation": "Three parallel concessions using passive + ようと (言われようと...言われようと...叱られようと, \"even if told/scolded\"). できる限りの時間 means \"as much time as possible.\"",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s030.w01",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w02",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w03",
+          "gloss": "to read",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w04",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w05",
+          "gloss": "on (reading)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w06",
+          "gloss": "can / possible",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w07",
+          "gloss": "as much as (in できる限り)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w08",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w09",
+          "gloss": "time"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w10",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w11",
+          "gloss": "to spend / devote",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w12",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w13",
+          "gloss": "by (devoting time)",
+          "inflection": "Te-form of copula だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w15",
+          "gloss": "skin"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w16",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w17",
+          "gloss": "pale",
+          "inflection": "Adverbial form of 青白い"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w18",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w19",
+          "gloss": "creepy / eerie"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w20",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w21",
+          "gloss": "be told / called",
+          "inflection": "Irrealis stem of 言う (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w22",
+          "gloss": "even if (passive)",
+          "inflection": "Volitional stem of passive れる (before うと)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w23",
+          "gloss": "even if / no matter",
+          "inflection": "Volitional/conjectural う (with と for concession)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w24",
+          "gloss": "even if (with う)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w26",
+          "gloss": "exercise"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w27",
+          "gloss": "lack / shortage"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w28",
+          "gloss": "due to (lack of exercise)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w29",
+          "gloss": "unhealthy"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w30",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w31",
+          "gloss": "be told / called",
+          "inflection": "Irrealis stem of 言う (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w32",
+          "gloss": "even if (passive)",
+          "inflection": "Volitional stem of passive れる (before うと)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w33",
+          "gloss": "even if / no matter",
+          "inflection": "Volitional/conjectural う (with と for concession)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w34",
+          "gloss": "even if (with う)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w36",
+          "gloss": "meals / eating"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w37",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w38",
+          "gloss": "forgetting",
+          "inflection": "Continuative stem of 忘れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w39",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w40",
+          "gloss": "be scolded",
+          "inflection": "Irrealis stem of 叱る (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w41",
+          "gloss": "even if (passive)",
+          "inflection": "Volitional stem of passive れる (before うと)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w42",
+          "gloss": "even if / no matter",
+          "inflection": "Volitional/conjectural う (with と for concession)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w43",
+          "gloss": "even if (with う)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w45",
+          "gloss": "probably"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w47",
+          "gloss": "one's whole life"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w48",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w49",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w50",
+          "gloss": "to let go of / part with",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w51",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w52",
+          "gloss": "such thing as / at all"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w53",
+          "gloss": "there is no / does not exist",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w54",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s030.w55",
+          "gloss": "to think",
+          "inflection": "Plain non-past"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s030.w06",
+            "bookworm-01-prologue.s030.w07"
+          ],
+          "explanation": "できる限り means \"as much as possible / to the fullest extent.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s031",
+      "translation": "If she's going to die anyway, she wants to die buried in books.",
+      "explanation": "どうせ〜なら sets up an inevitable premise (\"if you're going to die anyway\").",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s031.w01",
+          "gloss": "if anyway / might as well"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w02",
+          "gloss": "to die",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w03",
+          "gloss": "if it is / if",
+          "inflection": "Conditional なら"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w05",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w06",
+          "gloss": "in (books)"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w07",
+          "gloss": "be buried in",
+          "inflection": "Continuative stem of 埋もれる"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w08",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w09",
+          "gloss": "die",
+          "inflection": "Continuative stem of 死ぬ"
+        },
+        {
+          "id": "bookworm-01-prologue.s031.w10",
+          "gloss": "want to",
+          "inflection": "Desiderative auxiliary たい"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s032",
+      "translation": "Dying buried in books is a far happier way to die than passing peacefully on a tatami mat.",
+      "explanation": "AよりBの方 sets up a comparison; よほど intensifies 幸せな. 畳の上で往生する is an idiomatic phrase for dying peacefully in one's bed at home.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s032.w01",
+          "gloss": "tatami mats"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w03",
+          "gloss": "on / top of"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w04",
+          "gloss": "on (tatami)"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w05",
+          "gloss": "peaceful death",
+          "kanji": "往 (go) + 生 (birth/life): Buddhist term for rebirth in the Pure Land, used idiomatically for dying peacefully"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w06",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w07",
+          "gloss": "than"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w09",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w10",
+          "gloss": "in (books)"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w11",
+          "gloss": "be buried in",
+          "inflection": "Continuative stem of 埋もれる"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w12",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w13",
+          "gloss": "to die",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w14",
+          "gloss": "side / option (in AよりBの方)"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w15",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w16",
+          "gloss": "far / much (more)"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w17",
+          "gloss": "happy / fortunate"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w18",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w19",
+          "gloss": "die",
+          "inflection": "Continuative stem of 死ぬ"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w20",
+          "gloss": "way of (doing)"
+        },
+        {
+          "id": "bookworm-01-prologue.s032.w21",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s032.w01",
+            "bookworm-01-prologue.s032.w02",
+            "bookworm-01-prologue.s032.w03",
+            "bookworm-01-prologue.s032.w04",
+            "bookworm-01-prologue.s032.w05",
+            "bookworm-01-prologue.s032.w06"
+          ],
+          "explanation": "畳の上で往生する means dying peacefully at home (instead of on the road or violently)."
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s032.w19",
+            "bookworm-01-prologue.s032.w20"
+          ],
+          "explanation": "Verb stem + 方 (かた) means \"way of doing\" (死に方 = way of dying)."
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s033",
+      "translation": "Urano truly believes that.",
+      "explanation": "そう points back to her wish to die buried in books (s031–s032); 本気で means \"in all seriousness.\"",
+      "citations": [
+        "bookworm-01-prologue.s031",
+        "bookworm-01-prologue.s032"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s033.w01",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s033.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s033.w03",
+          "gloss": "dead serious"
+        },
+        {
+          "id": "bookworm-01-prologue.s033.w04",
+          "gloss": "in (earnest)"
+        },
+        {
+          "id": "bookworm-01-prologue.s033.w05",
+          "gloss": "so / like that"
+        },
+        {
+          "id": "bookworm-01-prologue.s033.w06",
+          "gloss": "thinking / thought",
+          "inflection": "Te-stem (音便) of 思う"
+        },
+        {
+          "id": "bookworm-01-prologue.s033.w07",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s033.w08",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s034",
+      "translation": "\"Haven't I always told you not to read books at least while walking down the street?",
+      "explanation": "Note that 読むなって is prohibitive 読むな (\"don't read!\") + colloquial quoting って (the tokenizer splits なっ + て and misreads なっ as なる). じゃないか is a rhetorical \"haven't I?!\"",
+      "citations": [
+        "bookworm-01-prologue.s021"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s034.w02",
+          "gloss": "street / road"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w03",
+          "gloss": "along (the street)"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w04",
+          "gloss": "to walk",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w05",
+          "gloss": "when / time"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w06",
+          "gloss": "at least / as much as"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w07",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w08",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w09",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w10",
+          "gloss": "to read",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w11",
+          "gloss": "don't! (prohibitive な, +っ)",
+          "reading": "なっ",
+          "inflection": "Prohibitive particle な before colloquial って (mis-parsed as なる by tokenizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w12",
+          "gloss": "quoting particle (in って)",
+          "reading": "て",
+          "inflection": "Part of colloquial quoting って"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w14",
+          "gloss": "always / as usual"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w15",
+          "gloss": "saying / said",
+          "inflection": "Te-stem (音便) of 言う"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w16",
+          "gloss": "be doing (contracted ている)",
+          "inflection": "Plain non-past of contracted てる"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w17",
+          "gloss": "isn't it (in じゃないか)"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w18",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s034.w19",
+          "gloss": "haven't I? (rhetorical)"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s034.w11",
+            "bookworm-01-prologue.s034.w12"
+          ],
+          "explanation": "Prohibitive な + colloquial quoting って (\"told you not to...\")."
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s034.w17",
+            "bookworm-01-prologue.s034.w18",
+            "bookworm-01-prologue.s034.w19"
+          ],
+          "explanation": "じゃないか seeks agreement or presses a point (\"haven't I?\")."
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s035",
+      "translation": "If you walk around reading a book like you are right now, an accidental death is guaranteed.",
+      "explanation": "読みながら歩いていたら (\"if you keep walking while reading\") sets up the condition; 確実に事故死だ states the blunt outcome.",
+      "citations": [
+        "bookworm-01-prologue.s034"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s035.w01",
+          "gloss": "now"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w02",
+          "gloss": "like / as"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w03",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w04",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w05",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w06",
+          "gloss": "reading",
+          "inflection": "Continuative stem of 読む"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w07",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w08",
+          "gloss": "walking",
+          "inflection": "Te-stem (音便) of 歩く"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w09",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w10",
+          "gloss": "progressive / ongoing state",
+          "inflection": "Continuative stem of ている auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w11",
+          "gloss": "when / if",
+          "inflection": "Conditional たら"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w13",
+          "gloss": "certain / guaranteed"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w14",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w15",
+          "gloss": "accidental death"
+        },
+        {
+          "id": "bookworm-01-prologue.s035.w16",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s036",
+      "translation": "You should be more grateful to me.\"",
+      "explanation": "Shuu uses blunt imperative 感謝しろ (\"be grateful!\") because he just kept her out of traffic (s023, s025).",
+      "citations": [
+        "bookworm-01-prologue.s023",
+        "bookworm-01-prologue.s025"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s036.w01",
+          "gloss": "more"
+        },
+        {
+          "id": "bookworm-01-prologue.s036.w02",
+          "gloss": "I / me (masculine casual)"
+        },
+        {
+          "id": "bookworm-01-prologue.s036.w03",
+          "gloss": "to (me)"
+        },
+        {
+          "id": "bookworm-01-prologue.s036.w04",
+          "gloss": "gratitude / thanks"
+        },
+        {
+          "id": "bookworm-01-prologue.s036.w05",
+          "gloss": "do! (imperative)",
+          "inflection": "Imperative of する"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s037",
+      "translation": "\"I'm always listening.",
+      "explanation": "Urano brushes off Shuu's scolding (s034, s036). 聞いてる contracts 聞いている.",
+      "citations": [
+        "bookworm-01-prologue.s034",
+        "bookworm-01-prologue.s036"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s037.w02",
+          "gloss": "always / as usual"
+        },
+        {
+          "id": "bookworm-01-prologue.s037.w03",
+          "gloss": "listening",
+          "inflection": "Te-stem (音便) of 聞く"
+        },
+        {
+          "id": "bookworm-01-prologue.s037.w04",
+          "gloss": "be doing (contracted ている)",
+          "inflection": "Plain non-past of contracted てる"
+        },
+        {
+          "id": "bookworm-01-prologue.s037.w05",
+          "gloss": "you know / emphasis"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s038",
+      "translation": "Thanks a bunch, deeply moved~\"",
+      "explanation": "感謝感激 is a playful, exaggerated four-character set phrase (often sarcastic/sing-song), reinforced by the trailing 〜.",
+      "citations": [
+        "bookworm-01-prologue.s036"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s038.w01",
+          "gloss": "gratitude / thanks"
+        },
+        {
+          "id": "bookworm-01-prologue.s038.w02",
+          "gloss": "deeply moved / thrilled"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s038.w01",
+            "bookworm-01-prologue.s038.w02"
+          ],
+          "explanation": "感謝感激 is a jocular four-kanji expression meaning \"deeply grateful and moved.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s039",
+      "translation": "\"You aren't grateful at all, are you?\"",
+      "explanation": "Shuu calls out her glib reply in s038. 全く〜てねぇだろ contracts 全く〜ていないだろう; ねぇ is rough casual speech.",
+      "citations": [
+        "bookworm-01-prologue.s038"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s039.w02",
+          "gloss": "not at all (with negative)"
+        },
+        {
+          "id": "bookworm-01-prologue.s039.w03",
+          "gloss": "gratitude / thanks"
+        },
+        {
+          "id": "bookworm-01-prologue.s039.w04",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s039.w05",
+          "gloss": "ongoing state (with ねぇ)",
+          "reading": "て",
+          "inflection": "Te-form linker before contracted ねぇ (= ていない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s039.w06",
+          "gloss": "not (rough/colloquial)",
+          "reading": "ねぇ",
+          "inflection": "Colloquial contraction of ない"
+        },
+        {
+          "id": "bookworm-01-prologue.s039.w07",
+          "gloss": "right? / probably",
+          "inflection": "Conjectural stem of だ (before う, contracted)"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s040",
+      "translation": "\"I told you, I am.",
+      "explanation": "してるって repeats the omitted 感謝してる from s039 with insistent colloquial って (\"I said I am!\").",
+      "citations": [
+        "bookworm-01-prologue.s039"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s040.w02",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s040.w03",
+          "gloss": "be doing (contracted ている)",
+          "inflection": "Plain non-past of contracted てる"
+        },
+        {
+          "id": "bookworm-01-prologue.s040.w04",
+          "gloss": "I am! (insistent quoting)"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s041",
+      "translation": "Being able to run errands while reading is all thanks to you, Shuu-chan.",
+      "explanation": "本を読みながらお遣いに行けるのは is nominalized by のは as the topic; 修ちゃんのおかげ gives the credit (reading しゅう).",
+      "citations": [
+        "bookworm-01-prologue.s040"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s041.w01",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w02",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w03",
+          "gloss": "reading",
+          "inflection": "Continuative stem of 読む"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w04",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w05",
+          "gloss": "polite prefix"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w06",
+          "gloss": "errand (in お遣い)"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w07",
+          "gloss": "for / on (an errand)"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w08",
+          "gloss": "can go",
+          "inflection": "Potential of 行く"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w09",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w10",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w11",
+          "gloss": "Shuu (given name)",
+          "reading": "しゅう"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w12",
+          "gloss": "affectionate name suffix"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w13",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s041.w14",
+          "gloss": "thanks to"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s042",
+      "translation": "Still, when I die, I'm definitely going to ask God to let me be reborn and read books again.",
+      "explanation": "死んだら is temporal \"when I die.\" んだ at the end expresses firm personal conviction/intention.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s042.w01",
+          "gloss": "but / even so"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w03",
+          "gloss": "I / me"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w05",
+          "gloss": "if/when I die",
+          "inflection": "Te-stem (音便) of 死ぬ (before だら)"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w06",
+          "gloss": "if / when",
+          "inflection": "Conditional だら (in 死んだら)"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w07",
+          "gloss": "definitely / no matter what"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w08",
+          "gloss": "definitely (adverbial)"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w09",
+          "gloss": "God / the gods"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w10",
+          "gloss": "to (God)"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w11",
+          "gloss": "request / favor"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w12",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w13",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w15",
+          "gloss": "again"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w16",
+          "gloss": "be reborn / reincarnate",
+          "inflection": "Te-stem (音便) of 生まれ変わる"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w17",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w18",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w19",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w20",
+          "gloss": "to read",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w21",
+          "gloss": "explanatory nominalizer (contracted の)"
+        },
+        {
+          "id": "bookworm-01-prologue.s042.w22",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s043",
+      "translation": "Sounds good, right?",
+      "explanation": "Urano seeks Shuu's approval for her reincarnation plan in s042.",
+      "citations": [
+        "bookworm-01-prologue.s042"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s043.w01",
+          "gloss": "good / fine",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s043.w02",
+          "gloss": "right? / isn't it?",
+          "inflection": "Polite conjectural でしょう (shortened)"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s044",
+      "translation": "Hehehe.\"",
+      "explanation": "The tokenizer splits うふふん (a smug/playful chuckle) into うふ + ふん.",
+      "citations": [
+        "bookworm-01-prologue.s042"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s044.w02",
+          "gloss": "giggle (part 1 of うふふん)",
+          "reading": "うふ"
+        },
+        {
+          "id": "bookworm-01-prologue.s044.w03",
+          "gloss": "chuckle (part 2 of うふふん)",
+          "reading": "ふん"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s044.w02",
+            "bookworm-01-prologue.s044.w03"
+          ],
+          "explanation": "うふふん is a single playful chuckle split by the tokenizer."
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s045",
+      "translation": "\"As if things work out that conveniently, you idiot.\"",
+      "explanation": "Shuu rejects her wish in s042; 〜いくか here is a rhetorical rejection (\"like hell it'll go that well!\").",
+      "citations": [
+        "bookworm-01-prologue.s042"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s045.w02",
+          "gloss": "so / like that"
+        },
+        {
+          "id": "bookworm-01-prologue.s045.w03",
+          "gloss": "convenient (in 都合良く)"
+        },
+        {
+          "id": "bookworm-01-prologue.s045.w04",
+          "gloss": "well",
+          "inflection": "Adverbial form of 良い"
+        },
+        {
+          "id": "bookworm-01-prologue.s045.w05",
+          "gloss": "to go (well)",
+          "inflection": "Plain non-past of いく"
+        },
+        {
+          "id": "bookworm-01-prologue.s045.w06",
+          "gloss": "as if! (rhetorical)"
+        },
+        {
+          "id": "bookworm-01-prologue.s045.w08",
+          "gloss": "idiot / fool",
+          "reading": "ばか"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s045.w03",
+            "bookworm-01-prologue.s045.w04",
+            "bookworm-01-prologue.s045.w05"
+          ],
+          "explanation": "都合良くいく means \"turn out conveniently / go just as one hopes.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s046",
+      "translation": "Talking like that, Urano arrives back at her house.",
+      "explanation": "そんな話 refers to their banter about reincarnating to read (s042–s045). 帰りつく is a compound verb (\"arrive home\").",
+      "citations": [
+        "bookworm-01-prologue.s042",
+        "bookworm-01-prologue.s045"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s046.w01",
+          "gloss": "such / that kind of"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w02",
+          "gloss": "talk / conversation"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w03",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w04",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w05",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w07",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w08",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w09",
+          "gloss": "home / house"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w10",
+          "gloss": "at (home)"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w11",
+          "gloss": "return (in 帰りつく)",
+          "inflection": "Continuative stem of 帰る"
+        },
+        {
+          "id": "bookworm-01-prologue.s046.w12",
+          "gloss": "arrive at (in 帰りつく)",
+          "inflection": "Plain non-past of つく"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s047",
+      "translation": "Shuu too comes into Urano's house rather than his own home next door.",
+      "explanation": "AではなくB contrasts his own house next door with Urano's house. Note unmarked 修 keeps reading しゅう from s024.",
+      "citations": [
+        "bookworm-01-prologue.s024"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s047.w01",
+          "gloss": "Shuu (given name)",
+          "reading": "しゅう"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w02",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w03",
+          "gloss": "house next door"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w05",
+          "gloss": "one's own home"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w06",
+          "gloss": "not (his own home)"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w07",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w08",
+          "gloss": "not (adverbial)",
+          "inflection": "Adverbial form of ない (before なる/は)"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w10",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w11",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w12",
+          "gloss": "home / house"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w13",
+          "gloss": "into (Urano's house)"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w14",
+          "gloss": "entered",
+          "inflection": "Past/te-stem (音便) of 入る"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w15",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s047.w16",
+          "gloss": "toward the speaker / coming",
+          "inflection": "Plain non-past auxiliary after て"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s048",
+      "translation": "Because they were childhood friends from the same kind of single-mother household as Urano's, they grew up like siblings from way back.",
+      "explanation": "幼馴染で connects to 母子家庭のため (\"because of being single-mother households\"); 兄弟のように modifies 育ってきた.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s048.w01",
+          "gloss": "childhood friend"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w02",
+          "gloss": "being (a childhood friend)"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w03",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w05",
+          "gloss": "home / house"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w06",
+          "gloss": "same as"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w07",
+          "gloss": "same"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w08",
+          "gloss": "mother-and-child"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w09",
+          "gloss": "household / family"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w10",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w11",
+          "gloss": "in order to / for"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w13",
+          "gloss": "long ago / childhood"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w14",
+          "gloss": "since (long ago)"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w15",
+          "gloss": "siblings"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w16",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w17",
+          "gloss": "as if / in order that"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w18",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w19",
+          "gloss": "grew up",
+          "inflection": "Te-stem (音便) of 育つ"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w20",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w21",
+          "gloss": "came / became (up to now)",
+          "inflection": "Continuative stem of くる"
+        },
+        {
+          "id": "bookworm-01-prologue.s048.w22",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s049",
+      "translation": "Even now, Shuu says \"I'm home,\" and Urano's mother replies, \"Welcome home.\"",
+      "explanation": "〜し pairs the two habitual actions that show how family-like their relationship remains.",
+      "citations": [
+        "bookworm-01-prologue.s048"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s049.w01",
+          "gloss": "now"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w02",
+          "gloss": "even (still)"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w03",
+          "gloss": "Shuu (given name)",
+          "reading": "しゅう"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w04",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w06",
+          "gloss": "I'm home"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w08",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w09",
+          "gloss": "to say",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w10",
+          "gloss": "and moreover (listing reasons/facts)"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w12",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w13",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w14",
+          "gloss": "mother"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w15",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w17",
+          "gloss": "welcome home"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w19",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s049.w20",
+          "gloss": "to reply",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s050",
+      "translation": "\"Mom, here's the thing you asked me to pick up.",
+      "explanation": "これ refers to what she bought on the errand mentioned in s041. 頼まれてたの contracts 頼まれていたの (passive \"what I was asked by you\").",
+      "citations": [
+        "bookworm-01-prologue.s041"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s050.w02",
+          "gloss": "Mom / mother"
+        },
+        {
+          "id": "bookworm-01-prologue.s050.w04",
+          "gloss": "this"
+        },
+        {
+          "id": "bookworm-01-prologue.s050.w06",
+          "gloss": "was asked",
+          "inflection": "Irrealis stem of 頼む (before passive れる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s050.w07",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s050.w08",
+          "gloss": "ongoing state (contracted ている)",
+          "inflection": "Te-form/stem of contracted てる"
+        },
+        {
+          "id": "bookworm-01-prologue.s050.w09",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s050.w10",
+          "gloss": "explanatory/soft tone"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s051",
+      "translation": "I'll be in the bookroom, so call me when dinner's ready.\"",
+      "explanation": "〜たら (夕飯になったら) means \"when it becomes dinnertime\"; 呼んで is a casual request (te-form).",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s051.w01",
+          "gloss": "bookroom / stacks"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w02",
+          "gloss": "in (the bookroom)"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w03",
+          "gloss": "to be (animate)",
+          "inflection": "Plain non-past of いる"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w04",
+          "gloss": "because / since"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w05",
+          "gloss": "dinner / supper"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w06",
+          "gloss": "when it becomes (dinnertime)"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w07",
+          "gloss": "became",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w08",
+          "gloss": "when / if",
+          "inflection": "Conditional たら"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w09",
+          "gloss": "call",
+          "inflection": "Te-stem (音便) of 呼ぶ"
+        },
+        {
+          "id": "bookworm-01-prologue.s051.w10",
+          "gloss": "and / te-form linker (after voiced verb)"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s052",
+      "translation": "\"Sure, sure.",
+      "explanation": "Urano's mother acknowledges Urano's request (s050–s051) before turning to Shuu.",
+      "citations": [
+        "bookworm-01-prologue.s050",
+        "bookworm-01-prologue.s051"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s052.w02",
+          "gloss": "yes / alright"
+        },
+        {
+          "id": "bookworm-01-prologue.s052.w04",
+          "gloss": "yes / alright"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s053",
+      "translation": "Shuu-chan, what are you doing for dinner?",
+      "explanation": "どうする is a natural conversational way of asking what someone plans to do about dinner.",
+      "citations": [
+        "bookworm-01-prologue.s048"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s053.w01",
+          "gloss": "Shuu (given name)",
+          "reading": "しゅう"
+        },
+        {
+          "id": "bookworm-01-prologue.s053.w02",
+          "gloss": "affectionate name suffix"
+        },
+        {
+          "id": "bookworm-01-prologue.s053.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s053.w04",
+          "gloss": "dinner / supper"
+        },
+        {
+          "id": "bookworm-01-prologue.s053.w05",
+          "gloss": "how / what about"
+        },
+        {
+          "id": "bookworm-01-prologue.s053.w06",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s054",
+      "translation": "What's your mom's schedule today?\"",
+      "explanation": "Urano's mother calls Shuu's mother お母さん here from Shuu's perspective (\"your mom\"); は？ asks about her omitted predicate (\"what is it?\").",
+      "citations": [
+        "bookworm-01-prologue.s053"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s054.w02",
+          "gloss": "Mom / mother"
+        },
+        {
+          "id": "bookworm-01-prologue.s054.w03",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s054.w04",
+          "gloss": "today"
+        },
+        {
+          "id": "bookworm-01-prologue.s054.w05",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s054.w06",
+          "gloss": "plans / schedule"
+        },
+        {
+          "id": "bookworm-01-prologue.s054.w07",
+          "gloss": "topic / contrast marker"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s055",
+      "translation": "\"She said it's work, so I'll join you for dinner.",
+      "explanation": "Shuu answers s053–s054: 仕事だって言ってた (\"my mom said she has work\"), and 夕飯は一緒で leaves the verb implied (\"dinner together, please\").",
+      "citations": [
+        "bookworm-01-prologue.s053",
+        "bookworm-01-prologue.s054"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s055.w02",
+          "gloss": "work"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w03",
+          "gloss": "she said (colloquial)"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w04",
+          "gloss": "saying / said",
+          "inflection": "Te-stem (音便) of 言う"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w05",
+          "gloss": "ongoing state (contracted ている)",
+          "inflection": "Te-form/stem of contracted てる"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w06",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w07",
+          "gloss": "because / since"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w08",
+          "gloss": "dinner / supper"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w09",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w10",
+          "gloss": "together"
+        },
+        {
+          "id": "bookworm-01-prologue.s055.w11",
+          "gloss": "together (elliptical で)",
+          "inflection": "Te-form of だ leaving the rest implied (\"let's eat together\")"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s056",
+      "translation": "Urano, I'm borrowing a game.\"",
+      "explanation": "Plain non-past 借りるぞ declares an immediate action casually to Urano.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s056.w01",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s056.w03",
+          "gloss": "video game",
+          "reading": "げーむ"
+        },
+        {
+          "id": "bookworm-01-prologue.s056.w04",
+          "gloss": "to borrow",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s056.w05",
+          "gloss": "emphatic sentence-ender (masculine/casual)"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s057",
+      "translation": "\"Yeah, help yourself.\"",
+      "explanation": "Urano replies to Shuu (s056). 勝手にしてて contracts 勝手にしていて (\"go ahead and do as you like\").",
+      "citations": [
+        "bookworm-01-prologue.s056"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s057.w02",
+          "gloss": "yeah / sure"
+        },
+        {
+          "id": "bookworm-01-prologue.s057.w04",
+          "gloss": "on its own / as one pleases"
+        },
+        {
+          "id": "bookworm-01-prologue.s057.w05",
+          "gloss": "as you like (in 勝手にする)"
+        },
+        {
+          "id": "bookworm-01-prologue.s057.w06",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "bookworm-01-prologue.s057.w07",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s057.w08",
+          "gloss": "ongoing state (contracted ている)",
+          "inflection": "Te-form/stem of contracted てる"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s057.w04",
+            "bookworm-01-prologue.s057.w05",
+            "bookworm-01-prologue.s057.w06"
+          ],
+          "explanation": "勝手にする means \"to do as one pleases / help oneself.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s058",
+      "translation": "Briskly heading toward the bookroom of her father who passed away when she was young, Urano only shouted back toward Shuu, then opened the bookroom door and turned on the light.",
+      "explanation": "スタスタと modifies 向かいながら (walking briskly toward her late father's bookroom). Note 点け is transitive 点ける (\"turn on\"), not intransitive 点く as the tokenizer tagged it.",
+      "citations": [
+        "bookworm-01-prologue.s057"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s058.w01",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w03",
+          "gloss": "briskly",
+          "reading": "すたすた"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w04",
+          "gloss": "adverbial と (briskly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w05",
+          "gloss": "young / childhood"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w06",
+          "gloss": "around / time of"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w07",
+          "gloss": "when (she was little)"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w08",
+          "gloss": "passed away",
+          "inflection": "Past/te-stem (音便) of 亡くなる"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w09",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w10",
+          "gloss": "father"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w11",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w12",
+          "gloss": "bookroom / stacks"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w13",
+          "gloss": "toward (the bookroom)"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w14",
+          "gloss": "heading toward",
+          "inflection": "Continuative stem of 向かう"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w15",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w17",
+          "gloss": "Shuu (given name)",
+          "reading": "しゅう"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w18",
+          "gloss": "toward (Shuu)"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w19",
+          "gloss": "facing / toward",
+          "inflection": "Past/te-stem (音便) of 向かう"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w20",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w21",
+          "gloss": "voice"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w22",
+          "gloss": "only / just"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w23",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w24",
+          "gloss": "raise one's voice / shout",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w25",
+          "gloss": "when / whenever"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w27",
+          "gloss": "bookroom / stacks"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w28",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w29",
+          "gloss": "door",
+          "reading": "どあ"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w30",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w31",
+          "gloss": "opened",
+          "inflection": "Continuative stem of 開ける"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w32",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w33",
+          "gloss": "lights / electricity"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w34",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w35",
+          "gloss": "turned on (light)",
+          "inflection": "Continuative stem of transitive 点ける (not intransitive 点く)"
+        },
+        {
+          "id": "bookworm-01-prologue.s058.w36",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s059",
+      "translation": "There is a window in the bookroom for airing the room out, but because she hates having books fade in the sun, blackout curtains are drawn tight.",
+      "explanation": "空気を入れ替えるための窓 means \"a window for exchanging air.\" 本が日に焼けるのを嫌って gives the reason (disliking sun-fading); 閉められている is a passive resulting state.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s059.w01",
+          "gloss": "bookroom / stacks"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w02",
+          "gloss": "in (the bookroom)"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w04",
+          "gloss": "air"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w05",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w06",
+          "gloss": "replace / air out",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w07",
+          "gloss": "in order to / for"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w08",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w09",
+          "gloss": "window"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w10",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w11",
+          "gloss": "there is / exist",
+          "inflection": "Plain non-past of ある"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w12",
+          "gloss": "but / although"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w14",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w15",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w16",
+          "gloss": "sunlight / sun"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w17",
+          "gloss": "by (the sun)"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w18",
+          "gloss": "fade / sun-damage",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w19",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w20",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w21",
+          "gloss": "disliking / wanting to avoid",
+          "inflection": "Te-stem (音便) of 嫌う"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w22",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w24",
+          "gloss": "tightly / neatly"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w25",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w26",
+          "gloss": "blackout / light-blocking"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w27",
+          "gloss": "curtain",
+          "reading": "かーてん"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w28",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w29",
+          "gloss": "be drawn / closed",
+          "inflection": "Continuative stem of 閉める (before passive られる)"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w30",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive られる"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w31",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s059.w32",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s059.w16",
+            "bookworm-01-prologue.s059.w17",
+            "bookworm-01-prologue.s059.w18"
+          ],
+          "explanation": "日に焼ける means \"to be sun-faded / yellowed by sunlight.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s060",
+      "translation": "There are many bookshelves crammed tight with books, and a desk piled high with books that no longer fit on the shelves because Urano keeps adding more.",
+      "explanation": "麗乃が増やし続けているせいで (\"because Urano keeps increasing them\") explains why books won't fit (入らなくなっている); that whole clause modifies 本が積み上げられている机.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s060.w01",
+          "gloss": "many / lots of"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w03",
+          "gloss": "bookshelf"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w04",
+          "gloss": "on (many shelves)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w05",
+          "gloss": "packed tightly"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w06",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w07",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w09",
+          "gloss": "and then / also"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w11",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w12",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w13",
+          "gloss": "increase / keep adding",
+          "inflection": "Continuative stem of 増やす"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w14",
+          "gloss": "keep (doing)",
+          "inflection": "Continuative stem of 続ける"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w15",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w16",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w17",
+          "gloss": "because of (unfavorable cause)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w18",
+          "gloss": "because of (negative result)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w19",
+          "gloss": "bookshelf"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w20",
+          "gloss": "into (the shelves)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w21",
+          "gloss": "fit / go in",
+          "inflection": "Irrealis stem of 入る (before ない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w22",
+          "gloss": "not (adverbial)",
+          "inflection": "Adverbial form of ない (before なる/は)"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w23",
+          "gloss": "became",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w24",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w25",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w26",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w27",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w28",
+          "gloss": "stacked up",
+          "inflection": "Continuative stem of 積み上げる"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w29",
+          "gloss": "passive suffix",
+          "inflection": "Continuative stem of passive られる"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w30",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w31",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w32",
+          "gloss": "desk"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w33",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s060.w34",
+          "gloss": "there is / exist",
+          "inflection": "Plain non-past of ある"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s061",
+      "translation": "Without taking her eyes off her book, Urano sat down in her chair with practiced ease and kept right on reading.",
+      "explanation": "本から目を離さないまま (\"without taking her eyes off the book\") sets the manner; と marks the immediate transition into continuing to read.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s061.w01",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w02",
+          "gloss": "off (the book)"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w03",
+          "gloss": "eyes"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w04",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w05",
+          "gloss": "take away / detach",
+          "inflection": "Irrealis stem of 離す (before ない)"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w06",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w07",
+          "gloss": "still / while remaining"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w09",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w10",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w11",
+          "gloss": "practiced / accustomed",
+          "inflection": "Continuative stem of 慣れる"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w12",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w13",
+          "gloss": "motion / movement"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w14",
+          "gloss": "with (practiced motions)"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w15",
+          "gloss": "chair"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w16",
+          "gloss": "on (the chair)"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w17",
+          "gloss": "to sit down",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w18",
+          "gloss": "when / whenever"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w20",
+          "gloss": "just as she was / without stopping"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w21",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w22",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w23",
+          "gloss": "reading",
+          "inflection": "Continuative stem of 読む"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w24",
+          "gloss": "keep (doing)",
+          "inflection": "Continuative stem of 続ける"
+        },
+        {
+          "id": "bookworm-01-prologue.s061.w25",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s061.w03",
+            "bookworm-01-prologue.s061.w04",
+            "bookworm-01-prologue.s061.w05"
+          ],
+          "explanation": "目を離す means \"to take one's eyes off something.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s062",
+      "translation": "Suddenly, her field of vision lurched.",
+      "explanation": "ぐらりと is a mimetic adverb for a sudden sway or tilt.",
+      "citations": [],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s062.w01",
+          "gloss": "suddenly"
+        },
+        {
+          "id": "bookworm-01-prologue.s062.w02",
+          "gloss": "with a sudden lurch"
+        },
+        {
+          "id": "bookworm-01-prologue.s062.w03",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s062.w04",
+          "gloss": "field of vision"
+        },
+        {
+          "id": "bookworm-01-prologue.s062.w05",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s062.w06",
+          "gloss": "to shake / sway",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s063",
+      "translation": "Thinking, \"Oh, an earthquake,\" Urano went on reading her book without changing a thing.",
+      "explanation": "変わらず (negative continuative ず of 変わる) acts adverbially: \"unchanged / without stopping.\"",
+      "citations": [
+        "bookworm-01-prologue.s062"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s063.w01",
+          "gloss": "ah / oh"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w03",
+          "gloss": "earthquake"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w04",
+          "gloss": "is / copula",
+          "inflection": "Plain non-past of だ"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w06",
+          "gloss": "quoting particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w07",
+          "gloss": "thinking",
+          "inflection": "Continuative stem of 思う"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w08",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w10",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w11",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w12",
+          "gloss": "without changing",
+          "inflection": "Irrealis stem of 変わる (before ず)"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w13",
+          "gloss": "without doing",
+          "inflection": "Continuative negative ず (unchanged)"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w14",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w15",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w16",
+          "gloss": "reading",
+          "inflection": "Te-stem (音便) of 読む"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w17",
+          "gloss": "and / te-form linker (after voiced verb)"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w18",
+          "gloss": "progressive / ongoing state",
+          "inflection": "Continuative stem of ている auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s063.w19",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s064",
+      "translation": "Because it was a bigger tremor than usual, even she found it hard to read her book.",
+      "explanation": "いつもと違って means \"unlike usual\"; で marks cause (\"due to the big shaking\"). さすがに means \"even for someone like her\"; verb stem + にくい means \"hard to do.\"",
+      "citations": [
+        "bookworm-01-prologue.s063"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s064.w01",
+          "gloss": "always / as usual"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w02",
+          "gloss": "from (usual)"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w03",
+          "gloss": "unlike / different",
+          "inflection": "Te-stem (音便) of 違う"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w04",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w05",
+          "gloss": "big / strong"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w06",
+          "gloss": "shaking / tremor"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w07",
+          "gloss": "with (a big shake)"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w09",
+          "gloss": "even for her / as expected"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w10",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w11",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w12",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w13",
+          "gloss": "reading",
+          "inflection": "Continuative stem of 読む"
+        },
+        {
+          "id": "bookworm-01-prologue.s064.w14",
+          "gloss": "hard to (do)",
+          "inflection": "Plain non-past auxiliary adjective"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s064.w13",
+            "bookworm-01-prologue.s064.w14"
+          ],
+          "explanation": "Verb stem + にくい means \"difficult / hard to [verb].\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s065",
+      "translation": "Furrowing her brow with an irritated huff, Urano felt annoyed at the earthquake and looked up—and books came flying across her entire field of vision.",
+      "explanation": "むっと眉根を寄せて (\"frowning irritably\") leads into 視線を上げると (\"when she raised her gaze\"), where と introduces the sudden discovery from the heavy shaking (s064).",
+      "citations": [
+        "bookworm-01-prologue.s064"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s065.w01",
+          "gloss": "irritably / sulkily"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w02",
+          "gloss": "brow / inner eyebrows"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w03",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w04",
+          "gloss": "knit / furrow (brows)",
+          "inflection": "Continuative stem of 寄せる"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w05",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w07",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w08",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w09",
+          "gloss": "earthquake"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w10",
+          "gloss": "toward / at"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w11",
+          "gloss": "irritation (noun)",
+          "inflection": "Continuative stem of 苛立つ used as a noun"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w12",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w13",
+          "gloss": "feeling",
+          "inflection": "Continuative stem of 感じる"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w14",
+          "gloss": "while doing"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w15",
+          "gloss": "gaze / eyes"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w16",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w17",
+          "gloss": "to raise / lift",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w18",
+          "gloss": "when / whenever"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w20",
+          "gloss": "field of vision"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w21",
+          "gloss": "full of / filling"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w22",
+          "gloss": "filling (her vision)"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w23",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w24",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w25",
+          "gloss": "came flying into",
+          "inflection": "Te-stem (音便) of 飛び込む"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w26",
+          "gloss": "and / te-form linker (after voiced verb)"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w27",
+          "gloss": "came / became (up to now)",
+          "inflection": "Continuative stem of くる"
+        },
+        {
+          "id": "bookworm-01-prologue.s065.w28",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s065.w02",
+            "bookworm-01-prologue.s065.w03",
+            "bookworm-01-prologue.s065.w04"
+          ],
+          "explanation": "眉根を寄せる means \"to knit one's brow / frown.\""
+        },
+        {
+          "words": [
+            "bookworm-01-prologue.s065.w15",
+            "bookworm-01-prologue.s065.w16",
+            "bookworm-01-prologue.s065.w17"
+          ],
+          "explanation": "視線を上げる means \"to raise one's eyes / look up.\""
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s066",
+      "translation": "\"Hwah!?\"",
+      "explanation": "A sudden startled yelp as books tumble toward her (s065). The tokenizer splits ひわっ into ひ + わっ (ignore its dictionary guess ひる).",
+      "citations": [
+        "bookworm-01-prologue.s065"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s066.w02",
+          "gloss": "startled yelp (part 1 of ひわっ)",
+          "reading": "ひ"
+        },
+        {
+          "id": "bookworm-01-prologue.s066.w03",
+          "gloss": "intensifier sound (part 2)"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s066.w02",
+            "bookworm-01-prologue.s066.w03"
+          ],
+          "explanation": "ひわっ is a single startled cry split by the tokenizer (not the verb ひる)."
+        }
+      ]
+    },
+    {
+      "id": "bookworm-01-prologue.s067",
+      "translation": "Unable even to dodge the books spilling from the tilted bookshelf and raining down one after another toward her, Urano opened her eyes wide and just stared at the avalanche of books.",
+      "explanation": "Long pre-noun modifier 傾いた〜降り注いでくる qualifies 本; 避けることもできないまま means \"remaining unable even to dodge.\" Echoes her earlier remark about dying buried in books (s027).",
+      "citations": [
+        "bookworm-01-prologue.s027",
+        "bookworm-01-prologue.s065"
+      ],
+      "words": [
+        {
+          "id": "bookworm-01-prologue.s067.w01",
+          "gloss": "tilted / leaned",
+          "inflection": "Past/te-stem (音便) of 傾く"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w02",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w03",
+          "gloss": "bookshelf"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w04",
+          "gloss": "from (the tilted shelf)"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w05",
+          "gloss": "spill out",
+          "inflection": "Continuative stem of 零れる",
+          "kanji": "零 here has authored reading こぼ (spill/overflow)"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w06",
+          "gloss": "start to / burst out",
+          "inflection": "Continuative stem of だす (compound verb)"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w08",
+          "gloss": "oneself"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w09",
+          "gloss": "toward (herself)"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w10",
+          "gloss": "facing / toward",
+          "inflection": "Past/te-stem (音便) of 向かう"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w11",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w12",
+          "gloss": "one after another"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w13",
+          "gloss": "adverbial particle"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w14",
+          "gloss": "pouring down",
+          "inflection": "Te-stem (音便) of 降り注ぐ"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w15",
+          "gloss": "and / te-form linker (after voiced verb)"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w16",
+          "gloss": "toward the speaker / coming",
+          "inflection": "Plain non-past auxiliary after て"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w17",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w18",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w19",
+          "gloss": "to dodge / avoid",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w20",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w21",
+          "gloss": "also / even"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w22",
+          "gloss": "can / be able",
+          "inflection": "Continuative/irrealis stem of できる"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w23",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w24",
+          "gloss": "still / while remaining"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w26",
+          "gloss": "Urano (given name)",
+          "reading": "うらの"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w27",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w28",
+          "gloss": "eyes"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w29",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w30",
+          "gloss": "opened wide (eyes)",
+          "inflection": "Te-stem (音便) of 見開く"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w31",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w32",
+          "gloss": "huge amount"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w33",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w34",
+          "gloss": "book"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w35",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w36",
+          "gloss": "merely / just"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w37",
+          "gloss": "staring at",
+          "inflection": "Continuative stem of 見つめる"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w38",
+          "gloss": "and / linking te-form"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w39",
+          "gloss": "progressive / ongoing state",
+          "inflection": "Continuative stem of ている auxiliary"
+        },
+        {
+          "id": "bookworm-01-prologue.s067.w40",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ],
+      "expressions": [
+        {
+          "words": [
+            "bookworm-01-prologue.s067.w28",
+            "bookworm-01-prologue.s067.w29",
+            "bookworm-01-prologue.s067.w30"
+          ],
+          "explanation": "目を見開く means \"to open one's eyes wide (in shock).\""
+        }
+      ]
+    }
+  ]
+}

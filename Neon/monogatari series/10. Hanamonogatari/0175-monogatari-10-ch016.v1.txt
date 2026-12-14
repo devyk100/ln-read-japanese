@@ -1,0 +1,58 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　学校の体育館という公的な場を待ち合わせに指定する神経は不明だったし、人目を気にするという意味では、部活動が行われる放課後の体育館という選択は、ほとんどありえないようなものだったが──しかしああもきっぱりとその都合を押し付けられてしまうと、そこに突っ込みを入れることはできなかった。
+　まあ教室に乱入して来るような女だ。
+　なんとかするつもりなのだろう──現実的には、一旦体育館に集合して、それから場所を移すつもりなのかもしれない。
+　改めて話すために。
+……「そうだな聞かせてもらおう、お前の話を」「うん、聞かせてあげるとも。
+そして私のほうもきみから話を聞きたいんだ、この左腕にまつわる話をね──」
+　言って彼女は、近付いてきて、その左腕を私の前に突きつけるようにする。
+　ついこないだまで私の左腕だった、その左腕を。
+Batch 1
+monogatari-10-ch016.s001 　突きつける。
+monogatari-10-ch016.s002 　突き放すように。
+monogatari-10-ch016.s003 「……？
+monogatari-10-ch016.s004 　どういうことだ？
+monogatari-10-ch016.s005 　私の左腕の話など、どうして聞きたい──」「そりゃ、もちろん」
+monogatari-10-ch016.s006 　沼地はゆるーい笑みを浮かべて言った。
+monogatari-10-ch016.s007 　どこか偏執的に、言った。
+monogatari-10-ch016.s008 「大事な大事なコレクションには、その来歴がつき物だからに決まっているだろう」０１９
+monogatari-10-ch016.s009 　沼地が教室から帰っていくと、まるで廊下で待ち構えていたかのごとく、クラスのみんなが中に這入ってきた。
+monogatari-10-ch016.s010 　ごとく、というより、本当にそうだったんじゃないかと疑ったが、だとすると、見るからに危険人物と話している私を、遠巻きに廊下から見ているだけというのは、いくらなんでも冷た過ぎないかと思ったが、そういうわけではなく、みんな偶然、今日はたまたま、出遅れて、遅刻ぎりぎりになってしまっただけだという。
+monogatari-10-ch016.s011 　おかしな話で──奇妙な話だ。
+monogatari-10-ch016.s012 　仕組まれたかのような偶然。
+monogatari-10-ch016.s013 　よく聞くトリビアで、ミサが行われる時刻の教会に雷が落ちて大火事になったが、普段パンクチュアルな信者の全員が、その日たまたま、それぞれ別の理由で遅刻をし、ひとりも被害者が出なかった、なんて話があるが──それを連想させる。
+monogatari-10-ch016.s014 　もっとも教会と並べたりすれば罰が当たる。
+monogatari-10-ch016.s015 　だって、もしもこの偶然を演出した者がいるのだとすれば、それは神でも天使でもない、『悪魔様』なのだから。
+monogatari-10-ch016.s016 　それは単に客集めのための看板では、もはやない──少なくとも彼女の左腕は、既に悪魔のそれと化しているし。
+monogatari-10-ch016.s017 　そしてひょっとすると、その左足も……。
+monogatari-10-ch016.s018 「どうしたの、るがー。
+monogatari-10-ch016.s019 なんか暗いよ？」
+monogatari-10-ch016.s020 「日傘……」
+monogatari-10-ch016.s021 　いつも通りのテンションで現れる友人に、まさか今この教室に、かつて鎬を削った相手がいたと、告げることはできなかった。
+monogatari-10-ch016.s022 　ましてその相手が、あれほどに様変わりしてしまっていることなど──もう人間とは言えないほどに、外も中も見るも無残に、様変わりしてしまっていることなど。
+monogatari-10-ch016.s023 「……なんでもないよ。
+monogatari-10-ch016.s024 それより、昨日のオープンキャンパス、楽しかったな。
+monogatari-10-ch016.s025 あの大学ってわけじゃないけど、大学って場所に憧れちゃったぞ。
+monogatari-10-ch016.s026 うん、これから受験、頑張らないとな──」
+monogatari-10-ch016.s027 　私はそんな風に話を逸らして、日傘はその強引な話運びに違和感を覚えなかったわけではないだろうが、友情のスルースキルを発揮してくれた。
+monogatari-10-ch016.s028 　そしてカリキュラムは、私の体感ではあっという間に消化され──放課後。
+monogatari-10-ch016.s029 　体育館に行くと。
+monogatari-10-ch016.s030 　誰もいないがらんどうの、空洞のような体育館でひとり、沼地蝋花は待っていた。
+Batch 2
+monogatari-10-ch016.s031 　故障した足を支えるはずの松葉杖を床に置いて──しかし普通にその足で立って、そして本来その松葉杖を持つはずのギプス包帯の左手で、バスケットボールを軽快なリズムでドリブルしながら。
+monogatari-10-ch016.s032 　彼女は私を待っていた。
+monogatari-10-ch016.s033 　沼地蝋花は神原駿河を待っていた。
+monogatari-10-ch016.s034 「１on１、やる？」
+monogatari-10-ch016.s035 　挨拶もなしに、そんなことを言う沼地。
+monogatari-10-ch016.s036 　なるほど。
+monogatari-10-ch016.s037 　そのために──沼地は放課後の待ち合わせ場所に、他のどこでもない、体育館を指定したのか。
+monogatari-10-ch016.s038 　バスケットゴールのある場所は、この辺りじゃあ学校の体育館くらいしかないからな。
+monogatari-10-ch016.s039 　しかも朝と同じく、人払いを済ませて、準備万端というわけだ。
+monogatari-10-ch016.s040 バレー部もバドミントン部も、もちろんバスケットボール部も、みんな、それぞれにそれぞれの理由で、遅刻しているに違いない。
+monogatari-10-ch016.s041 　ならば、私は答える。
+monogatari-10-ch016.s042 　ここでこう答えない奴は、バスケットボールプレイヤーではない。
+monogatari-10-ch016.s043 「やる」

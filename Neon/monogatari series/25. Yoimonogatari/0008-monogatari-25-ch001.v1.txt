@@ -1,0 +1,22 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-25-ch001.s001 八九寺真宵に会おうと思えば、険しい山を登る覚悟が必要だ。
+monogatari-25-ch001.s002 標高はそんなに大した数字ではないけれど、しかし焼かれる蛇がのたくったようにうねった山道は、一分ごとに登山者の心を折ってくる。
+monogatari-25-ch001.s003 蛇行した獣道──否。
+monogatari-25-ch001.s004 　渦巻く蝸牛の螺旋道と言うべきか。
+monogatari-25-ch001.s005 　案内板も休憩所もないそんな酷い悪路を上り詰めると、いつかはやけに、不似合いなまでに真新しい鳥居が見えてくるはずであり、その向こうにある北白蛇神社こそが、彼女の家である。
+monogatari-25-ch001.s006 もっとも、やっとの思いで辿り着いたその家で、必ずしも八九寺真宵が出迎えてくれるとは限らない。
+monogatari-25-ch001.s007 彼女はお出かけ好きな小学五年生であり、社を留守にしていることも少なくない……、そういうときは根気強く待つしかない。
+monogatari-25-ch001.s008 もちろん、山を下りてあてどなく町中を探し回ってみるというのもひとつの手だが、たぶんそれをしても、へとへとのくたくたになって終わりだろう。
+monogatari-25-ch001.s009 どの道、会えたとしても、十歳の少女を象ったその姿が、目視できるとは限らない──なにせ八九寺真宵は、恐れ多くも畏くも、この神社にいただかれる神様なので。
+monogatari-25-ch001.s010 怪異の迷い牛であり。
+monogatari-25-ch001.s011 少女の幽霊であり。
+monogatari-25-ch001.s012 　新しい神様である。
+monogatari-25-ch001.s013 　つまり、会えなくてもそこにいると信じて、ただただひたすら祈りを捧げるのが賢明であると言える──しかし愚かにも、愚かな僕のように、どうしても会いたい、相見えたいと言うのであれば、すごく、ものすごくシンプルな方法がある。
+monogatari-25-ch001.s014 どの道、なんて言わず。
+monogatari-25-ch001.s015 すべての道に、迷えばいい。
+monogatari-25-ch001.s016 なぜなら彼女は迷子の神様だから。

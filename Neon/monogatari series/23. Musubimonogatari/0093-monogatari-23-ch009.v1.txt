@@ -1,0 +1,50 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　だったら今度、課長に申請すれば？
+　歓迎会ってことにして」「いえいえ、そうじゃなくって……、確かに、もうここで水難事故が多発することはないかもしれませんけれど、でも、なんにしても、最初の一件は、他の四件とは別件なんですよね？
+　四人は、救いを求める『見えない手』に引きずり込まれたとして……、意識不明になった『最初のひとり』は、いったいどうして溺れたんですか？」
+　火憐や神原の話を聞く限り、これまでこの場所で、そんな事故は一件だって起きていなかったというのに、その件に関してだけは、『ただの水難事故』で済ませてしまっていいのだろうか。
+そんな疑問に周防さんは、「そりゃまあ、阿良々木警部補。
+わたし達の仕事は、不思議を風説のうちに処理することだけれどさ」と呆れたように頭をかいて、「ひとつくらいは不思議が残らなきゃ、寂しいでしょ」
+そう言った。
+それも確かに、大人のものの見方だった。
+Batch 1
+monogatari-23-ch009.s001 兆間臨がゴーレムだと言われても、すぐには鵜吞みにできなかった。
+monogatari-23-ch009.s002 その時点で僕は、風説課にどういった人材が集められているのかを知らされていたけれど、しかし、実際に会ってみた小柄な女性の正体がゴーレムだと言われても、お決まりのジョークだとしか思えなかった。
+monogatari-23-ch009.s003 そんな決まりはないにしてもだ。
+monogatari-23-ch009.s004 階級は警部、年齢は二十九歳、そしてその正体はゴーレム。
+monogatari-23-ch009.s005 　笑うべきなのかどうか迷ったけれど、笑わなくて本当によかった。
+monogatari-23-ch009.s006 どちらかと言うと妖精のようにふわふわした雰囲気の人なのだが、それは作り手の趣味なので、触れないで欲しいとのことだった──作り手とは、この場合、彼女の祖父母を指す。
+monogatari-23-ch009.s007 本来の彼女は、小学生の頃に大病を患い、命を落としたらしい──『死にかけた』ではなく、『死に瀕した』でもなく、実際に死んだ。
+monogatari-23-ch009.s008 心肺が停止し、瞳孔が開き、筋肉が硬直し、血流が滞り、脳細胞が萎縮した。
+monogatari-23-ch009.s009 死んだ。
+monogatari-23-ch009.s010 どんな楽観的な検視医が見たところで、完全にお亡くなりになった。
+monogatari-23-ch009.s011 けれど、彼女の魂までが滅びる前に、彼女の祖父母は、その尻尾をがっしとつかんだ──そして、あらかじめ準備してあった泥の中へと混ぜた。
+monogatari-23-ch009.s012 十分に馴染むまでかき混ぜて、泡立てて、泥と意識が分離不可能になったのちに、彼らはそれを、人の形に練り上げた。
+monogatari-23-ch009.s013 孫の形に練り上げた。
+monogatari-23-ch009.s014 　髪の一本一本に至るまで、泥で作った。
+monogatari-23-ch009.s015 　そうして完成したのが、あろうことかあるまいことか、ゴーレム・兆間臨である。
+monogatari-23-ch009.s016 「うん。
+monogatari-23-ch009.s017 ですから、外側は人間なのですけれど、これはフィギュアみたいなものでして──中身はあますところなく、泥がぎっしり詰まっています。
+monogatari-23-ch009.s018 見てくれ通りではない土くれです。
+monogatari-23-ch009.s019 年齢に合わせて、一応、ちょこちょこ作り変えたりはしていたんですけれど、そんな祖父母も、私が中学生の頃に亡くなりました──自分達の分の泥人形は用意していなかったんですね。
+monogatari-23-ch009.s020 それとも私で使い切っちゃったんですかね。
+monogatari-23-ch009.s021 ですので、私の外観は、その当時のままで固定されてしまっているというわけです」
+monogatari-23-ch009.s022 当時は大人びていると評判だったのですけれどねえ──と、兆間臨はどこまでもとぼけたことを言うのだった。
+monogatari-23-ch009.s023 「まあ、これはこれで不死身みたいなものです。
+monogatari-23-ch009.s024 私の魂が、いつまでこの泥人形に固定されているのかは定かではありませんけれど、阿良々木警部補の研修期間中くらいは持つでしょうから、どうかよろしくお願いします。
+monogatari-23-ch009.s025 ベビーフェイスだからってこの先輩をなめないでくださいね。
+monogatari-23-ch009.s026 これでも、見た目に引っ張られることなく、精神年齢はきっちり育っていますので」
+monogatari-23-ch009.s027 初対面で、そんな釘を刺された。
+monogatari-23-ch009.s028 一応、こちらも約六百歳の幼女を知っているので、その点ご心配には及ばないけれど、僕が連想したのは、吸血鬼幼女ではなく人形童女のほうだった──そう、一時期、阿良々木家で居候生活を送っていた斧乃木余接である。
+monogatari-23-ch009.s029 もっとも、彼女の場合は、魂の入っていない人形だった。
+monogatari-23-ch009.s030 泥人形ならぬ死体人形である。
+Batch 2
+monogatari-23-ch009.s031 ゆえに、魂の入った人形というのが、いったいどういう存在なのか、僕にはよくわからなかった──たぶん、わかることがないまま、研修期間を終えることになるのだろう。
+monogatari-23-ch009.s032 理解し合うには、四ヵ月という期間は短過ぎる。
+monogatari-23-ch009.s033 否、一生かけても難しいだろう。
+monogatari-23-ch009.s034 たとえ、不死身同士だったとしても、似たような過去を背負っていても、僕達がそれを共有することは決してできないのだから。
+monogatari-23-ch009.s035 人間と人間がそうであるように。

@@ -1,0 +1,59 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「羽川だ。
+羽川翼だ。
+僕はその場合、羽川に手を伸ばして──助けを求める」「…………」忍はその答にしばし呆れたような顔をして、しかしその後、「かかっ」と笑った。
+　ようやく笑った。
+「その名前を出されたら、確かに納得するしかないか──便利な名前じゃの」
+　それもまたその場しのぎでしかないだろうし、助ける助けないで言えば、誰の力を借りようと、人は一人で勝手に助かるだけで、誰かが誰かを助けることなんてできなくて、僕は四名、いや五名のうち、誰も助けることなんてできないのかもしれないけれどとりあえず、忍には出て行かれずに済
+──むようだった──忍はこれからも。
+僕の影に住むようだった。
+Batch 1
+monogatari-34-ch011.s001 アーサー・Ｃ・クラーク先生は、ご自身の著書、オデッセイ四部作の完結編『３００１年終局への旅』の中で、『インテリ』をこう定義している──『自分の知能以上の教育を受けてしまった人間』。
+monogatari-34-ch011.s002 さながら飢えてでもいるかのように、知識や情報を己が体内に詰め込むことに終始する人生を送る私としては、この定義を読んだとき、自分の名前を呼ばれたような気持ちになったものだ──確かに。
+monogatari-34-ch011.s003 　教育は受ければよいというものではないし、知識はあればいいというものではない。
+monogatari-34-ch011.s004 知っているだけでは、それは、知らないのとまったく同じなのだ。
+monogatari-34-ch011.s005 「いえ、時に知り過ぎているという状態は、何も知らないよりも遥かにマイナスかもしれないわよ、羽川さん──羽川翼さん。
+monogatari-34-ch011.s006 生半可な知識に雁字搦めになって、身動きが取れなくなるなんて、私達はざらじゃない」私からの振りに対し、戦場ヶ原さんはそう言った。
+monogatari-34-ch011.s007 「とは言え、何分現代は情報過多な世の中だものね──一を聞こうとしたら十まで教えられてしまう。
+monogatari-34-ch011.s008 知りたくもない事実を教えられる。
+monogatari-34-ch011.s009 知る権利以上に教える権利が重んじられて、無知や無関心でいることが許されない繫がりが構築されているわ。
+monogatari-34-ch011.s010 私の器量なんてお構いなしに、膨大な情報が流れ込んでくる。
+monogatari-34-ch011.s011 世界からの入れ知恵に耐えられない」溺れそうよ、と戦場ヶ原さん。
+monogatari-34-ch011.s012 かつては策士が策に溺れたものだが、現代では知識人が知識に溺れるものなのだろうか──練るまでもなく、権謀術数のごとく渦巻く知識に。
+monogatari-34-ch011.s013 「そうだね。
+monogatari-34-ch011.s014 でもだからって、情報をまったく遮断するわけにもいかないでしょう、戦場ヶ原さん。
+monogatari-34-ch011.s015 それはもう、溺れないためのビート板を、心に持つしかないんじゃない？」
+monogatari-34-ch011.s016 「ビート板。
+monogatari-34-ch011.s017 確かに溺れたときにつかむのが藁じゃあすこぶる心許ないけれど、どうかしらね、私なんかは、相当歯型だらけのビート板を持つことになりそうだわ」戦場ヶ原さんはちょっとよくわからないことを言った『歯がゆい』とか『歯嚙みする』とか、
+monogatari-34-ch011.s018 ──そういう意味かな？
+monogatari-34-ch011.s019 　あるいはそれでも知識の流入には──知識の奔流には、どこかで『歯止め』をかけるべきだと、戦場ヶ原さんは言いたいのかもしれない。
+monogatari-34-ch011.s020 己から世界を締め出す強さを、彼女は持っているのだから。
+monogatari-34-ch011.s021 それは危うい強さだが、強さであることに疑問の余地はない。
+monogatari-34-ch011.s022 「板と言えば──羽川さん。
+monogatari-34-ch011.s023 そのオデッセイに登場するモノリスも、人類に知性を与えてくれる存在だったっけ？
+monogatari-34-ch011.s024 　知性を与え、進化させてくれる」「うん。
+monogatari-34-ch011.s025 ただ、モノリス自体には善悪はない。
+monogatari-34-ch011.s026 知識も情報も、やっぱりそれ自体には──意味がないように」「結局、問題なのはね、羽川さん。
+monogatari-34-ch011.s027 一度知ってしまった知識を、私達は知らなかったことにはできないということよ。
+monogatari-34-ch011.s028 生物が進化を逆走できないように。
+monogatari-34-ch011.s029 時代より吹き込まれた知識を、私達は自分の中から排斥することができない──そりゃあいつかは破裂しちゃうって」『知らずにいたかった』という願いは、成就しない。
+monogatari-34-ch011.s030 よかれあしかれ。
+Batch 2
+monogatari-34-ch011.s031 ことほどさように──私達は成長を強要される。
+monogatari-34-ch011.s032 「まあ……、いらないと思った知識を、情報を、記憶から綺麗さっぱり後腐れなく削除できたら、そんなに便利なことはないわよね。
+monogatari-34-ch011.s033 だけどそれは、その通り、逆走ではなく、逆流でもなく、前向きな退化であって──後退ではなく衰退なんだよね」「…………」「ん。
+monogatari-34-ch011.s034 んん。
+monogatari-34-ch011.s035 どうしたの、戦場ヶ原さん？
+monogatari-34-ch011.s036 　急に黙りこくっちゃって」「いえ、何でもないわ。
+monogatari-34-ch011.s037 何でもあるはず、ないじゃない。
+monogatari-34-ch011.s038 でも確かに、羽川さん、あなたはいささか、その身に知識を詰め込み過ぎなのかもしれないわね」と、戦場ヶ原さんは言った。
+monogatari-34-ch011.s039 呆れ混じりを隠そうともせず。
+monogatari-34-ch011.s040 「『２００１年宇宙の旅』に続編が三冊もあることなんて、普通の人は知らないわよ。
+monogatari-34-ch011.s041 羽川さん、あなたは何でも知っているのね」その指摘を受けて、私は応える。
+monogatari-34-ch011.s042 いずれにしてもこの辺りが、今のところの私のバランスなのだろうと思いつつ。
+monogatari-34-ch011.s043 「何でもは知らないわよ。
+monogatari-34-ch011.s044 知ってることだけ」

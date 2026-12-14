@@ -1,0 +1,129 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「でも、斧乃木ちゃん。
+訊いていい？
+　臥煙さんってどんな人なの？」
+「いろいろ伝説のある人だね。
+まあ、物腰は柔らかいしフレンドリーな性格だから、そう怯えなくてもいいと思うよ。
+神権引き継ぎの儀式がどういうものになるかを、あの人が独断で決めることになるわけだけれど、なんだかんだ言って子供には優しいから、お前が怖い思いをすることはない──そこが怖いんだけどね」
+まあ怖いって言っても。
+僕のお姉ちゃんほどじゃないけれどね──と、斧乃木ちゃんは表情から、無理矢理作っていた微笑すら消して、そう付け足しました、とさ。
+Batch 1
+monogatari-25-ch040.s001 「影縫余弦や。
+monogatari-25-ch040.s002 よろしゅう」
+monogatari-25-ch040.s003 夜中の北白蛇神社。
+monogatari-25-ch040.s004 不遜にも賽銭箱の上に腰掛けていたのは、パンツルックの綺麗なおねーさんでした──聞いていたよりも断然若い、と思っていたら、別人でした。
+monogatari-25-ch040.s005 臥煙さんじゃありません。
+monogatari-25-ch040.s006 　フレンドリーな性格の人じゃありません。
+monogatari-25-ch040.s007 　伊豆湖さんはいずこ？
+monogatari-25-ch040.s008 影縫さん？
+monogatari-25-ch040.s009 　影縫余弦さん？
+monogatari-25-ch040.s010 影縫余弦さんって、確か、斧乃木ちゃんを式神として使う陰陽師……、でしたっけ？
+monogatari-25-ch040.s011 　なんか、見るからにめっちゃ怖い人なんですけれど──責めるつもりはありませんでしたが、話が違うと、私がここまで一緒に山登りをしてきた斧乃木ちゃんのほうを振り返ると、斧乃木ちゃんも斧乃木ちゃんで、『ご主人様』の、出し抜けな登場に、びっくりしているようでした。
+monogatari-25-ch040.s012 さすがにモチーフとして、あれだけつぶさに観察を続けていれば、その表情（無表情）が読めるようにはなってきます。
+monogatari-25-ch040.s013 「お姉ちゃん──どうしてここに」「臥煙先輩に急用が入っての。
+monogatari-25-ch040.s014 急遽のピンチヒッターちゅう奴や。
+monogatari-25-ch040.s015 浮き世の義理には逆らえへんからのう。
+monogatari-25-ch040.s016 前にもあったやろ？
+monogatari-25-ch040.s017 　こんなこと」
+monogatari-25-ch040.s018 斧乃木ちゃん──自身の式神からの問いにそう答えて、ひらりと音もなく、影縫さんは賽銭箱の上から降りました。
+monogatari-25-ch040.s019 　いえ、降りたとは言えません。
+monogatari-25-ch040.s020 　飛び移ったのです、賽銭箱から、石灯籠の上に。
+monogatari-25-ch040.s021 　助走もなく何メートルもの距離を飛んだことにまず衝撃を受けますし、石灯籠の上なんて、およそバランスの取れそうもない場所に、ふらつくこともなく着地したことにも驚きを禁じ得ません。
+monogatari-25-ch040.s022 そこは着地点ではなく頂点ですよ。
+monogatari-25-ch040.s023 これが噂に聞いていた、『地面を歩けない呪い』ですか──ぜんぜん不自由してなさそうなんですけれど。
+monogatari-25-ch040.s024 「おどれが千石撫子かいな、こら」「…………」
+monogatari-25-ch040.s025 　こらって言われましたけれど、二言目に。
+monogatari-25-ch040.s026 すげー睨んでます。
+monogatari-25-ch040.s027 私を。
+monogatari-25-ch040.s028 それとも元から目つきが悪いんでしょうか？
+monogatari-25-ch040.s029 　私、この人に何かしましたっけ……、気付かないうちに、結構無神経なことをして、人の気持ちを逆撫子している私ですけれど、さすがに初対面の相手を不愉快にさせるようなことは……。
+monogatari-25-ch040.s030 いつもは部屋でジャージで過ごしている、ひきこもりの私ですが、本日は人と、しかも儀式で会うということですから、きちんと正装してきたつもりなんです……。
+Batch 2
+monogatari-25-ch040.s031 スクール水着じゃないですよ？
+monogatari-25-ch040.s032 言っておきますけれど。
+monogatari-25-ch040.s033 「余接が世話になっとうらしいのう。
+monogatari-25-ch040.s034 いっぺん会って、ちゃんと挨拶せなあかん思うとったんや。
+monogatari-25-ch040.s035 ぼけが。
+monogatari-25-ch040.s036 こないだはデストピア・ヴィルトゥオーゾ・スーサイドマスターを捕獲するだけでいっぱいいっぱいやったから、その時間が取れんかったけども」「は、はあ」
+monogatari-25-ch040.s037 合間にぼけがって言いませんでした？
+monogatari-25-ch040.s038 「ほれ。
+monogatari-25-ch040.s039 近う寄れや」
+monogatari-25-ch040.s040 お姫さまみたいに、私を差し招く影縫さん。
+monogatari-25-ch040.s041 「ビビんなや。
+monogatari-25-ch040.s042 傷つくやろがい」「…………」
+monogatari-25-ch040.s043 　そうですね。
+monogatari-25-ch040.s044 　見た目や雰囲気だけで恐れをなすのも、礼を失した話ですね。
+monogatari-25-ch040.s045 格好ではなく、こういう私の態度が、逆撫子なのかもしれません。
+monogatari-25-ch040.s046 何より、ビビっていると思われるのも心外です──どう伝わっているのか知りませんが、私はもう、昔の千石撫子ではないのです。
+monogatari-25-ch040.s047 前髪で視線を隠し、自分のことを『撫子』なんて一人称で呼んでいた頃の私ではないのです──勇気を出して、影縫さんへと踏み出しました。
+monogatari-25-ch040.s048 殴られました。
+monogatari-25-ch040.s049 石灯籠の上から、高低差を利用した上で、頭を殴られました──え？
+monogatari-25-ch040.s050 痛みよりも、きょとんとしてしまいました……、この人、脈略もなく、人を殴りましたよ？
+monogatari-25-ch040.s051 女の子の顔（に、近い部分。
+monogatari-25-ch040.s052 脳天？）
+monogatari-25-ch040.s053 を？
+monogatari-25-ch040.s054 挨拶みたいにどつきましたよ？
+monogatari-25-ch040.s055 　これが挨拶？
+monogatari-25-ch040.s056 噓でしょ。
+monogatari-25-ch040.s057 出会い頭に自分が殴打されたという事実を受け入れられず、思わず斧乃木ちゃんのほうを二度見した私ですが、「僕に助けを求めないで。
+monogatari-25-ch040.s058 お前は友達だけど、お姉ちゃんはご主人様なんだ。
+monogatari-25-ch040.s059 味方できない。
+monogatari-25-ch040.s060 ひとりで切り抜けて」
+Batch 3
+monogatari-25-ch040.s061 と、無表情で応えられました。
+monogatari-25-ch040.s062 マジですか。
+monogatari-25-ch040.s063 この神社で救われた第一号だという紅孔雀ちゃん風に言うなら、マジですかますか。
+monogatari-25-ch040.s064 あの頼れる斧乃木ちゃんが、ここに来てまさか敵に回るだなんて、少年漫画のクライマックス的展開です！
+monogatari-25-ch040.s065 わくわくします！
+monogatari-25-ch040.s066 　噓、しません！
+monogatari-25-ch040.s067 まあ、斧乃木ちゃんにとっても、この事態は予想外のもののようですけれど……、私はその場で一回転するようにステップを踏んで、再び、影縫さんに向き合いました。
+monogatari-25-ch040.s068 石灯籠の上にかがむ影縫さんは、再び拳を構えかけて──逆側の手で、その拳を押さえました。
+monogatari-25-ch040.s069 「すまんすまん、つい殴ってもうた。
+monogatari-25-ch040.s070 手が届いたから」「手が届いたから？
+monogatari-25-ch040.s071 　手が届いたから殴ったんですか？」
+monogatari-25-ch040.s072 「うん。
+monogatari-25-ch040.s073 なんかむかついてな」
+monogatari-25-ch040.s074 ……『なんかむかついてな』が、人を殴る理由として成立していいんですか？
+monogatari-25-ch040.s075 　それって、青少年の心の闇なのでは……、大人ですよね、あなた？
+monogatari-25-ch040.s076 「そうそう。
+monogatari-25-ch040.s077 忍野くんや貝木くんは子供には甘いからのう。
+monogatari-25-ch040.s078 会うたら、うちが殴ったらな思うとったんや。
+monogatari-25-ch040.s079 きっと千石撫子は、誰かに殴られたがっとるはずやから」
+monogatari-25-ch040.s080 殴られたがっていません。
+monogatari-25-ch040.s081 こじつけないでください、理由を。
+monogatari-25-ch040.s082 『そうそう』って。
+monogatari-25-ch040.s083 勘弁してくださいよ、何から何まで私と嚙み合わない人が来てしまいました──忍野さんはともかく、貝木さんに、そこまでの子供に甘いイメージはありませんでしたけれど（子供を詐欺に引っ掛けて、食い物にしていたそうです。
+monogatari-25-ch040.s084 そういう意味では、私だって間接的な被害者です）、この人に比べたら、そりゃ誰だって優しいでしょう。
+monogatari-25-ch040.s085 来るんじゃなかったという気持ちが私の中で支配的になっていきますけれども、しかし、そんな私の中にいるあの神撫子に、決着をつけてあげるためにも、たとえ形式的な建前であっても、引き継ぎはおこなわないといけません。
+monogatari-25-ch040.s086 ところでその当人（当神？）
+monogatari-25-ch040.s087 はいずこに？
+monogatari-25-ch040.s088 「八九寺ちゃんなら、先に始めてもうとるで。
+monogatari-25-ch040.s089 社の裏で、滝に打たれとるわ」
+monogatari-25-ch040.s090 滝行ですか。
+Batch 4
+monogatari-25-ch040.s091 滝なんてありましたっけ、この神社？
+monogatari-25-ch040.s092 「ギャグで作ったらしいねんけど、折角やから有効活用させてもろうとるわ。
+monogatari-25-ch040.s093 引き継がれる側として、八九寺ちゃんには、身を清めてもらわなあかんからな──次代の神ちゅうことは、受け身であり、受動態やから、八九寺ちゃんのほうはそれでええねん。
+monogatari-25-ch040.s094 そんで、攻め身である能動態の千石ちゃんのほうやけど」
+monogatari-25-ch040.s095 どないしよっかなー、と、灯籠の上で、影縫さんは腕を組みます──今考えないでくださいよ。
+monogatari-25-ch040.s096 そんなその場の思いつきみたいな感じで、私がおこなう真剣な儀式の内容を決めないでいただきたいのですが……。
+monogatari-25-ch040.s097 攻め身って。
+monogatari-25-ch040.s098 受け身の対義語、攻め身じゃないでしょ。
+monogatari-25-ch040.s099 神権の授受、ですか。
+monogatari-25-ch040.s100 それこそ前に、スクール水着で（清浄という言葉を、神原さんが取り違えました）、ここで儀式をおこなったときは、あんまり成功したとは言えませんでしたけれど……、ケースは違えど、今回はそのリベンジということになるのでしょうか。
+monogatari-25-ch040.s101 「北白蛇神社……、白蛇、やからの。
+monogatari-25-ch040.s102 それで八九寺か──ふん。
+monogatari-25-ch040.s103 じゃあ、こないしましょか」
+monogatari-25-ch040.s104 そう言って再び、影縫さんはその場から跳び立ちました──また賽銭箱の上に戻るのかと思えば、今度はそこまでの大ジャンプではなく、ほんの一歩分の小ジャンプでした。
+monogatari-25-ch040.s105 つまり影縫さんは。
+monogatari-25-ch040.s106 私の頭上に着地しました。
+monogatari-25-ch040.s107 さっきどついたのは、着地点の強度を確認していたのかと思わされるくらい、寸分の狂いもない一〇・〇〇の、私の脳天への着地でした。
+monogatari-25-ch040.s108 でも、軽い？
+monogatari-25-ch040.s109 　乗ってないみたい？
+monogatari-25-ch040.s110 帽子をかぶってるより実感ないです。
+monogatari-25-ch040.s111 中国拳法の体術ですか？
+monogatari-25-ch040.s112 「今から夜明けまでにこの山で、八十九匹の白蛇を集めて、それを新任の神様に譲り渡しい──それがおどれから迷子の嬢ちゃんへの、譲位の証や」

@@ -1,0 +1,36 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+目的をまったく果たしていない」「そこがポイントなんだよ、阿良々木くん」「ん？」
+「だから──自分の利益や目的を放棄すること。
+個人的判断を持ち込まないこと。
+言い換えれば、捨て身であること、無私であること。
+それがポイントだって、忍ちゃんは教えてくれたんだよ」
+……「ポイントって、交渉の？
+　隠し事の？」
+「愛情の」
+Batch 1
+monogatari-15-ch045.s001 ００１
+monogatari-15-ch045.s002 　斧乃木余接の中に道、道以外という区別はあるのだろうか？
+monogatari-15-ch045.s003  僕はいつも、そんなことを疑問に思う──重力も浮力も揚力も、彼女にとっては己を縛るものではない。
+monogatari-15-ch045.s004 人間という、彼女の周りにわらわらといるイキモノが、左右の足を交互に動かすとか、概ねそういう風な移動手段を取っているから、斧乃木余接はそれに倣っているだけという風に、僕には思えてならない。
+monogatari-15-ch045.s005 　今はたまたま、人類の主たる移動手段として徒歩が採用されているから、深い考えも深い意味もなく彼女はそれを真似ているだけであって、もしも這っての移動が人類のトレンドとなれば、特に何も思うことなく、斧乃木余接は這って移動するようになるだろう。
+monogatari-15-ch045.s006 　彼女にとって合理的であることなど意味はない──合理的であるよりも、合現実的であることのほうが、よっぽど強い意味を持つのだ。
+monogatari-15-ch045.s007 　合現実的であることこそが、式神・斧乃木余接にとっての合目的的な生き様なのだ──もっとも怪異であり、命を持たない彼女にとっては生き様なんてものはまるでなく、むしろ決して達せられない目的を執拗に追っているという視点で見れば、それは彼女にとって、生き様ではなく意味もない、ただの忌み様というべきだろう。
+monogatari-15-ch045.s008 「僕にとってもっとも安全な移動手段は、歩くことでも空を飛ぶこともでもなく──地に潜ることかもしれない」
+monogatari-15-ch045.s009 　いつだったか。
+monogatari-15-ch045.s010 　あの子の『例外のほうが多い規則』による高高度移動──それを跳躍と呼ぼうが飛翔と呼ぼうが、それは観察する者の好み次第と言ったところだが──に付き合ったとき、付き合わされたとき、彼女はそんな風に説明した。
+monogatari-15-ch045.s011 　抑揚もなく。
+monogatari-15-ch045.s012 　あるいは脈絡もなく。
+monogatari-15-ch045.s013 　失敗した物真似みたいな棒読みで、そんな風に僕に説明した。
+monogatari-15-ch045.s014 「もぐらのように地面の中を掘り進むことが──僕にとってもっとも安全な移動手段なのかもしれない。
+monogatari-15-ch045.s015 そう思う」
+monogatari-15-ch045.s016 　それがもしも、近道と地下道をかけたよくある地口落ちでないのだとすれば、何を言わんとしているのか、僕には見当もつかなかった。
+monogatari-15-ch045.s017 　安全。
+monogatari-15-ch045.s018 　確かに地中は安全かもしれない。
+monogatari-15-ch045.s019 　特に彼女のように、戦うことを必然とされた者にしてみれば、必須とも言える安全さが、そこにはあるかもしれない。
+monogatari-15-ch045.s020 　そこには──地の底には。
+monogatari-15-ch045.s021 　地上にはない安全があるのかもしれない。
+monogatari-15-ch045.s022 　なにせ四方八方、たとえでなく上面上方まで完全に密封された環境ならば、奇襲を受ける心配がないのだから──物体が一番スピードを出せるのは、当然遮蔽物なき空中移動だろうけれど、

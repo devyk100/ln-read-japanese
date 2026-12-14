@@ -1,0 +1,61 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+もう彼女は、痛くない。
+もう彼女は、泣かなくていい──「暦お兄ちゃん。
+助けてくれて、ありがとう」
+やめてくれ。
+千石。
+お願いだから、ありがとうなんて、そんな聞くに堪えない言葉……言わないでくれ。
+僕に、お前からそんなことを言ってもらう資格はない。
+僕は、あろうことか──お前を呪った人間までも、助けようとしていたのだから。
+Batch 1
+monogatari-02-s2-ch007.s001 後日談というか、今回のオチ。
+monogatari-02-s2-ch007.s002 翌日、いつものように二人の妹、火憐と月火に叩き起こされ、僕はそのまま、学校へ行く準備をする。
+monogatari-02-s2-ch007.s003 六月十三日、火曜日、平日。
+monogatari-02-s2-ch007.s004 右腕と左脚は、どうやら、日常生活が可能なくらいには、回復しているようだった。
+monogatari-02-s2-ch007.s005 あれから、情けなくも神原と千石に、両側から抱えられるような格好で、僕は例の学習塾跡に向かって、忍にいくらか血を吸ってもらい、回復力を底上げしたのだった。
+monogatari-02-s2-ch007.s006 いくら放任主義と言っても、片手片脚がひしゃげた状態で家に帰ることはできなかった。
+monogatari-02-s2-ch007.s007 忍は相変わらず、そんな僕に対して、何も言わなかった。
+monogatari-02-s2-ch007.s008 呆れているのかもしれないし、何も思っていないのかもしれない。
+monogatari-02-s2-ch007.s009 しかしいずれにせよ、予定外に僕の血を多く飲めることは、忍にとっては損なことではないはずだから、機嫌はむしろよかったくらいだろう。
+monogatari-02-s2-ch007.s010 一応は筋ということで、ことのなりゆきを、簡単に忍野に報告しておいたが、忍野もまた、多くは語らなかった。
+monogatari-02-s2-ch007.s011 やはり、呆れているのかもしれないし──何も思っていないのかもしれなかった。
+monogatari-02-s2-ch007.s012 その後、学習塾跡の一室で、みんなで夜を明かした。
+monogatari-02-s2-ch007.s013 千石は親に、友達の家でお泊り会だと噓をついていたので、彼女はどこかで夜を明かさねばならなかったのだ。
+monogatari-02-s2-ch007.s014 他に適当な場所がなかったので、そのまま学習塾跡で眠ったというわけだ。
+monogatari-02-s2-ch007.s015 最初は修学旅行の夜みたいなノリになったが、やはり全員疲れていたのだろう、すぐに、眠ってしまった。
+monogatari-02-s2-ch007.s016 冬が来れば春が来て。
+monogatari-02-s2-ch007.s017 夜が来れば朝が来る。
+monogatari-02-s2-ch007.s018 　神原と二人で千石を家まで送って、再会を約束し、別れた。
+monogatari-02-s2-ch007.s019 しばらく、戦場ヶ原の誕生日パーティーの計画を練ってから、神原とも、交差点で別れる。
+monogatari-02-s2-ch007.s020 そしてやっと家に帰り、ベッドでの二度寝を目論んだところを、妹達に叩き起こされたというわけだ。
+monogatari-02-s2-ch007.s021 なんとなく、僕は月火に、「千石って、憶えてる？」と訊いた。
+monogatari-02-s2-ch007.s022 憶えてるとの返事だった。
+monogatari-02-s2-ch007.s023 せんちゃんのことでしょう。
+monogatari-02-s2-ch007.s024 言われて、思い出した──そうだった、僕が千石に暦お兄ちゃんと呼ばれていたように、僕は千石のことを、せんちゃんと呼んでいたのだった。
+monogatari-02-s2-ch007.s025 とはいえ、やはり──
+monogatari-02-s2-ch007.s026 今更、そんな風には、呼べないけれど。
+monogatari-02-s2-ch007.s027 制服に着替えながら、僕は考える。
+monogatari-02-s2-ch007.s028 蛇切縄が二匹いた理由。
+monogatari-02-s2-ch007.s029 　二匹の蛇が──千石に巻き憑いていた理由。
+monogatari-02-s2-ch007.s030 彼女のことを逆恨みしていたのは、友達だった女の子だ──意中の男の子が、千石に告白し、挙句に振られてしまったことを、恨みに思っていた。
+Batch 2
+monogatari-02-s2-ch007.s031 だから、学校で流行していたオカルトの、中でもとびっきりの呪いを行使した。
+monogatari-02-s2-ch007.s032 腹いせみたいなもので、それが発動するとは、まさか思ってもいなかっただろうが──
+monogatari-02-s2-ch007.s033 しかし、その事件だけを見ても、もう一人──千石のことを恨んでいるだろう人物は、想定できそうだった。
+monogatari-02-s2-ch007.s034 そう、千石に袖にされたという、その男の子だ。
+monogatari-02-s2-ch007.s035 友達だった女の子同様、僕にとっては名前も知らない人間だが──彼が千石を逆恨みしていたとしても、不思議ではあるまい。
+monogatari-02-s2-ch007.s036 むしろ、心理的には、順当と言える。
+monogatari-02-s2-ch007.s037 単純な──色恋沙汰。
+monogatari-02-s2-ch007.s038 惚れた腫れたの話である。
+monogatari-02-s2-ch007.s039 学校ではやっているお呪いが、何も女の子の専売特許とは限らない。
+monogatari-02-s2-ch007.s040 馬鹿正直に、わざわざ対象の本人に、呪いを掛けたことを教えないことだって、あるだろう。
+monogatari-02-s2-ch007.s041 あるいは、本気で呪いをかけることだって──ある。
+monogatari-02-s2-ch007.s042 人を呪わば穴二つ。
+monogatari-02-s2-ch007.s043 なんて、そんなの、全部、勝手な推測だ。
+monogatari-02-s2-ch007.s044 確たる証拠は何もないし、たとえそうだったとしても、あの蛇切縄が、女の子と男の子、どちらに帰ったのか、返った呪いが一体どうなったのかまでは、どうしたって僕にはわからないことである。
+monogatari-02-s2-ch007.s045 千石も知らなくていいことだ。
+monogatari-02-s2-ch007.s046 　それはどう考えても、蛇足だろう。

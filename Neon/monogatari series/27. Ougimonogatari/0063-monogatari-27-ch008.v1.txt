@@ -1,0 +1,48 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ほんのいっときでも、いい夢を見たのだと、それだけで幸せになるべきなの。
+儚い夢を見たのだと」「……ん？
+　え？
+　もしかして」
+もしかして、もしかすると、もしかすることに、もしもし？
+「ひたぎ、僕の勘違いだったら返す刀で即座に正してほしいんだけれども、お前ひょっとして……、あの日あのとき、僕のほっぺの内側を、ホッチキスで綴じたことを謝っているのか？」
+「他に何があると言うの？」
+果たして戦場ヶ原ひたぎは、あるいは一年八ヵ月前のゴールデンウイーク明けよりも平坦に、澄ました顔でそう頷いたのだった。
+Batch 1
+monogatari-27-ch008.s001 「契りに限らず、男女関係というのも、双方合意よね──いえ、そうじゃないと認識している者が多いから、みんな、困っているのかしら。
+monogatari-27-ch008.s002 「者って。
+monogatari-27-ch008.s003 ツボったわ、これ。
+monogatari-27-ch008.s004 「『一般のかた』くらい面白い。
+monogatari-27-ch008.s005 「被害の者、加害の者。
+monogatari-27-ch008.s006 「下々の者。
+monogatari-27-ch008.s007 「ものものしいわね。
+monogatari-27-ch008.s008 「でも、男女関係は、面白いとか、楽しいだけじゃ済まないわよね──双方合意と言ったけれど、付き合うときは合意が必要なのに、別れるときは、片方の意見だけで成立するというのも、興味深いところだわ。
+monogatari-27-ch008.s009 「契りが一方的に破棄できるという現実。
+monogatari-27-ch008.s010 「この辺が、恋人関係と、家族関係との違いなのかしら──いったん婚姻関係を結んでしまうと、ついついしまうとって言っちゃったけれど、離婚するっていうのは、そんなたやすいことじゃないらしいものね。
+monogatari-27-ch008.s011 「片方が離婚したいと思ったからと言って、もう片方がそれを拒絶すれば、結構揉めると言うか──財産分与とか、親権とかのことも含めてだけれど、紛糾すれば、最終的には、司法の場に判断を委ねることになる。
+monogatari-27-ch008.s012 「法にのっとった裁きが下される。
+monogatari-27-ch008.s013 「罪を犯したわけでもないのに──悪人でもないのに、法の下に引きずり出される。
+monogatari-27-ch008.s014 カップルだとなかなかありえないでしょう、別れるかどうかを、第三者に調停していただくなんて。
+monogatari-27-ch008.s015 「協議離婚なんて、紛糾離婚よ。
+monogatari-27-ch008.s016 「将棋みたいに、どちらかが投了する。
+monogatari-27-ch008.s017 「終了する。
+monogatari-27-ch008.s018 「『ありません、あなたとの将来が』かしら？
+monogatari-27-ch008.s019 「審判はいない──時間切れはあるかも？
+monogatari-27-ch008.s020 「『経験者』として、私も、婚姻関係の破綻については、もっといろいろ言及したいところでもあるのだけれど、またの機会にしましょうか──夫婦の絆は、それでもまだ切断することができるけれど、縦軸、親子となると、これが本当に難しいというテーマも、できれば掘り下げてみたかったわ。
+monogatari-27-ch008.s021 「警察官一家の阿良々木家も、そうよね。
+monogatari-27-ch008.s022 「かつての阿良々木暦が、親でもなければ子でもないと、いくら息巻いたところで、結局のところ、親ではあるし、子である事実は変えられなかった。
+monogatari-27-ch008.s023 「母の日を平日にすることは許されなかった。
+monogatari-27-ch008.s024 「例のファイヤーシスターズと、兄でもあるし、妹でもあったように。
+monogatari-27-ch008.s025 「そこに合意は必要ない。
+monogatari-27-ch008.s026 「本人の意志は関係ない。
+monogatari-27-ch008.s027 「逆らえないし抗えない。
+monogatari-27-ch008.s028 「抵抗できない。
+monogatari-27-ch008.s029 「婚姻相手は選べても、親兄弟は選べない。
+monogatari-27-ch008.s030 「なんて言うと、究極的には『産んでくれなんて頼んでいない』という、幼稚な喧嘩文句に辿り着いてしまいかねないかしら──でも、私、これ、言ったことあるのよね。
+Batch 2
+monogatari-27-ch008.s031 「うん。
+monogatari-27-ch008.s032 「それだって、私は謝らないんだけれど。
+monogatari-27-ch008.s033 「謝らないことを、後ろめたくは思っているかしら──今となっては、もう謝罪できないことを、謝ってもいい」

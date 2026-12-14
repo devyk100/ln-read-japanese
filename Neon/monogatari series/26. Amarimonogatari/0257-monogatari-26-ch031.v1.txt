@@ -1,0 +1,52 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「飛ぶように軽くても、不思議じゃないのかもしれない……、ところで、羽衣伝説って、どういう話なんだっけ？
+「森の中の湖で水浴びをしていた天女を見つけた男が、木の枝にかけられていた羽衣を盗んで、返して欲しければ結婚しろと彼女に迫ったんだっけ？
+「すごいね、犯罪の要素しかない。
+「天女と、窃視症で窃盗犯で脅迫者の彼の間に、赤ちゃんは儲けられたのかしら。
+オチは知らないけれど、『一家はいつまでも幸せに暮らしましたとさ』でないことを、心から祈るわ。
+「とにかく、私は親がつけてくれた名前の通りに育ったってわけ……、ぺらぺらで、布みたいに軽く、布みたいに薄い人生。
+「この辺で一回総括すると。
+「私は部屋の隅の檻の中で、ずっと、育つことなく、赤ちゃん人形として、生存し続けたってわけ──約二十年に亘って」
+Batch 1
+monogatari-26-ch031.s001 「私は赤ちゃんのまま成人した。
+monogatari-26-ch031.s002 「正直、よく死ななかったものだと思うわよ。
+monogatari-26-ch031.s003 阿良々木くんのこれまでの人生よりも長い、赤ちゃん歴──だなんて、自分でも信じられない。
+monogatari-26-ch031.s004 「あれは全部夢だったんじゃないかなって思う……、本当の私は、幸せな家庭で、ぬくぬく育ったんじゃないかって、思いたい。
+monogatari-26-ch031.s005 「ちなみに、成人したとは言ったけれど、スイスの成人年齢は日本とは違うし、かつ、たぶん私は出生届を出されていなかったはずなので、人として認められていなかったんじゃないかしら。
+monogatari-26-ch031.s006 「少なくともご近所さんには、私の存在は知られていなかったみたい……、聞こえてきた子供の泣き声を通報しなければ犯罪になるって国もあるらしいけれど、先述の通り、私は泣かない虐待児だったからね。
+monogatari-26-ch031.s007 「パパとママ、強い絆で結ばれたふたりの協力態勢があってこそ、できた虐待なんでしょうね。
+monogatari-26-ch031.s008 「ただ、教育方針に関しては、ふたりの意見は食い違ったみたい──それが結果的に、私を救うことになった。
+monogatari-26-ch031.s009 「結果的にでしかなく、その過程で、私はぶっすり背中を刺されることになったんだけれど……。
+monogatari-26-ch031.s010 「パパは私を天才児にしたかったみたい。
+monogatari-26-ch031.s011 「ママは私に馬鹿な子でいてほしかった。
+monogatari-26-ch031.s012 「要するに、パパは私の見た目が可愛ければ、中身は賢いほうがいいと思っていたけれど、ママは中身まで赤ちゃんのほうがいいって思っていたの……、実際はそんなシンプルに割り切れるものではなく、両方に、どちらの気持ちもあったんでしょうけれど、基本姿勢として、ママは私に赤ちゃん言葉で喋りかけ続けたし、パパは私に、ちゃんとしたスイスの四ヵ国語で、勉強を教えようとした。
+monogatari-26-ch031.s013 「お医者さんだから、学歴信仰があったのかしら？
+monogatari-26-ch031.s014 　それとも、天才の赤ちゃんってキャラに萌えるパパだったのかしら……、『育てないこと』を徹底していた中の例外として、『教育』だけはおこなっていた。
+monogatari-26-ch031.s015 ママの目を盗んでね。
+monogatari-26-ch031.s016 「その『教育』が、今の私の職に繫がっているわけだけれど、それ以前に、与えられた数少ないもののひとつである語学力は、私を救った。
+monogatari-26-ch031.s017 パパはそんなつもりじゃなかったんでしょうけれど、親の思う通りに、子は育たない。
+monogatari-26-ch031.s018 「いくら栄養不足の頭でも、二十年間、ただただぼーっとしていたわけじゃないのよ。
+monogatari-26-ch031.s019 いくら檻の中にいるのが当たり前だと思っていても、語学学習のための例文をひたすら読み続けていれば、檻の外のこともわかってくるし。
+monogatari-26-ch031.s020 「両親の会話を聞いているだけでも、ヒントはある……、言葉がわかれば会話ができる、会話ができれば話し合いができる、話し合いができれば、説得ができる。
+monogatari-26-ch031.s021 「私はパパに狙いを定めたわ。
+monogatari-26-ch031.s022 「思えば最低の娘よね、両親の絆に、亀裂を作ろうとしたんだから……、でも、ふたりの協力態勢が虐待の秘匿を成功させているのなら、その強固なパートナーシップを崩すしかなかったわ。
+monogatari-26-ch031.s023 「虐待を止められるとは思わなかった。
+monogatari-26-ch031.s024 「でも、虐待を終わらせることはできると思った──十五歳くらいの赤ちゃんになったときかな、もうちょっとあとだったかな。
+monogatari-26-ch031.s025 私はパパにおねだりしたの。
+monogatari-26-ch031.s026 「『私を殺して』って。
+monogatari-26-ch031.s027 「……本気のつもりはなかった、良心に訴えるつもりだった。
+monogatari-26-ch031.s028 「と、言いたいところなんだけど、まあ、たぶん本気だったんだろうな。
+monogatari-26-ch031.s029 あわよくば、パパに殺してもらおうって気持ちはあったに違いないわ。
+monogatari-26-ch031.s030 そっちのほうが強かったくらいに。
+Batch 2
+monogatari-26-ch031.s031 「『私を愛しているなら殺して』。
+monogatari-26-ch031.s032 「『その果物ナイフで私を刺して』。
+monogatari-26-ch031.s033 「『生きていたくない、死にたい』。
+monogatari-26-ch031.s034 「ママがいないタイミングを見計らって、パパにそう訴え続けた……、説得工作は簡単じゃなかったし、時間がかかったし、成功したとさえ言えない。
+monogatari-26-ch031.s035 「でも、言い始めておよそ五年後。
+monogatari-26-ch031.s036 「パパはようやく私の背中を刺してくれたわ。
+monogatari-26-ch031.s037 「愛は本物だった」

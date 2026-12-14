@@ -1,0 +1,45 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-16-ch001.s001 ００１
+monogatari-16-ch001.s002 　忍野扇は忍野扇だ。
+monogatari-16-ch001.s003 まったくのところ、あの転校生に関して言えば、それで話はおしまいである。
+monogatari-16-ch001.s004 彼女の名前を述べてしまえば、語るべきことが最早他にない。
+monogatari-16-ch001.s005 もちろん、そんなことを言い出したら誰だって誰かであり、誰か以外ではありえない──究極的にはそれ以外に言うべきことがない。
+monogatari-16-ch001.s006 羽川翼は羽川翼だし、戦場ヶ原ひたぎは戦場ヶ原ひたぎである──つまりは阿良々木暦が阿良々木暦であるように。
+monogatari-16-ch001.s007 ただ、それにしたって彼女、忍野扇はあまりにも忍野扇なのだった。
+monogatari-16-ch001.s008 他の何でもないくらい、忍野扇でしかない。
+monogatari-16-ch001.s009 『嫌なものは嫌』であり、『駄目なことは駄目』であるように、忍野扇は忍野扇であり、そこから先の議論には完全にと言ってよいほどに発展性がない。
+monogatari-16-ch001.s010 そういうものとしてはっきりと定義されていて、決まりきっていて、定められていて、まるっきり揺るがないという意味では、彼女は非常に数学的である──そう、忍野扇的である次くらいには。
+monogatari-16-ch001.s011 　ところで数学と言えば、『数学史上もっとも美しい式』をご存じだろうか？
+monogatari-16-ch001.s012  いや、まさか知らないとは言わせない、聞けば誰でも思い出す。
+monogatari-16-ch001.s013 個人的には数学史上どころか、それは人類史上ｅもっとも美しい式だと思いたいくらいだが──『＋１＝０』。
+monogatari-16-ch001.s014 いわゆるオイラーの等式である。
+monogatari-16-ch001.s015 自然対数の底ｅと、円周率πと虚数ｉと、１と０が、一つの式に贅肉なく、あるべくしてあるように収まるこの公式は、もしもこの世に神様がいるとすれば、その最有力の証拠物件としてあげられる一品だろう。
+monogatari-16-ch001.s016 　面白いのは──もとい、美しいのは、この公式が『決まっていた』という点だ。
+monogatari-16-ch001.s017 テストに出る要点があるとするなら、そこだ。
+monogatari-16-ch001.s018 つまりオイラーの公式は人類にとって、発想の産物ではなく発掘の産物であり、仮に世界に人類が存在しなくとも、自然対数の底を、円周率を、虚数を、１を、０を、考えるおつむがひとつたりともなかったとしても、それでも自然対数の底の円周率×虚数乗に１を足せば、０になっていたということだ。
+monogatari-16-ch001.s019 　美しくはあるが──そう考えると、怖くもある。
+monogatari-16-ch001.s020 　なんとなく現代社会の風潮は、世界というものは実に曖昧模糊で、取り立てて有為転変で、簡単至極にひっくり返って、昨日までの常識は今日の非常識で、朝方のルールが夕方のルール違反で、確かな価値なんてひとつもなく、あてどもよるべも何もなく、だからこそ僕達は白紙の未来にだけは希望が持てる──というような感じだけれど、実際問題、未来なんてものは、つまり未知なんてものは、本当はとっくに、最初から決まっていて、僕達はそれを知らないだけなんじゃないだろうか？
+monogatari-16-ch001.s021  未知は単なる無知なのでは？
+monogatari-16-ch001.s022 　円周率を知らない人間がたまたま計算したところで、円周を直径で割ればπになる。
+monogatari-16-ch001.s023 アインシュタインがその才覚を遺憾なく発揮しなかったところで、相対性理論自体はずっと、そこにあった。
+monogatari-16-ch001.s024 たとえベートーヴェンを知らなくとも、その譜面通りに演奏したなら、交響曲第五番八短調の音は出るだろう──なに、感動が違う？
+monogatari-16-ch001.s025  ならば、感動するのと同じように演奏すればいい。
+monogatari-16-ch001.s026 天才代表、ヴィンセント・ゴッホ本人ではなくとも、彼と同じ筆致、同じ筆圧で、同じ絵の具を使用し、同じ環境において、同じ視点から、同じ花を素材に描けば、信じがたいことにどんなど素人でも『ひまわり』に至るように。
+monogatari-16-ch001.s027 猿にタイプライターを叩かせ続ければ、いつかはシェイクスピアが書き上がるというではないか。
+monogatari-16-ch001.s028 　答は変わったりしない──決まりは変わったりしない。
+monogatari-16-ch001.s029 　人々が『変わった』と思ったり、『新しくなった』と感じたりするものは、あらかじめ決まっていた別のプログラムが実行された事実の、微笑ましい錯覚に過ぎないのだ。
+monogatari-16-ch001.s030 　そういう意味では、世界には、そして未来にも、曖昧な遊びなんて、模糊な余白なんて、微塵もない。
+Batch 2
+monogatari-16-ch001.s031 あるのはただ『こうすればこうなる』という厳然たる決まりごとだけだ。
+monogatari-16-ch001.s032 『駄目なものは駄目』『悪いことは悪い』というように──決まっていることは決まっていることでしかなく、意志の入り込む余地がなく、心を配置する隙間がない。
+monogatari-16-ch001.s033 ゆえに発想は発掘でしかなく、発明は発見でしかない。
+monogatari-16-ch001.s034 いやその発見すら、実は再発見でしかないのかもしれない──僕が必死に答を追い求め、頭を悩ませ続けている無理難題にも、既に模範解答のようなものが最初から用意されていて、僕の試行錯誤なんて、そこに辿り着くまでの『寄り道』にしか過ぎないのかもしれない──見る者が見たら。
+monogatari-16-ch001.s035 　見る者。
+monogatari-16-ch001.s036 　あるいはそれは、化物なのかもしれないが。
+monogatari-16-ch001.s037 　とは言え忍野扇──あの転校生ならば、オイラーの公式の美しさについてさえ、ひょっとすると苦言を呈することだろう。
+monogatari-16-ch001.s038 　こんな風に。

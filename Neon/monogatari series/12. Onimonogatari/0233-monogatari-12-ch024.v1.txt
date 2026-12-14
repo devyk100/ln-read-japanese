@@ -1,0 +1,105 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　その人に話を聞けば。
+　現状が解決するとは言わないまでも、一歩前に進む──ことになるのだろうか。
+「誰が知ってるんだ。
+あの『くらやみ』の正体を。
+斧乃木ちゃんが言うところのか細い線っていうのは──誰のところに繋がっているんだ」「臥煙伊豆湖」
+　と。
+　斧乃木ちゃんは、その名を口にしたのだった。
+「彼女は何でも──知っている」
+Batch 1
+monogatari-12-ch024.s001 ０２４
+monogatari-12-ch024.s002 　臥煙。
+monogatari-12-ch024.s003 　と言う、その名についての記憶を探る前に、『それ』は現れた──すぐそこにいた。
+monogatari-12-ch024.s004 　すぐそこにあった。
+monogatari-12-ch024.s005 　その──『くらやみ』は、そこにあった。
+monogatari-12-ch024.s006 　廃墟の教室、僕達が避難場所としていた一室の、ど真ん中に。
+monogatari-12-ch024.s007 　そこには確かさっきまで、僕が八九寺のために机を繋いで作った、ベッドがあったはずだった──確かにあったはずだった。
+monogatari-12-ch024.s008 　だけど消えていた。
+monogatari-12-ch024.s009 　消えてなくなって──そこにはただ、闇があった。
+monogatari-12-ch024.s010 　黒くて深くて、距離感のつかめない──そこにありながらもどこにあるのかもわからない、見えているけれど見えていない、その。
+monogatari-12-ch024.s011 『くらやみ』が。
+monogatari-12-ch024.s012 「────っ！」
+monogatari-12-ch024.s013 「…………っ！」
+monogatari-12-ch024.s014 「～～～～っ！」
+monogatari-12-ch024.s015 「ぐっ……」
+monogatari-12-ch024.s016 　八九寺真宵が、忍野忍が、斧乃木余接が。
+monogatari-12-ch024.s017 　そして僕が──戦慄する。
+monogatari-12-ch024.s018 　何の前触れもなく、いきなり、あまりにも脈絡なく登場した『それ』に、言葉を失う──なんとなく、油断していた。
+monogatari-12-ch024.s019 　本当になんとなくだが。
+monogatari-12-ch024.s020 　この学習塾跡は安全だと、不思議なことに思い込んでいた──いや、どれほど思い込みの激しい男なんだ、僕は。
+monogatari-12-ch024.s021 「ぐ、ううう──」「逃げますよ、みなさんっ！」
+monogatari-12-ch024.s022 　明らかに混乱してしまった僕よりも、そして四百年ぶりに、直に『それ』を見た忍よりも、一番その『くらやみ』に近い位置に立っていた斧乃木ちゃんよりも──
+monogatari-12-ch024.s023 　誰よりも速かったのは、八九寺だった。
+monogatari-12-ch024.s024 　彼女の判断が一番スピーディだった。
+monogatari-12-ch024.s025 「お──おうっ！」
+monogatari-12-ch024.s026 　逃げる？
+monogatari-12-ch024.s027 　しかしどうやって？
+monogatari-12-ch024.s028 　さっきのように斧乃木ちゃんに『例外のほうが多い規則』離脱版を発動させてもらうか──それはいいアイディアだ。
+monogatari-12-ch024.s029 　だが先述の通り、『くらやみ』に一番近い位置にいるのが、その斧乃木ちゃんなのだ──その立ち位置には近付けない。
+monogatari-12-ch024.s030 僕達が斧乃木ちゃんに近付くことで、『くらやみ』が斧乃木ちゃんを呑み込むかもしれない──僕達も諸共に。
+Batch 2
+monogatari-12-ch024.s031 　斧乃木ちゃんのほうからこちらに逃げてきてもらわなければならないが、しかし彼女は、突然の事態をまだ理解できていないらしい。
+monogatari-12-ch024.s032 　いや、理解しようとしているのだろう。
+monogatari-12-ch024.s033 　理解しようとしているから──動けない。
+monogatari-12-ch024.s034 　だが、今のところ逃走の手段を持っているのは彼女だけなのだ──忍は現在吸血鬼としての能力を大半失っていて、かつてのように、南極まで逃げることなんてできない。
+monogatari-12-ch024.s035 　僕も今はかなりの通常モードで。
+monogatari-12-ch024.s036 　八九寺は言うに及ばない──この状況で、何をどうすればいい？
+monogatari-12-ch024.s037 　どうすれば逃げられる？
+monogatari-12-ch024.s038 　敵なのかどうなのかもわからない、少なくとも意志があるとは思えない、この『現象』から、一体どうすれば──逃げられるというのだろう。
+monogatari-12-ch024.s039 　違うのか？
+monogatari-12-ch024.s040 　ここは逃げることではなく、戦うことを考えるべきなのか？
+monogatari-12-ch024.s041 　だが、戦うための足掛かりさえないのだ。
+monogatari-12-ch024.s042 　確かにこの『くらやみ』は、僕の愛車を呑み込んだ、つまりは憎むべき対象なのかもしれないけれど、しかしこいつに対して、どういう態度を持っていいのかわからない。
+monogatari-12-ch024.s043 　敵かどうかわからないものに。
+monogatari-12-ch024.s044 　敵意を持つのは──難しいのだ。
+monogatari-12-ch024.s045 「ぐ──」
+monogatari-12-ch024.s046 　そのまま、睨み合いのような状態が続く。
+monogatari-12-ch024.s047 　誰も動けないその状況が、とても長く続く──実際はほんの数秒だったのかもしれないけれど、しかし感覚的には長く続く。
+monogatari-12-ch024.s048 　この場からの脱出方法を有しているのは、斧乃木ちゃんだけなのだが──その斧乃木ちゃんが呆け続けている以上、誰も動けない。
+monogatari-12-ch024.s049 　否。
+monogatari-12-ch024.s050 　誰も動けないというのは間違いだった──それを『誰』の内に含めていいのかどうかはわからないけれど、動ける奴がいた。
+monogatari-12-ch024.s051 『くらやみ』そのものだ。
+monogatari-12-ch024.s052 　そう──動いたのだ、それが──ただし、斧乃木ちゃんの方向にじゃない。
+monogatari-12-ch024.s053 ほんの数十センチ前に出れば、それで斧乃木ちゃんを呑み込めたはずなのに、『それ』は『そう』しなかった。
+monogatari-12-ch024.s054 　そうではなく──立ち位置から言えば、一番遠くにいた、八九寺に向かって、動いたのだ。
+monogatari-12-ch024.s055 　ゆっくりと──気が付いたら動いていた。
+monogatari-12-ch024.s056 「！
+monogatari-12-ch024.s057 　八九寺──」
+monogatari-12-ch024.s058 　僕は声を上げ、その『くらやみ』よりも先に八九寺のところに向かおうとする──が、それはあくまでも意志だけで、実際には動いていいものかどうかわからない。
+monogatari-12-ch024.s059 　何がどう『くらやみ』を刺激するのかわからないのだ──斧乃木ちゃんが言ったように、『それ』は僕の動きに反応して、スピードを上げるかもしれない。
+monogatari-12-ch024.s060 　スピードを上げるだけならまだしも、例の瞬間移動じみた動きで、一気に八九寺を、あるいはここにいる全員を、呑み込んでしまうかも──
+Batch 3
+monogatari-12-ch024.s061 　だから僕はこう言うしかなかった。
+monogatari-12-ch024.s062 「──こっちに来い！」
+monogatari-12-ch024.s063 　どの道、『くらやみ』が八九寺に向かっているという現状だけは確かなのだ──その結果何が起ころうとも、八九寺だけは、彼女だけは何らかの対処をしなければならない。
+monogatari-12-ch024.s064 だったらせめて、僕のほうへと来てほしい。
+monogatari-12-ch024.s065 　忍は僕と影で繋がっているので、その手を取る必要はない──八九寺と合流することができたら、そのまま斧乃木ちゃんに抱き付いて、発動させてもらえばいい──「例外のほうが多い規則』離脱版を発動させてもらえば。
+monogatari-12-ch024.s066 　うまく窓から出られないようなら、天井を突き破ってくれてもいい──どこにでもいいから、とにかく超スピードで距離を取れば、助かるはずだ。
+monogatari-12-ch024.s067 　少なくとも一時的には。
+monogatari-12-ch024.s068 「は──はいっ！」
+monogatari-12-ch024.s069 　この場合は八九寺の、逆境への弱さがいい方向に働いたのだろう……普段あれだけ僕に対して反抗的な少女が、その言葉には、無抵抗に、それも即座に従ったのだった。
+monogatari-12-ch024.s070 　僕が八九寺に跳びかかることはあっても、八九寺が僕に跳びかかることなんて珍しい。
+monogatari-12-ch024.s071 それも、思い出してみれば、今日だけで二度目だというのだから、より珍しい。
+monogatari-12-ch024.s072 　生きていれば、こんなこともあるもんだ──だからこそこんなところで死ぬわけにはいかない──と思いながら、僕は八九寺を抱きとめた。
+monogatari-12-ch024.s073 『くらやみ』の動きは止まらない──八九寺のいたところを通り過ぎて、その先にあった机をいくつか、更に呑み込んだ。
+monogatari-12-ch024.s074 　本当にブラックホールのようだ。
+monogatari-12-ch024.s075 　しかし僕のイメージするブラックホールは、吸引力を持つはずなのだが──少なくとも吸い込まれることはないらしい。
+monogatari-12-ch024.s076 　呑み込まれることはあっても、吸い込まれることはないのだ──ならば逃げおおせられる。
+monogatari-12-ch024.s077 たとえその後先回りされることになっても、速度さえあれば、逃げることができるのだ。
+monogatari-12-ch024.s078 　僕は八九寺を抱いて（一瞬）、
+monogatari-12-ch024.s079 　斧乃木ちゃんのほうに飛び（一瞬）、
+monogatari-12-ch024.s080 　その身体に抱き付いて（一瞬）、「斧乃木ちゃん！」
+monogatari-12-ch024.s081 　と、叫ぶ（一瞬）。
+monogatari-12-ch024.s082 「今だっ！」
+monogatari-12-ch024.s083 「え？
+monogatari-12-ch024.s084 　ちょ、大胆過ぎるよ鬼のお兄ちゃん。
+monogatari-12-ch024.s085 やめてよもう、変なところ触らないで。
+monogatari-12-ch024.s086 こんなときに何考えてんの」「何考えてんのはお前だあ！」
+monogatari-12-ch024.s087 　全力で怒鳴り、頭突きをした。
+monogatari-12-ch024.s088 　両手で八九寺をつかんでいるため、手を出せなかったのだ──忍は既に、僕の影の中に沈んでいた。
+monogatari-12-ch024.s089 さすが僕と感情が繋がっているだけのことはある──あとで『お前様、儂を見捨てたな』と詰られるんじゃないかとひそかに心配していたので、この以心伝心にはマジで安心した。

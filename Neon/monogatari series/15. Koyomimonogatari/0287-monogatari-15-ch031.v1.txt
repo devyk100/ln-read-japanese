@@ -1,0 +1,90 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　笑って誤魔化した感もある。
+「さっきの話とも繋がるけれど、その木の存在に気付いていた人も、道場生の中にはいたんじゃないのかな。
+でも、『今まで誰も気付かなかった』っていう話の流れになっちゃったから、雰囲気的に言い出せなかったとか。
+ありそうじゃない？」
+「空気を読むって奴か……確かにありそうだな」「ただ、現象としてはそういうことでも、解釈としてはそうはいかないよね。
+それが不思議な現象として、不思議な木として受け止められるのは、当然でしょう」「と、言うか……、そういう偶然の積み重ねが、後世怪異譚として語り継がれていくのかもな。
+どんな話がどういう風にはやるかなんて、予想もつかないけれど……」
+　理屈で説明がつく範囲のことではある。
+Batch 1
+monogatari-15-ch031.s001 　しかし、理屈はあくまで理屈だ。
+monogatari-15-ch031.s002 　理屈以上にはなりえない。
+monogatari-15-ch031.s003 「確認するけど、阿良々木くん。
+monogatari-15-ch031.s004 今はその道場で、パンデミック的なパニックが起こっている状態なんだよね？」
+monogatari-15-ch031.s005 ……「パニックと言えば大袈裟だけれど、まあ、ちょっとした集団感染ではあるよな」「で、それを終息させればいいと」
+monogatari-15-ch031.s006 …… 「ん？
+monogatari-15-ch031.s007 　まあ、そうだ。
+monogatari-15-ch031.s008 だけどパンデミックって、歯止めが利くもんじゃないだろ？
+monogatari-15-ch031.s009 だから困っているわけであって」「いや、あるよ。
+monogatari-15-ch031.s010 パンデミックを止める方法は」「えっ」
+monogatari-15-ch031.s011 ──「止める方法というか、止まる方法なんだけれど」
+monogatari-15-ch031.s012 　今回は仕方ないか、と。
+monogatari-15-ch031.s013 ──
+monogatari-15-ch031.s014 　羽川はまるで本意ではないようなことを言ったその意図は、その後に続けられた彼女の『知恵』を聞くと、なるほどと頷けるものだった。
+monogatari-15-ch031.s015 ──
+monogatari-15-ch031.s016 　さすがの僕も今回は、お前はなんでも知ってるなとは言えなかった。
+monogatari-15-ch031.s017 ００６
+monogatari-15-ch031.s018 　後日談というか、今回のオチ。
+monogatari-15-ch031.s019 　いや、僕が羽川にいつもの台詞を振らなかったというのがもう十分に意外な落ちだけれど、とにかくその後の話だ。
+monogatari-15-ch031.s020 結論から言って、火憐が守ろうとしたその老木が、切り倒されるということはなかった。
+monogatari-15-ch031.s021 ──
+monogatari-15-ch031.s022 　もちろん、殴り倒されたとかけり倒されたとか、そういう話ではない今をもって健在である。
+monogatari-15-ch031.s023 今後、永久にその存在が保証されるということにはならないけれど──とりあえず、急場は凌げたということである。
+monogatari-15-ch031.s024 　何をしたのかと言えば、
+monogatari-15-ch031.s025 ──「パンデミックやパニックが、どうすれば止まるかって言うと行き着くところまで行き着けば止まるんだよ」
+monogatari-15-ch031.s026 　ということである。
+monogatari-15-ch031.s027 　ゴールすれば、止まる。
+monogatari-15-ch031.s028 　要は、どんなウイルスでも、それ以上広がりようのないところまで広がってしまえば、もう感染先がなくなるのだから、そこから先は、自然、終息に向かうということだ。
+monogatari-15-ch031.s029 ──
+monogatari-15-ch031.s030 　食物連鎖のピラミッドは、そうやって保たれるというわけだとは言え当然のことながら、本当に行くところまで行き着かせるわけにはいかない。
+Batch 2
+monogatari-15-ch031.s031 今回のパンデミックの『行き着くところ』は、その老木を処分するという終息の仕方なのだから。
+monogatari-15-ch031.s032 「行き着くゴールを、だからズラす──今って、その木をみんな『不気味だ』って思っている段階なんだよね？
+monogatari-15-ch031.s033  あるいはもう一段上の『怖い』とか──それくらいの認識でしょう？
+monogatari-15-ch031.s034  『不気
+monogatari-15-ch031.s035 ──味』、『恐怖』それを更にもう一段上にもって行けばいい。
+monogatari-15-ch031.s036 そこを行き着くゴールにするの」
+monogatari-15-ch031.s037 ……「もう一段上って」「畏敬かな？」
+monogatari-15-ch031.s038 　畏敬。
+monogatari-15-ch031.s039 ──
+monogatari-15-ch031.s040 　畏れ敬れる存在に。
+monogatari-15-ch031.s041 　翌日、火憐は道場生のみんなにこう伝えた。
+monogatari-15-ch031.s042 ──
+monogatari-15-ch031.s043 　あの老木は神聖なる道場を建てたときに使用されたのと同じ木で道場の守り神として、裏庭に植えられたものらしい、と。
+monogatari-15-ch031.s044 ──
+monogatari-15-ch031.s045 　だからそんな怪奇現象が起こったのだと。
+monogatari-15-ch031.s046 　そう説明した。
+monogatari-15-ch031.s047 　そういう解釈を説明した。
+monogatari-15-ch031.s048 「今までずっと、何十年もの間、気配を消して道場生達を見守ってきた武道の神が、とうとう力尽き、お姿を現された。
+monogatari-15-ch031.s049 それを切り倒すだなんてとんでもない──」
+monogatari-15-ch031.s050 　という羽川の作り話を、ほぼそのまま採用した形である──もちろん火憐というのは兄以外には嘘がつける性格ではまったくないので、これはまず先に、僕が火憐を騙している。
+monogatari-15-ch031.s051 　火憐はそもそも、怪異やらを信じるタイプではないけれど、しかし先々月、奇妙な体験をしたところだし、また『気配を消して見守る武道の神』という精神性のある設定は、武道家である彼女にとっては、比較的受け入れやすいものだったらしい。
+monogatari-15-ch031.s052 　周りの道場生達にしてみれば──雰囲気に呑まれていただけの者も含めて──己の意見や感情を否定されることなく、その延長線上にある『ことの真相』が明らかにされたわけだから、それはパニックの終着駅となり、言い換えれば、それ以上はなく。
+monogatari-15-ch031.s053 　また──
+monogatari-15-ch031.s054 　真相がそれでは、木を傷つけようとは思えまい。
+monogatari-15-ch031.s055 　むろん、これは道場主である火憐の師匠までを騙せる虚言ではない。
+monogatari-15-ch031.s056 調べようもないことだけれど、しかし普通に考えて、道場を作った木材と、あの老木が同じもののはずがないのだから。
+monogatari-15-ch031.s057 「ただまあ、お師匠さんもあえてそんなことを言わないでしょう──空気を読んでくれるでしょう。
+monogatari-15-ch031.s058 約束通り火憐ちゃんは、他のみんなを説得したわけだしね」
+monogatari-15-ch031.s059 　その通りになったらしい。
+monogatari-15-ch031.s060 　まあ、道場をまとめる立場としては、折角落ち着いたパニックを、もう一度再発させる愚は冒さないだろうという羽川の読みが、当たった形だ──そんなわけで。
+Batch 3
+monogatari-15-ch031.s061 　とりあえず当面、かの老木は命を繋いだ──火憐は、己の『見つけた』木を、責任をもって守り抜いたのだ。
+monogatari-15-ch031.s062 「嘘をつくっていうのは、何であれ気分が悪いけれどね……」
+monogatari-15-ch031.s063 　知恵を借りておきながら、そんな風に言う羽川を励ます資格なんて僕にあるはずもなかったけれど、しかし僕としては、こんな気休めを言わざるを得なかった。
+monogatari-15-ch031.s064 「でも嘘とは限らないぞ」「んん？」
+monogatari-15-ch031.s065 「ひょっとしたら、あの木は本当に怪異だったのかもしれないじゃないか。
+monogatari-15-ch031.s066 守り神かどうかはわからないけれど……ずっと気配を消していた、人に認識されなかった、怪異だったのかも。
+monogatari-15-ch031.s067 そもそも、道場を作ったのと同じ木だというのも、まるっきり可能性がないってわけでもない。
+monogatari-15-ch031.s068 確率的にはありえる話だ」「あは。
+monogatari-15-ch031.s069 なに言ってるの、そんなの、低過ぎる確率でしょ」「低い確率だからって、起こらないとは限らないぜ。
+monogatari-15-ch031.s070 それに──」
+monogatari-15-ch031.s071 　いや。
+monogatari-15-ch031.s072 　この先はいくら気休めにしたって、ちょっと言い過ぎだったかもしれないが。
+monogatari-15-ch031.s073 ──「僕達がそんな解釈を加えたことで、あの木は本当に怪異になったかもしれないだろう？
+monogatari-15-ch031.s074 鍛錬する者を見守る、そういう怪異に」

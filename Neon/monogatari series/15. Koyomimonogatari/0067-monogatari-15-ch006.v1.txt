@@ -1,0 +1,35 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　木も祠になるのなら、木石も悪くはないのだろうが。
+……「ん？
+　あれ、この石」
+　と。
+　そこで、僕は気付いた。
+　手触りで気付いたのだが、しかし、それは二年前には気付かなかったことだった。
+そう、この触感、この質感、間違いない。
+「コンクリじゃん」
+Batch 1
+monogatari-15-ch006.s001 ００１
+monogatari-15-ch006.s002 　戦場ヶ原ひたぎと奇縁が生じた五月の初旬、つまりはゴールデンウィークが明けた頃の僕は、まあこれと言って弱音を吐くわけじゃあないが、心身ともに疲れ切っていた。
+monogatari-15-ch006.s003 心身ともに疲れ切っていたというか、心身ともに痛めつけられ切っていたというか──とにかく、散々だった。
+monogatari-15-ch006.s004 　散々屍々と言うべきか──日常というものが信じられなくなるほど、散々だった。
+monogatari-15-ch006.s005 　板子一枚下は地獄──それは船に乗り、海に出る漁師が使うたとえだったはずだが、しかし陸の上でも同じことらしい。
+monogatari-15-ch006.s006 　地面一枚下は地獄。
+monogatari-15-ch006.s007 　普段自分が歩いている地面が、地盤が、どれほど頼りなく、どれほど脆く、壊れやすいものなのか──僕は痛感した。
+monogatari-15-ch006.s008 　痛みと共に感じた。
+monogatari-15-ch006.s009 　当たり前のように学校に向かう道や、当たり前のように学校から帰る道すら、当たり前のようにあっさりと崩落するかもしれないという──危ういバランスの上に建立されていることを思い知った。
+monogatari-15-ch006.s010 　思い知った？
+monogatari-15-ch006.s011 　否。
+monogatari-15-ch006.s012 　僕は何も知らない──異形の羽を持つ少女、羽川翼の言い草じゃあないが、しかし僕が知っていると言えるのは、精々、僕が知っていることだけで、そして僕が知っていることと言えば、僕という男の愚かっぷりくらいだった。
+monogatari-15-ch006.s013 　戦場ヶ原ひたぎ。
+monogatari-15-ch006.s014 　深窓の令嬢と呼ばれたあのクラスメイトならば、しかし、僕がそんな日常の脆さを、身をもって思い知るよりずっと以前から、知っていた。
+monogatari-15-ch006.s015 　その生活から、人生から、嫌でも理解せざるを得なかったと表現できるかもしれない──控えめに伝え聞いている彼女の、古びたタイトロープのような半生は、話半分に聞いても恐るべきものがあった。
+monogatari-15-ch006.s016 「日常と非日常の間に壁がある、みたいな考えかたがそもそも間違っているのよ──もちろん、日常と非日常は区別しなければならないけれど、そうでなければ生きていけないけれど、でも、そことそこは地続きであって──こなたとかなたは、繋がっている」
+monogatari-15-ch006.s017 　彼女は淡々と、平坦で平淡な、何の感情もこもっていないような口調で言うのだった。
+monogatari-15-ch006.s018 「上と下ということもない──日常から非日常に落ちるということもないし、非日常から日常に這い上がるということでもない。
+monogatari-15-ch006.s019 歩いていたら、ふと違う場所に、ふと知らない場所にいる、みたいなもの──」
+monogatari-15-ch006.s020 　道を踏み外す、みたいなものだろうか。
+monogatari-15-ch006.s021 　歩道を歩いていたら、ふと、知らないうちに車道に出てしまっていたとか──まあ、比喩としては納得できそうな話だった。

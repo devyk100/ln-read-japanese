@@ -1,0 +1,65 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+たぶん、順番が違うだけで、同じことをしただろう──駐車場を見回ったのち、空を飛び回って、町を走り回っただろう。
+蝸牛のように。
+いや、モータープールの捜索は、大変だった割に、結局、何の成果も上がらなかったと言っているのではない。
+むしろ成果は上がった。
+だが、だからこそ、その後、僕は同じことをしただろうと思うのだ──飛び回り、駆け回っただろう、違う意味合いで。
+結論から言うと、紅孔雀ちゃんは、モータープールの二階、非常階段のエリアで発見された──正確には、紅孔雀ちゃんの一部が、身の回りの品と共に発見された。
+二階から屋上に至る踊り場に、ランドセルや子供用のブラウス、サスペンダー付属のスカート──下着、靴下、スクールシューズと黄色いチューリップ帽、そして。
+十九本の歯が、無造作に転がっていた。
+Batch 1
+monogatari-25-ch017.s001 まずい。
+monogatari-25-ch017.s002 と、気付いたのは、既に触ってしまったあとだった──もちろん、女児を直接触るよりはマシだろうが、行方不明になっている小学五年生の身の回りの品を、手袋もはめていない手で触ってしまうのは、どう考えてもまずいだろう。
+monogatari-25-ch017.s003 まして、むき出しの歯となると。
+monogatari-25-ch017.s004 「指紋っ……」
+monogatari-25-ch017.s005 　ああ、でも手遅れだ。
+monogatari-25-ch017.s006 しっかり手に取ってしまった。
+monogatari-25-ch017.s007 せめて吐き気はこらえよう、これ以上現場を荒らしてはならない──現場保全に努めろ、警察官の息子だろ。
+monogatari-25-ch017.s008 これまで、どれだけの修羅場をくぐってきた？
+monogatari-25-ch017.s009 吸血鬼と殺し合った、猫と戦った。
+monogatari-25-ch017.s010 蟹と、蝸牛と、猿と、蛇と、蜂と、詐欺師と、死体と、陰陽師と、不死鳥と、眷族と、人形遣いと、専門家の元締めと──神と、闇と、向き合ってきたじゃないか。
+monogatari-25-ch017.s011 動揺するな、取り乱すな。
+monogatari-25-ch017.s012 成長したところを見せるんだ。
+monogatari-25-ch017.s013 「ここは取り乱してもいいと思うけどね、鬼のお兄ちゃん──僕でも胸が悪くなるよ」
+monogatari-25-ch017.s014 斧乃木ちゃんが、あながち慰めでもなさそうに、そう言った──階段で、足を踏み外しそうになる僕を、指一本で支えてくれる。
+monogatari-25-ch017.s015 　地下から屋上まで、立体駐車場内を一通り捜索し、屋上の、僕のクルマのところで再合流した僕と斧乃木ちゃんは、最後にふたりで一緒に、エレベーターの脇にある、非常用階段を調べることにしたのだった──地下から順にフロアを調べて、最後に非常階段で地下まで降りる。
+monogatari-25-ch017.s016 最初に決めた予定通りの順路で、正直、この頃にはもう、諦め気味だった──が、きしむドアを開けて、非常階段内に這入った途端、そんな踊り場が目に飛び込んできたというわけだ。
+monogatari-25-ch017.s017 「堂々としたものだけれど、意外と盲点かもね……、二階ならまだしも、屋上にクルマを停めた人は、非常階段なんて、非常時以外は使わないだろうし」
+monogatari-25-ch017.s018 二階から屋上への踊り場、というのがポイントなわけだ……、確かに、まるで隠す気がないように見えて、死角と言えば死角である。
+monogatari-25-ch017.s019 見る限り、非常階段エリアに防犯カメラは設置されていないようだし──潜む場所としては、悪くない。
+monogatari-25-ch017.s020 　だが、家出少女の寝床ではなく。
+monogatari-25-ch017.s021 誘拐犯のアジトとして、だった。
+monogatari-25-ch017.s022 なんのことはない、僕が偉そうに語った推理は、所詮、希望的観測に過ぎなかったわけだ──だって、いくら小学生でも、乳歯が一気に全部、ぼろぼろ抜け落ちたりするか？
+monogatari-25-ch017.s023 十九本って。
+monogatari-25-ch017.s024 合わせて二十本。
+monogatari-25-ch017.s025 紅口家の郵便受けに投げ入れられた前歯は、たくさんあるうちのほんの一本に過ぎなかったというわけだ……、これからも送り届け続けるつもりだったのだろうか？
+monogatari-25-ch017.s026 いや、見る限り、誘拐犯は既にこの拠点を放棄している──なんと言うか、『いらないものを雑に捨てていった』みたいな現場だ。
+monogatari-25-ch017.s027 いらないもの……。
+monogatari-25-ch017.s028 紅孔雀ちゃんの持ち物、衣服、歯。
+monogatari-25-ch017.s029 乱暴に扱われたのか、ランドセルの中身は散乱しているし、衣服もあちこち破れている……、いったいここで何があったんだ。
+monogatari-25-ch017.s030 歯を全部ひっこ抜くなんて、その行為にどんな意味があるんだ？
+Batch 2
+monogatari-25-ch017.s031 　両親への脅しに使うんじゃなければ……、むしろ脅しのほうがついでだったのか？
+monogatari-25-ch017.s032 子供の乳歯を、抜きたかっただけ？
+monogatari-25-ch017.s033 「なんてこった。
+monogatari-25-ch017.s034 家出少女を探すつもりが、結局、誘拐事件であることを証明してしまった……、何をやっているんだ、僕は」
+monogatari-25-ch017.s035 落ち着け。
+monogatari-25-ch017.s036 確かにこの世の、すべての絶望を見せつけられたみたいな気分だが、しかしまだ、一縷の望みが残っている──散らかされた身の回りの品、そして十九本の歯。
+monogatari-25-ch017.s037 完全映像記憶能力者じゃなくっとも一生忘れられそうにない映像体験だが、しかし、僕はまだ、女児の死体を見せられたわけじゃないのだ──救いとするにはあまりな救いだが、それでも、まだ、拐かされた少女が、殺害されたとは限らない。
+monogatari-25-ch017.s038 まだ助けられる。
+monogatari-25-ch017.s039 まだ。
+monogatari-25-ch017.s040 「でも、ここでやめるんだよね？」
+monogatari-25-ch017.s041 と。
+monogatari-25-ch017.s042 歯を食いしばる僕に──食いしばる歯のある僕に、斧乃木ちゃんが、背後から訊いた、棒読みで。
+monogatari-25-ch017.s043 指一本で僕を支えたまま。
+monogatari-25-ch017.s044 「その顔も、まだ諦めてないって顔だけれど──そういう約束だったよね？
+monogatari-25-ch017.s045 　『ここだけの話』が誘拐事件だったとはっきりしたときには、③警察に任せて、潔く身を引く──んだよね？
+monogatari-25-ch017.s046 　あとは通報して、おしまい。
+monogatari-25-ch017.s047 でしょ？」
+monogatari-25-ch017.s048 「でも、斧乃木ちゃん──」「でしょ？」
+monogatari-25-ch017.s049 「…………」
+monogatari-25-ch017.s050 僕は──何も言えなかった。

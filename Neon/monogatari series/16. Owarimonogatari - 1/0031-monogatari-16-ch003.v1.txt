@@ -1,0 +1,111 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+なぜなら」
+──
+　と、扇ちゃんは指し示した。
+何をかと言えば、黒板の上に掛けられた時計をであるそれを見た瞬間、僕は凍りついた。
+　時計の針は。
+　僕達がこの教室に入ってきたあのときから──一分一秒分すらも、微動だにしていなかった。
+一時間以上閉じこめられているはずの僕達は──まだ一秒だって、この教室で過ごしていなかったのだ。
+「電池切れ──というわけでは、もちろん、ないんでしょうねえ」
+Batch 1
+monogatari-16-ch003.s001 　扇ちゃんはにやにやしながら、そう言った。
+monogatari-16-ch003.s002 ００３
+monogatari-16-ch003.s003 　ことの始まりは、僕が春休み、金髪金眼の吸血鬼に襲われてからちょうど半年が経過した、十月下旬のある日のことだった。
+monogatari-16-ch003.s004 昼休み、教室の自分の席でお弁当を食べようとしている僕を、僕の愛すべき後輩である神原駿河が訪ねてきたのだった。
+monogatari-16-ch003.s005 「やあ阿良々木先輩！
+monogatari-16-ch003.s006 　神原駿河だ！」
+monogatari-16-ch003.s007 　相変わらず元気な後輩だった。
+monogatari-16-ch003.s008 「一人か！
+monogatari-16-ch003.s009 　一人だな！」
+monogatari-16-ch003.s010 　相変わらず失礼な後輩でもあった。
+monogatari-16-ch003.s011 「いや、一人と言うか……」
+monogatari-16-ch003.s012 　言いわけがましくなる僕。
+monogatari-16-ch003.s013 まあ、この正のエネルギーに満ちた後輩を前にすると、ただでさえ圧倒され、萎縮してしまうところがあるのだが。
+monogatari-16-ch003.s014 ……「二学期に入ってから、戦場ヶ原と羽川がやたら仲良くってさ、一緒に弁当食ってくれねえんだよ」
+monogatari-16-ch003.s015 　今頃二人でランチデートである。
+monogatari-16-ch003.s016 女子同士の友情がロマンスに勝利する、希有な例であった。
+monogatari-16-ch003.s017 「ふうん。
+monogatari-16-ch003.s018 だったら他の友達と食べればいいのに。
+monogatari-16-ch003.s019 一人で食べる昼食ほど寂しいものはあるまい」
+monogatari-16-ch003.s020 　ずけずけと言いにくいことを言ってくれる。
+monogatari-16-ch003.s021 その主張に反対はしないが、それでも人は食わねば生きていけないのだ──たとえ他に友達がいなくてもだ。
+monogatari-16-ch003.s022 寂しさも侘しさも人生のうちである。
+monogatari-16-ch003.s023 　しかしすげーなこいつ。
+monogatari-16-ch003.s024 　三年生の教室に来ても、まったく物怖じしていない──なんだったらそのまま、空いている椅子に勝手に座ってしまいかねない勢いだ。
+monogatari-16-ch003.s025 引退したとは言え、さすが一時は学校中のスターだっただけはある。
+monogatari-16-ch003.s026 「まあ、そんな寂しい阿良々木先輩に、今日はいい話を持ってきたのだ」「いい話？
+monogatari-16-ch003.s027 　ほう、興味深いな。
+monogatari-16-ch003.s028 是非聞こう。
+monogatari-16-ch003.s029 いい話は大好きだ」
+monogatari-16-ch003.s030 　別に興味深くなかったが、僕が一人寂しく弁当を食べようとしていたことから話題が逸れるのであれば、国際政治論でもＩＴビジネスの話でも、いい話だろうが悪い話だろうが、何でも聞きたかった。
+Batch 2
+monogatari-16-ch003.s031 「えっとな。
+monogatari-16-ch003.s032 実は阿良々木先輩に紹介したい子がいるのだ」
+monogatari-16-ch003.s033 　神原は言って、包帯がぐるぐるに巻かれた左手で、教室の入り口を指し示す──廊下から半身を覗かせている小柄な女子の姿が、そこにはあった。
+monogatari-16-ch003.s034 「…………」
+monogatari-16-ch003.s035 　紹介したい子……あの子を、か？
+monogatari-16-ch003.s036 　誰だろう、見たことのない子だ──いや、紹介したいと言うのだから、知らなくて当たり前か。
+monogatari-16-ch003.s037 バスケットボール部時代の後輩かな？
+monogatari-16-ch003.s038  しかし、その見知らぬ女子をどうして、神原は僕に紹介しようというのだ？
+monogatari-16-ch003.s039  雰囲気から判断すると一年生かな……この位置からだと遠過ぎて、学年章は見えないが……。
+monogatari-16-ch003.s040 「可愛いだろう？」
+monogatari-16-ch003.s041 　神原は言う。
+monogatari-16-ch003.s042 まるで可愛さの前ではありとあらゆる疑問が消え去ると言わんばかりだ──まあ、それは案外、世間の真実を外していない。
+monogatari-16-ch003.s043 「阿良々木先輩に可愛い女子を紹介するというのはなかなかリスキーなのだが、本人に頼まれたので致し方ない。
+monogatari-16-ch003.s044 私も苦渋の決断だ。
+monogatari-16-ch003.s045 いやはやまったく、戦場ヶ原先輩や羽川先輩が、たまたま留守にしているタイミングでよかった」「お前は僕をなんだと思ってるんだ」「獣よりは人間に近いと思っている」
+monogatari-16-ch003.s046 ……「正解ではあるが」
+monogatari-16-ch003.s047 　しかしあの二人の不在は、確かに狙ったようなタイミングではあった。
+monogatari-16-ch003.s048 今日はたまたま外に出ているが、戦場ヶ原と羽川は教室内でお弁当を食べることのほうが多いので（その場合も僕は外されている）、本当に狙ったわけではあるまいが──まさか。
+monogatari-16-ch003.s049 　しかし紹介したい、ねえ。
+monogatari-16-ch003.s050 　ご存じの通り、僕はあまり社交的な人格ではないので、老若男女問わず、知らない人と会うのはあまり好きではないのだが──超越社交的人格、知らない人と会うのが大好きという神原に、その辺の機微を理解してくれと頼むのは無理がありそうだ。
+monogatari-16-ch003.s051 「いや、僕は人に会うのとか苦手なんだよ」
+monogatari-16-ch003.s052 　と言ったら、「そうか！
+monogatari-16-ch003.s053 　じゃあ得意になろう！」
+monogatari-16-ch003.s054 　と返されること請け合いである。
+monogatari-16-ch003.s055 ──
+monogatari-16-ch003.s056 　大体僕は先々月、神原にとある人を『紹介』しているその場合は紹介と言うより仲介だったが、ともかく、仕方がなかったとは言え、結構な危険人物を神原に引き合わせたことを、未だ心苦しく思っている立場だ。
+monogatari-16-ch003.s057 そうそう、それに、思い返せばその前には、暴力的な妹である火憐を紹介したこともあったではないか。
+monogatari-16-ch003.s058 だからもしも、神原が僕に紹介したい人物がいるというの
+monogatari-16-ch003.s059 ……ならば、たとえそれが何者でも、会わないわけにはいかないだろう。
+monogatari-16-ch003.s060 冗談じゃなく、どんな友達がいてもおかしくないからな、こいつの広範過ぎる交友関係。
+Batch 3
+monogatari-16-ch003.s061 　もっとも教室の外で神原の繋ぎを待っている彼女に、後ろぐらい雰囲気は皆無だが。
+monogatari-16-ch003.s062 ただ、何というか、得体の知れない感じはあるけれど──「大丈夫、安心してくれ、阿良々木先輩」
+monogatari-16-ch003.s063 　僕の心中の不安を看破したように神原はにやりと笑って言った。
+monogatari-16-ch003.s064 「ちゃんと下着は外させてある」「明後日の方向へ帰れ！」
+monogatari-16-ch003.s065 「大丈夫大丈夫、外させてあると言ってもパンツのほうだけで、ブラはつけさせたままだ。
+monogatari-16-ch003.s066 確か阿良々木先輩は、女子のブラは手ずから外したい派だったよな？」
+monogatari-16-ch003.s067 ?
+monogatari-16-ch003.s068  「お前三年生の教室に来て一体何を言ってるんだ!
+monogatari-16-ch003.s069 派とか組とか僕にはねえよ！」
+monogatari-16-ch003.s070 　ただでさえ神原は学校中の有名人なので、僕達の会話は耳目を集めているというのに──奇異の眼で見られているというのに。
+monogatari-16-ch003.s071 が、幸い、神原の変態台詞は周辺にまで聞こえていないようで、皆は僕が一方的に神原を罵倒していると見たらしく、先輩風を吹かす僕を非難する視線が痛いだけだった。
+monogatari-16-ch003.s072 つまり僕にとってはまったく幸いではないが、まあ、神原の変態が世間に知られるよりは幸いである。
+monogatari-16-ch003.s073 「え？
+monogatari-16-ch003.s074 　パンツまで自分で脱がせたいのか？
+monogatari-16-ch003.s075 　すごい男っぷりだな、阿良々木先輩は。
+monogatari-16-ch003.s076 どれだけ女子をリードしたいのだ。
+monogatari-16-ch003.s077 あ、リードって言ってもＳＭ的な意味ではなく」「ＳＭ的な意味ではなく、僕はお前に首輪をつけときたいよ」
+monogatari-16-ch003.s078 　本当につけたいのは鈴だがな。
+monogatari-16-ch003.s079 とは言えこの辺の会話はいつもの、挨拶代わりの神原ジョークだろう。
+monogatari-16-ch003.s080 僕もいい加減慣れてきた。
+monogatari-16-ch003.s081 「で、あの子、なんなんだ？
+monogatari-16-ch003.s082 　どういう正体なんだ？
+monogatari-16-ch003.s083  僕に紹介したいって……僕は誰かに紹介されるほどの男じゃないぞ。
+monogatari-16-ch003.s084 生涯自己紹介っていうのが阿良々木暦のキャッチフレーズなんだぞ」「そんな悲しいキャッチフレーズがあるか。
+monogatari-16-ch003.s085 何もキャッチーではなかろう。
+monogatari-16-ch003.s086 いや、相談があると言うのだ──阿良々木先輩に。
+monogatari-16-ch003.s087 だから会ってやって欲しいのだ」「僕に相談？
+monogatari-16-ch003.s088 　おいおい、それこそ馬鹿げているぜ。
+monogatari-16-ch003.s089 誰に相談することがあっても阿良々木だけには相談するなっていう相談が、あちこちでなされているというのに」「なんだ。
+monogatari-16-ch003.s090 その辺の奴らがそんな相談をしているのか。
+Batch 4
+monogatari-16-ch003.s091 だったら私がぶっ飛ばしてくるぞ」「ストップストップストップ！
+monogatari-16-ch003.s092 　冗談冗談冗談！」
+monogatari-16-ch003.s093 　にわかに凶暴な空気を帯び、僕のクラスメイトを睨みつけた神原を本気で止める僕。
+monogatari-16-ch003.s094 クラスメイトからは、話を切り上げて帰ろうとしたスター神原を、僕が力ずくで引き留めたように見えた

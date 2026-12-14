@@ -1,0 +1,60 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+bookworm-03-ch00.s001 「ギルベルタ商会でマインがとうとう倒れたらしい。
+bookworm-03-ch00.s002 部屋の準備と魔術具を」
+bookworm-03-ch00.s003 商業ギルドにいる祖父からの急使が馬を走らせてきて、そう言った。
+bookworm-03-ch00.s004 とうとうこの日が来た、とフリーダは茶色の瞳に強い光を宿らせる。
+bookworm-03-ch00.s005 急使を迎えた執事を見上げ、すぐに準備を整えるように指示を出す。
+bookworm-03-ch00.s006 「おじい様の使いはギルベルタ商会にも向かったはずですもの。
+bookworm-03-ch00.s007 ベンノさんがマインを連れてここまで来るのに、それほど時間はかからないわ。
+bookworm-03-ch00.s008 できるだけ準備を急がせてちょうだい。
+bookworm-03-ch00.s009 わたくしはおじい様のお部屋に参ります」
+bookworm-03-ch00.s010 フリーダは自分が常に首から下げている細い鎖に手を触れて、するりと鍵を引っ張り出した。
+bookworm-03-ch00.s011 鎖につけられている鍵は二つある。
+bookworm-03-ch00.s012 一つは祖父の部屋の鍵で、もう一つは祖父の部屋の中にある金庫の鍵だ。
+bookworm-03-ch00.s013 自分の側仕えであるユッテと二人で祖父の部屋へと入り、フリーダはがっちりとかかっている金庫の鍵を開けた。
+bookworm-03-ch00.s014 その中にあるのは、貴族から金に任せて買い取った魔術具だ。
+bookworm-03-ch00.s015 十個近くあった魔術具はもう残り数個になっている。
+bookworm-03-ch00.s016 マインと同じ、身食いという病に侵されていたフリーダの命を繋ぐために必要な物である。
+bookworm-03-ch00.s017 フリーダは魔術具で延命しつつ、手広く商売する祖父の伝手によって、ある貴族と契約を結ぶことで命を長らえることができた。
+bookworm-03-ch00.s018 けれど、いつ貴族の気が変わるかわからない。
+bookworm-03-ch00.s019 ここに残っている魔術具はフリーダの命を繋ぐために必要になるかもしれない物だ。
+bookworm-03-ch00.s020 自分の手首にはまっている、貴族から渡されている魔術具に指を触れながら、フリーダはほんの少し目を細めた。
+bookworm-03-ch00.s021 「よろしいのですか、お嬢様？」
+bookworm-03-ch00.s022 ほんのわずかな迷いを看過したように、ユッテがフリーダに声をかけてきた。
+bookworm-03-ch00.s023 一瞬の躊躇いを振り切って、フリーダは金庫の中に手を伸ばす。
+bookworm-03-ch00.s024 「えぇ、マインは初めてのお友達ですもの。
+bookworm-03-ch00.s025 マインをウチで取り込むためならば、惜しくないわ」
+bookworm-03-ch00.s026 そっと手に取ったネックレスの形の魔術具は、乱雑に扱うとすぐに壊れてしまいそうな古い物だ。
+bookworm-03-ch00.s027 貴族にいくらお金を積んでも、平民に譲ってもらえる魔術具は壊れかけのものでしかない。
+bookworm-03-ch00.s028 足元を見られているのはわかっているが、命の値段だと思えば買うしかない。
+bookworm-03-ch00.s029 「マインもわかるはずよ」
+bookworm-03-ch00.s030 マインは糸を編んで作った新しい髪飾りを作り出した。
+Batch 2
+bookworm-03-ch00.s031 他にも新しい商品を握っているに違いない。
+bookworm-03-ch00.s032 利に敏く、最もエーレンフェストで勢いのあるギルベルタ商会が洗礼式前から仮登録をしてでも大事に抱え込んでいる金の卵だ。
+bookworm-03-ch00.s033 フリーダはその金の卵が欲しくて仕方がなかった。
+bookworm-03-ch00.s034 商売の事を考えてもマインを取り込んでいくのは大事だと自分の勘が訴えている。
+bookworm-03-ch00.s035 ただし、胸の中にあるのは商売っ気だけではない。
+bookworm-03-ch00.s036 同じ年頃で、同じ身食いで、同じ職種に就こうとしているマインは、フリーダにとって初めて見つけた仲間だ。
+bookworm-03-ch00.s037 近くにいてほしい。
+bookworm-03-ch00.s038 これから先、貴族街に行くことになってからも、ずっと支え合っていきたい。
+bookworm-03-ch00.s039 そう思っている。
+bookworm-03-ch00.s040 マインもこれから生きていくためには、自分と同じように貴族と契約を結ばなくてはならない。
+bookworm-03-ch00.s041 そのために力になれるのは新興の商会であるギルベルタ商会ではなく、商業ギルドのギルド長をしている祖父だ。
+bookworm-03-ch00.s042 貴族と繋がりの深い自分達にすがった方が良い条件の貴族と契約できるだろう。
+bookworm-03-ch00.s043 「マインはベンノさんに恩を感じているのですから、こちらも恩を売れば良いのです。
+bookworm-03-ch00.s044 命が助かれば、きっとマインはこちらに恩を感じてくれるわ」
+bookworm-03-ch00.s045 恩を売って、すんなりとマインがこちらについてくれれば良いけれど、人の感情はそう簡単には変わらないだろう。
+bookworm-03-ch00.s046 それならば、こちらに来ざるを得ないようにすれば良い。
+bookworm-03-ch00.s047 いくつ策を練ってでも、欲しいものは手に入れなければならないのだ
+bookworm-03-ch00.s048 「この魔術具のお値段……ベンノさんには小金貨一枚と大銀貨二枚とおじい様が伝えたけれど、本当は小金貨二枚と大銀貨八枚なの。
+bookworm-03-ch00.s049 ベンノさんはマインが払うと言ったけれど、値段が違っても、マインに払えるのかしら？」
+bookworm-03-ch00.s050 「払えなければ、どうなさるのですか？」
+bookworm-03-ch00.s051 お嬢様が損をしないように、と呟くユッテにフリーダはふふっと笑った。
+bookworm-03-ch00.s052 「マインをオトマール商会に入れるのです。
+bookworm-03-ch00.s053 マインがこちらに来るならば、大金貨くらいの損はすぐに埋められるわ」

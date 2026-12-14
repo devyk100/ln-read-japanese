@@ -1,0 +1,69 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-06-ch001.s001 最終話　つきひフェニックス
+monogatari-06-ch001.s002 　００１
+monogatari-06-ch001.s003 　阿良々木月火の正体を開示することによって、それではいよいよ僕達の物語に終止符を打つことにしよう。
+monogatari-06-ch001.s004 あの小賢しくも小うるさい、ちっちゃいほうの妹の話で、僕と、僕の愛すべき仲間たちのエピソードは完結だ。
+monogatari-06-ch001.s005 とは言うものの、勿論それで人生が終わるわけじやないし、世界が終わるわけでもない。
+monogatari-06-ch001.s006 　どうしたところで命まで取られるわけじゃあるまいし──大体、終わりのある人生や終わりのある世界が、どれほど救済的なのか、僕達はそのことに、普段からもっと思いを馳せるべきだろう。
+monogatari-06-ch001.s007 終わりたくても終われない、やめたくてもやめられない、そんな地獄を人間は日常的に、あるいは異常的に、当たり前のように経験し、当たり前のように継続しているはずではないか。
+monogatari-06-ch001.s008 　たとえば僕。
+monogatari-06-ch001.s009 　阿良々木暦。
+monogatari-06-ch001.s010 ──
+monogatari-06-ch001.s011 　僕は先の春休み、吸血鬼に襲われた伝説の吸血鬼、鉄血にして熱血にして冷血の吸血鬼、怪異殺しの怪異の王に襲われた。
+monogatari-06-ch001.s012 　血を吸い尽くされ、命を吸い尽くされ存在を吸い尽くされ、物理的な身体を吸い尽くされ、精神的な心体を吸い尽くされ、あとには何も残らなかった。
+monogatari-06-ch001.s013 　否。
+monogatari-06-ch001.s014 　あとには一匹の化物が残った。
+monogatari-06-ch001.s015 　僕から僕を引いたら、化物が残った。
+monogatari-06-ch001.s016 　避けようにも避けられず、逃げようにも逃げられず、死のうにも死ねない──二週間に及ぶ地獄が、そこから始まったのである。
+monogatari-06-ch001.s017 　そして二週間に及ぶ地獄は、実のところ今もまだ、完全に完結したとは言いがたい──そうだ。
+monogatari-06-ch001.s018 僕の例なんかを引き合いに出すまでもなく、終わりなどという言葉はそもそもが非現実的なのだ。
+monogatari-06-ch001.s019 　自ら命を絶つ者が、この世の中には多くいる──だけどそれだって大きな意味では終わりとは言えない。
+monogatari-06-ch001.s020 結局はその自殺が端緒となって、新たな局面がスタートしてしまうことになるのだ。
+monogatari-06-ch001.s021 　正義が悪を殲滅しても。
+monogatari-06-ch001.s022 　新たな悪が誕生するだけ。
+monogatari-06-ch001.s023 　悪を殲滅することはできても、悪を全滅させることはできないのである──どころか、新たに誕生する悪というのは、元々は正義の側だったというケースも大いにありうる。
+monogatari-06-ch001.s024 　などと言うと、きっともう一人の妹であるところの火憐あたりは文句を言ってくるだろう。
+monogatari-06-ch001.s025 文句どころじゃ済まず、ただの怒り心頭で、実の兄であるところの僕の顔面に蹴りでもくれるに違いない。
+monogatari-06-ch001.s026 あたしが蹴るんじゃない、あたしに流れる正義の血液がそうさせるんだ、とか、なんとか適当なことを言ながら。
+monogatari-06-ch001.s027 　だけど彼女もいずれ知る。
+monogatari-06-ch001.s028 　僕が教えるまでもなくいずれ知る。
+monogatari-06-ch001.s029 　何も大それたことじゃない。
+monogatari-06-ch001.s030 　こんな平和で暢気な国の、普通の学校教育を受けただけでも、いずれ知る──正義なんて存在は所詮、新たな正義に打倒されるための前振りにしか過ぎないということを。
+Batch 2
+monogatari-06-ch001.s031 　全ては全ての前座である。
+monogatari-06-ch001.s032 　革命者は開拓者にはなれないのだ。
+monogatari-06-ch001.s033 　手のひらはあっさり返されるし、約束はさっぱり反故にされる。
+monogatari-06-ch001.s034 貸しはちっとも返してもらえないし、弱者はまったく保護されない。
+monogatari-06-ch001.s035 　それがルールだ。
+monogatari-06-ch001.s036 　世の中のルール。
+monogatari-06-ch001.s037 　誇るべき僕の二人の妹達がいくら声高に正義を謳ったところで、正義という概念がそもそも悪と戦うところ、悪を敵視するところから始まっている以上、それは避けようもない必然である。
+monogatari-06-ch001.s038 　悪にも事情があり。
+monogatari-06-ch001.s039 　悪にも家族がいる。
+monogatari-06-ch001.s040 　そんな現実に突き当たったとき、それでもなお、迷わず正義を貫ける人間などそうはいない──いたとしても、それは最早正義とは言えないだろう。
+monogatari-06-ch001.s041 　究極的に言って、正義と悪は対立軸では語れないのである。
+monogatari-06-ch001.s042 　二元論じゃないし、人間論でもない。
+monogatari-06-ch001.s043 　そんなことを言い出したら、いつまでたっても始まらないし、いつまでたっても終われない。
+monogatari-06-ch001.s044 　だらだらするだけ──そういうことだ。
+monogatari-06-ch001.s045 　仮に、人が正義でいられるとするなら、それは瞬間瞬間の動画ならぬ静止画、記念写真においてのみなのである１時間の経過は、どうしても意義や意味を劣化させる。
+monogatari-06-ch001.s046 　元よりの意味を否定する。
+monogatari-06-ch001.s047 　もっとも、それも悪いことばかりではあるまい──この話は、存在としての悪も、いずれは正義に転じる可能性があることを示唆している。
+monogatari-06-ch001.s048 　改心や改善の余地を残している。
+monogatari-06-ch001.s049 　ことさら殊更悲観的な見方ばかりをせず、それは素直に希望として受け取っておくべきだろう──地獄に落ちた僕が、羽川翼や戦場ヶ原ひたぎと出会えたように、救いなんてどこに転がっているかわからない。
+monogatari-06-ch001.s050 　救いなんてどこにでも転がっている。
+monogatari-06-ch001.s051 　こういう言い方もできよう。
+monogatari-06-ch001.s052 　終わりがないから、救いもあるのだ。
+monogatari-06-ch001.s053 　とりあえずの締めくくりとしてはいささか偽善的に過ぎる文言という気もするが、それはそれで構わないだろう。
+monogatari-06-ch001.s054 それこそ偽りに満ちた最後の物語をとても端的に表していると、言って言えないことはないのだから。
+monogatari-06-ch001.s055 　まあ──それでも、その上で。
+monogatari-06-ch001.s056 　僕はあえて、ここで大仰なことは言うまい。
+monogatari-06-ch001.s057 　正義だの悪だの、善だの偽善だの。
+monogatari-06-ch001.s058 　終わりだの始まりだの。
+monogatari-06-ch001.s059 　生きるだの死ぬだの、言うまい。
+monogatari-06-ch001.s060 　格好つけたってしょうがないじゃないか。
+Batch 3
+monogatari-06-ch001.s061 　命題なんてない。

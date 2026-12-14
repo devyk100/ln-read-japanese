@@ -1,0 +1,38 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+そもそも、道場を作ったのと同じ木だというのも、まるっきり可能性がないってわけでもない。
+確率的にはありえる話だ」「あは。
+なに言ってるの、そんなの、低過ぎる確率でしょ」「低い確率だからって、起こらないとは限らないぜ。
+それに──」
+　いや。
+　この先はいくら気休めにしたって、ちょっと言い過ぎだったかもしれないが。
+──「僕達がそんな解釈を加えたことで、あの木は本当に怪異になったかもしれないだろう？
+鍛錬する者を見守る、そういう怪異に」
+Batch 1
+monogatari-15-ch032.s001 ００１
+monogatari-15-ch032.s002 　阿良々木月火という僕の二人目の妹は、あまり道を歩いているという印象がない──これは道なき道を歩んでいるとか、新たなる道を開拓しながら生きているとか、そういう格好いい雰囲気のニュアンスが念頭にあっての物言いではなく、なんと言うかあいつはふわふわ、空を飛びながら前へと進んでいるように思えるのだった。
+monogatari-15-ch032.s003 　兄としての私見ではあるが。
+monogatari-15-ch032.s004 　意見というほどのものではないが。
+monogatari-15-ch032.s005 　しかし周囲の大方の者は、彼女のことを、そんなつかみどころのない奴だと思っているのではないだろうか──さながら鳥のように、浮遊し続ける彼女のことを。
+monogatari-15-ch032.s006 　つかみどころがなく、とらえようがないと。
+monogatari-15-ch032.s007 　ところで誰でも知っているように、鳥は空を飛ぶけれど──しかし興味深いことに、前適応といって、鳥は空を飛ぶ前から、空を飛ぶ機能を備えていたのだと言う。
+monogatari-15-ch032.s008 　その機能がなければ空を飛べないのだから、当然と言えば当然ではあるが──思えば奇妙な話である。
+monogatari-15-ch032.s009 爬虫類から鳥類へと分岐する以前から、空を飛ぶ以前から、彼らは既に空を飛ぶ準備が整えていたなど。
+monogatari-15-ch032.s010 　進化というより、さしずめ眠れる才能と言ったところだろうか？
+monogatari-15-ch032.s011  いつか空を飛ぶ日が来ることがわかっていたから、その準備を着々と進めていたという──進化とは状況に適応して起こる自然選択のはずだけれど、起こりうる状況を想定して、あらかじめ適応を終えている。
+monogatari-15-ch032.s012 　そういうそつのなさや要領のよさは、やっぱり僕の妹を想起させる──本当、地に足がついていないところはあるけれど、それも含めて、鳥のような奴だ。
+monogatari-15-ch032.s013 　そんな奴に訊いても無駄かもしれないけれど、僕はそれでも彼女に訊いた。
+monogatari-15-ch032.s014 　月火ちゃん、お前にとって歩く道とはどんなものなのか──たとえそれが地面に続く道でなくっても、きっと空にも道はあるだろう。
+monogatari-15-ch032.s015 　コースはあるだろう。
+monogatari-15-ch032.s016 　飛行機だって、定められた時間、定められたコースに従って、飛行経路を決めた上で飛んでいるのだ──風向きや空気抵抗を考えながら飛んでいるのだ。
+monogatari-15-ch032.s017 だったら、ふわふわ浮いているような彼女にも、きっと指針となるような、指針とするような道が、道という概念があるんじゃないかと思ったのだ。
+monogatari-15-ch032.s018 　だからゆえの質問だったのだが。
+monogatari-15-ch032.s019 　だが、しかし。
+monogatari-15-ch032.s020 「空に道なんてないよ、お兄ちゃん」
+monogatari-15-ch032.s021 　月火はそう答えた。
+monogatari-15-ch032.s022 「あったとしても、無視するね。
+monogatari-15-ch032.s023 決まってることを決まってる通りにするっていうのが、私にはできないの」
+monogatari-15-ch032.s024 　思った以上に危険な妹だった。

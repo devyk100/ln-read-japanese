@@ -1,0 +1,609 @@
+{
+  "fixture_notice": "INVENTED LINGUISTIC QA FIXTURE ONLY — Not derived from corpus PDFs. Do not treat fixture IDs as production packet or span IDs. Waiting for Sol 6.2 to publish the packet manifest and schema under reader/packets/.",
+  "fixture_version": "0.1.0-draft-qa",
+  "is_invented_example": true,
+  "target_learner_level": "N4-N3",
+  "schema_dependency": {
+    "status": "blocked_waiting_for_sol",
+    "missing_artifacts": [
+      "reader/packets/manifest.json",
+      "reader/packets/schema",
+      "reader/validator"
+    ]
+  },
+  "sentences": [
+    {
+      "id": "FIXTURE-S01",
+      "is_invented_example": true,
+      "japanese": "兄に「無理をするな」と言われた。",
+      "earlier_context_ids": [],
+      "speaker": {
+        "name": null,
+        "certainty": "unspecified",
+        "note": "First-person narrator implied by passive 言われた, not named in context."
+      },
+      "sentence_note": {
+        "natural_english": "My older brother told me, \"Don't push yourself too hard.\"",
+        "explanation": "Passive 言われた marks the speaker of the quoted warning with に. The sentence-final な after a dictionary verb (するな) is a blunt negative command (\"don't...\").",
+        "citations": []
+      },
+      "expressions": [
+        {
+          "expression_id": "FIXTURE-EXPR-01-01",
+          "span_ids": ["FIXTURE-SPAN-01-03", "FIXTURE-SPAN-01-04", "FIXTURE-SPAN-01-05"],
+          "surface": "無理をする",
+          "reading": "むりをする",
+          "reading_provenance": "inferred",
+          "compact_gloss": "to overdo it / push oneself",
+          "dictionary_form": "無理をする",
+          "note": "Common set phrase meaning to force oneself beyond reasonable limits; negated here with prohibitive な."
+        }
+      ],
+      "spans": [
+        {
+          "span_id": "FIXTURE-SPAN-01-01",
+          "surface": "兄",
+          "reading": "あに",
+          "reading_provenance": "authored",
+          "compact_gloss": "older brother",
+          "dictionary_form": "兄",
+          "inflection": null,
+          "kanji_facts": [
+            {
+              "kanji": "兄",
+              "readings": ["あに", "ケイ", "キョウ"],
+              "meaning": "elder brother"
+            }
+          ]
+        },
+        {
+          "span_id": "FIXTURE-SPAN-01-02",
+          "surface": "に",
+          "reading": "に",
+          "reading_provenance": "inferred",
+          "compact_gloss": "by (passive speaker)",
+          "dictionary_form": "に",
+          "inflection": null,
+          "note": "Marks the person who spoke to the subject in the passive 言われた."
+        },
+        {
+          "span_id": "FIXTURE-SPAN-01-03",
+          "surface": "無理",
+          "reading": "むり",
+          "reading_provenance": "inferred",
+          "compact_gloss": "overdoing / unreasonable",
+          "dictionary_form": "無理",
+          "inflection": null,
+          "expression_id": "FIXTURE-EXPR-01-01",
+          "kanji_facts": [
+            {
+              "kanji": "無",
+              "readings": ["む", "ブ", "ない"],
+              "meaning": "nothing / not"
+            },
+            {
+              "kanji": "理",
+              "readings": ["リ"],
+              "meaning": "reason / logic"
+            }
+          ]
+        },
+        {
+          "span_id": "FIXTURE-SPAN-01-04",
+          "surface": "を",
+          "reading": "を",
+          "reading_provenance": "inferred",
+          "compact_gloss": "object marker",
+          "dictionary_form": "を",
+          "inflection": null,
+          "expression_id": "FIXTURE-EXPR-01-01"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-01-05",
+          "surface": "する",
+          "reading": "する",
+          "reading_provenance": "inferred",
+          "compact_gloss": "to do",
+          "dictionary_form": "する",
+          "inflection": "plain non-past (precedes prohibitive な)",
+          "expression_id": "FIXTURE-EXPR-01-01"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-01-06",
+          "surface": "な",
+          "reading": "な",
+          "reading_provenance": "inferred",
+          "compact_gloss": "don't (blunt prohibition)",
+          "dictionary_form": "な",
+          "inflection": null,
+          "note": "After a plain dictionary-form verb, forbids the action."
+        },
+        {
+          "span_id": "FIXTURE-SPAN-01-07",
+          "surface": "と",
+          "reading": "と",
+          "reading_provenance": "inferred",
+          "compact_gloss": "quoting particle",
+          "dictionary_form": "と",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-01-08",
+          "surface": "言われた",
+          "reading": "いわれた",
+          "reading_provenance": "inferred",
+          "compact_gloss": "was told",
+          "dictionary_form": "言う",
+          "inflection": "passive past (言う -> 言われる -> 言われた)",
+          "kanji_facts": [
+            {
+              "kanji": "言",
+              "readings": ["い(う)", "こと", "ゲン", "ゴン"],
+              "meaning": "say / word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FIXTURE-S02",
+      "is_invented_example": true,
+      "japanese": "親友にまで言われた。",
+      "earlier_context_ids": ["FIXTURE-S01"],
+      "sentence_note": {
+        "natural_english": "Even my best friend told me not to overdo it.",
+        "explanation": "に marks the speaker in this passive construction, まで adds the close friend as an unexpected further speaker, and FIXTURE-S01 supplies the omitted warning (「無理をするな」).",
+        "citations": [
+          {
+            "source_id": "FIXTURE-S01",
+            "supports": "Supplies the omitted quoted warning (「無理をするな」) referenced by 言われた."
+          }
+        ]
+      },
+      "expressions": [],
+      "spans": [
+        {
+          "span_id": "FIXTURE-SPAN-02-01",
+          "surface": "親友",
+          "reading": "しんゆう",
+          "reading_provenance": "inferred",
+          "compact_gloss": "best friend / close friend",
+          "dictionary_form": "親友",
+          "inflection": null,
+          "kanji_facts": [
+            {
+              "kanji": "親",
+              "readings": ["おや", "した(しい)", "シン"],
+              "meaning": "parent / intimate"
+            },
+            {
+              "kanji": "友",
+              "readings": ["とも", "ユウ"],
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "span_id": "FIXTURE-SPAN-02-02",
+          "surface": "に",
+          "reading": "に",
+          "reading_provenance": "inferred",
+          "compact_gloss": "by (passive speaker)",
+          "dictionary_form": "に",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-02-03",
+          "surface": "まで",
+          "reading": "まで",
+          "reading_provenance": "inferred",
+          "compact_gloss": "even (to the extent of)",
+          "dictionary_form": "まで",
+          "inflection": null,
+          "note": "Attaches to 親友に to highlight the friend as a surprising additional person saying the same thing."
+        },
+        {
+          "span_id": "FIXTURE-SPAN-02-04",
+          "surface": "言われた",
+          "reading": "いわれた",
+          "reading_provenance": "inferred",
+          "compact_gloss": "was told",
+          "dictionary_form": "言う",
+          "inflection": "passive past"
+        }
+      ]
+    },
+    {
+      "id": "FIXTURE-S03",
+      "is_invented_example": true,
+      "qa_case": "missing_prior_evidence_unresolved_reference",
+      "japanese": "先生にまで言われた。",
+      "earlier_context_ids": [],
+      "unresolved_references": [
+        {
+          "target": "what was said (omitted quote/topic of 言われた)",
+          "status": "unresolved",
+          "reason": "No prior sentence in earlier_context_ids supplies the quoted remark; the Japanese leaves the content of what the teacher said open."
+        }
+      ],
+      "sentence_note": {
+        "natural_english": "Even my teacher told me so.",
+        "explanation": "に marks the teacher as the speaker in the passive 言われた, and まで adds the teacher as an unexpected further speaker. Because no earlier context is available here, what the teacher actually said remains unspecified in the Japanese.",
+        "citations": []
+      },
+      "expressions": [],
+      "spans": [
+        {
+          "span_id": "FIXTURE-SPAN-03-01",
+          "surface": "先生",
+          "reading": "せんせい",
+          "reading_provenance": "inferred",
+          "compact_gloss": "teacher",
+          "dictionary_form": "先生",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-03-02",
+          "surface": "に",
+          "reading": "に",
+          "reading_provenance": "inferred",
+          "compact_gloss": "by (passive speaker)",
+          "dictionary_form": "に",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-03-03",
+          "surface": "まで",
+          "reading": "まで",
+          "reading_provenance": "inferred",
+          "compact_gloss": "even",
+          "dictionary_form": "まで",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-03-04",
+          "surface": "言われた",
+          "reading": "いわれた",
+          "reading_provenance": "inferred",
+          "compact_gloss": "was told",
+          "dictionary_form": "言う",
+          "inflection": "passive past"
+        }
+      ]
+    },
+    {
+      "id": "FIXTURE-S04",
+      "is_invented_example": true,
+      "qa_case": "multiword_expression_plus_repeated_identical_particle_spans",
+      "japanese": "午後に友だちの冗談を気にして、家に帰った。",
+      "earlier_context_ids": [],
+      "sentence_note": {
+        "natural_english": "In the afternoon, bothered by a friend's joke, I went home.",
+        "explanation": "気にする is a multiword expression meaning \"to worry about / let bother one,\" taking the object marked by を (冗談を). The sentence-final 帰った is plain past; the te-form 気にして links the reason or accompanying state to going home.",
+        "citations": []
+      },
+      "expressions": [
+        {
+          "expression_id": "FIXTURE-EXPR-04-01",
+          "span_ids": ["FIXTURE-SPAN-04-07", "FIXTURE-SPAN-04-08", "FIXTURE-SPAN-04-09"],
+          "surface": "気にして",
+          "reading": "きにして",
+          "reading_provenance": "inferred",
+          "compact_gloss": "worrying about / taking to heart",
+          "dictionary_form": "気にする",
+          "inflection": "te-form",
+          "note": "Idiomatic combination of 気 + に + する; treat as one unit for \"to mind / be bothered by.\""
+        }
+      ],
+      "spans": [
+        {
+          "span_id": "FIXTURE-SPAN-04-01",
+          "surface": "午後",
+          "reading": "ごご",
+          "reading_provenance": "inferred",
+          "compact_gloss": "afternoon",
+          "dictionary_form": "午後",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-02",
+          "surface": "に",
+          "reading": "に",
+          "reading_provenance": "inferred",
+          "compact_gloss": "in / at (time)",
+          "dictionary_form": "に",
+          "inflection": null,
+          "note": "Marks the time frame (午後). Distinct from the に inside 気にして and the destination に after 家."
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-03",
+          "surface": "友だち",
+          "reading": "ともだち",
+          "reading_provenance": "inferred",
+          "compact_gloss": "friend",
+          "dictionary_form": "友達",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-04",
+          "surface": "の",
+          "reading": "の",
+          "reading_provenance": "inferred",
+          "compact_gloss": "'s (possessive)",
+          "dictionary_form": "の",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-05",
+          "surface": "冗談",
+          "reading": "じょうだん",
+          "reading_provenance": "inferred",
+          "compact_gloss": "joke",
+          "dictionary_form": "冗談",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-06",
+          "surface": "を",
+          "reading": "を",
+          "reading_provenance": "inferred",
+          "compact_gloss": "object marker",
+          "dictionary_form": "を",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-07",
+          "surface": "気",
+          "reading": "き",
+          "reading_provenance": "inferred",
+          "compact_gloss": "mind / feelings",
+          "dictionary_form": "気",
+          "inflection": null,
+          "expression_id": "FIXTURE-EXPR-04-01"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-08",
+          "surface": "に",
+          "reading": "に",
+          "reading_provenance": "inferred",
+          "compact_gloss": "part of 気にする",
+          "dictionary_form": "に",
+          "inflection": null,
+          "expression_id": "FIXTURE-EXPR-04-01",
+          "note": "Fixed particle inside the expression 気にする."
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-09",
+          "surface": "して",
+          "reading": "して",
+          "reading_provenance": "inferred",
+          "compact_gloss": "doing (te-form)",
+          "dictionary_form": "する",
+          "inflection": "te-form",
+          "expression_id": "FIXTURE-EXPR-04-01"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-10",
+          "surface": "家",
+          "reading": "いえ",
+          "reading_provenance": "inferred",
+          "compact_gloss": "home / house",
+          "dictionary_form": "家",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-11",
+          "surface": "に",
+          "reading": "に",
+          "reading_provenance": "inferred",
+          "compact_gloss": "to (destination)",
+          "dictionary_form": "に",
+          "inflection": null,
+          "note": "Marks the destination of 帰った."
+        },
+        {
+          "span_id": "FIXTURE-SPAN-04-12",
+          "surface": "帰った",
+          "reading": "かえった",
+          "reading_provenance": "inferred",
+          "compact_gloss": "went home",
+          "dictionary_form": "帰る",
+          "inflection": "plain past"
+        }
+      ]
+    },
+    {
+      "id": "FIXTURE-S05",
+      "is_invented_example": true,
+      "qa_case": "authored_nonstandard_ruby_vs_inferred_and_causative",
+      "japanese": "彼は強敵と書いて「とも」と読ませた。",
+      "earlier_context_ids": [],
+      "sentence_note": {
+        "natural_english": "He wrote \"formidable rival\" and gave it the reading \"friend.\"",
+        "explanation": "A standard literary device: Xと書いてYと読ませる means writing the kanji X while instructing the reader (via causative 読ませた) to read it as Y. Here 強敵 normally reads きょうてき (\"strong enemy\"), so the authored ruby とも highlights an intentional contrast.",
+        "citations": []
+      },
+      "expressions": [],
+      "spans": [
+        {
+          "span_id": "FIXTURE-SPAN-05-01",
+          "surface": "彼",
+          "reading": "かれ",
+          "reading_provenance": "inferred",
+          "compact_gloss": "he",
+          "dictionary_form": "彼",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-05-02",
+          "surface": "は",
+          "reading": "は",
+          "reading_provenance": "inferred",
+          "compact_gloss": "topic marker",
+          "dictionary_form": "は",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-05-03",
+          "surface": "強敵",
+          "reading": "とも",
+          "reading_provenance": "authored",
+          "standard_dictionary_reading": "きょうてき",
+          "compact_gloss": "friend (written as \"strong rival\")",
+          "dictionary_form": "強敵",
+          "inflection": null,
+          "note": "Authored non-standard ruby (とも) overrides the ordinary reading きょうてき to pair the concepts of rival and friend.",
+          "kanji_facts": [
+            {
+              "kanji": "強",
+              "readings": ["つよ(い)", "キョウ", "ゴウ"],
+              "meaning": "strong"
+            },
+            {
+              "kanji": "敵",
+              "readings": ["かたき", "テキ"],
+              "meaning": "enemy / rival"
+            }
+          ]
+        },
+        {
+          "span_id": "FIXTURE-SPAN-05-04",
+          "surface": "と",
+          "reading": "と",
+          "reading_provenance": "inferred",
+          "compact_gloss": "as (quoting)",
+          "dictionary_form": "と",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-05-05",
+          "surface": "書いて",
+          "reading": "かいて",
+          "reading_provenance": "inferred",
+          "compact_gloss": "writing",
+          "dictionary_form": "書く",
+          "inflection": "te-form"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-05-06",
+          "surface": "とも",
+          "reading": "とも",
+          "reading_provenance": "inferred",
+          "compact_gloss": "friend (reading)",
+          "dictionary_form": "友",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-05-07",
+          "surface": "と",
+          "reading": "と",
+          "reading_provenance": "inferred",
+          "compact_gloss": "as (quoting reading)",
+          "dictionary_form": "と",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-05-08",
+          "surface": "読ませた",
+          "reading": "よませた",
+          "reading_provenance": "inferred",
+          "compact_gloss": "had [it] read as",
+          "dictionary_form": "読む",
+          "inflection": "causative past (読む -> 読ませる -> 読ませた)",
+          "note": "Causative form expressing that the writer makes/has the audience read the characters as とも."
+        }
+      ]
+    },
+    {
+      "id": "FIXTURE-S06",
+      "is_invented_example": true,
+      "qa_case": "polite_humble_register_with_unspecified_participants",
+      "japanese": "「お忙しいところ、わざわざお越しいただきありがとうございます」",
+      "earlier_context_ids": [],
+      "unresolved_references": [
+        {
+          "target": "speaker and addressee identities",
+          "status": "unresolved",
+          "reason": "No prior context provided; only a polite host/recipient thanking an honored visitor can be inferred from register."
+        }
+      ],
+      "sentence_note": {
+        "natural_english": "\"Thank you for taking the trouble to come despite being so busy.\"",
+        "explanation": "Polite/humble set greeting: ところ after お忙しい means \"while [you are] busy\"; お越し is the honorific noun for the listener's coming; いただく (humble \"receive\") + ありがとうございます expresses gratitude for the listener's action.",
+        "citations": []
+      },
+      "expressions": [
+        {
+          "expression_id": "FIXTURE-EXPR-06-01",
+          "span_ids": ["FIXTURE-SPAN-06-04", "FIXTURE-SPAN-06-05"],
+          "surface": "お越しいただき",
+          "reading": "おこしいただき",
+          "reading_provenance": "inferred",
+          "compact_gloss": "having you come (humble)",
+          "dictionary_form": "お越しいただく",
+          "inflection": "masu-stem (continuative before ありがとうございます)",
+          "note": "Honorific お越し + humble いただく frames the listener's visit as a favor received by the speaker."
+        }
+      ],
+      "spans": [
+        {
+          "span_id": "FIXTURE-SPAN-06-01",
+          "surface": "お忙しい",
+          "reading": "おいそがしい",
+          "reading_provenance": "inferred",
+          "compact_gloss": "busy (polite)",
+          "dictionary_form": "忙しい",
+          "inflection": "polite prefix お + i-adjective"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-06-02",
+          "surface": "ところ",
+          "reading": "ところ",
+          "reading_provenance": "inferred",
+          "compact_gloss": "occasion / while",
+          "dictionary_form": "所",
+          "inflection": null,
+          "note": "Marks a situation or timing (\"at a time when...\")."
+        },
+        {
+          "span_id": "FIXTURE-SPAN-06-03",
+          "surface": "わざわざ",
+          "reading": "わざわざ",
+          "reading_provenance": "inferred",
+          "compact_gloss": "going out of one's way",
+          "dictionary_form": "わざわざ",
+          "inflection": null
+        },
+        {
+          "span_id": "FIXTURE-SPAN-06-04",
+          "surface": "お越し",
+          "reading": "おこし",
+          "reading_provenance": "inferred",
+          "compact_gloss": "coming / visit (honorific)",
+          "dictionary_form": "お越し",
+          "inflection": null,
+          "expression_id": "FIXTURE-EXPR-06-01"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-06-05",
+          "surface": "いただき",
+          "reading": "いただき",
+          "reading_provenance": "inferred",
+          "compact_gloss": "receiving (humble)",
+          "dictionary_form": "いただく",
+          "inflection": "masu-stem",
+          "expression_id": "FIXTURE-EXPR-06-01"
+        },
+        {
+          "span_id": "FIXTURE-SPAN-06-06",
+          "surface": "ありがとうございます",
+          "reading": "ありがとうございます",
+          "reading_provenance": "inferred",
+          "compact_gloss": "thank you very much",
+          "dictionary_form": "ありがとうございます",
+          "inflection": null
+        }
+      ]
+    }
+  ]
+}

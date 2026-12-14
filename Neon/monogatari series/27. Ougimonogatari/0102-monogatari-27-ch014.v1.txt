@@ -1,0 +1,35 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「とは言え……、実家に帰ったところで、まず扇ちゃんに面会するのが難しいんだよな。
+あの子、どこに住んでいるのかからして、非常に謎めいているから」
+扇ちゃんは現在、直江津高校の二年生なのだから、いよいよとなれば母校を訪ねれば事足りるだろうが、高校生活の大半にあまり愉快な記憶がない卒業生としては、かの地にはなるべく近付きたくないというのが本音だ。
+その辺は考えなしだったが、さて、どうしたものかな。
+理解を超えた現象が起きている今、個人的な我儘をいっているときではないのも間違いないわけで……。
+なので、いよいよとなればそれも辞さないが、その前に、打てる手はきちんと打っておこう──僕の裏面とは言ったものの、今現在の忍野扇は、もうひとりの僕の後輩、直江津高校のスーパースター、バスケットボール部の元エース、神原駿河とつるんでいることを見逃してはならない。
+かつて猿に願った少女に寄り添って、まあ、あれこれちょっかいをかけている。
+つまりナビには、神原家の住所を入力するのが正着である──思えば扇ちゃんと最後に会ったのも神原家の門前だったわけだし、ついでに久し振りに可愛い後輩の部屋でも片付けるとするぜ。
+Batch 1
+monogatari-27-ch014.s001 「ただ──そのほうが許しやすいというのであれば、たとえ悪意のあるわざとだったとしても、そんなつもりのない過失だったとして謝るほうが、コスパがいいわよね。
+monogatari-27-ch014.s002 「合理的と言うか。
+monogatari-27-ch014.s003 「合法的と言うか。
+monogatari-27-ch014.s004 「良かれと思った振りをするのが良かれかしら。
+monogatari-27-ch014.s005 「いえ、そんなのはただの噓じゃないかと仰るでしょうが、でも如何でしょう、謝罪を受ける側の被害者は、私が正直者であることよりも、私のやらかしがわざとじゃなかったほうを望むんじゃないかしら──私が人格者であることよりも、自分が被害者じゃないことを望むんじゃないかしら。
+monogatari-27-ch014.s006 「私ならそう。
+monogatari-27-ch014.s007 「被害者本位で考えてほしい。
+monogatari-27-ch014.s008 「そんなつもりはなかった、とても信じてはもらえないだろうけれど、間の悪いたまたまが重なってしまったんだ──と言ってくれたほうが、これ見よがしに非を認められるよりも、案外、すっきりするかもしれない。
+monogatari-27-ch014.s009 「私は悪くない、私は間違っていないと思うのと同様に、誰も悪くない、誰も間違っていないという世界観に、身を置きたいのかも──薄々噓を吐いているんだろうなと勘付きつつも、それを殊更指摘したりはせず、素知らぬ顔で鷹揚に許すというのが、大人の処世術なのでしょうね。
+monogatari-27-ch014.s010 「誰のせいでもないミス。
+monogatari-27-ch014.s011 「悪人はいない。
+monogatari-27-ch014.s012 「ある意味で、だらだらとした言い訳を聞かされるよりも、妥協しやすい口実を差し出してくれたほうが、怒っているほうも助かるわけで、その落としどころを提供するために噓を吐くのは、決して悪行ではない。
+monogatari-27-ch014.s013 「と、言いたいところだけれど、それも場合によりけりで、その見え見えの噓がばれたら、ただの見苦しい自己弁護でしかなくなり、より強い不興を買ってしまうのも事実──あなたのためを思って許しやすい噓を吐いたんだなんて言っても、逆効果でしかないでしょう。
+monogatari-27-ch014.s014 「被害者本位どころか自分本位。
+monogatari-27-ch014.s015 「そのリスクを思うと、手を尽くさずに最初から正直に謝ると言うのも、たったひとつのではなくとも、冴えたやりかたではあるわけだ──私は推奨しないけれどね。
+monogatari-27-ch014.s016 「謝罪の目的をどこに置くかにもよる。
+monogatari-27-ch014.s017 「相手を楽にするためなのか。
+monogatari-27-ch014.s018 「自分が楽になるためなのか。
+monogatari-27-ch014.s019 「相手を苦しめるため──謝罪を重ねるケースも、散見される。
+monogatari-27-ch014.s020 「謝罪を重ねることで、罪を重ねる。
+monogatari-27-ch014.s021 「重ね重ね、重々と。

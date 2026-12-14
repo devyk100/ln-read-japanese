@@ -1,0 +1,31 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+Batch 1
+monogatari-18-ch001.s001 ００１
+monogatari-18-ch001.s002 　八九寺真宵にもう一度会えるなら死んでもいい。
+monogatari-18-ch001.s003 それくらいまで僕が思いつめていたと言えば、それは果たして意外になるだろうか──しかしそれが大袈裟な物言いなのかと言うと、実のところ、そうでもない。
+monogatari-18-ch001.s004 あの陽気な彼女と再会できるのであれば命も不死身もいらないと、僕は一時、本気で思っていた──ならばどうしてそうしなかったのかと言えば、死んでもいいと思うのと同じか、あるいはそれ以上の割合で、僕は生きていたいと、僕には生きてなすべきことがあると、思っていたからということになるのだろう。
+monogatari-18-ch001.s005 それは家族や恋人、恩人や友人の存在が前提となる気持ちであり、だから人の気持ちを、足し算や引き算、そして割合で考えるのははなはだ不謹慎であり不見識であると言われればまったくその通りではあるけれど、反論の余地もないけれど、しかし、人間は──少なくとも僕は、ただひとつの気持ちだけに殉じられるほどに、自律心の強い生き物ではない。
+monogatari-18-ch001.s006 僕は視野が狭く、思いつめやすい割に、目移りしやすい。
+monogatari-18-ch001.s007 前言をあっさり翻し、信念をたやすく捻じ曲げる──すべてを得ようとしてすべてを失う、それが僕だ。
+monogatari-18-ch001.s008 阿良々木暦だ。
+monogatari-18-ch001.s009 　友達は作らない。
+monogatari-18-ch001.s010 　人間強度が下がるから。
+monogatari-18-ch001.s011 　そんな口癖を懐かしく思い出すくらい、今の僕は弱い──人間として薄い。
+monogatari-18-ch001.s012 弱々しくて弱々しくて──何より弱いと思うのは、そんな弱々しくなった自分のことを、決して僕は、嫌いじゃあないからだ──憎からず思っているからだ。
+monogatari-18-ch001.s013 　何たる軟弱。
+monogatari-18-ch001.s014 　小憎たらしくはあるけれど。
+monogatari-18-ch001.s015 　これが僕なのだと宣言できる。
+monogatari-18-ch001.s016 　阿良々木暦だと断言できる。
+monogatari-18-ch001.s017 　恥じることなく──ではなく。
+monogatari-18-ch001.s018 　恥ずかしながら、言い切れる。
+monogatari-18-ch001.s019 　だけれどそんな、弱くなってしまった僕を許せない人もいるだろう──弱くなり、その癖、死にもせずに生きながらえている僕を、許しがたい罪人だと思う人もいるだろう。
+monogatari-18-ch001.s020 　春休みの地獄を経て。
+monogatari-18-ch001.s021 　それでも生き続ける僕を、死ねばいいのにと見つめる視線に、気付かない僕ではない──たとえば真っ暗な瞳で僕を見つめる転校生なら、きっとこう言うに違いない。
+monogatari-18-ch001.s022 「まったく、愚かですねえ──阿良々木先輩」
+monogatari-18-ch001.s023 　ああ、まったく。
+monogatari-18-ch001.s024 　馬鹿は死ななきゃ治らない。
+monogatari-18-ch001.s025 　逆に言うなら、死んで治る程度のものなら、馬鹿もそんなに、悪い病気じゃあないのかもしれなかった。

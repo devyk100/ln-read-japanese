@@ -1,0 +1,4136 @@
+{
+  "id": "monogatari-01-ch001-cont",
+  "version": 1,
+  "schema": 1,
+  "sha256": "65beb3ce3c987e51eda57e8cf6e44559e389d30c2721b6684df170aac14c9b37",
+  "sentences": [
+    {
+      "id": "monogatari-01-ch001-cont.s001",
+      "translation": "She seems considerably smart, near the top of our grade.",
+      "explanation": "頭がいい is \"smart/clever.\" ようで marks outward reputation/appearance, and 学年トップクラス puts her among the top students in the year.",
+      "citations": [],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s001.w01",
+          "gloss": "head"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s001.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s001.w03",
+          "gloss": "corresponding to (in meaning, function, etc.)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s001.w04",
+          "gloss": "say / speak (irrealis/passive stem)",
+          "inflection": "Irrealis stem of いう (before passive/negative)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s001.w05",
+          "gloss": "way / manner / appearing like"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s001.w06",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s001.w08",
+          "gloss": "academic year / school year"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s001.w09",
+          "gloss": "top-class",
+          "reading": "とっぷくらす"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s002",
+      "translation": "On the rank sheets posted after exams, Hitagi Senjougahara's name is invariably listed among the top ten.",
+      "explanation": "張り出される (passive of 張り出す, \"be posted\") modifies 順位表. 必ず記されている stresses that she never drops out of the top ten.",
+      "citations": [
+        "monogatari-01-ch001-cont.s001"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s002.w01",
+          "gloss": "examination / exam"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w03",
+          "gloss": "later / afterwards"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w04",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w05",
+          "gloss": "to project / to overhang",
+          "inflection": "Inflected form of 張り出す"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w06",
+          "gloss": "passive / potential suffix",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w07",
+          "gloss": "order / rank"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w08",
+          "gloss": "table / chart"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w09",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w11",
+          "gloss": "beginning / outset"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w12",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w13",
+          "gloss": "ten / 10"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w14",
+          "gloss": "counter for people"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w15",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w16",
+          "gloss": "inside / midst"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w17",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w19",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w20",
+          "gloss": "Hitagi (given name)",
+          "reading": "ひたぎ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w21",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w22",
+          "gloss": "name"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w23",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w24",
+          "gloss": "always / without exception"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w25",
+          "gloss": "to write down / to note down",
+          "inflection": "Inflected form of 記す"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w26",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of れる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w27",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s002.w28",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s003",
+      "translation": "And evenly across every subject, at that.",
+      "explanation": "それも (\"and what's more\") highlights balanced mastery—まんべんなく (\"uniformly/evenly\") followed by assertive だ.",
+      "citations": [
+        "monogatari-01-ch001-cont.s002"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s003.w01",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s003.w02",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s003.w03",
+          "gloss": "all / whole"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s003.w04",
+          "gloss": "subject / curriculum"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s003.w05",
+          "gloss": "equally / thoroughly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s003.w07",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s004",
+      "translation": "Even comparing her to someone like me—full of failing marks outside math—would be presumptuous, though surely our brains are built differently from the very start.",
+      "explanation": "赤点ばかり = \"nothing but failing grades\"; おこがましい = \"presumptuous/unbecoming\"; はなっから (emphatic 初から) = \"from the very beginning.\" 脳味噌 carries ruby のうみそ.",
+      "citations": [
+        "monogatari-01-ch001-cont.s003"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s004.w01",
+          "gloss": "mathematics"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w02",
+          "gloss": "excluding / except (for)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w04",
+          "gloss": "red / crimson"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w05",
+          "gloss": "dot / spot"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w06",
+          "gloss": "only / just did"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w08",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w09",
+          "gloss": "things like (colloquial)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w10",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w11",
+          "gloss": "to compare / to make a comparison (between)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w12",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w13",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w14",
+          "gloss": "presumptuous / impertinent"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w15",
+          "gloss": "talk / speech"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w16",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w17",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w19",
+          "gloss": "surely / undoubtedly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w21",
+          "gloss": "brains (grey matter)",
+          "reading": "のうみそ",
+          "kanji": "Authored ruby のうみそ for 脳味噌"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w22",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w23",
+          "gloss": "structure / construction"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w24",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w26",
+          "gloss": "to fire (gun, arrow, questions, etc.)",
+          "inflection": "Past/te-stem (音便) of はなつ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w27",
+          "gloss": "because / since"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w28",
+          "gloss": "to differ (from) / to be different"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w29",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w30",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s004.w31",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s005",
+      "translation": "She apparently doesn't have friends.",
+      "explanation": "らしい marks campus hearsay/observation rather than direct confirmation.",
+      "citations": [],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s005.w02",
+          "gloss": "friend / companion"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s005.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s005.w04",
+          "gloss": "to be / to stay (animate)",
+          "inflection": "Irrealis/continuative stem of いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s005.w05",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s005.w06",
+          "gloss": "seems / apparently",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s006",
+      "translation": "Not a single one.",
+      "explanation": "Inverted emphasis echoing s005: 一人も + formal である (with いない from s005 understood).",
+      "citations": [
+        "monogatari-01-ch001-cont.s005"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s006.w02",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s006.w03",
+          "gloss": "counter for people"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s006.w04",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s006.w06",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s006.w07",
+          "gloss": "is (formal copula in である)",
+          "inflection": "Plain non-past of である"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s007",
+      "translation": "I've still never seen a scene where Senjougahara trades words with anyone—seen cynically, reading a book nonstop might be how she builds a wall around herself as if to say 'So don't talk to me.'",
+      "explanation": "穿った目 (authored ruby うが) means a skeptical/cynical eye. 己 (ruby おのれ) means \"oneself.\" によって links her perpetual reading to keeping everyone out.",
+      "citations": [
+        "monogatari-01-ch001-cont.s005"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s007.w02",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w03",
+          "gloss": "however / but"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w05",
+          "gloss": "who"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w06",
+          "gloss": "question / or / whether"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w07",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w08",
+          "gloss": "language / dialect"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w09",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w10",
+          "gloss": "to exchange (messages, greetings, arguments, etc.)",
+          "inflection": "Inflected form of 交わす"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w11",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w12",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w13",
+          "gloss": "scene / setting"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w14",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w16",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w17",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w18",
+          "gloss": "still / as yet"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w19",
+          "gloss": "to see / to look",
+          "inflection": "Inflected stem of 見る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w20",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w21",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w22",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w23",
+          "gloss": "nonexistent / not being (there)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w26",
+          "gloss": "cynical / jaundiced (look)",
+          "reading": "うがっ",
+          "kanji": "Authored ruby うが for 穿"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w27",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w28",
+          "gloss": "eye / eyeball"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w29",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w30",
+          "gloss": "to see / to look",
+          "inflection": "Inflected form of 見る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w31",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w33",
+          "gloss": "when / at what time"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w34",
+          "gloss": "even / colloquial quoting"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w35",
+          "gloss": "book / volume"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w36",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w37",
+          "gloss": "to read",
+          "inflection": "Past/te-stem (音便) of 読む"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w38",
+          "gloss": "te-form linker (voiced)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w39",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w40",
+          "gloss": "she / her"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w41",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w43",
+          "gloss": "that / the"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w44",
+          "gloss": "book / volume"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w45",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w46",
+          "gloss": "to read"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w47",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w48",
+          "gloss": "act / deed"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w49",
+          "gloss": "by / depending on"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w51",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w52",
+          "gloss": "because / since"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w53",
+          "gloss": "to address (someone) / to accost a person"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w54",
+          "gloss": "don't / I wonder (sentence-final)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w55",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w57",
+          "gloss": "oneself (literary)",
+          "reading": "おのれ",
+          "kanji": "Authored ruby おのれ for 己"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w58",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w59",
+          "gloss": "surroundings / environs"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w60",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w61",
+          "gloss": "wall / partition"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w62",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w63",
+          "gloss": "to make / to produce",
+          "inflection": "Past/te-stem (音便) of 作る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w64",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w65",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w66",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w67",
+          "gloss": "maybe / might (with しれない)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w68",
+          "gloss": "to become known / to come to light",
+          "inflection": "Inflected stem of しれる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s007.w69",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s008",
+      "translation": "In fact, though I've shared a classroom with Senjougahara for a little over two years, I can state flatly I've probably never spoken even a single word with her.",
+      "explanation": "机を並べる is an idiom (\"place desks side by side\" = be classmates); 口を利く (\"speak/exchange words\") sits under 断言できる.",
+      "citations": [
+        "monogatari-01-ch001-cont.s007"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s008.w01",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w02",
+          "gloss": "it is ... that ... / precisely"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w04",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w05",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w06",
+          "gloss": "two / 2"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w07",
+          "gloss": "year"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w08",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w09",
+          "gloss": "a little / a bit"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w11",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w12",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w13",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w14",
+          "gloss": "desk"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w15",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w16",
+          "gloss": "to line up / to set up",
+          "inflection": "Inflected stem of 並べる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w17",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w18",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w19",
+          "gloss": "reason / meaning / case"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w20",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w21",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w23",
+          "gloss": "in the meanwhile / during the time"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w25",
+          "gloss": "she / her"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w26",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w27",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w28",
+          "gloss": "probably / (most) likely"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w29",
+          "gloss": "single word / a few words"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w30",
+          "gloss": "even / colloquial quoting"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w31",
+          "gloss": "mouth"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w32",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w33",
+          "gloss": "to be effective / to take effect",
+          "inflection": "Past/te-stem (音便) of 利く"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w34",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w35",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w36",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w37",
+          "gloss": "there is not / absent",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w38",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w39",
+          "gloss": "assertion / declaration"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s008.w40",
+          "gloss": "can / possible",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s009",
+      "translation": "Yes, I truly can state that.",
+      "explanation": "Repeats the verb ending from s008 + てしまう for dry narrator cadence.",
+      "citations": [
+        "monogatari-01-ch001-cont.s008"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s009.w01",
+          "gloss": "can / be able",
+          "inflection": "Continuative/irrealis stem of できる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s009.w02",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s009.w03",
+          "gloss": "end up / completely",
+          "inflection": "Plain non-past of auxiliary しまう"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s010",
+      "translation": "Speaking of Senjougahara's voice, the frail \"I don't know\" she utters like a catchphrase when called on by a teacher in class is all she equates to for me (even on problems she clearly knows, she only ever answers \"I don't know\").",
+      "explanation": "〜といえば introduces the sole association her voice evokes. であろうがどうだろうが = \"whether it is or isn't.\"",
+      "citations": [
+        "monogatari-01-ch001-cont.s002",
+        "monogatari-01-ch001-cont.s008"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s010.w01",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w03",
+          "gloss": "voice"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w04",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w05",
+          "gloss": "say / speak",
+          "inflection": "Potential/hypothetical stem of いう"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w06",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w08",
+          "gloss": "lesson / class"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w09",
+          "gloss": "throughout / during"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w10",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w11",
+          "gloss": "teacher / instructor"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w12",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w13",
+          "gloss": "to hit",
+          "inflection": "Inflected stem of 当てる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w14",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of られる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w15",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w17",
+          "gloss": "to be decided / to be settled",
+          "inflection": "Inflected form of 決まる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w18",
+          "gloss": "complaint / grumbling"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w19",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w20",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w21",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w22",
+          "gloss": "to let out / to utter"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w24",
+          "gloss": "thin / skinny"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w26",
+          "gloss": "to understand / to comprehend",
+          "inflection": "Inflected form of わかる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w27",
+          "gloss": "polite verb suffix",
+          "inflection": "Imperative/irrealis stem of ます"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w28",
+          "gloss": "yes / yeah"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w30",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w32",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w33",
+          "gloss": "for / from the standpoint of"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w34",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w35",
+          "gloss": "equal / equivalent",
+          "reading": "いこーる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w36",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w37",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w38",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w40",
+          "gloss": "clear / obvious"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w41",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w42",
+          "gloss": "to understand / to comprehend",
+          "inflection": "Past/te-stem (音便) of 分かる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w43",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w44",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w45",
+          "gloss": "question (e.g. on a test) / problem"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w46",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w47",
+          "gloss": "to be / to exist"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w48",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w49",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w50",
+          "gloss": "how / in what way"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w51",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w52",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w53",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w55",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w56",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w58",
+          "gloss": "to understand / to comprehend",
+          "inflection": "Inflected form of わかる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w59",
+          "gloss": "polite verb suffix",
+          "inflection": "Imperative/irrealis stem of ます"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w60",
+          "gloss": "yes / yeah"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w62",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w63",
+          "gloss": "only (with negative)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w64",
+          "gloss": "to answer / to reply",
+          "inflection": "Inflected stem of 答える"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w65",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w66",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s010.w67",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s011",
+      "translation": "School is an odd space where friendless people normally form a kind of community (or colony) among themselves (that was actually me up until last year), yet Senjougahara seemed to exist outside even that rule.",
+      "explanation": "同士 = \"fellow ...\"; parenthetical humor pokes fun at the narrator's own former loneliness while isolating Senjougahara further.",
+      "citations": [
+        "monogatari-01-ch001-cont.s005",
+        "monogatari-01-ch001-cont.s006"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s011.w01",
+          "gloss": "school"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w02",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w03",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w04",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w05",
+          "gloss": "wonderful / marvelous"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w06",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w07",
+          "gloss": "space / room"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w08",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w10",
+          "gloss": "friend / companion"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w11",
+          "gloss": "subject in relative clause / 's"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w12",
+          "gloss": "to be / to stay (animate)",
+          "inflection": "Irrealis/continuative stem of いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w13",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w14",
+          "gloss": "human being / human"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w15",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w16",
+          "gloss": "friend / companion"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w17",
+          "gloss": "subject in relative clause / 's"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w18",
+          "gloss": "to be / to stay (animate)",
+          "inflection": "Irrealis/continuative stem of いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w19",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w20",
+          "gloss": "human being / human"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w21",
+          "gloss": "fellow / mutual"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w22",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w23",
+          "gloss": "a kind / a sort"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w24",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w25",
+          "gloss": "community",
+          "reading": "こみゅにてぃ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w27",
+          "gloss": "or / either ... or"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w28",
+          "gloss": "colony",
+          "reading": "ころにー"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w30",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w31",
+          "gloss": "formation / molding"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w32",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w33",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w34",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w35",
+          "gloss": "normal / ordinary"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w36",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w37",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w39",
+          "gloss": "reality / actuality"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w41",
+          "gloss": "last year"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w42",
+          "gloss": "until / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w43",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w44",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w45",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w46",
+          "gloss": "so / like that"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w47",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w50",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w51",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w52",
+          "gloss": "that / the"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w53",
+          "gloss": "rule",
+          "reading": "るーる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w54",
+          "gloss": "from"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w55",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w56",
+          "gloss": "exception"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w57",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w58",
+          "gloss": "to be (animate)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w59",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w60",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s011.w61",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s012",
+      "translation": "Of course, having said that, it isn't as though she's being bullied either.",
+      "explanation": "かといって (\"not that because of this...\") blocks jumping to the bullying assumption. 勿論 (ruby もちろん), 苛め (ruby いじ).",
+      "citations": [
+        "monogatari-01-ch001-cont.s011"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s012.w01",
+          "gloss": "of course / needless to say",
+          "reading": "もちろん",
+          "kanji": "Authored ruby もちろん for 勿論"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w03",
+          "gloss": "question / or / whether"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w04",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w05",
+          "gloss": "said / say",
+          "inflection": "Past/te-stem (音便) of いう"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w06",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w07",
+          "gloss": "bullying / tormenting",
+          "reading": "いじめ",
+          "kanji": "Authored ruby いじ for 苛"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w08",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w09",
+          "gloss": "existed / was",
+          "inflection": "Past/te-stem (音便) of ある"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w10",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w11",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w12",
+          "gloss": "called / that (appositive)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w13",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w14",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w15",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s012.w16",
+          "gloss": "there is not / absent",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s013",
+      "translation": "Whether in a deep sense or a light sense, as far as I can see, there's nothing like Senjougahara being persecuted or shunned.",
+      "explanation": "疎まれている (authored ruby うと) is passive of 疎む (\"shun/alienate\"); 僕の見る限り = \"as far as I observe.\"",
+      "citations": [
+        "monogatari-01-ch001-cont.s012"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s013.w01",
+          "gloss": "deep",
+          "reading": "でぃーぷ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w02",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w03",
+          "gloss": "meaning / significance"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w04",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w05",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w06",
+          "gloss": "light",
+          "reading": "らいと"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w07",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w08",
+          "gloss": "meaning / significance"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w09",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w10",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w12",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w13",
+          "gloss": "however / but"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w14",
+          "gloss": "persecution / oppression"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w15",
+          "gloss": "to do / to carry out",
+          "inflection": "Inflected stem of する"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w16",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of れる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w17",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w18",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w19",
+          "gloss": "things like / or"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w21",
+          "gloss": "be shunned / alienated",
+          "reading": "うとま",
+          "kanji": "Authored ruby うと for 疎"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w22",
+          "gloss": "passive / potential suffix",
+          "inflection": "Continuative/irrealis stem of れる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w23",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w24",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w25",
+          "gloss": "things like / or"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w27",
+          "gloss": "like that / this type"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w28",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w29",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w31",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w32",
+          "gloss": "subject in relative clause / 's"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w33",
+          "gloss": "to see / to look"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w34",
+          "gloss": "limit / limits"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s013.w36",
+          "gloss": "there is not / absent",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s014",
+      "translation": "Every single time, Senjougahara wears a face as if being there is completely natural, reading a book in the corner of the classroom.",
+      "explanation": "いつだって = \"always\"; 当たり前みたいな顔をして shows calm unconcern in the corner (隅, ruby すみ).",
+      "citations": [
+        "monogatari-01-ch001-cont.s007"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s014.w01",
+          "gloss": "to be / to stay (animate)",
+          "inflection": "Irrealis/continuative stem of いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w02",
+          "gloss": "general-purpose counter"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w03",
+          "gloss": "after all / because"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w04",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w05",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w07",
+          "gloss": "there (place relatively near listener)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w08",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w09",
+          "gloss": "to be (animate)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w10",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w11",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w12",
+          "gloss": "natural / reasonable"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w13",
+          "gloss": "like / seems"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w14",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w15",
+          "gloss": "face / visage"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w16",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w17",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w18",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w20",
+          "gloss": "classroom / lecture room"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w21",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w22",
+          "gloss": "corner / nook",
+          "reading": "すみ",
+          "kanji": "Authored ruby すみ for 隅"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w23",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w25",
+          "gloss": "book / volume"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w26",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w27",
+          "gloss": "to read",
+          "inflection": "Past/te-stem (音便) of 読む"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w28",
+          "gloss": "te-form linker (voiced)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w29",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w30",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w31",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s014.w32",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s015",
+      "translation": "Building a wall around herself.",
+      "explanation": "Refrains the exact phrase from s007 for lyrical closure.",
+      "citations": [
+        "monogatari-01-ch001-cont.s007"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s015.w01",
+          "gloss": "oneself (itself, etc.)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w02",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w03",
+          "gloss": "surroundings / environs"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w04",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w05",
+          "gloss": "wall / partition"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w06",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w07",
+          "gloss": "to make / to produce",
+          "inflection": "Past/te-stem (音便) of 作る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w08",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w09",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w10",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w11",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s015.w12",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s016",
+      "translation": "As if her presence there were a given.",
+      "explanation": "Fragment continuing the contrast completed in s017.",
+      "citations": [
+        "monogatari-01-ch001-cont.s014"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s016.w01",
+          "gloss": "there (place relatively near listener)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s016.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s016.w03",
+          "gloss": "to be (animate)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s016.w04",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s016.w05",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s016.w06",
+          "gloss": "natural / reasonable"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s016.w07",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s017",
+      "translation": "Yet as if her absence from here were just as much a given.",
+      "explanation": "Juxtaposes そこに (\"over there\" in the corner) vs. ここに (\"here\" among the rest of the class).",
+      "citations": [
+        "monogatari-01-ch001-cont.s016"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s017.w01",
+          "gloss": "here / this place"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w03",
+          "gloss": "to be / to stay (animate)",
+          "inflection": "Irrealis/continuative stem of いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w04",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w05",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w06",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w07",
+          "gloss": "natural / reasonable"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w08",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w09",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s017.w10",
+          "gloss": "in / to / at / by"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s018",
+      "translation": "Well, even so, it's not really any big deal.",
+      "explanation": "どうということもない is an idiomatic shrug (\"nothing special / nothing worth making a fuss over\").",
+      "citations": [
+        "monogatari-01-ch001-cont.s017"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s018.w01",
+          "gloss": "just (e.g. \"just wait here\") / come now"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s018.w03",
+          "gloss": "while it may be true that / just because"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s018.w05",
+          "gloss": "how / in what way"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s018.w06",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s018.w07",
+          "gloss": "to say / to utter"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s018.w08",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s018.w09",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s018.w10",
+          "gloss": "there is not / absent",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s019",
+      "translation": "Measuring high school over three years—assuming two hundred students per grade, from first- through third-years plus seniors, underclassmen, classmates, and teachers—you share a living space with roughly a thousand people; yet once you start wondering how many of them truly mean something to you, anyone can see only a bleak answer comes out.",
+      "explanation": "一学年二百人として sets an illustrative calculation leading up to the rhetorical question ending in 違いないのだから.",
+      "citations": [
+        "monogatari-01-ch001-cont.s018"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s019.w01",
+          "gloss": "senior high school / high school"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w02",
+          "gloss": "life / living"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w03",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w04",
+          "gloss": "three / 3"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w05",
+          "gloss": "(period of) a year"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w06",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w07",
+          "gloss": "to measure / to weigh",
+          "inflection": "Inflected form of 測る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w08",
+          "gloss": "if / when (conditional)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w10",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w11",
+          "gloss": "academic year / school year"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w12",
+          "gloss": "two / 2"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w13",
+          "gloss": "hundred / 100"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w14",
+          "gloss": "counter for people"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w15",
+          "gloss": "as / in the role of"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w17",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w18",
+          "gloss": "nth-year student / nth-year pupil"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w19",
+          "gloss": "from"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w20",
+          "gloss": "three / 3"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w21",
+          "gloss": "nth-year student / nth-year pupil"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w22",
+          "gloss": "until / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w23",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w25",
+          "gloss": "senior (at school, work, etc.) / superior"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w26",
+          "gloss": "junior (at work, school, etc.)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w27",
+          "gloss": "classmate"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w29",
+          "gloss": "teacher / instructor"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w30",
+          "gloss": "until / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w31",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w32",
+          "gloss": "all / entire"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w33",
+          "gloss": "to include (in a group or scope)",
+          "inflection": "Inflected stem of 含める"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w35",
+          "gloss": "about / roughly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w36",
+          "gloss": "thousand / 1,000"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w37",
+          "gloss": "counter for people"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w38",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w39",
+          "gloss": "human being / human"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w40",
+          "gloss": "and (exhaustive)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w42",
+          "gloss": "life / living"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w43",
+          "gloss": "space / room"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w44",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w45",
+          "gloss": "together / jointly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w46",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w47",
+          "gloss": "reason / meaning / case"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w48",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w49",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w51",
+          "gloss": "(what) the heck / (why) in the world"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w52",
+          "gloss": "that / the"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w53",
+          "gloss": "inside / midst"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w54",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w55",
+          "gloss": "what"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w56",
+          "gloss": "counter for people"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w57",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w59",
+          "gloss": "oneself"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w60",
+          "gloss": "for / from the standpoint of"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w61",
+          "gloss": "meaning / significance"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w62",
+          "gloss": "subject in relative clause / 's"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w63",
+          "gloss": "to exist / there is",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w64",
+          "gloss": "human being / human"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w65",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w66",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w67",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w68",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w69",
+          "gloss": "question / or / whether"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w71",
+          "gloss": "things like / such as"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w72",
+          "gloss": "to think (about, of) / to think over",
+          "inflection": "Inflected stem of 考える"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w73",
+          "gloss": "began to",
+          "inflection": "Continuative stem of 始める"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w74",
+          "gloss": "if / when",
+          "inflection": "Conditional たら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w76",
+          "gloss": "very / awfully"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w77",
+          "gloss": "despair / hopelessness"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w78",
+          "gloss": "-like / -ical (suffix)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w79",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w80",
+          "gloss": "answer / reply"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w81",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w82",
+          "gloss": "to leave / to exit",
+          "inflection": "Inflected stem of 出る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w83",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w84",
+          "gloss": "end up / completely",
+          "inflection": "Plain non-past of auxiliary しまう"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w85",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w86",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w88",
+          "gloss": "who"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w89",
+          "gloss": "even / colloquial quoting"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w90",
+          "gloss": "difference / distinction"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w91",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w92",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w93",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s019.w94",
+          "gloss": "because / since"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s020",
+      "translation": "Even if there happens to be the strange coincidence of sharing the same class for three years, and even if there's someone with whom I never trade a single word, I don't find that lonely.",
+      "explanation": "たとえ〜たところで (\"even supposing...\") doubles down on emotional detachment; 縁 (ruby えん) = \"bond/fate\"; 寂しい (ruby さみ).",
+      "citations": [
+        "monogatari-01-ch001-cont.s008",
+        "monogatari-01-ch001-cont.s019"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s020.w01",
+          "gloss": "even if / supposing"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w02",
+          "gloss": "three / 3"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w03",
+          "gloss": "(period of) a year"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w04",
+          "gloss": "class (group of students)",
+          "reading": "くらす"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w05",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w06",
+          "gloss": "same / identical"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w07",
+          "gloss": "things like / such as"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w08",
+          "gloss": "misfortune / adverse fortune"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w09",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w10",
+          "gloss": "fate / bond / connection",
+          "reading": "えん",
+          "kanji": "Authored ruby えん for 縁"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w11",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w12",
+          "gloss": "existed / was",
+          "inflection": "Past/te-stem (音便) of ある"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w13",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w14",
+          "gloss": "just about to / place / point"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w15",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w17",
+          "gloss": "so / therefore"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w18",
+          "gloss": "single word / a few words"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w19",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w20",
+          "gloss": "language / dialect"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w21",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w22",
+          "gloss": "to exchange (messages, greetings, arguments, etc.)",
+          "inflection": "Inflected form of 交わす"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w23",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w24",
+          "gloss": "companion / partner"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w25",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w26",
+          "gloss": "to be / to stay (animate)",
+          "inflection": "Irrealis/continuative stem of いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w27",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w28",
+          "gloss": "just about to / place / point"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w29",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w31",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w32",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w33",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w34",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w35",
+          "gloss": "lonely / lonesome",
+          "reading": "さみしい",
+          "kanji": "Authored ruby さみ for 寂"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w36",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w37",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w38",
+          "gloss": "to think / to consider",
+          "inflection": "Inflected form of 思う"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s020.w39",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s021",
+      "translation": "All that would happen is reminiscing later on, thinking, 'So I guess that's just how it was.'",
+      "explanation": "後になって回想するだけだ distances even the future memory.",
+      "citations": [
+        "monogatari-01-ch001-cont.s020"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s021.w01",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w02",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w04",
+          "gloss": "that is to say / that is"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w06",
+          "gloss": "such / like that"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w07",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w08",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w09",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w10",
+          "gloss": "explanatory nominalizer (contracted の)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w11",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w12",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w13",
+          "gloss": "don't / I wonder (sentence-final)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w15",
+          "gloss": "things like / such as"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w17",
+          "gloss": "after"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w18",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w19",
+          "gloss": "to become / to get",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w20",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w21",
+          "gloss": "recollection / retrospection"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w22",
+          "gloss": "to do / make",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w23",
+          "gloss": "only / just"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s021.w24",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s022",
+      "translation": "A year from now, after graduating high school, I have no idea where I'll be, yet in any case by then I won't even bother remembering Senjougahara's face—and probably wouldn't be able to either.",
+      "explanation": "思い出すこともない (won't happen to recall) sharpens after the dash into できないのだろう (wouldn't even manage to).",
+      "citations": [
+        "monogatari-01-ch001-cont.s008",
+        "monogatari-01-ch001-cont.s021"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s022.w01",
+          "gloss": "one / 1"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w02",
+          "gloss": "year"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w03",
+          "gloss": "after"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w05",
+          "gloss": "senior high school / high school"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w06",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w07",
+          "gloss": "graduation / completion (of a course)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w08",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w09",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w11",
+          "gloss": "that / the"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w12",
+          "gloss": "time / hour"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w13",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w14",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w15",
+          "gloss": "how / in what way"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w16",
+          "gloss": "to become / to get",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w17",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w18",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w19",
+          "gloss": "question / or / whether"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w20",
+          "gloss": "things like / such as"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w21",
+          "gloss": "to understand / to comprehend",
+          "inflection": "Inflected form of 分かる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w22",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w23",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w25",
+          "gloss": "anyway / anyhow"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w26",
+          "gloss": "that / the"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w27",
+          "gloss": "time / hour"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w28",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w29",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w30",
+          "gloss": "already / yet"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w32",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w33",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w34",
+          "gloss": "face / visage"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w35",
+          "gloss": "things like / such as"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w37",
+          "gloss": "to recall / to remember"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w38",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w39",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w40",
+          "gloss": "there is not / absent",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w41",
+          "gloss": "and moreover (listing reasons)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w44",
+          "gloss": "to recall / to remember"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w45",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w46",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w47",
+          "gloss": "can / be able",
+          "inflection": "Continuative/irrealis stem of できる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w48",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w49",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w50",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s022.w51",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s023",
+      "translation": "That's fine.",
+      "explanation": "Short acceptance opening a three-step refrain (s023–s025).",
+      "citations": [
+        "monogatari-01-ch001-cont.s022"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s023.w01",
+          "gloss": "so / therefore"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s023.w02",
+          "gloss": "good / excellent"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s024",
+      "translation": "Surely that's fine for Senjougahara too.",
+      "explanation": "はずだ projects the same detachment onto her.",
+      "citations": [
+        "monogatari-01-ch001-cont.s023"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s024.w01",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s024.w02",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s024.w04",
+          "gloss": "surely / undoubtedly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s024.w05",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s024.w06",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s024.w07",
+          "gloss": "good / excellent"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s024.w08",
+          "gloss": "ought to / expected to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s024.w09",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s025",
+      "translation": "Not just Senjougahara—surely for everyone in the entire school, that's how it ought to be.",
+      "explanation": "〜に限らず expands \"not limited to X\" to the whole student body.",
+      "citations": [
+        "monogatari-01-ch001-cont.s024"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s025.w01",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w03",
+          "gloss": "to restrict / to limit",
+          "inflection": "Inflected form of 限る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w04",
+          "gloss": "without doing",
+          "inflection": "Negative continuative ず"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w06",
+          "gloss": "school"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w07",
+          "gloss": "throughout / during"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w08",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w09",
+          "gloss": "everyone / everybody"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w10",
+          "gloss": "surely / undoubtedly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w12",
+          "gloss": "so / therefore"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w13",
+          "gloss": "good / excellent"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w14",
+          "gloss": "ought to / expected to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w15",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w16",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s025.w17",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s026",
+      "translation": "In fact, harboring gloomy thoughts over something like that is what's fundamentally wrong.",
+      "explanation": "抱く方 takes the stance that sentimentality is the mistake; である uses formal narrative tone.",
+      "citations": [
+        "monogatari-01-ch001-cont.s025"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s026.w01",
+          "gloss": "such / that sort of"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w02",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w03",
+          "gloss": "towards / against"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w05",
+          "gloss": "dark / gloomy"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w06",
+          "gloss": "impressions / thoughts"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w07",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w08",
+          "gloss": "to hold in one's arms (e.g. a baby)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w09",
+          "gloss": "side / option (comparison)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w10",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w12",
+          "gloss": "originally / primarily"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w13",
+          "gloss": "-like / -ical (suffix)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w14",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w15",
+          "gloss": "to be mistaken / to be incorrect",
+          "inflection": "Past/te-stem (音便) of 間違う"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w16",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w17",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w18",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w19",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s026.w20",
+          "gloss": "is (formal copula in である)",
+          "inflection": "Plain non-past of である"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s027",
+      "translation": "That's what I used to think.",
+      "explanation": "Past continuous そう思っていた foreshadows an immediate reversal.",
+      "citations": [
+        "monogatari-01-ch001-cont.s026"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s027.w02",
+          "gloss": "so / like that"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s027.w03",
+          "gloss": "to think / to consider",
+          "inflection": "Past/te-stem (音便) of 思う"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s027.w04",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s027.w05",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s027.w06",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s028",
+      "translation": "However.",
+      "explanation": "Single-word pivot turning the essay-like reflection into the story's inciting incident (p. 11).",
+      "citations": [
+        "monogatari-01-ch001-cont.s027"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s028.w02",
+          "gloss": "however / but"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s029",
+      "translation": "It happened on a certain day just like that.",
+      "explanation": "ある日のことだ introduces the turning-point date unpacked in s030.",
+      "citations": [
+        "monogatari-01-ch001-cont.s028"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s029.w01",
+          "gloss": "such / that sort of"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s029.w02",
+          "gloss": "a certain / one"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s029.w03",
+          "gloss": "day / days"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s029.w04",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s029.w05",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s029.w06",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s029.w07",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s030",
+      "translation": "To be exact, it was May 8th, right after that hellish joke of a spring break had ended, I'd become a third-year, and the nightmare daydream of Golden Week had just finished.",
+      "explanation": "正確な時期の語り直し: 春休みの冗談 and ゴールデンウィークの絵空事 colorfully allude to major prior events (in Bakemonogatari's backstory) without spelling them out yet.",
+      "citations": [
+        "monogatari-01-ch001-cont.s029"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s030.w01",
+          "gloss": "accurate / correct"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w02",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w03",
+          "gloss": "to say / to utter"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w04",
+          "gloss": "if it is / if",
+          "inflection": "Conditional なら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w06",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w07",
+          "gloss": "for / from the standpoint of"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w08",
+          "gloss": "hell realm / Naraka"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w09",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w10",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w11",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w12",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w13",
+          "gloss": "spring break / spring vacation"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w14",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w15",
+          "gloss": "joke / jest"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w16",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w17",
+          "gloss": "end / close"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w18",
+          "gloss": "do",
+          "inflection": "Continuative stem of する"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w20",
+          "gloss": "three / 3"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w21",
+          "gloss": "nth-year student / nth-year pupil"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w22",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w23",
+          "gloss": "to become / to get",
+          "inflection": "Past/te-stem (音便) of なる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w24",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w26",
+          "gloss": "and / and then"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w27",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w28",
+          "gloss": "for / from the standpoint of"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w29",
+          "gloss": "nightmare / bad dream"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w30",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w31",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w32",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w33",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w34",
+          "gloss": "Golden Week",
+          "reading": "ごーるでんうぃーく"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w35",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w36",
+          "gloss": "fabrication / pipe dream"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w37",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w38",
+          "gloss": "to empty / to remove",
+          "inflection": "Inflected stem of 明ける"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w39",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w40",
+          "gloss": "only / just did"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w41",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w43",
+          "gloss": "May"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w44",
+          "gloss": "eight / 8"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w45",
+          "gloss": "day(s) / day of the month"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w46",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w47",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w48",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s030.w49",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s031",
+      "translation": "Running up the school stairs somewhat late as usual, right at the landing, a girl fell straight out of the sky.",
+      "explanation": "例によって = \"as usual.\" 丁度踊り場 combines ruby ちょうどおど + ば (\"just at the landing\").",
+      "citations": [
+        "monogatari-01-ch001-cont.s030"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s031.w01",
+          "gloss": "example / instance"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w02",
+          "gloss": "by / depending on"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w03",
+          "gloss": "lateness / tardiness"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w04",
+          "gloss": "-like / -looking"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w05",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w07",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w08",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w09",
+          "gloss": "school building / schoolhouse"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w10",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w11",
+          "gloss": "stairs / stairway"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w12",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w13",
+          "gloss": "to run / to dash",
+          "inflection": "Inflected stem of 駆ける"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w14",
+          "gloss": "to rise / to go up",
+          "inflection": "Past/te-stem (音便) of 上る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w15",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w16",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Plain non-past of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w17",
+          "gloss": "when / if (natural result)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w19",
+          "gloss": "just at the stair landing",
+          "reading": "ちょうどおどりば",
+          "kanji": "Authored ruby spans across 丁度踊り場"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w20",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w21",
+          "gloss": "just about to / place / point"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w22",
+          "gloss": "at / by means of / with"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w24",
+          "gloss": "sky / the air"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w25",
+          "gloss": "from"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w26",
+          "gloss": "girl / daughter"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w27",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w28",
+          "gloss": "to descend / to go down",
+          "inflection": "Past/te-stem (音便) of 降る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w29",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w30",
+          "gloss": "came to / toward speaker",
+          "inflection": "Continuative stem of auxiliary くる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s031.w31",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s032",
+      "translation": "That girl was Hitagi Senjougahara.",
+      "explanation": "Identifies the falling girl directly.",
+      "citations": [
+        "monogatari-01-ch001-cont.s031"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s032.w01",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s032.w02",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s032.w04",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s032.w05",
+          "gloss": "Hitagi (given name)",
+          "reading": "ひたぎ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s032.w06",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s032.w07",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s033",
+      "translation": "And to put it even more accurately, it wasn't that she literally fell from the sky—only that Senjougahara had missed her step on the stairs and tumbled backward; yet though I probably could have dodged, on instinct I caught Senjougahara's body.",
+      "explanation": "わけではなく + だけのことだった deflates the dramatic metaphor. 避ける (ruby さ), 咄嗟に (ruby とっさ = \"on impulse\").",
+      "citations": [
+        "monogatari-01-ch001-cont.s031",
+        "monogatari-01-ch001-cont.s032"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s033.w01",
+          "gloss": "that / it"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w02",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w03",
+          "gloss": "accurate / correct"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w04",
+          "gloss": "adverbial marker (-ly)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w05",
+          "gloss": "to say / to utter"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w06",
+          "gloss": "if it is / if",
+          "inflection": "Conditional なら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w08",
+          "gloss": "(not) particularly / (not) especially"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w09",
+          "gloss": "sky / the air"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w10",
+          "gloss": "from"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w11",
+          "gloss": "to descend / to go down",
+          "inflection": "Past/te-stem (音便) of 降る"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w12",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w13",
+          "gloss": "came to / toward speaker",
+          "inflection": "Continuative stem of auxiliary くる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w14",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w15",
+          "gloss": "reason / meaning / case"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w16",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w17",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w18",
+          "gloss": "not (adverbial)",
+          "inflection": "Adverbial form of ない"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w20",
+          "gloss": "stairs / stairway"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w21",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w22",
+          "gloss": "to miss one's footing",
+          "inflection": "Inflected form of 踏み外す"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w23",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w24",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w25",
+          "gloss": "however / but"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w26",
+          "gloss": "back-facing / backwards"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w27",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w28",
+          "gloss": "to fall (over, down) / to collapse",
+          "inflection": "Inflected stem of 倒れる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w29",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w30",
+          "gloss": "came to / toward speaker",
+          "inflection": "Continuative stem of auxiliary くる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w31",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w32",
+          "gloss": "only / just"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w33",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w34",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w35",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w36",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w37",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w38",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w39",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w42",
+          "gloss": "dodge / avoid",
+          "reading": "さける",
+          "kanji": "Authored ruby さ for 避"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w43",
+          "gloss": "thing / act (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w44",
+          "gloss": "also / even"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w45",
+          "gloss": "can / be able",
+          "inflection": "Continuative/irrealis stem of できる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w46",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w47",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w48",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w49",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w50",
+          "gloss": "but / although"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w52",
+          "gloss": "I / me"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w53",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w55",
+          "gloss": "instantly / on impulse",
+          "reading": "とっさ",
+          "kanji": "Authored ruby とっさ for 咄嗟"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w56",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w58",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w59",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w60",
+          "gloss": "body / physical system"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w61",
+          "gloss": "direct object / path marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w63",
+          "gloss": "to catch / to stop the blow",
+          "inflection": "Inflected stem of 受け止める"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s033.w64",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s034",
+      "translation": "Catching her was probably the right call compared to dodging.",
+      "explanation": "避けるよりは marks comparison; だっただろう reflects after the fact.",
+      "citations": [
+        "monogatari-01-ch001-cont.s033"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s034.w01",
+          "gloss": "to avoid (situation)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w02",
+          "gloss": "than"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w04",
+          "gloss": "right / correct"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w05",
+          "gloss": "judgment / judgement"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w06",
+          "gloss": "was (copula)",
+          "inflection": "Past/te-stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w07",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w08",
+          "gloss": "probably (with う)",
+          "inflection": "Conjectural stem of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s034.w09",
+          "gloss": "let's / probably (volitional)",
+          "inflection": "Volitional/conjectural auxiliary"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s035",
+      "translation": "Or maybe it was a mistake.",
+      "explanation": "いや immediately doubts s034, raising tension.",
+      "citations": [
+        "monogatari-01-ch001-cont.s034"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s035.w01",
+          "gloss": "no / wait / well"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w03",
+          "gloss": "to be mistaken / to be incorrect",
+          "inflection": "Past/te-stem (音便) of 間違う"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w04",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w05",
+          "gloss": "ongoing / resulting state",
+          "inflection": "Continuative stem of auxiliary いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w06",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w07",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w08",
+          "gloss": "maybe / might (with しれない)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w09",
+          "gloss": "to become known / to come to light",
+          "inflection": "Inflected stem of しれる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s035.w10",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s036",
+      "translation": "Why?",
+      "explanation": "何故 (ruby なぜ) sets up the dramatic reveal in s037.",
+      "citations": [
+        "monogatari-01-ch001-cont.s035"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s036.w01",
+          "gloss": "why / for what reason",
+          "reading": "なぜ",
+          "kanji": "Authored ruby なぜ for 何故"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s036.w02",
+          "gloss": "if it is / if",
+          "inflection": "Conditional なら"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s037",
+      "translation": "Because Hitagi Senjougahara's body that I caught on instinct was so—impossibly light.",
+      "explanation": "身体 carries ruby からだ here. とてつもなく upgrades とても to uncanny shock.",
+      "citations": [
+        "monogatari-01-ch001-cont.s033",
+        "monogatari-01-ch001-cont.s036"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s037.w01",
+          "gloss": "instantly / on impulse",
+          "reading": "とっさ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w03",
+          "gloss": "to catch / to stop the blow",
+          "inflection": "Inflected stem of 受け止める"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w04",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w05",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w06",
+          "gloss": "Hitagi (given name)",
+          "reading": "ひたぎ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w07",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w08",
+          "gloss": "body",
+          "reading": "からだ",
+          "kanji": "Authored ruby からだ for 身体"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w09",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w11",
+          "gloss": "very / awfully"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w14",
+          "gloss": "extravagant / absurd",
+          "inflection": "Adverbial form of とてつもない"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w16",
+          "gloss": "light (i.e. not heavy)",
+          "inflection": "Past stem of 軽い"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w17",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w18",
+          "gloss": "because / since"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s037.w19",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s038",
+      "translation": "Too light to be a joke, eerily light, downright uncanny—",
+      "explanation": "洒落にならない (ruby しゃれ = \"no joking matter\"), 不気味 (ruby ぶきみ).",
+      "citations": [
+        "monogatari-01-ch001-cont.s037"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s038.w01",
+          "gloss": "joke / pun"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w02",
+          "gloss": "joke / laughing matter",
+          "reading": "しゃれ",
+          "kanji": "Authored ruby しゃれ for 洒落"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w03",
+          "gloss": "to become / to get",
+          "inflection": "Inflected form of なる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w04",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w05",
+          "gloss": "about / to the extent that"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w07",
+          "gloss": "wonderful / marvelous"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w08",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w09",
+          "gloss": "about / to the extent that"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w11",
+          "gloss": "eerie / creepy / uncanny",
+          "reading": "ぶきみ",
+          "kanji": "Authored ruby ぶきみ for 不気味"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w12",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w13",
+          "gloss": "about / to the extent that"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w14",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w17",
+          "gloss": "light (i.e. not heavy)",
+          "inflection": "Past stem of 軽い"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w18",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w19",
+          "gloss": "because / since"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s038.w20",
+          "gloss": "is (copula)",
+          "inflection": "Plain non-past"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s039",
+      "translation": "As though she weren't even here.",
+      "explanation": "Echoes s017's metaphor (\"as if absent\"), now turned literal.",
+      "citations": [
+        "monogatari-01-ch001-cont.s017",
+        "monogatari-01-ch001-cont.s038"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s039.w01",
+          "gloss": "here / this place"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s039.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s039.w03",
+          "gloss": "to be / to stay (animate)",
+          "inflection": "Irrealis/continuative stem of いる"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s039.w04",
+          "gloss": "not (negative)",
+          "inflection": "Plain non-past negative"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s039.w05",
+          "gloss": "question / or / whether"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s039.w06",
+          "gloss": "of / 's (noun modifier)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s039.w07",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s039.w08",
+          "gloss": "in / to / at / by"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s040",
+      "translation": "Yes.",
+      "explanation": "Single-word beat before the chapter cliffhanger.",
+      "citations": [
+        "monogatari-01-ch001-cont.s039"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s040.w01",
+          "gloss": "so / like that"
+        }
+      ]
+    },
+    {
+      "id": "monogatari-01-ch001-cont.s041",
+      "translation": "Senjougahara possessed almost nothing whatsoever that could be called body weight.",
+      "explanation": "全くと言っていいほど + なかった (\"virtually none at all\") reveals the supernatural oddity closing section 001.",
+      "citations": [
+        "monogatari-01-ch001-cont.s038",
+        "monogatari-01-ch001-cont.s040"
+      ],
+      "words": [
+        {
+          "id": "monogatari-01-ch001-cont.s041.w01",
+          "gloss": "Senjougahara (family name)",
+          "reading": "せんじょうがはら"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w02",
+          "gloss": "in / to / at / by"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w03",
+          "gloss": "topic / contrast marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w05",
+          "gloss": "about / roughly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w06",
+          "gloss": "(body) weight"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w07",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w08",
+          "gloss": "can call out (to) / to call"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w09",
+          "gloss": "like / seeming / in order to"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w10",
+          "gloss": "na-adjective / explanatory linker",
+          "inflection": "Attributive form of だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w11",
+          "gloss": "thing / because (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w12",
+          "gloss": "subject marker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w14",
+          "gloss": "really / truly"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w15",
+          "gloss": "with / quoting particle"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w16",
+          "gloss": "to say / to utter",
+          "inflection": "Past/te-stem (音便) of 言う"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w17",
+          "gloss": "te-form linker"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w18",
+          "gloss": "good / fine / okay"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w19",
+          "gloss": "to the extent that / about"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w21",
+          "gloss": "there was not",
+          "inflection": "Past stem of ない"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w22",
+          "gloss": "past / completed",
+          "inflection": "Past tense auxiliary た"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w23",
+          "gloss": "one / fact (nominalizer)"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w24",
+          "gloss": "being / and",
+          "inflection": "Te-form/continuative of copula だ"
+        },
+        {
+          "id": "monogatari-01-ch001-cont.s041.w25",
+          "gloss": "is (formal copula in である)",
+          "inflection": "Plain non-past of である"
+        }
+      ]
+    }
+  ]
+}

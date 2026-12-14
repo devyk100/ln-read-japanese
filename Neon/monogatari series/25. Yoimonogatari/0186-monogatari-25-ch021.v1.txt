@@ -1,0 +1,62 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+僕って奴は。
+学部くらい訊いておけばよかったかな……、こんな下衆の勘繰りとしか言いようのない疑いを払拭するために、今からでも彼女のあとを追おうかと思ったけれど、ぐっと堪える。
+問いただせば──果たして、どう問いただせばいいかはともかくとして──腑に落ちる答が返ってくるに決まっているし、たとえ万が一返ってこなくても、この件は司法の手に委ねると決めたのだ。
+決定している。
+今だって、約束破りぎりぎりのグレーゾーンに足を踏み入れたくらいである……、どう考えても不審な捜索活動をおこなったにもかかわらず、僕を信じてくれた両親や、庇ってくれたのであろう臥煙さんに報いるためにも、これ以上の軽挙妄動は控えるべきだ。
+万々が一、紅口雲雀が紅口孔雀を誘拐し、常軌を逸した暴行を加えた犯人だったとしても──それを裁く権利は、僕にはない。
+人が人を殺したくらいじゃ。
+世界は終わったりしないのだから。
+Batch 1
+monogatari-25-ch021.s001 「きみ達には無限の可能性があるなんて話をしてあげられたらよかったんだけれど、残念ながらそれはできない。
+monogatari-25-ch021.s002 ろくでもない高校生だった僕だって、こうしてちゃんと進学できたんだから、僕よりもずっと優秀なきみ達には、将来を棒に振って欲しくない、みたいな話をしても、説得力はないと思う。
+monogatari-25-ch021.s003 「そんな説教ができるほど、きみ達の先輩は、大した奴じゃない──神原や日傘ちゃんからどう聞いているかは知らない、つーか、まあ想像はつくんだけれど、いったんそのデマのことは忘れてくれ。
+monogatari-25-ch021.s004 「そんなわけで、挨拶から始めよう。
+monogatari-25-ch021.s005 「直江津高校女子バスケットボール部、現役生の皆さん、こんにちは。
+monogatari-25-ch021.s006 「阿良々木暦です。
+monogatari-25-ch021.s007 「去年まで、直江津高校に通っていたので、校舎内で擦れ違ったことのある子もいると思うけれど──そう、基本的に廊下の隅っこのほうを歩いていた奴だ。
+monogatari-25-ch021.s008 あのあいつだ。
+monogatari-25-ch021.s009 「高校生活の大半を鬱々として過ごしていた、その頃の僕を知っていたら、きみ達は間違いなく『一緒にすんな』と思うだろう。
+monogatari-25-ch021.s010 お前から受けるアドバイスなんてない、と。
+monogatari-25-ch021.s011 「いや、実際その通りなんだ。
+monogatari-25-ch021.s012 「僕は高校の先輩ってだけで、人生の先輩とは、とても言えない──人生経験で言えば、僕は中学レベルだ。
+monogatari-25-ch021.s013 「きみ達ほどしっかり、青春していない。
+monogatari-25-ch021.s014 「ほんっと、思い出しても自分で自分が嫌になる──けれど、そんな情けない愚痴を聞いてもらおうとも思っていない。
+monogatari-25-ch021.s015 「つい先日、きみ達の仲間のひとりが、僕に対してこう言った。
+monogatari-25-ch021.s016 「『青春の青は、思っているより濃いんですよ。
+monogatari-25-ch021.s017 暗闇みたいなダークブルーなんです』──『わたし達が、きゃっきゃと青春しているように見えますか？
+monogatari-25-ch021.s018 　悩みなんて何もない、女子高生に見えますか？』
+monogatari-25-ch021.s019 「あれは『彼女』の本心であると同時に、きみ達全員の声を代表していたんだと思う……、『わたし達』の中には、部員全員が含まれていた。
+monogatari-25-ch021.s020 「あの子は、決して仲良くなかった相手まで含めて、そう主張した──僕は返す言葉を持たなかった。
+monogatari-25-ch021.s021 「だからこんな役回りを引き受けている。
+monogatari-25-ch021.s022 神原に頼まれたからでも、日傘ちゃんに頼まれたからでもない。
+monogatari-25-ch021.s023 「『彼女』に。
+monogatari-25-ch021.s024 「そしてきみ達に謝りたかった。
+monogatari-25-ch021.s025 「誤解していたことを詫びたいし、思い上がっていたことを償いたい。
+monogatari-25-ch021.s026 「『青春だって楽じゃない』みたいな意見を、『金持ちだって辛いんだよ』くらいにしか捉えられていなかった自分を、手を尽くしてなかったことにしたい。
+monogatari-25-ch021.s027 「友達を作ると、人間強度が下がるから。
+monogatari-25-ch021.s028 「自分の殻に閉じこもるために、そんなスタイリッシュな言い訳を用意していたけれど、友達がいるしんどさなんてものは、想像したこともなかった──一緒に頑張る仲間がいることが、生命を削り取るなんて。
+monogatari-25-ch021.s029 「いや、実際楽だったよ。
+monogatari-25-ch021.s030 「友達を作らずに過ごすのは楽だった。
+Batch 2
+monogatari-25-ch021.s031 「快適だった。
+monogatari-25-ch021.s032 「そのラグジュアリーさを知っているからこそ、僕は言いたい──きみ達は、僕みたいにはなっちゃ駄目だ。
+monogatari-25-ch021.s033 僕みたいになったら、僕みたいになるぞ。
+monogatari-25-ch021.s034 「高校時代落ちこぼれだった僕でも、今ではこんな立派になりました──なんて話は、前フリとしてのフェイクじゃなくて、本当にできないんだ。
+monogatari-25-ch021.s035 「謙遜でも自虐でもない。
+monogatari-25-ch021.s036 「事実だ。
+monogatari-25-ch021.s037 「僕は、今でもこんなもんで、大学生になっても、高校時代の失点を、なんとか取り戻そうと頑張っている最中でしかない──高校生活三年間を、まだ『昔はよかった』とは、振り返れない。
+monogatari-25-ch021.s038 「リハビリの真っ最中だ。
+monogatari-25-ch021.s039 「経験談を語ってくれと言われたけれど、できれば僕からは学ばないほうがいい。
+monogatari-25-ch021.s040 がっかりさせるようなことを言えば、きちんとしたほうがいい。
+monogatari-25-ch021.s041 「きちんとしなさい。
+monogatari-25-ch021.s042 「勉強して、遊んで、務めて、休んで、友達を作って、恋バナをする──全部僕が、きちんとできなかったことだ。
+monogatari-25-ch021.s043 「どうでもいいと思っちゃ駄目だし。
+monogatari-25-ch021.s044 「死んでもいいと思っちゃ駄目だ。
+monogatari-25-ch021.s045 「まして死にたいなんて──どうせいつかは死ぬんだから、それを明日にする必要はない。
+monogatari-25-ch021.s046 「でないと、きみ達は、このままだと簡単に。
+monogatari-25-ch021.s047 「僕みたいになってしまう──化物みたいになってしまう」

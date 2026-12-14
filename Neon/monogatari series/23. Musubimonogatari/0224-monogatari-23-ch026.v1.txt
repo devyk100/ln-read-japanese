@@ -1,0 +1,44 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+だから試すようなことを言ったんだろう？」
+「あれは羽川に伝えて欲しくて言ったんですよ。
+たとえどんなに後悔することになったとしても」「会えたのがコピーキャットでも嬉しいなんて、いじらしいことを言うじゃねえの。
+暦くん、ロマンチックなのは、お前のほうじゃねえの？」
+「否定はしませんけれど、コピーキャットでも会えたことが嬉しかったんじゃありません。
+あの羽川が、僕にコピーキャットを……、空っぽの箱を贈って来たことが嬉しかったんですよ」
+本当の本当の本当に、僕は心の底から嬉しかったのだ──平和にしろ人助けにしろ信念にしろ世界にしろ、たとえ何をもっとも大切にし、守ろうとしているにしたって。
+今の僕が今の羽川にとってどうでもいい男で、今の僕は最高に幸せだ。
+Batch 1
+monogatari-23-ch026.s001 甲賀葛は、風説課唯一の人間である──百鬼夜行と言ってもいい曲者揃いのメンバーの中で、それを率いるトップは、人魚でもなければゴーレムでもなく、人狼でもなければもちろん吸血鬼でもない、純粋な人間である。
+monogatari-23-ch026.s002 気取らない本人は、「不純な人間なのよ。
+monogatari-23-ch026.s003 人間だから」と肩を竦めるけれど、まあこの場合、人間の人間性を問うことには、哲学的な意味しかない。
+monogatari-23-ch026.s004 臥煙さんがどうしてこの人をリーダーに選んだのかはまだ訊いていないけれど、たぶん、怪異と混じり合っている警察官達を、そして怪異が怪異になる前に対処する公的な課を、人間が率いることに意味があるのだろう。
+monogatari-23-ch026.s005 純粋な、あるいは不純な人間が。
+monogatari-23-ch026.s006 結局のところ、臥煙さんの『個から公へ』『単から組織へ』のプロジェクトは、まだまだ過程でしかないのだ。
+monogatari-23-ch026.s007 僕は怪異とのコミュニケーション力を買われて、直江津署で研修を受けているわけだが、たぶん、甲賀葛は、人間とのコミュニケーション力を買われて、風説課の立役者に選ばれている。
+monogatari-23-ch026.s008 いざというとき、人間といい意味でも悪い意味でも対等に交渉できる人間がいなければ、風説課の存在そのものが、風説にされてしまいかねないから。
+monogatari-23-ch026.s009 そういうときのための対策だろう。
+monogatari-23-ch026.s010 対等という対策。
+monogatari-23-ch026.s011 　だから甲賀葛は専門家でさえない。
+monogatari-23-ch026.s012 　専門技能のひとつもない。
+monogatari-23-ch026.s013 　忍野メメのように怪異全般と交渉する術もなければ、貝木泥舟のように怪異を介した詐術を使いこなすわけでもない。
+monogatari-23-ch026.s014 影縫余弦のように不死身の怪異をぶん殴る陰陽師でもないし、斧乃木余接のような式神も有していない。
+monogatari-23-ch026.s015 手折正弦のように人形を使い、この世とあの世を行き来することもできない──むろん、臥煙伊豆湖のように何でも知っているわけでもない。
+monogatari-23-ch026.s016 怪異の姿を見ることも、怪異の声を聞くことも、怪異に触ることも怪異に障られることも、怪異と対話することもできない。
+monogatari-23-ch026.s017 そこが純粋な人間の純粋な部分だ──あるいは不純な人間の不純な部分で、要するに、まったく怪異に染まっていない。
+monogatari-23-ch026.s018 たぶん、彼女には背後霊もいないし、守護霊もいない。
+monogatari-23-ch026.s019 占いが当たったことさえないだろう。
+monogatari-23-ch026.s020 　そして外れたこともない──『当たらずといえども遠からず』だ。
+monogatari-23-ch026.s021 そんな彼女だからこそ、人魚やゴーレムや人狼を率いることができる。
+monogatari-23-ch026.s022 影響を受けることなく、または悪影響を受けることなく──霊感のようなものとは無縁でこれまで生きて来た彼女だからこそ、風説課の指揮を執れるというわけだ。
+monogatari-23-ch026.s023 思い入れはなく、それゆえに偏見もなく、ファンタジーともオカルトともフラットに接せられる公務員──複雑怪奇なこの世の中、案外、そんな人間のほうが貴重だろう。
+monogatari-23-ch026.s024 臥煙さんのことだから、そんな人材（まさしく人材）を見つけられたときは欣喜したに違いない。
+monogatari-23-ch026.s025 『なんでも知っているおねーさん』だからこそ、『なんにも知らないおねーさん』の希少価値を、よくよく承知していたのだ。
+monogatari-23-ch026.s026 熟知しているのだ。
+monogatari-23-ch026.s027 無知は、確かに罪ではあるのだろうが、しかし、知ることが恐怖を生むのも事実である。
+monogatari-23-ch026.s028 風説課は恐怖を排除するための課であって、間違っても恐怖を生んではならないのだ。
+monogatari-23-ch026.s029 風説の速度が、強風であってはならない。
+monogatari-23-ch026.s030 柔らかに、頰を撫でる程度の風がいい。

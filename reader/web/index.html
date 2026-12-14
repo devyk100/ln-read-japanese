@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Immersion Reader</title>
+  <link rel="stylesheet" href="/reader.css">
+  <script src="/reader.js" defer></script>
+</head>
+<body>
+  <header class="toolbar">
+    <a class="brand" href="/">Immersion Reader</a>
+    <div class="toolbar-actions">
+      <button type="button" id="size-down" aria-label="Decrease Japanese text size">A−</button>
+      <button type="button" id="size-up" aria-label="Increase Japanese text size">A+</button>
+      <a id="source-link" target="_blank" rel="noopener">Original PDF</a>
+    </div>
+  </header>
+  <main>
+    <details class="library" id="library">
+      <summary>Library <span id="current-volume"></span></summary>
+      <div class="library-controls">
+        <label>Volume <select id="volume"></select></label>
+        <label>Prepared excerpt <select id="chapter"></select></label>
+      </div>
+    </details>
+    <div id="reader-layout">
+      <article aria-labelledby="chapter-title">
+        <div id="opening-pages"></div>
+        <div class="heading"><h1 id="chapter-title" lang="ja"></h1></div>
+        <div id="text" lang="ja" aria-label="Japanese reading text"></div>
+        <div id="source-view" hidden></div>
+        <p id="message" role="status"></p>
+        <nav id="next"></nav>
+      </article>
+      <aside id="side" aria-label="Reading notes" hidden>
+        <div class="card-header"><strong id="side-title" lang="ja"></strong>
+          <button type="button" id="close-side" aria-label="Close reading notes">×</button></div>
+        <div id="side-content"></div>
+      </aside>
+    </div>
+    <footer class="credits">Dictionary data from
+      <a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener">JMdict and KANJIDIC2 (EDRDG)</a>.
+    </footer>
+  </main>
+  <div id="hover-card" hidden></div>
+</body>
+</html>

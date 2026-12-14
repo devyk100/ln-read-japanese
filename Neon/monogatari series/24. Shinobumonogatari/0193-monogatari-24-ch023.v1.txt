@@ -1,0 +1,53 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「さてと、私からのつまびらかな情報公開はこれでおしまいだから、次はお待ちかね、八九寺ちゃんのお話を聞こうか」
+臥煙さんの抱える情報が、これですべてつまびらかになったわけがないけれども、そこは聞き流して、僕は八九寺のほうに向き直った。
+暗号も気になるが、それ以上に気になるところだ──この町神が、いったい木乃伊の幼女を、どういった経緯で保護したのか。
+スーサイドマスターの木乃伊が山に埋まっていたというのはどういうことなのか──呼び出された直後は、まずは緊急救命を優先したけれど、わからないことだらけだ。
+そこを説明してくれなければ、僕も天国に行った甲斐がない。
+「緊急事態だというのもありましたけれど、口止めされていたから、その辺の説明を阿良々木さん達には後回しにしていたのですが……、でもまあ、かような容疑をかけられているとなっては、そうも言ってられませんね」
+黙秘権を放棄し、言いふらし権を活用します。
+嘆息混じりに、新しい神様はそう言った──そんな権利があってたまるか。
+Batch 1
+monogatari-24-ch023.s001 「あれは今から一週間前のことでした。
+monogatari-24-ch023.s002 わたしがいつも通り、日課の滝行をしておりますと……。
+monogatari-24-ch023.s003 「一言目から噓をつくな、ですって？
+monogatari-24-ch023.s004 「失礼ですね、阿良々木さん。
+monogatari-24-ch023.s005 わたしは噓とツインテイルは結ったことがありませんよ。
+monogatari-24-ch023.s006 「ツインテイルですけれど。
+monogatari-24-ch023.s007 「確かに日課の滝行というのは噓であるにしても、しかし一言目の、一週間前というのは噓ではありません。
+monogatari-24-ch023.s008 「実際は境内でぼんやりしていたときです。
+monogatari-24-ch023.s009 ぼんやりするのは日課ですとも。
+monogatari-24-ch023.s010 「町を保護する結界を通過する怪異を、わたしは気取りました──説明は不要かと存じますが、一応お忘れかもしれないぼんやりした設定をお話ししておきますと、この結界は、かつて忍野扇さんが、忍野メメさんや影縫余弦さんをはじき出すために張っていた結界の、再利用ですね。
+monogatari-24-ch023.s011 「今から思えば、結界を張るのを得意とするおふたりをはじき出すのに結界を使っていたというのは、忍野扇さんらしい皮肉ですが、それを再利用、そして平和利用できるというのは、いいものです──もちろん、わたしじゃなくて、そこにおわす偉大なる専門家、臥煙伊豆湖さまの才覚ですが。
+monogatari-24-ch023.s012 「権力者に媚びるなと言われましても。
+monogatari-24-ch023.s013 「命がかかっていますからねえ、わたしの場合──命ではなく使命ですか。
+monogatari-24-ch023.s014 で、結論から申し上げますと、そのときやってきた怪異が、他ならぬ、決死にして必死にして万死の吸血鬼、デストピア・ヴィルトゥオーゾ・スーサイドマスターさんだったというわけです。
+monogatari-24-ch023.s015 「少しは嚙めよって顔をしないでください。
+monogatari-24-ch023.s016 失礼、嚙みませんでしたとでも言うとお思いですか？
+monogatari-24-ch023.s017 「まあ、六歳児の見た目に油断したつもりはありませんけれど、脅威は感じませんでした。
+monogatari-24-ch023.s018 と言うのも、スーサイドマスターさんは境内に着地するにあたって、わざわざわたしを避けてくださるような、そんな気遣いを見せてくれましたからね。
+monogatari-24-ch023.s019 「わざわざわたしを避けたせいで着地に失敗し、木っ端微塵の粉々になっちゃいましたけれど──あははは。
+monogatari-24-ch023.s020 「笑いごとじゃありませんか。
+monogatari-24-ch023.s021 ええ。
+monogatari-24-ch023.s022 実際、それで一回、あのかた、死んじゃってますから。
+monogatari-24-ch023.s023 「吸血鬼なので、すぐ復活しましたけれど。
+monogatari-24-ch023.s024 「どうやら、また死んでしまったらしい──なんて仰ってましたよ、口癖なんですかね、決め台詞なんですかね？
+monogatari-24-ch023.s025 「はったりでも伊達でもなく、本当に万死の吸血鬼なのかもしれません、慣れた死にざまでした──吸血鬼の不死身性ですか。
+monogatari-24-ch023.s026 「で、復活した彼女は、わたしに来訪の目的を告げました──ひょっとすると、わたしを入国管理官か何かと誤解したのかもしれません。
+monogatari-24-ch023.s027 ほら、わたしってそういうところあるじゃないですか。
+monogatari-24-ch023.s028 「なので鹿爪らしく来日の目的を訊いてみますと、『かつての友であるキスショット・アセロラオリオン・ハートアンダーブレードを訪ねてきた』なんて仰る──まあ、仰られるまでもなく、その見事な金髪を見れば、鋭いわたしは忍さんの関係者なんだろうなあと察していましたが。
+monogatari-24-ch023.s029 「でも、それこそ死屍累生死郎さんの件もありましたからね、関係者というだけで、優遇はできません──臥煙さまの仰る通り、吸血鬼は、それ自体で脅威な怪異であるわけですし。
+monogatari-24-ch023.s030 「ただ、元々蝸牛の迷子だったわたしが、怪異だからという理由だけで、彼女を入国拒否するのもおかしな話です。
+Batch 2
+monogatari-24-ch023.s031 「『昔のツレ』に会いに来たスーサイドマスターさんを、門前払いする口実も、特にありませんでしたしね。
+monogatari-24-ch023.s032 「噓をついているようには見えませんでした。
+monogatari-24-ch023.s033 「何より、わたしは道を訊かれて、教えないわけにはいきませんでした。
+monogatari-24-ch023.s034 そういう神様ですから──迷子を導くのが役目です。
+monogatari-24-ch023.s035 「忍さんの現状にはあえて触れず、彼女を送り出しました──なので、てっきりわたしは、その後、感動の再会を果たされているとばかり思っていましたが。
+monogatari-24-ch023.s036 「一週間後、つまり今日。
+monogatari-24-ch023.s037 「もう昨日ですかね。
+monogatari-24-ch023.s038 「無残にもこの山に埋められていた、木乃伊化した来訪者を、わたしは発見したのです」

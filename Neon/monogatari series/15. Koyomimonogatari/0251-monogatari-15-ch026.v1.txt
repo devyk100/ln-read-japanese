@@ -1,0 +1,41 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　貝木は不吉な口調で言った。
+　そして「さて、阿良々木」と、こう続けた。
+「大事な大事な企業秘密を教えてやったのだ、もちろん追加料金をもらおうか」「…………」
+　既に、とあるツーマンセルの専門家についての情報を得るために、こいつには金は支払っていたのだが──迂闊に質問をしてしまったために、まさかのオプションが発生してしまったらしかった。
+「いざというときのための金が上着の内ポケットに入っていることはお見通しだ」
+　お見通されていた。
+　ふむ。
+　今日はどうやら、風向きが悪いらしい。
+Batch 1
+monogatari-15-ch026.s001 ００１
+monogatari-15-ch026.s002 　阿良々木火憐の歩む空手道は、険しく厳しい道であることは間違いないだろうが、しかし僕のような半端者からしてみれば、歩く道がああしてはっきりしているというのは羨ましい。
+monogatari-15-ch026.s003 相手が妹でなければ、羨望の眼差しを送りたいくらいである──相手が妹なので、僕は気まずく目を逸らすだけだけれど。
+monogatari-15-ch026.s004 それでも、迷いなく歩ける、一本通った一方通行の、最早地図さえ必要のない、さながらハイウェイのような道が揺るぎも揺らぎもなく定まっているというのは、果たしてどんな気持ちなのだろう、果たしてどんな感覚なのだろうと、想像してみたことがないと言えば嘘になる。
+monogatari-15-ch026.s005 　地に足をつけて。
+monogatari-15-ch026.s006 　踏みしめて。
+monogatari-15-ch026.s007 　毎日、進むべき道を一歩一歩歩いて行ける。
+monogatari-15-ch026.s008 　千里の道も一歩から──百里の道も九十里をもって半ばとす。
+monogatari-15-ch026.s009 それがたとえ果てしない道程であろうとも、進む道が見えているというのは、常に一寸先が闇であることが大抵である世の中、どれだけ恵まれていることか知れない。
+monogatari-15-ch026.s010 　闇も。
+monogatari-15-ch026.s011 　くらやみも。
+monogatari-15-ch026.s012 　彼女の前に存在しない。
+monogatari-15-ch026.s013 　相手が妹でなければ羨望の眼差しを送りたいとは言ったけれど、そういう意味では、相手が妹でなければ、恋に落ちかねないほどの人間性である──ただし、彼女の生き様には、常に注意書きがついて回ることになる。
+monogatari-15-ch026.s014 　歩く道がはっきり決まっている彼女だからこそ──もしもその道を見失ったときの衝撃は、果たして如何ほどのものなのだろうか。
+monogatari-15-ch026.s015 そんな残酷な想像も、僕はまたしてしまう。
+monogatari-15-ch026.s016 　訊いたことがある。
+monogatari-15-ch026.s017 　もしも空手をやめなくてはならないという状況になったとき、お前はどうするんだ？
+monogatari-15-ch026.s018 　と。
+monogatari-15-ch026.s019 　やめなくてはならない状況。
+monogatari-15-ch026.s020 　諦めなくてはならない状況。
+monogatari-15-ch026.s021 　そう。
+monogatari-15-ch026.s022 　つまり、歩んでいるその道から──ハイウェイから、降りなくてはならなくなったときだ。
+monogatari-15-ch026.s023 　別に確率の低い、例外的な可能性を論じて、妹を困らせようと企んだわけではない──僕はそんな意地悪な兄ではない。
+monogatari-15-ch026.s024 むしろありそうな可能性を考えて、危惧して、彼女の身を心配してやったつもりだった。
+monogatari-15-ch026.s025 　だって、十分にありうるだろう。
+monogatari-15-ch026.s026 　空手という格闘技で、日夜トレーニングをしていたら、取り返しのつかないような大怪我をすることもあるだろうし──あるいは将来を誓い合うような恋人から『そんな危ないことはやめてくれ』と頼まれるかもしれない。
+monogatari-15-ch026.s027 学校の勉強に集中しなければならないような立場に置かれるこ

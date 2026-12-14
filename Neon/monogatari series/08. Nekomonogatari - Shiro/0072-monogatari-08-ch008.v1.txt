@@ -1,0 +1,84 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+　ただし、さすがにいつまでもこれでは味気ないので、その内コンロや鍋なども買ってくるべきかもしれない。
+あの二人が借家を見つけるまでの仮の住まいとは言え、彼らも忙しい身だから、ひょっとするとかなりの長期、私はここで生活することになるかもしれないのだし。
+「トイレやシャワーは学校の設備を利用すればいいし……携帯電話の充電も、いざとなれば学校でなんとかなるよね。
+勉強は、図書室や図書館でできるでしょう。
+あと困ることと言えば……」
+　問題になりそうなことを取り上げて、いちいち検証していく作業を続ける私──どの問題も、すぐに対応策が見つかる。
+　これからの暮らしを憂えていて対策を練っているというよりも、そうすることで、あんな家は燃えてしまっても自分は何も困らないということを、頑張って確認しているかのようだった。
+　そうやって、自分の中で辻褄を合わせているかのようで。
+Batch 1
+monogatari-08-ch008.s001 　矛盾を解決しているようで。
+monogatari-08-ch008.s002 　実に私らしいと思う。
+monogatari-08-ch008.s003 「ごちそうさまでした」
+monogatari-08-ch008.s004 　季節としてはまだ夏真っ盛りで日が落ちるのは遅いはずなのだけれど、それでも気がつけば真っ暗になっていたので、私は百円ショップで購入した寝巻きに着替えて、下着も換えて、作ったばかりのベッドで眠りについた。
+monogatari-08-ch008.s005 　寝心地がいい、とまではさすがに言えないんだけれど。
+monogatari-08-ch008.s006 　それでも不思議と、家の廊下よりは、安らかに眠れた気がする。
+monogatari-08-ch008.s007 　００９
+monogatari-08-ch008.s008 　ん？
+monogatari-08-ch008.s009 　章数がひとつ飛んでないかな？
+monogatari-08-ch008.s010 　気のせいかな？
+monogatari-08-ch008.s011 　まあいいや。
+monogatari-08-ch008.s012 　もしもルンバがあったらさぞかし掃除のし甲斐がありそうな廃墟だけれど、残念ながら彼は家と一緒に燃えてしまったので、私も朝の目覚めに、もう彼の力を借りることはできない。
+monogatari-08-ch008.s013 　しかしそうは言っても、きっといつも通り、いつもの時間に目覚めることはできるだろうと、私は高をくくっていた。
+monogatari-08-ch008.s014 　人間には体内時計というものがある。
+monogatari-08-ch008.s015 　バイオリズムという身体に沁みついたリズムは、そうそう崩れはしない。
+monogatari-08-ch008.s016 ──
+monogatari-08-ch008.s017 　まして私は寝ぼけるということを知らない人間なのだからと、そんな風に思っていたのだが、現実は違った。
+monogatari-08-ch008.s018 　寝過ごしたのではない。
+monogatari-08-ch008.s019 　むしろ予定していた時刻よりも先に、私は目覚めることになった──しかもただ目覚めたということではなく、起こされたのだ。
+monogatari-08-ch008.s020 　ルンバ亡き今、私を起こすヒトなんていないはずなのに──「羽川さん！」
+monogatari-08-ch008.s021 　と。
+monogatari-08-ch008.s022 　引っ張り起こされた。
+monogatari-08-ch008.s023 　寝ぼけるというのは、こんな具合に、信じられない光景が視界に飛び込んでくることを言うの
+monogatari-08-ch008.s024 ──だろうかなんて、認識に理解が追いついてくるのを待ちながら、暢気に思った。
+monogatari-08-ch008.s025 　私の胸倉をつかみ、目の前にいる戦場ヶ原さんを見て。
+monogatari-08-ch008.s026 　暢気に思った。
+monogatari-08-ch008.s027 ??
+monogatari-08-ch008.s028 「大丈夫!
+monogatari-08-ch008.s029 　生きてる!」
+monogatari-08-ch008.s030 「あ、あれ？
+Batch 2
+monogatari-08-ch008.s031 　あれ？
+monogatari-08-ch008.s032 　おはよう？」
+monogatari-08-ch008.s033 　わけがわからないままに、目覚めの挨拶を──実に久し振りに──する私。
+monogatari-08-ch008.s034 　戸惑いもする。
+monogatari-08-ch008.s035 　だって、あのクールな戦場ヶ原さんが顔を真っ赤にして、もうぼろぼろ涙をこぼしながら、真っ直ぐに私を見ているのだから。?
+monogatari-08-ch008.s036 「大丈夫!」
+monogatari-08-ch008.s037 　と、繰り返して訊いてくる戦場ヶ原さん。
+monogatari-08-ch008.s038 　私は一体、彼女が何を心配しているのかもわからないままに、「う、うん」
+monogatari-08-ch008.s039 　と頷く。
+monogatari-08-ch008.s040 　その気迫に圧倒されながら。
+monogatari-08-ch008.s041 「…………っ」
+monogatari-08-ch008.s042 　それを受けて、戦場ヶ原さんは、やっと私の胸倉から手を離して、ぐっと唇を噛み、号泣しそうになるのをこらえるようにして、それから、「馬鹿っ！」
+monogatari-08-ch008.s043 　と私に平手打ちを放った。
+monogatari-08-ch008.s044 　引っ張り起こされ。
+monogatari-08-ch008.s045 　引っぱたかれた。
+monogatari-08-ch008.s046 　避けようと思えば避けられたのかもしれないけれど、そのあまりの剣幕に、私はただただ叩かれるままに、叩かれた。
+monogatari-08-ch008.s047 　いや、やっぱり避けられなかったのだろう。
+monogatari-08-ch008.s048 　頬が、じんと熱くなる。
+monogatari-08-ch008.s049 「馬鹿っ！
+monogatari-08-ch008.s050 　馬鹿っ！
+monogatari-08-ch008.s051 　馬鹿っ！」
+monogatari-08-ch008.s052 　一回では終わらず、続けざまに私を叩く戦場ヶ原さん──途中からは平手打ちの体勢は崩れて、もう駄々を捏ねる子供のように、私の胸をぽかぽかと殴るのだった。
+monogatari-08-ch008.s053 　全然痛くない。
+monogatari-08-ch008.s054 　だけどすごく痛かった。
+monogatari-08-ch008.s055 「お……女の子がっ！
+monogatari-08-ch008.s056 　ひとりで！
+monogatari-08-ch008.s057 　こ、こんなところで寝泊りして……っ！
+monogatari-08-ch008.s058  なにかあったら、どうするのっ！」
+monogatari-08-ch008.s059 「……ごめんなさい」
+monogatari-08-ch008.s060 　謝った。
+Batch 3
+monogatari-08-ch008.s061 　いや、謝らされたと言うべきだろうか──だって私は、自分がしたこと、つまりこのちょっとしたボーイスカウト活動について、まだちょっと面白いことをしたくらいの感覚で、反省するようなことだと、全然思っていなかったからだ。
+monogatari-08-ch008.s062 　でも、だとしても。
+monogatari-08-ch008.s063 　戦場ヶ原さんに、あの戦場ヶ原さんに、とんでもなく心配をかけてしまったことだけは間違いがないようで──
+monogatari-08-ch008.s064 　不謹慎にも、それが少し嬉しくもあった。
+monogatari-08-ch008.s065 　嬉しかった。
+monogatari-08-ch008.s066 「駄目よ。
+monogatari-08-ch008.s067 許さない。
+monogatari-08-ch008.s068 絶対に許さないんだから」

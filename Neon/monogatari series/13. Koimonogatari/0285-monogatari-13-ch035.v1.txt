@@ -1,0 +1,96 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+きっと貝木は、千石撫子をあっさり騙せるんだろう、普通に考えればそうなる。
+だけど──あなたはこういうとき、必ず失敗をする。
+してきた」「…………」「少なくとも臥煙さんはそんな風に思ってるんじゃないのかな。
+……僕から言えることはそんなところだ」「そうか」
+　それだけ言った。
+特に反応せず、感想も言わなかった。
+　その後は、電車が目的の駅につくまで、影縫の近況などを聞いた──あの女は相変わらずらしい。
+相変わらず、自分らしく生きているらしい。
+Batch 1
+monogatari-13-ch035.s001 ０３５
+monogatari-13-ch035.s002 　戦場ヶ原ひたぎと初めて会ったとき、つまり二年前、俺は彼女のことを、「脆そうなガキだな」
+monogatari-13-ch035.s003 　と思った。
+monogatari-13-ch035.s004 　無論その頃には戦場ヶ原は奇病にかかっていて、だからこそ信仰心厚い母親から、当時ゴーストバスターを標榜していた俺が呼ばれたわけだが、しかし奇病云々を差し引いても、俺は彼女を『脆そう』だと思った。
+monogatari-13-ch035.s005 　その感想は今も変わらない。
+monogatari-13-ch035.s006 『脆そう』。
+monogatari-13-ch035.s007 　奇病が治った今も、彼氏ができた今も、改心したという今も──『脆そう』だと思う。
+monogatari-13-ch035.s008 千石撫子が『壊れている』少女だとすれば、戦場ヶ原ひたぎは『壊れそう』な少女だった。
+monogatari-13-ch035.s009 　脆く、危ういと思った。
+monogatari-13-ch035.s010 　だからこそ今のあいつは奇跡だと思う。
+monogatari-13-ch035.s011 奇病ならぬ奇跡だ──あんなに壊れやすそうな人間が、二年前も、今も、十八年も、ずっと壊れずにきたというのは──
+monogatari-13-ch035.s012 　母親は壊れた。
+monogatari-13-ch035.s013 　だが娘は壊れなかった──これからどうなるのかはわからないが、しかし少なくとも、今、このときに壊れることはない。
+monogatari-13-ch035.s014 　俺が千石撫子を騙すからだ。
+monogatari-13-ch035.s015 「撫子だよ！」
+monogatari-13-ch035.s016 　一万円札を賽銭箱に入れると、いつも通りに、先月の間、ずっと毎日見ていたように、千石撫子は登場した──面白いポーズもさすがに見飽きた、というか、いささか食傷気味だった。
+monogatari-13-ch035.s017 　とは言え、そんな千石撫子を見るのも今日が最後だと思うと、寂しく思う気持ちもあるので不思議なものだ。
+monogatari-13-ch035.s018 　いや待てよ。
+monogatari-13-ch035.s019 勢いホテルをチェックアウトしてしまったが、お百度参りと言った以上は、俺はこれからも──あと七十日か、この神社に通ったほうが、本当はいいのだろうか？
+monogatari-13-ch035.s020 　千石撫子に嘘の情報をつかませ、騙した途端にドロンじゃあ、その情報の信憑度が下がってしまうかもしれない。
+monogatari-13-ch035.s021 　ふむ……、ならば七十日とは言わずとも、三十日くらいは……おいおい。
+monogatari-13-ch035.s022 　これじゃあ本当に、千石撫子との別れを惜しんでいるみたいじゃないか。
+monogatari-13-ch035.s023 往生際の、引き際の悪い男というか……。
+monogatari-13-ch035.s024 　もちろん今日で切り上げたほうがいい。
+monogatari-13-ch035.s025 　通ったほうがいいという見方ももちろんあるが、接触が多くなれば、俺の嘘はむしろ露見しやすくなる。
+monogatari-13-ch035.s026 どうせ『大好きな暦お兄ちゃん』が手を下すまでもなく死んだというショッキングな情報を知れば、俺のことなんてどうでもよくなるに違いない。
+monogatari-13-ch035.s027 「わーい！
+monogatari-13-ch035.s028 　一万円一万円！」
+monogatari-13-ch035.s029 「…………」
+monogatari-13-ch035.s030 　俺は千石撫子の奇矯な動きにいささか飽きていたが、千石撫子は賽銭一万円にまだ飽きていないようで、いつも通りに喜んでいる。
+Batch 2
+monogatari-13-ch035.s031 　まあお金で喜ぶ人間は素直でいい。
+monogatari-13-ch035.s032 　現時点での合計が既に三十万円を超えているので、そこだけ見れば、かなり金のかかる女だったと言っていいが──
+monogatari-13-ch035.s033 　いきなり本題に入るのもなんなので、まずはいつも通りに綾取りで遊んだり、酒を呑ませたりして、時間を費やした。
+monogatari-13-ch035.s034 　そして、どこで切り出したものかときっかけを探っていたとき、「そうだ！
+monogatari-13-ch035.s035 　貝木さん！」
+monogatari-13-ch035.s036 　と千石撫子は手を打った。
+monogatari-13-ch035.s037 　その際、俺の手の中の綾取りの橋の形が崩れたのだが、千石撫子はそれを見もせずに、「いい加減、そろそろ教えてよ！」
+monogatari-13-ch035.s038 　と言ってきた。
+monogatari-13-ch035.s039 　教えて、と言われても、何のことだかわからない──なんだろう、綾取りの新しい技だろうか？
+monogatari-13-ch035.s040  もう、俺の知る限り、できる限りの技はすべて伝授していて、逆さに振っても何も出ないが……。
+monogatari-13-ch035.s041 　だが、そうではなかった。
+monogatari-13-ch035.s042 　千石撫子が言っているのは、俺に教えろと要求しているのは、俺がお百度参りをしてまで叶えたい、願い事の内容だったのだ。
+monogatari-13-ch035.s043 「ああ……願い事」「そうだよ！
+monogatari-13-ch035.s044 　なんだかこれじゃあ撫子、ただでお金をもらってるみたいで心苦しいよ！
+monogatari-13-ch035.s045  撫子、神様になったばかりだから、ちゃんとできるかどうかはわからないけれど、貝木さん、お願い事を言うだけ言ってみてよ！」
+monogatari-13-ch035.s046 「…………」
+monogatari-13-ch035.s047 　しまった。
+monogatari-13-ch035.s048 失念していた。
+monogatari-13-ch035.s049 考えていなかった──後回し後回しにしているうちに、それにそもそもお百度参りを達成するつもりもなかったから、俺としたことが、何も頭に候補がない。
+monogatari-13-ch035.s050 商売繁盛とだけ言ってあるんだったか──そんなこと言わなければよかった。
+monogatari-13-ch035.s051 まさか俺の商売の詳細など、語れるはずもない。
+monogatari-13-ch035.s052 　隙をつかれた気分になった──どうする。
+monogatari-13-ch035.s053 　俺は考えのないままに、「願い事ってのは、しかし、人に言ってしまった瞬間に、叶わなくなったりするよな」
+monogatari-13-ch035.s054 　と、とりあえず会話を繋いだ。
+monogatari-13-ch035.s055 内心では精一杯誤魔化しにかかっているのだが、しかしそれでも、表面上は何の変化も出ていないはずだ。
+monogatari-13-ch035.s056 「え？」
+monogatari-13-ch035.s057 　と、千石撫子は首を傾げる。
+monogatari-13-ch035.s058 「どういうこと？」
+monogatari-13-ch035.s059 「この神社の作法がどうだかは、これからお前が決めるんだろうが──初詣とかじゃあな、自分の願い事は他の人には教えないものなんだよ。
+monogatari-13-ch035.s060 言ったら願いが叶わなくなるっつってな」「？
+Batch 3
+monogatari-13-ch035.s061 　どうして、他の人に言うと、願い事が叶わなくなるの？」
+monogatari-13-ch035.s062 「言葉なんて信用ならないからだろ」
+monogatari-13-ch035.s063 　もっと願掛け的な理由があったような気もするが、俺はここでは、あえて持論を述べることにした──千石撫子からの思わぬ不意討ちだったが、ならばむしろそこをきっかけに、俺は本題に入ることにしたのだ。
+monogatari-13-ch035.s064 「口に出して、誰かに言ってしまった瞬間に、それは気持ちとはすれ違う。
+monogatari-13-ch035.s065 言葉なんてのは全部嘘で、全部ペテンだ。
+monogatari-13-ch035.s066 どんな真実であろうと、語った瞬間に脚色が入る。
+monogatari-13-ch035.s067 言葉は表現だから、そこに不純物が混じってしまうのさ。
+monogatari-13-ch035.s068 あるように、ただあるように願いたければ、ただ願いたいのなら、その願いを、決して口に出しちゃあいけないのさ」「……え、でも」
+monogatari-13-ch035.s069 　千石撫子は戸惑ったように言う。
+monogatari-13-ch035.s070 「それじゃあ撫子は、貝木さんのお願い事が何かわからないから、叶えてあげることができないし──それに、撫子は今まで、自分の願い事を、いっぱい喋ってきちゃったよ」
+monogatari-13-ch035.s071 　かかった。
+monogatari-13-ch035.s072 ひょっとすると俺がほのめかしたその点に気付かないんじゃないかと思ってひやひやしていたが、そのくらいの賢さはあるらしい。
+monogatari-13-ch035.s073 千石撫子はテントウムシよりは、ひょっとすると賢いのかもしれなかった。
+monogatari-13-ch035.s074 「暦お兄ちゃんや、その恋人の人や奴隷の人を、殺したいって──ずっと言ってきちゃったよ」「そうだな。
+monogatari-13-ch035.s075 だから──」
+monogatari-13-ch035.s076 　俺は言う。
+monogatari-13-ch035.s077 演出たっぷりに、脚色たっぷりに。
+monogatari-13-ch035.s078 　嘘の言葉を、ただの言葉を、千石撫子に言う。
+monogatari-13-ch035.s079 「──だから、その願いは叶わない。
+monogatari-13-ch035.s080 お前がそんな願いを喋り続けたから、もうその願いを叶えることはできない」

@@ -1,0 +1,53 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+だって今夜は私と──いえ」
+　言いかけてやめた。
+　なんだ、えらく愛らしいものじゃないか。
+　戦闘が継続している一方で、恋愛関係も継続発展しているらしい──まあ命の危機が常にあるシチュエーションでは、関係も盛り上がろうというものなのか。
+俺はそんな状況になったことがないので、よくわからないが……。
+「まあ会えなきゃ会えないでもいいんだ。
+とりあえずは現地を見てみないと話にならないというだけでな」「もし会えたら、どうするつもり？
+　彼女を騙すだけの材料は、もう揃っているの？」
+Batch 1
+monogatari-13-ch016.s001 「全然。
+monogatari-13-ch016.s002 ただ、一応ご機嫌伺いというか、顔をつないでおく程度のことだ──それに案外、話し合いで解決できるかもしれないしな」「そう……、無理だと思うけど、頑張って」
+monogatari-13-ch016.s003 　テンションの上がらない言い方で、戦場ヶ原は俺を激励した。
+monogatari-13-ch016.s004 　嬉しくなかった。
+monogatari-13-ch016.s005 何とも思わなかった。
+monogatari-13-ch016.s006 ０１６
+monogatari-13-ch016.s007 　パワースポットという言葉があるが、当然ながら俺はもちろんそんな言葉を信用してはいないが、しかし、それになぞらえて言うのならば、北白蛇神社はマイナスのパワースポットということになるのだろう。
+monogatari-13-ch016.s008 　マイナスのパワー。
+monogatari-13-ch016.s009 なんとも胡散臭い響き。
+monogatari-13-ch016.s010 　この町における吹き溜まりのようなものだと、忍野はそんな風に言っていたらしい──エアポケットだとも。
+monogatari-13-ch016.s011 あの男らしい身も蓋もなく理に適った表現ではあるが、俺に言わせればただの山の上だ。
+monogatari-13-ch016.s012 　そんな場所がじめじめして暗くて居づらいのは当たり前という気はする──前にこの町に来たときに、何度か訪れようとしたことがあったが、結局、色々とあって実現しなかった。
+monogatari-13-ch016.s013 　俺はあらかじめ、この町にあるその神社のことを人伝てに聞いてはいたが、そしてその話によれば、ほとんど崩壊したような神社の跡があるだけだということだったが──辿り着いてみれば（雪山登山は何度もくじけそうになった）、見事な、真新しいとも言える本殿が建立されていた。
+monogatari-13-ch016.s014 　真新しいとも言えるというか、実際に真新しいのだと思う。
+monogatari-13-ch016.s015 建てたばかりという感じだ──まさか、滅んでいた神社に新たに蛇神が顕現したために、霊験あらたかな神通力によって、本殿が出現したとでもいうのだろうか。
+monogatari-13-ch016.s016 　馬鹿馬鹿しい、恐らくはただのお役所仕事だろう──前々からあった工事計画が実行されたに過ぎない。
+monogatari-13-ch016.s017 千石撫子の件など無関係だ。
+monogatari-13-ch016.s018 　しかし不思議なもので、境内の真ん中にそのような、小振りでこそあるが小綺麗な本殿がでんとあると、山そのものの空気も締まってくるような気がする。
+monogatari-13-ch016.s019 　じめじめ感が爽やかに消えたような。
+monogatari-13-ch016.s020 　俺は参道を歩く。
+monogatari-13-ch016.s021 　参道の真ん中は神様が歩く道だから、端っこを歩かなければならないなんていうけれど、俺の知ったことではなかった。
+monogatari-13-ch016.s022 　俺に歩けない道はないし、俺に飛べない空はない。
+monogatari-13-ch016.s023 　むしろこのふてぶてしい態度に怒って神様が登場してくれたならもうけものなのだが、残念ながら、そうそう都合のいいことは起きなかった。
+monogatari-13-ch016.s024 当たり前だ、そう簡単に登場したらありがたみがない。
+monogatari-13-ch016.s025 　俺は賽銭箱に到着する。
+monogatari-13-ch016.s026 　本殿から人の気配は感じない──当たり前と言えば当たり前だが、無人らしい。
+monogatari-13-ch016.s027 どうやら神社が新築されたからと言って、信仰の対象としてあからさまに復活したかと言えばそんなことはないようで、観察してみれば誰かが初詣に訪れた様子もない。
+monogatari-13-ch016.s028 　こういうときは雪国は便利だ、足跡や、雪の積もり方、あるいはアイスバーンで、その場所の数日の人出がわかる。
+monogatari-13-ch016.s029 　そしてそれから判断する限り、この神社を訪れたのは、今年に入って俺が初めてだと言って、おおよそ間違いはなさそうだった。
+monogatari-13-ch016.s030 　つまりこの北白蛇神社、建物は新しくなったが、しかしそれはあくまで建物が新しくなったというだけのことのようだ──他は何も一新されていない。
+Batch 2
+monogatari-13-ch016.s031 当然誰か神主のような人間が管理してはいるのだろうが、しかし活用されているとは言いがたい。
+monogatari-13-ch016.s032 もっとも、しかし、この先のことはわからないが。
+monogatari-13-ch016.s033 　逆に言えば、もしもこの神社が元旦に賑わいを見せるようになってしまえば、千石撫子の神通力は現在よりも強化され、誰にも止められなくなってしまうだろう──なにかをなんとかしたいのなら、その前に手を打たなければならないのだ。
+monogatari-13-ch016.s034 まあ現時点でも相当、誰にも止められないのだろうが。
+monogatari-13-ch016.s035 それに、このまま順調にことが運べば、阿良々木や戦場ヶ原に、来年の正月は来ないのだが。
+monogatari-13-ch016.s036 　ま、俺は俺にできることをやろう。
+monogatari-13-ch016.s037 　できることならなんでもして楽に生きよう。
+monogatari-13-ch016.s038 　俺は背広のポケットから小銭を取り出し、それから考え直して、反対側のポケットから一万円札を一枚取り出し、それを賽銭箱に入れた。

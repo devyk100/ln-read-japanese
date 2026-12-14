@@ -1,0 +1,54 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+ね、暦お兄ちゃん」「ああ……うん。
+本当、そうなればいいよな」
+　いいか、悪いか。
+　そんなことが僕にわかるはずもなかったが──僕は千石にそう応じた。
+　いずれにしても、いつからか──僕達の町のバランスは崩壊する一方だった。
+　何か嫌な予感がする。
+　否、予感ではない──実感だ。
+　臥煙伊豆湖から預けられている、例のお札を使う日も──使わなくてはならない日も、そう遠くないのかもしれなかった。
+Batch 1
+monogatari-15-ch041.s001 ００１
+monogatari-15-ch041.s002 　忍野忍にとって、かつて道と言えば夜道のことに他ならなかった。
+monogatari-15-ch041.s003 あらゆる深夜の支配者であった彼女にとって、そして夜道とは王道のことだった──不死の王、怪異の王。
+monogatari-15-ch041.s004 　もちろんそれは彼女にとって昔の話であり──遥か昔の話であり、今の彼女の支配地は、僕の影という、面積にして一平方メートルにも満たない土地である。
+monogatari-15-ch041.s005 それは忍にとって、かなりどころか相当、不満のあることなのじゃあないかと思うけれど、とりあえず今のところ、その件に関するクレームを受け付けたことはない。
+monogatari-15-ch041.s006 　案外、自分自身に絶対的な自信を持っている者にとっては、所有物の多寡など、大した問題ではないのかもしれない──いや、問題はあるのかもしれないけれど、己が己でさえあれば、たとえどのような問題があっても、何が足りなくても、きっと片付けることができるのだから。
+monogatari-15-ch041.s007 　力を失えど。
+monogatari-15-ch041.s008 　定義を失えど。
+monogatari-15-ch041.s009 　それでも──己が己でさえあれば。
+monogatari-15-ch041.s010 「夜道は、確かに儂にとって用心すべきものではないな──むしろ儂にとって危険なのは、太陽が照る昼の道のほうじゃ」
+monogatari-15-ch041.s011 　彼女がまだ、もどきでも絞りかすでも成れの果てでもない、吸血鬼だった頃。
+monogatari-15-ch041.s012 　つまり忍野忍ではなく、鉄血にして熱血にして冷血の吸血鬼、キスショット・アセロラオリオン・ハートアンダーブレードと呼ばれていた頃──廃ビルの屋上で、彼女はそんなことを言っていた。
+monogatari-15-ch041.s013 　昼の道のリスクを吸血鬼が語るのは、そりゃそうだろうと言う話だ──さもありなんにも程がある。
+monogatari-15-ch041.s014 忍野メメや、あるいは吸血鬼戦門の三人の専門家は、確かに敵だったのだろうが、しかし太陽以上の天敵は、彼女にとって今までいなかっただろうから。
+monogatari-15-ch041.s015 　だから力を失うことによって、逆説的に、太陽の下を歩けるようになったのは、彼女にとって思わぬ拾い物だったと言えるのかもしれない。
+monogatari-15-ch041.s016 　いや。
+monogatari-15-ch041.s017 　その拾い物をするためには、彼女はあまりにも大きなものを捨てたと言うべきなので、それをまるでいいことのように語るのはいささかまずいが。
+monogatari-15-ch041.s018 「ただ、夜の道は、一寸先は闇の道──即ち見えぬ道じゃ。
+monogatari-15-ch041.s019 見えぬ道を、果たして道と言ってよいものなのかのう？」
+monogatari-15-ch041.s020 　そんなことを言っていた。
+monogatari-15-ch041.s021 　確かに道が道として機能するためには、その区切りがはっきりしている必要があるだろう──定義だけでは道にならない。
+monogatari-15-ch041.s022 　見てわかる、というのが道の必要条件だと言われれば、その通りだろう──自分が歩いてきた地面を、そこは何とかという道でしたと後から言われても、納得はいかないだろう。
+monogatari-15-ch041.s023 　別の言いかたをすればこういうことだ。
+monogatari-15-ch041.s024 　目を閉じて歩く分には、どんな道も、道としての機能を果たしてくれないということだ──それはただの地面である。
+monogatari-15-ch041.s025 　揺るぎなくとも、道ではない。
+monogatari-15-ch041.s026 　ただ、だからこそ。
+monogatari-15-ch041.s027 　夜の道は電灯によって照らされるのだ。
+monogatari-15-ch041.s028 　道を見失わないように──
+monogatari-15-ch041.s029 　あるいは、怪異に行き遭わないように。
+monogatari-15-ch041.s030 「ふん。
+Batch 2
+monogatari-15-ch041.s031 電灯のう」
+monogatari-15-ch041.s032 　夜から闇が失われて久しいわい──と、僕の言葉を受けて、かの吸血鬼はうんざりしたように語った。
+monogatari-15-ch041.s033 まあ、闇が減るということは、彼女にとって領地を失うということだから、うんざりするのもわかる──それが大した問題ではないということと、領地に侵略を受けるということは、また違うのだろう。
+monogatari-15-ch041.s034 　闇も。
+monogatari-15-ch041.s035 　くらやみも。
+monogatari-15-ch041.s036 　決して消滅することはないとは言え──むしろ、消滅こそが、闇やくらやみの発生を意味するのだとは言え。
+monogatari-15-ch041.s037 「昔は夜道を照らすものと言えば──月くらいのものじゃったんじゃがのう」
+monogatari-15-ch041.s038 　真円の月。
+monogatari-15-ch041.s039 　生憎その日は満月ではなかったけれど──しかしそれを懐かしむように彼女は、空を見たのだった。

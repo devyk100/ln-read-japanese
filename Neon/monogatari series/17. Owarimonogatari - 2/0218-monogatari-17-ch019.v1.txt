@@ -1,0 +1,74 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「きみは蚊帳の外にはいないから。
+それどころか、案外きみこそが、今回のことの中心にいるのかもしれない──私自身、先輩と呼ばれることの多い身分だからそう思うのかもしれないけれど、願わくは神原駿河さん、きみにはこちらの先輩を支えてあげて欲しいものだよ」
+　私の後輩はロクでもない奴らが多いからねえ、と、こればかりは冗談半分ではなく、真剣に嘆かわしいと言うように臥煙さんは肩を竦めた。
+「？
+　そりゃあもちろん、阿良々木先輩の下半身を支えるのは私の仕事だと思っているが……」「できれば上半身も支えてくれ」
+　僕に言われて、神原は意外そうな顔をする……いや、言ってる意味がわからないわけないだろ。
+「十五年前」
+　切り替えて。
+Batch 1
+monogatari-17-ch019.s001 　臥煙さんは再び年表を開いた。
+monogatari-17-ch019.s002 「初代の彼はこの町に帰ってきた──漂泊を終え、故郷となるこの町に流れ着いた。
+monogatari-17-ch019.s003 永劫とも思えた地獄巡りは、ゴールを迎えた」
+monogatari-17-ch019.s004 　故郷？
+monogatari-17-ch019.s005 　いきなりとなるそんなワードを放ちながら、臥煙さんはそこには重点を置かず、話を続行する。
+monogatari-17-ch019.s006 「そして流れ着いた灰の一粒一粒が集まったのが、町のエアスポットとなる地点……、当時からこの小高い山の頂上に建てられていた、ここ、北白蛇神社なのだよ」０１９
+monogatari-17-ch019.s007 ──「ご覧の通り、この神社は荒れ果てている誰にも管理されていないがごとく、しっちゃかめっちゃかな有様だ。
+monogatari-17-ch019.s008 だがもちろん、ずっと昔からこうだったわけではない──まあ、神社の出自や成り立ちについて話す会ではないから、それについては後日、また機会があれば語るとしよう。
+monogatari-17-ch019.s009 「あればいいけどね。
+monogatari-17-ch019.s010 「ともかく、十五年前の時点では、この神社はまだきちんと整備されていた──小さくまとまったいい神社だったそうだよ。
+monogatari-17-ch019.s011 この場合、『小さくまとまった』というのは悪口ではなく、褒め言
+monogatari-17-ch019.s012 ──葉だ小さくまとめなければならないんだ。
+monogatari-17-ch019.s013 なぜならここは、エアスポットだからね。
+monogatari-17-ch019.s014 「怪異のエアスポット。
+monogatari-17-ch019.s015 ──「出やすい場所集まりやすい場所。
+monogatari-17-ch019.s016 「怪異以前の『よくないもの』が集結する場所。
+monogatari-17-ch019.s017 ──「そして怪異が終結する場所。
+monogatari-17-ch019.s018 「こういうのは地理的条件が大きく作用してね──俗に言う『魔のカーブ』とか『自殺スポット』とかにも通じるけれど、まとめると『そういうことが起こりやすい場所』ってことだ。
+monogatari-17-ch019.s019 そういうポイントポイント、要所要所を押さえれば、アクシデントを事前に防げる──回避できる。
+monogatari-17-ch019.s020 メメお兄ちゃんの仕事は起こった怪異譚の蒐集だけれど、私なんかの仕事は、本来、こっちだね。
+monogatari-17-ch019.s021 つまりことが起こる前に片付けるという予防──逆に、各地に点在するそれらのスポッ
+monogatari-17-ch019.s022 ……ト、要所要所を抑え込めなければ、アクシデントは防げない。
+monogatari-17-ch019.s023 「ん？
+monogatari-17-ch019.s024 　違う違う、幼女幼女を幼え込めとか、そんなことは言ってない──なんだよ幼え込めって。
+monogatari-17-ch019.s025 それ自体がとんでもないアクシデントだよ。
+monogatari-17-ch019.s026 そこで先輩と後輩が呼吸を合わせるのはやめておくれ。
+monogatari-17-ch019.s027 そのコンビネーションは別の機会に発揮しておくれ。
+monogatari-17-ch019.s028 神原駿河さん、先輩を支えてくれっていうのは、そういう意味じゃないから。
+monogatari-17-ch019.s029 「ま、専門的な話をしても込み入るだけだから大胆に簡略化して言うけれど、ここはそういう場所だったからこそ、かつて、私なんかとは比べ物にならないほどに名のある陰陽師が、社を建てて神様を祀って、抑え込みにかかったというわけだ。
+monogatari-17-ch019.s030 「それは概ねうまく行っていた。
+Batch 2
+monogatari-17-ch019.s031 ──「きちんと防犯機能は働いていたここに寄り集められる、怪異の材料となるような『よくないもの』は、適度に散らされていた。
+monogatari-17-ch019.s032 「いい神様がいたんだね。
+monogatari-17-ch019.s033 「だけど何事にも限度がある──えーっと、こよみん、きみは今受験生だそうだけれど、じゃあお守りとか持っているかな？
+monogatari-17-ch019.s034 「お守り。
+monogatari-17-ch019.s035  「あれって消費期限があるの、知っているかな？
+monogatari-17-ch019.s036 袋の中に入っている守り札が破れたときが期限切れ──霊験あらたかなアイテムも、無限の効能を持つわけではないという話で、この神社も、祀られていた神様も。
+monogatari-17-ch019.s037 「十五年前──リミットを迎えた。
+monogatari-17-ch019.s038 ──「いやでも、その件で、神社の管理者や、ましてや神様を責めるのは酷と言うものださすがに想定外だよ。
+monogatari-17-ch019.s039 「伝説の吸血鬼の第一眷属が、その灰が、四方八方から集まってくるだなんて──ものの限度を超えている。
+monogatari-17-ch019.s040 「限界だ。
+monogatari-17-ch019.s041 ──「故郷に錦を飾りに来たってわけでもあるまいにね結果、十五年前、一度、この北白蛇神社は崩壊した。
+monogatari-17-ch019.s042 「オカルト的にも、物理的にもね。
+monogatari-17-ch019.s043 「灰の状態で神社をひとつ潰すとは、忍ちゃん、きみの眷属は本当、大したものだ──元が専門家だからというのもあるんだろうけどね。
+monogatari-17-ch019.s044 ──「ん？
+monogatari-17-ch019.s045 　どうしたかな、こよみん。
+monogatari-17-ch019.s046 何かに納得したみたいな顔をしてああ、つい先日タイムスリップした過去の世界で、十一年前の北白蛇神社が今以上に荒れ果てていたことに、うっかり説明がついてしまったって感じかな？
+monogatari-17-ch019.s047 「そうだよ、それは──初代の彼の仕業だ。
+monogatari-17-ch019.s048 ──「要所を抑えたはずの神社は吸血鬼の眷属を抑え込めなかった。
+monogatari-17-ch019.s049 「参考までに言っておくと、その後一度ならず二度三度に亘り、この神社はリニューアルされよ
+monogatari-17-ch019.s050 ──うとしたそうなんだけれどね神様がいない空っぽの神社なんて、補修したところで建設的な意味がない。
+monogatari-17-ch019.s051 ──「リニューアルしようとするたびに崩れて壊れて、荒れ果てた。
+monogatari-17-ch019.s052 「厄介なのは、忍ちゃん──と言うか、キスショット・アセロラオリオン・ハートアンダーブレードや、その眷属となる初代の彼には、存在するだけで怪異を呼び込んでしまう誘蛾的な強力さがあるということだ。
+monogatari-17-ch019.s053 「それこそ十一年前。
+monogatari-17-ch019.s054 「きみ達がこの神社を訪れた際には、荒れ果てたこの境内には『よくないもの』が満ち満ちてい たのだろう？
+monogatari-17-ch019.s055 どうしてそこまでの濃度で集まっていたのか不思議だったと思うけれど、なんのことはない、それは初代の彼が、彼の灰が寄せ集めた怪異の材料だったんだよ。
+monogatari-17-ch019.s056 ──「材料であり食料。
+monogatari-17-ch019.s057 「ここまで説明すれば、専門知識を持たないこよみんにも、だいぶん予想はついてきたんじゃな
+monogatari-17-ch019.s058 ──いのかなどうしてここに集まった初代の彼の灰が、輪廻のサイクルから脱したのか。
+monogatari-17-ch019.s059 「そうだよ。

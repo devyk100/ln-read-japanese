@@ -1,0 +1,59 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+「応ともさ。
+どんな傷んだ髪も修復して、キューティクルきらっきらにしてくれる伝説の一品だ。
+ただし、見ての通り、炎に包まれるお前の頭部を消火するとき、僕は両手を火傷してしまってな。
+またしても両手が使えないゆえに」お兄ちゃんは残念そうに首を振って、他に適切な手段は見当たらないという風に、力なく肩を落とした。
+「お前の髪は、僕の口で洗わざるをえない」■■「ふう！
+　さり気なく不死性を持つ僕の唾液を月火ちゃんの髪に満遍なくまぶすことに成功したぜ。
+これでヘアのダメージが補修され、すぐ元通りになること間違いなしさ、なあ忍！」
+「あの妹御の場合、放っておいてもすぐ元通りになったのでは……？」
+Batch 1
+monogatari-34-ch027.s001 「あらまあ、阿良々木くんったら。
+monogatari-34-ch027.s002 歴史のお勉強をしているの？
+monogatari-34-ch027.s003 　いいじゃない、そうやって無駄な努力の無様な美しさを体現するのは、後世のためになるに違いないわ」のっけから酷いこと言ってるな。
+monogatari-34-ch027.s004 僕の無様な姿を後世に残すな。
+monogatari-34-ch027.s005 でも確かに、出会ったばかりの頃の戦場ヶ原ひたぎは、こんな奴だった。
+monogatari-34-ch027.s006 あれから僕は、色んな戦場ヶ原ひたぎと出会った。
+monogatari-34-ch027.s007 「いいじゃないですか、素晴らしいです。
+monogatari-34-ch027.s008 時にはこれまでお散歩してきた道程を振り返ることも大切ですよ、あらすじさん」
+monogatari-34-ch027.s009 　だからって人をこれまでお散歩してきた道程そのものみたいに言ってんじゃねえよ。
+monogatari-34-ch027.s010 僕の名前は阿良々木だ。
+monogatari-34-ch027.s011 失礼、仮眠しましたじゃないんだよ。
+monogatari-34-ch027.s012 いっぺんちゃんと寝てこい、八九寺──ちゃんと起こしてやるから。
+monogatari-34-ch027.s013 「なんだどうした、阿良々木先輩。
+monogatari-34-ch027.s014 自伝を書こうというのなら、阿良々木先輩の忠実なるしもべであるこの私に任せてくれればよいのに。
+monogatari-34-ch027.s015 出会い頭に手を取り合って、意気投合した我々の端緒を、私ほど詳細に描ける者はおるまいて」
+monogatari-34-ch027.s016 　お前が書いたら自伝にならないだろうが──そして噓を書くな、神原。
+monogatari-34-ch027.s017 お前との端緒はなかなか強烈でほどほどに最悪だったよ。
+monogatari-34-ch027.s018 その後、意気投合したのは本当だけれど。
+monogatari-34-ch027.s019 しかし手を取るのだけは勘弁してほしいもんだね。
+monogatari-34-ch027.s020 「暦お兄ちゃん……、暦お兄ちゃん。
+monogatari-34-ch027.s021 撫子のこと、覚えてる？」
+monogatari-34-ch027.s022 　当然……、覚えている。
+monogatari-34-ch027.s023 千石にしたこと。
+monogatari-34-ch027.s024 千石にしなかったこと。
+monogatari-34-ch027.s025 彼女が歩んだ蛇の道。
+monogatari-34-ch027.s026 身に覚えがないとは、もう言えない。
+monogatari-34-ch027.s027 ごめんなさいとも言えない。
+monogatari-34-ch027.s028 「そうだね。
+monogatari-34-ch027.s029 その通りだね。
+monogatari-34-ch027.s030 だけど、復習しただけで満足しちゃあ駄目だよ、阿良々木くん。
+Batch 2
+monogatari-34-ch027.s031 予習して、ちゃんとして、これからのことに備えないと」もちろん、そうだな。
+monogatari-34-ch027.s032 その通りだな。
+monogatari-34-ch027.s033 未来へ向けて一人、颯爽と歩み出したお前が言うんだから、間違いないよな、羽川。
+monogatari-34-ch027.s034 だけどたまには、昔のことも思い出してくれ。
+monogatari-34-ch027.s035 「………………」……ああ、わかってるよ。
+monogatari-34-ch027.s036 わかってる。
+monogatari-34-ch027.s037 僕がお前を、忘れるはずがないだろう。
+monogatari-34-ch027.s038 お前につけられた傷と──お前につけた傷を。
+monogatari-34-ch027.s039 お前のほうこそ、忘れてもらっちゃあ困るぜ。
+monogatari-34-ch027.s040 お前がすべての始まりであり、お前がすべての終わりだったんだから。
+monogatari-34-ch027.s041 そしてまた始まる。
+monogatari-34-ch027.s042 僕達は季節のように繰り返す。
+monogatari-34-ch027.s043 展開と展望の順路を歩む。
+monogatari-34-ch027.s044 この先も、めくるめく暦を、巡るべく。

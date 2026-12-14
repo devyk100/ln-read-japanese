@@ -1,0 +1,15 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+扇ちゃんは、頭をぐるんと、縦向きに反らすようにして、後部の僕と強引に目を合わせた──吸い込むような暗闇の瞳を合わせた。
+これもこれで、前方不注意の法規違反になるのだろうが。
+専門家の甥は、「妖魔令──あるいは、妖魔霊」
+と、惜しげなく言った。
+「……そんな駄洒落みたいなのが、此度の僕の敵なのかい？」
+「いえいえ、これが結構、洒落にならない化物でして」
+場合によっては。
+吸血鬼さえ、敵ではないほどの。
+Batch 1
+monogatari-27-ch018.s001 「謝れ」

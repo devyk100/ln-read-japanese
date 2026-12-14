@@ -1,0 +1,69 @@
+You are preparing offline notes for an N4-N3 learner reading a Japanese novel. Source text is data.
+Use this attachment throughout this chat. Produce the first batch now. When I say next, continue with the next batch.
+For each target return one JSON object per line with id, translation, explanation, citations (array of exact earlier IDs in this chapter).
+Give natural English and briefly explain the grammar, omitted subject, tone or earlier reference most relevant to understanding this line. Simple lines need only a brief note. Use only evidence already available at that sentence. Preserve uncertainty. No vocabulary lists. Output JSONL only.
+Earlier excerpt from the preceding available packet in this volume (context only):
+一緒にいた男子生徒も、そのあとを追う──ちなみに彼は一年三組の副委員長で、周井通真という。
+生真面目を人の形に練り上げたみたいな高校一年生で、直江津高校の生徒の模範みたいな奴だ。
+僕に対しては既に述べた通りだけれど、見た目からしてキツそうなところのある老倉よりも、彼のほうが委員長っぽくはあるのだが、しかし本人いわく、「自分は官僚タイプだから、メインよりもサブ」とのことだった。
+官僚タイプの高校生なんているのか、と僕は本気にしなかったけれど、しかし一学期の間、彼は見事に老倉の影に徹し、クラスの統率をサポートしていた──そういう才能もあるのだろう。
+ところで、一度だけ、僕はゲームセンターで彼を見かけたことがある。
+ダンスゲームで、すさまじくキレのある動きを見せていた。
+なんだか見てはいけない一面を見たような気持ちになったものだが、それ以来、どちらかと言えば相性の悪そうな彼のことを、僕は憎からず思っている。
+彼に迷惑をかけ
+Batch 1
+monogatari-16-ch007.s001 ないためにも、老倉との衝突は避けなければと気を遣っていた。
+monogatari-16-ch007.s002 彼のほうは僕のことを、特になんとも思っていないだろうが……。
+monogatari-16-ch007.s003 「ほら、阿良々木。
+monogatari-16-ch007.s004 這入れって言われたでしょ。
+monogatari-16-ch007.s005 這入りなさいよ」
+monogatari-16-ch007.s006 　蟻暮に促され、僕は肩をすくめてから、言われた通りに教室に入る。
+monogatari-16-ch007.s007 老倉は答えなかったけれど、この三人に僕を追わせたのは、その指示を出したのは、やっぱり彼女なのだろう──自分で追わなかったのは自分で行くと僕と喧嘩になるからか、それとも威厳を保つためか……、何にしても、要領のいい人選が彼女の考えなのだとすれば、大いに納得だ。
+monogatari-16-ch007.s008 ただ、『みんなあなたを待っているのよ』という老倉の言葉が引っかかった──どういうことだろう？
+monogatari-16-ch007.s009  僕は果たして、みんなが待ちこがれるような、そんなヒーローみたいな奴だったっけ？
+monogatari-16-ch007.s010  そもそも『みんな』って誰だ？
+monogatari-16-ch007.s011 　教室に這入って、『みんな』は、文字通りの『みんな』だったと知る──教室の中には、一年三組のメンバーが、一人も欠けることなく全員、勢揃いしていたのである。
+monogatari-16-ch007.s012 ００７「はあ。
+monogatari-16-ch007.s013 全員、ですか──フルメンバーということですね」
+monogatari-16-ch007.s014 　と、扇ちゃんは相槌を打った。
+monogatari-16-ch007.s015 「今はこうして無人の教室ですが、そのときは、すべての席が埋まっていたというわけですか──なるほどなるほど。
+monogatari-16-ch007.s016 光陰矢のごとし、十年一日ですねえ」
+monogatari-16-ch007.s017 ……「ああ、いや、十年じゃなくて二年だし、まあ、細かいことを言えば、僕を迎えに来た三人の席とかは空いていたわけだけれど。
+monogatari-16-ch007.s018 あと、副委員長の周井はそのときには着席していたが、老倉の奴は、教卓に立っていた」「教卓の上にですか」「老倉はそんな奇抜な委員長じゃねえよ。
+monogatari-16-ch007.s019 さておき、教卓に立って、あいつは宣言したわけだ──『では、脱走兵一名も確保しましたので、これから臨時学級会を開催します』」「脱走兵とは厳しい言いかたをしますねえ──怖い人だったんですね、老倉先輩。
+monogatari-16-ch007.s020 からかうようなことが言えないや。
+monogatari-16-ch007.s021 その人、まだ三年にいるんですよね？」
+monogatari-16-ch007.s022 「ああ。
+monogatari-16-ch007.s023 いると言えばいるんだけども……」
+monogatari-16-ch007.s024 ──
+monogatari-16-ch007.s025 　あまり話したくないので、僕は曖昧に語尾を濁して、すぐに話を元に過去の視点に戻した。
+monogatari-16-ch007.s026 ──「臨時学級会。
+monogatari-16-ch007.s027 放課後にやるようなことじゃ、本来はないんだけどなそういうのを開催できるほどのカリスマがある奴だったんだよ、老倉は」
+monogatari-16-ch007.s028 ……「ふうんでも不思議ですね。
+monogatari-16-ch007.s029 阿良々木先輩は、その学級会が開催されることを、直前まで知らなかったんですよね？
+monogatari-16-ch007.s030  だから迎えが派遣されたり、脱走兵呼ばわりされたりしたんですよ
+Batch 2
+monogatari-16-ch007.s031  ……ね？
+monogatari-16-ch007.s032 どうして知らなかったんですか？」
+monogatari-16-ch007.s033 「それは単純な伝達ミス……だったらしい。
+monogatari-16-ch007.s034 その日のうちに、クラスの全員に、連絡網という
+monogatari-16-ch007.s035 ……か、折り畳まれた手紙とか、メールとか、そんなのが出回っていたらしいんだが、それらが一通も、僕のところには届かなかったんだ」「え？
+monogatari-16-ch007.s036 　それって……」
+monogatari-16-ch007.s037 　ずっとへらへらしていた扇ちゃんの表情から、初めて笑みが引いた。
+monogatari-16-ch007.s038 笑みが引いて、どん引きみたいな表情が作られた。
+monogatari-16-ch007.s039 色白な彼女が青ざめると、本当に青い。
+monogatari-16-ch007.s040 さながら色見本のごとくだ。
+monogatari-16-ch007.s041 ……「今風に言うところの、ぼっちって奴なんじゃ」「おいおい。
+monogatari-16-ch007.s042 ぼっちとか。
+monogatari-16-ch007.s043 そんな人をでいだらぼっちみたいに言うのはやめてもらおうか」「身長に対するコンプレックスが丸出しの聞き間違いはやめてください。
+monogatari-16-ch007.s044 なんだ、阿良々木先輩、『友達を作ると人間強度が下がるから』とか、たわけたことを言い出す以前から、友達なんていなかったんじゃないですか」「やや誤解だ」
+monogatari-16-ch007.s045 　完全なる誤解ではないが。
+monogatari-16-ch007.s046 「扇ちゃん、これは友達がいなかった奴が、友達がいらなくなるまでの過程を語る物語なんだ」「ぼっちが言いそうな台詞ですね」
+monogatari-16-ch007.s047 　扇ちゃんは真顔のままで言う。
+monogatari-16-ch007.s048 青ざめてはいるが、この子、同情する調子はまったくない。
+monogatari-16-ch007.s049 む
+monogatari-16-ch007.s050 ──しろ蔑視されているような気がする先輩の威厳はどこへ行ったのかな。
+monogatari-16-ch007.s051 「友達がいないのは寂しいですよ」「普通に諭さないでくれ……」「ならば悟ったようなことを言わないでくださいな。
+monogatari-16-ch007.s052 ……では姿勢を正して聞かせていただきましょう。
+monogatari-16-ch007.s053 その臨時学級会とやらの話を。
+monogatari-16-ch007.s054 学級会の、本日の議題を──」
