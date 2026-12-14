@@ -1,0 +1,689 @@
+volume,pdf_page,nonspace_chars,image_resources,sheet,staged_ocr,disposition,source_raster_match_1x,live_nonspace_chars
+monogatari-01,1,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-01,2,87,0,00.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-01,3,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-01,4,35,0,00.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-01,5,21,0,00.png,False,Text layer present. Fidelity and layout review pending,True,21
+monogatari-01,6,9,3,00.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-01,7,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-01,12,46,0,00.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-01,112,40,0,00.png,False,Text layer present. Fidelity and layout review pending,True,40
+monogatari-01,156,21,0,00.png,False,Text layer present. Fidelity and layout review pending,True,21
+monogatari-01,158,26,0,00.png,False,Text layer present. Fidelity and layout review pending,True,26
+monogatari-01,159,10,3,00.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-01,160,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-01,259,17,0,00.png,False,Text layer present. Fidelity and layout review pending,True,17
+monogatari-01,387,26,0,00.png,False,Text layer present. Fidelity and layout review pending,True,26
+monogatari-01,389,121,3,00.png,True,Text layer present. Fidelity and layout review pending,True,121
+monogatari-01,390,151,0,00.png,False,Text layer present. Fidelity and layout review pending,True,151
+monogatari-01,391,158,0,00.png,False,Text layer present. Fidelity and layout review pending,True,158
+monogatari-01,392,62,0,00.png,False,Text layer present. Fidelity and layout review pending,True,62
+monogatari-01,396,173,0,00.png,False,Text layer present. Fidelity and layout review pending,True,173
+monogatari-02,1,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-02,2,87,0,00.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-02,3,8,0,00.png,False,Text layer present. Fidelity and layout review pending,True,8
+monogatari-02,4,35,0,00.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-02,5,22,0,00.png,False,Text layer present. Fidelity and layout review pending,True,22
+monogatari-02,6,10,3,00.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-02,7,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-02,98,71,0,00.png,False,Text layer present. Fidelity and layout review pending,True,71
+monogatari-02,130,48,0,00.png,False,Text layer present. Fidelity and layout review pending,True,48
+monogatari-02,304,10,3,00.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-02,305,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-02,486,140,0,00.png,False,Text layer present. Fidelity and layout review pending,True,140
+monogatari-02,538,151,0,00.png,False,Text layer present. Fidelity and layout review pending,True,151
+monogatari-02,539,198,0,00.png,False,Text layer present. Fidelity and layout review pending,True,198
+monogatari-02,540,62,0,00.png,False,Text layer present. Fidelity and layout review pending,True,62
+monogatari-02,544,173,0,00.png,False,Text layer present. Fidelity and layout review pending,True,173
+monogatari-03,1,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-03,2,87,0,00.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-03,3,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-03,4,35,0,00.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-03,5,12,0,00.png,False,Text layer present. Fidelity and layout review pending,True,12
+monogatari-03,6,10,3,00.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-03,7,0,1,00.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-03,383,15,3,00.png,True,Text layer present. Fidelity and layout review pending,True,15
+monogatari-03,384,151,0,00.png,False,Text layer present. Fidelity and layout review pending,True,151
+monogatari-03,385,198,0,00.png,False,Text layer present. Fidelity and layout review pending,True,198
+monogatari-03,386,62,0,00.png,False,Text layer present. Fidelity and layout review pending,True,62
+monogatari-03,388,58,0,00.png,False,Text layer present. Fidelity and layout review pending,True,58
+monogatari-03,390,173,0,01.png,False,Text layer present. Fidelity and layout review pending,True,173
+monogatari-04,1,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-04,2,87,0,01.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-04,3,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-04,4,35,0,01.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-04,5,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-04,6,10,3,01.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-04,7,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-04,313,29,0,01.png,False,Text layer present. Fidelity and layout review pending,True,29
+monogatari-04,343,36,0,01.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-04,504,67,0,01.png,False,Text layer present. Fidelity and layout review pending,True,67
+monogatari-04,586,4,0,01.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-04,587,47,3,01.png,True,Text layer present. Fidelity and layout review pending,True,47
+monogatari-04,588,125,0,01.png,False,Text layer present. Fidelity and layout review pending,True,125
+monogatari-04,589,198,0,01.png,False,Text layer present. Fidelity and layout review pending,True,198
+monogatari-04,590,46,0,01.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-04,592,42,0,01.png,False,Text layer present. Fidelity and layout review pending,True,42
+monogatari-04,594,170,0,01.png,False,Text layer present. Fidelity and layout review pending,True,170
+monogatari-05,1,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,2,17,0,01.png,False,Text layer present. Fidelity and layout review pending,True,17
+monogatari-05,3,2,0,01.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-05,4,6,0,01.png,False,Text layer present. Fidelity and layout review pending,True,6
+monogatari-05,5,8,0,01.png,False,Text layer present. Fidelity and layout review pending,True,8
+monogatari-05,6,4,0,01.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-05,7,15,0,01.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-05,8,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,9,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,10,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,11,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,12,8,3,01.png,True,Text layer present. Fidelity and layout review pending,True,8
+monogatari-05,13,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,443,15,0,01.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-05,444,15,3,01.png,True,Text layer present. Fidelity and layout review pending,True,15
+monogatari-05,445,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,446,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,447,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,448,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-05,449,37,0,01.png,False,Text layer present. Fidelity and layout review pending,True,37
+monogatari-06,1,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,2,17,0,01.png,False,Text layer present. Fidelity and layout review pending,True,17
+monogatari-06,3,2,0,01.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-06,4,6,0,01.png,False,Text layer present. Fidelity and layout review pending,True,6
+monogatari-06,5,12,0,01.png,False,Text layer present. Fidelity and layout review pending,True,12
+monogatari-06,6,4,0,01.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-06,7,15,0,01.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-06,8,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,9,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,10,0,1,01.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,11,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,12,12,3,02.png,True,Text layer present. Fidelity and layout review pending,True,12
+monogatari-06,13,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,429,15,0,02.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-06,430,15,3,02.png,True,Text layer present. Fidelity and layout review pending,True,15
+monogatari-06,431,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,432,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,433,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,434,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,435,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,436,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,437,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-06,438,37,0,02.png,False,Text layer present. Fidelity and layout review pending,True,37
+monogatari-07,1,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-07,2,17,0,02.png,False,Text layer present. Fidelity and layout review pending,True,17
+monogatari-07,3,2,0,02.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-07,4,6,0,02.png,False,Text layer present. Fidelity and layout review pending,True,6
+monogatari-07,5,4,0,02.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-07,6,4,0,02.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-07,398,20,0,02.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-08,1,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,2,17,0,02.png,False,Text layer present. Fidelity and layout review pending,True,17
+monogatari-08,3,2,0,02.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-08,4,6,0,02.png,False,Text layer present. Fidelity and layout review pending,True,6
+monogatari-08,5,10,0,02.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-08,6,3,0,02.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-08,7,4,0,02.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-08,8,15,0,02.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-08,9,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,10,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,11,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,12,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,13,10,3,02.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-08,14,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,15,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,16,10,0,02.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-08,386,15,0,02.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-08,387,0,1,02.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-08,388,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,389,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,390,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,391,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,392,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,393,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,394,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,395,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,396,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,397,0,1,02.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,398,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,399,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-08,400,47,0,03.png,False,Text layer present. Fidelity and layout review pending,True,47
+monogatari-09,1,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,2,7,0,03.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-09,3,2,0,03.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-09,4,3,0,03.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-09,5,11,0,03.png,False,Text layer present. Fidelity and layout review pending,True,11
+monogatari-09,6,3,0,03.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-09,7,4,0,03.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-09,8,14,0,03.png,False,Text layer present. Fidelity and layout review pending,True,14
+monogatari-09,9,22,0,03.png,False,Text layer present. Fidelity and layout review pending,True,22
+monogatari-09,10,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,11,0,1,03.png,True,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-09,12,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,13,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,14,11,3,03.png,True,Text layer present. Fidelity and layout review pending,True,11
+monogatari-09,15,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,16,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,17,11,0,03.png,False,Text layer present. Fidelity and layout review pending,True,11
+monogatari-09,443,14,0,03.png,False,Text layer present. Fidelity and layout review pending,True,14
+monogatari-09,444,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,445,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,446,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,447,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-09,448,32,0,03.png,False,Text layer present. Fidelity and layout review pending,True,32
+monogatari-10,1,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,2,7,0,03.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-10,3,2,0,03.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-10,4,3,0,03.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-10,5,5,0,03.png,False,Text layer present. Fidelity and layout review pending,True,5
+monogatari-10,6,3,0,03.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-10,7,4,0,03.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-10,8,20,0,03.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-10,9,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,10,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,11,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,12,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,13,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,14,0,1,03.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-10,15,9,3,03.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-10,16,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,341,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-10,342,38,0,03.png,False,Text layer present. Fidelity and layout review pending,True,38
+monogatari-11,1,0,1,03.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,2,7,0,03.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-11,3,2,0,03.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-11,4,3,0,03.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-11,5,5,0,04.png,False,Text layer present. Fidelity and layout review pending,True,5
+monogatari-11,6,3,0,04.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-11,7,4,0,04.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-11,8,20,0,04.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-11,9,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,10,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,11,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,12,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,13,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,14,11,3,04.png,True,Text layer present. Fidelity and layout review pending,True,11
+monogatari-11,15,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,377,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-11,378,39,0,04.png,False,Text layer present. Fidelity and layout review pending,True,39
+monogatari-12,1,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,2,7,0,04.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-12,3,2,0,04.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-12,4,3,0,04.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-12,5,5,0,04.png,False,Text layer present. Fidelity and layout review pending,True,5
+monogatari-12,6,3,0,04.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-12,7,4,0,04.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-12,8,20,0,04.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-12,9,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,10,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,11,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,12,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,13,0,1,04.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-12,14,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,15,9,3,04.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-12,16,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,353,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-12,354,38,0,04.png,False,Text layer present. Fidelity and layout review pending,True,38
+monogatari-13,1,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,2,7,0,04.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-13,3,2,0,04.png,False,Text layer present. Fidelity and layout review pending,True,2
+monogatari-13,4,3,0,04.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-13,5,5,0,04.png,False,Text layer present. Fidelity and layout review pending,True,5
+monogatari-13,6,3,0,04.png,False,Text layer present. Fidelity and layout review pending,True,3
+monogatari-13,7,4,0,04.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-13,8,20,0,04.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-13,9,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,10,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,11,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,12,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,13,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,14,9,3,04.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-13,15,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,344,0,1,04.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-13,345,39,0,04.png,False,Text layer present. Fidelity and layout review pending,True,39
+monogatari-14,1,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-14,2,7,0,05.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-14,3,0,0,05.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-14,4,20,0,05.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-14,5,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-14,7,35,0,05.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-14,8,23,0,05.png,False,Text layer present. Fidelity and layout review pending,True,23
+monogatari-14,9,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-14,10,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-14,11,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-14,12,9,0,05.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-14,13,9,3,05.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-14,14,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-14,15,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-14,346,44,0,05.png,False,Text layer present. Fidelity and layout review pending,True,44
+monogatari-15,1,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,2,7,0,05.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-15,3,0,0,05.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-15,4,20,0,05.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-15,5,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,7,24,0,05.png,False,Text layer present. Fidelity and layout review pending,True,24
+monogatari-15,8,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,9,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,10,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,11,10,0,05.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-15,12,10,3,05.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-15,13,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,65,10,1,05.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-15,66,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,111,9,1,05.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-15,112,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,156,11,1,05.png,False,Text layer present. Fidelity and layout review pending,True,11
+monogatari-15,157,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,205,10,1,05.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-15,206,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,248,30,0,05.png,False,Text layer present. Fidelity and layout review pending,True,30
+monogatari-15,249,9,1,05.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-15,250,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,292,9,1,05.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-15,293,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,334,11,1,05.png,False,Text layer present. Fidelity and layout review pending,True,11
+monogatari-15,335,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,372,10,1,05.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-15,373,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,413,9,1,05.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-15,414,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,455,12,1,05.png,False,Text layer present. Fidelity and layout review pending,True,12
+monogatari-15,456,0,1,05.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,496,70,0,06.png,False,Text layer present. Fidelity and layout review pending,True,70
+monogatari-15,497,10,1,06.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-15,498,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-15,542,45,0,06.png,False,Text layer present. Fidelity and layout review pending,True,45
+monogatari-16,1,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,2,8,0,06.png,False,Text layer present. Fidelity and layout review pending,True,8
+monogatari-16,3,0,0,06.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-16,5,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,7,25,0,06.png,False,Text layer present. Fidelity and layout review pending,True,25
+monogatari-16,8,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,9,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,10,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,11,12,0,06.png,False,Text layer present. Fidelity and layout review pending,True,12
+monogatari-16,12,12,3,06.png,True,Text layer present. Fidelity and layout review pending,True,12
+monogatari-16,13,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,14,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,162,9,0,06.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-16,163,9,3,06.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-16,164,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,165,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,307,51,0,06.png,False,Text layer present. Fidelity and layout review pending,True,51
+monogatari-16,308,9,0,06.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-16,309,9,3,06.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-16,310,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,311,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,460,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-16,461,69,1,06.png,False,Text layer present. Fidelity and layout review pending,True,69
+monogatari-17,1,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-17,2,8,0,06.png,False,Text layer present. Fidelity and layout review pending,True,8
+monogatari-17,3,0,0,06.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-17,4,20,0,06.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-17,5,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-17,7,25,0,06.png,False,Text layer present. Fidelity and layout review pending,True,25
+monogatari-17,8,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-17,9,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-17,10,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-17,11,9,0,06.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-17,12,9,3,06.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-17,13,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-17,14,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-17,410,48,0,06.png,False,Text layer present. Fidelity and layout review pending,True,48
+monogatari-18,1,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,2,8,0,06.png,False,Text layer present. Fidelity and layout review pending,True,8
+monogatari-18,3,0,0,06.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-18,5,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,7,25,0,06.png,False,Text layer present. Fidelity and layout review pending,True,25
+monogatari-18,8,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,9,0,1,06.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,10,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,11,8,0,07.png,False,Text layer present. Fidelity and layout review pending,True,8
+monogatari-18,12,8,3,07.png,True,Text layer present. Fidelity and layout review pending,True,8
+monogatari-18,13,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,14,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,169,11,0,07.png,False,Text layer present. Fidelity and layout review pending,True,11
+monogatari-18,170,11,3,07.png,True,Text layer present. Fidelity and layout review pending,True,11
+monogatari-18,171,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,172,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,305,28,0,07.png,False,Text layer present. Fidelity and layout review pending,True,28
+monogatari-18,306,9,0,07.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-18,307,9,3,07.png,True,Text layer present. Fidelity and layout review pending,True,9
+monogatari-18,308,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,309,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-18,480,13,0,07.png,False,Text layer present. Fidelity and layout review pending,True,13
+monogatari-18,483,47,0,07.png,False,Text layer present. Fidelity and layout review pending,True,47
+monogatari-19,1,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-19,2,9,0,07.png,False,Text layer present. Fidelity and layout review pending,True,9
+monogatari-19,3,0,0,07.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-19,4,20,0,07.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-19,5,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-19,7,28,0,07.png,False,Text layer present. Fidelity and layout review pending,True,28
+monogatari-19,8,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-19,9,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-19,10,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-19,11,10,0,07.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-19,12,10,3,07.png,True,Text layer present. Fidelity and layout review pending,True,10
+monogatari-19,13,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-19,14,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-19,331,49,0,07.png,False,Text layer present. Fidelity and layout review pending,True,49
+monogatari-20,1,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-20,2,87,0,07.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-20,3,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-20,4,35,0,07.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-20,5,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-20,6,0,1,07.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-20,7,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-20,32,24,0,07.png,False,Text layer present. Fidelity and layout review pending,True,24
+monogatari-20,46,76,0,07.png,False,Text layer present. Fidelity and layout review pending,True,76
+monogatari-20,111,47,0,07.png,False,Text layer present. Fidelity and layout review pending,True,47
+monogatari-20,175,54,0,07.png,False,Text layer present. Fidelity and layout review pending,True,54
+monogatari-20,206,0,1,07.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,12
+monogatari-20,207,0,1,07.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-20,209,31,0,07.png,False,Text layer present. Fidelity and layout review pending,True,31
+monogatari-20,229,22,0,07.png,False,Text layer present. Fidelity and layout review pending,True,22
+monogatari-20,249,25,0,07.png,False,Text layer present. Fidelity and layout review pending,True,25
+monogatari-20,313,19,0,07.png,False,Text layer present. Fidelity and layout review pending,True,19
+monogatari-20,315,0,1,07.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-20,316,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-20,333,13,0,08.png,False,Text layer present. Fidelity and layout review pending,True,13
+monogatari-20,354,67,0,08.png,False,Text layer present. Fidelity and layout review pending,True,67
+monogatari-20,387,13,0,08.png,False,Text layer present. Fidelity and layout review pending,True,13
+monogatari-20,397,4,0,08.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-20,398,0,1,08.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-20,401,47,0,08.png,False,Text layer present. Fidelity and layout review pending,True,47
+monogatari-20,402,42,0,08.png,False,Text layer present. Fidelity and layout review pending,True,42
+monogatari-20,404,171,0,08.png,False,Text layer present. Fidelity and layout review pending,True,171
+monogatari-21,1,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,2,87,0,08.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-21,3,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,4,35,0,08.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-21,5,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,6,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,7,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,493
+monogatari-21,8,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,408
+monogatari-21,9,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,465
+monogatari-21,10,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,420
+monogatari-21,11,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,526
+monogatari-21,12,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,490
+monogatari-21,13,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,495
+monogatari-21,14,0,1,08.png,True,Story insert published. Opening phrase clipboard verified both ways; original pixels matched at 2x.,True,339
+monogatari-21,15,0,1,08.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,12
+monogatari-21,16,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,59,84,0,08.png,False,Text layer present. Fidelity and layout review pending,True,84
+monogatari-21,82,58,0,08.png,False,Text layer present. Fidelity and layout review pending,True,58
+monogatari-21,172,33,0,08.png,False,Text layer present. Fidelity and layout review pending,True,33
+monogatari-21,178,0,1,08.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-21,179,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,186,31,0,08.png,False,Text layer present. Fidelity and layout review pending,True,31
+monogatari-21,279,37,0,08.png,False,Text layer present. Fidelity and layout review pending,True,37
+monogatari-21,289,0,1,08.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,12
+monogatari-21,290,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,324,36,0,08.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-21,365,4,0,08.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-21,366,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-21,367,147,0,08.png,False,Text layer present. Fidelity and layout review pending,True,147
+monogatari-21,368,157,0,08.png,False,Text layer present. Fidelity and layout review pending,True,157
+monogatari-21,369,46,0,08.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-21,370,28,0,08.png,False,Text layer present. Fidelity and layout review pending,True,28
+monogatari-21,372,170,0,08.png,False,Text layer present. Fidelity and layout review pending,True,170
+monogatari-22,1,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-22,2,87,0,08.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-22,3,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-22,4,35,0,08.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-22,5,0,1,08.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-22,6,0,1,08.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-22,7,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-22,76,32,0,09.png,False,Text layer present. Fidelity and layout review pending,True,32
+monogatari-22,182,66,0,09.png,False,Text layer present. Fidelity and layout review pending,True,66
+monogatari-22,222,50,0,09.png,False,Text layer present. Fidelity and layout review pending,True,50
+monogatari-22,349,4,0,09.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-22,350,0,1,09.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-22,351,146,0,09.png,False,Text layer present. Fidelity and layout review pending,True,146
+monogatari-22,352,155,0,09.png,False,Text layer present. Fidelity and layout review pending,True,155
+monogatari-22,353,46,0,09.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-22,355,170,0,09.png,False,Text layer present. Fidelity and layout review pending,True,170
+monogatari-23,1,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-23,2,87,0,09.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-23,3,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-23,4,35,0,09.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-23,5,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-23,6,0,1,09.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-23,7,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-23,22,57,0,09.png,False,Text layer present. Fidelity and layout review pending,True,57
+monogatari-23,91,0,1,09.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-23,92,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-23,151,0,1,09.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-23,152,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-23,187,49,0,09.png,False,Text layer present. Fidelity and layout review pending,True,49
+monogatari-23,203,40,0,09.png,False,Text layer present. Fidelity and layout review pending,True,40
+monogatari-23,222,0,1,09.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-23,223,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-23,283,0,1,09.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-23,284,146,0,09.png,False,Text layer present. Fidelity and layout review pending,True,146
+monogatari-23,285,155,0,09.png,False,Text layer present. Fidelity and layout review pending,True,155
+monogatari-23,286,46,0,09.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-23,288,171,0,09.png,False,Text layer present. Fidelity and layout review pending,True,171
+monogatari-24,1,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-24,2,87,0,09.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-24,3,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-24,4,35,0,09.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-24,5,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-24,6,0,1,09.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-24,7,0,1,09.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-24,54,44,0,09.png,False,Text layer present. Fidelity and layout review pending,True,44
+monogatari-24,77,45,0,09.png,False,Text layer present. Fidelity and layout review pending,True,45
+monogatari-24,237,60,0,09.png,False,Text layer present. Fidelity and layout review pending,True,60
+monogatari-24,245,58,0,09.png,False,Text layer present. Fidelity and layout review pending,True,58
+monogatari-24,260,28,0,09.png,False,Text layer present. Fidelity and layout review pending,True,28
+monogatari-24,280,24,0,09.png,False,Text layer present. Fidelity and layout review pending,True,24
+monogatari-24,319,48,0,09.png,False,Text layer present. Fidelity and layout review pending,True,48
+monogatari-24,344,20,0,09.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-24,391,14,0,09.png,False,Text layer present. Fidelity and layout review pending,True,14
+monogatari-24,418,4,0,09.png,False,Text layer present. Fidelity and layout review pending,True,4
+monogatari-24,421,0,1,10.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-24,422,149,0,10.png,False,Text layer present. Fidelity and layout review pending,True,149
+monogatari-24,423,155,0,10.png,False,Text layer present. Fidelity and layout review pending,True,155
+monogatari-24,424,46,0,10.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-24,426,171,0,10.png,False,Text layer present. Fidelity and layout review pending,True,171
+monogatari-25,1,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-25,2,87,0,10.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-25,3,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-25,4,35,0,10.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-25,5,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-25,6,0,1,10.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-25,7,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-25,159,38,0,10.png,False,Text layer present. Fidelity and layout review pending,True,38
+monogatari-25,165,51,0,10.png,False,Text layer present. Fidelity and layout review pending,True,51
+monogatari-25,277,77,0,10.png,False,Text layer present. Fidelity and layout review pending,True,77
+monogatari-25,305,64,0,10.png,False,Text layer present. Fidelity and layout review pending,True,64
+monogatari-25,306,0,1,10.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-25,307,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-25,310,49,0,10.png,False,Text layer present. Fidelity and layout review pending,True,49
+monogatari-25,323,105,0,10.png,False,Text layer present. Fidelity and layout review pending,True,105
+monogatari-25,349,49,0,10.png,False,Text layer present. Fidelity and layout review pending,True,49
+monogatari-25,357,0,1,10.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-25,358,131,0,10.png,False,Text layer present. Fidelity and layout review pending,True,131
+monogatari-25,359,155,0,10.png,False,Text layer present. Fidelity and layout review pending,True,155
+monogatari-25,360,46,0,10.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-25,362,171,0,10.png,False,Text layer present. Fidelity and layout review pending,True,171
+monogatari-26,1,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-26,2,87,0,10.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-26,3,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-26,4,35,0,10.png,False,Text layer present. Fidelity and layout review pending,True,35
+monogatari-26,5,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-26,6,0,1,10.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-26,7,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-26,69,36,0,10.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-26,131,37,0,10.png,False,Text layer present. Fidelity and layout review pending,True,37
+monogatari-26,141,70,0,10.png,False,Text layer present. Fidelity and layout review pending,True,70
+monogatari-26,150,34,0,10.png,False,Text layer present. Fidelity and layout review pending,True,34
+monogatari-26,163,55,0,10.png,False,Text layer present. Fidelity and layout review pending,True,55
+monogatari-26,220,74,0,10.png,False,Text layer present. Fidelity and layout review pending,True,74
+monogatari-26,250,20,0,10.png,False,Text layer present. Fidelity and layout review pending,True,20
+monogatari-26,282,32,0,10.png,False,Text layer present. Fidelity and layout review pending,True,32
+monogatari-26,325,0,1,10.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-26,326,0,1,10.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-26,357,27,0,10.png,False,Text layer present. Fidelity and layout review pending,True,27
+monogatari-26,376,47,0,10.png,False,Text layer present. Fidelity and layout review pending,True,47
+monogatari-26,387,0,1,10.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-26,388,131,0,10.png,False,Text layer present. Fidelity and layout review pending,True,131
+monogatari-26,389,155,0,10.png,False,Text layer present. Fidelity and layout review pending,True,155
+monogatari-26,390,46,0,11.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-26,392,172,0,11.png,False,Text layer present. Fidelity and layout review pending,True,172
+monogatari-27,1,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-27,2,87,0,11.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-27,3,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-27,4,36,0,11.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-27,5,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-27,6,0,1,11.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-27,7,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-27,26,16,0,11.png,False,Text layer present. Fidelity and layout review pending,True,16
+monogatari-27,86,10,0,11.png,False,Text layer present. Fidelity and layout review pending,True,10
+monogatari-27,156,7,0,11.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-27,180,75,0,11.png,False,Text layer present. Fidelity and layout review pending,True,75
+monogatari-27,269,0,1,11.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-27,270,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-27,272,81,0,11.png,False,Text layer present. Fidelity and layout review pending,True,81
+monogatari-27,337,0,1,11.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-27,338,131,0,11.png,False,Text layer present. Fidelity and layout review pending,True,131
+monogatari-27,339,169,0,11.png,False,Text layer present. Fidelity and layout review pending,True,169
+monogatari-27,340,47,0,11.png,False,Text layer present. Fidelity and layout review pending,True,47
+monogatari-27,342,173,0,11.png,False,Text layer present. Fidelity and layout review pending,True,173
+monogatari-28,1,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-28,2,87,0,11.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-28,3,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-28,4,36,0,11.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-28,5,0,0,11.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-28,6,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-28,7,0,1,11.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-28,8,0,0,11.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-28,9,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-28,141,54,0,11.png,False,Text layer present. Fidelity and layout review pending,True,54
+monogatari-28,159,65,0,11.png,False,Text layer present. Fidelity and layout review pending,True,65
+monogatari-28,303,63,0,11.png,False,Text layer present. Fidelity and layout review pending,True,63
+monogatari-28,332,0,1,11.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-28,335,46,0,11.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-28,337,174,0,11.png,False,Text layer present. Fidelity and layout review pending,True,174
+monogatari-28,338,0,0,11.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-28,339,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-29,1,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-29,2,87,0,11.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-29,3,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-29,4,36,0,11.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-29,5,0,0,11.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-29,6,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-29,7,0,1,11.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-29,8,0,0,11.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-29,9,0,1,11.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-29,148,5,0,11.png,False,Text layer present. Fidelity and layout review pending,True,5
+monogatari-29,190,68,0,12.png,False,Text layer present. Fidelity and layout review pending,True,68
+monogatari-29,226,6,0,12.png,False,Text layer present. Fidelity and layout review pending,True,6
+monogatari-29,244,54,0,12.png,False,Text layer present. Fidelity and layout review pending,True,54
+monogatari-29,319,0,1,12.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-29,322,46,0,12.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-29,324,174,0,12.png,False,Text layer present. Fidelity and layout review pending,True,174
+monogatari-29,325,0,0,12.png,False,Blank. Entire 1x grayscale render white and matches original pixel for pixel. No caption.,True,0
+monogatari-29,326,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-29,327,30,0,12.png,False,Text layer present. Fidelity and layout review pending,True,30
+monogatari-30,1,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-30,2,87,0,12.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-30,3,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-30,4,36,0,12.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-30,5,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-30,6,0,1,12.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-30,226,84,0,12.png,False,Text layer present. Fidelity and layout review pending,True,84
+monogatari-30,252,56,0,12.png,False,Text layer present. Fidelity and layout review pending,True,56
+monogatari-30,259,63,0,12.png,False,Text layer present. Fidelity and layout review pending,True,63
+monogatari-30,294,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-30,297,0,1,12.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-30,298,131,0,12.png,False,Text layer present. Fidelity and layout review pending,True,131
+monogatari-30,299,169,0,12.png,False,Text layer present. Fidelity and layout review pending,True,169
+monogatari-30,300,46,0,12.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-30,302,172,0,12.png,False,Text layer present. Fidelity and layout review pending,True,172
+monogatari-30,303,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-31,1,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-31,2,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-31,3,36,0,12.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-31,4,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-31,5,0,1,12.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,12
+monogatari-31,6,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-31,51,79,0,12.png,False,Text layer present. Fidelity and layout review pending,True,79
+monogatari-31,70,23,0,12.png,False,Text layer present. Fidelity and layout review pending,True,23
+monogatari-31,141,30,0,12.png,False,Text layer present. Fidelity and layout review pending,True,30
+monogatari-31,152,38,0,12.png,False,Text layer present. Fidelity and layout review pending,True,38
+monogatari-31,165,14,0,12.png,False,Text layer present. Fidelity and layout review pending,True,14
+monogatari-31,270,15,0,12.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-31,301,63,0,12.png,False,Text layer present. Fidelity and layout review pending,True,63
+monogatari-31,305,0,1,12.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-31,306,131,0,12.png,False,Text layer present. Fidelity and layout review pending,True,131
+monogatari-31,307,169,0,12.png,False,Text layer present. Fidelity and layout review pending,True,169
+monogatari-32,1,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-32,2,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-32,3,87,0,12.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-32,4,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-32,5,36,0,12.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-32,6,0,1,12.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-32,7,0,1,12.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-32,194,23,0,13.png,False,Text layer present. Fidelity and layout review pending,True,23
+monogatari-32,300,32,0,13.png,False,Text layer present. Fidelity and layout review pending,True,32
+monogatari-32,324,36,0,13.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-32,325,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-32,328,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,15
+monogatari-32,331,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-32,332,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-32,333,46,0,13.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-32,336,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-33,1,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-33,2,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-33,3,87,0,13.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-33,4,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-33,5,102,0,13.png,False,Text layer present. Fidelity and layout review pending,True,102
+monogatari-33,6,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-33,7,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-33,8,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-33,55,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-33,99,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,8
+monogatari-33,131,167,0,13.png,False,Text layer present. Fidelity and layout review pending,True,167
+monogatari-33,156,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-33,211,80,0,13.png,False,Text layer present. Fidelity and layout review pending,True,80
+monogatari-33,212,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-33,262,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-33,312,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-33,364,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,9
+monogatari-33,407,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-33,446,56,0,13.png,False,Text layer present. Fidelity and layout review pending,True,56
+monogatari-33,447,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-33,486,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-33,525,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,12
+monogatari-33,562,7,0,13.png,False,Text layer present. Fidelity and layout review pending,True,7
+monogatari-33,563,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,11
+monogatari-33,588,48,0,13.png,False,Text layer present. Fidelity and layout review pending,True,48
+monogatari-33,589,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,10
+monogatari-33,618,0,1,13.png,True,Proofed title or colophon published. 2x pixel equality and scratch/live Edge drag clipboard matched.,True,14
+monogatari-33,647,48,0,13.png,False,Text layer present. Fidelity and layout review pending,True,48
+monogatari-33,650,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-33,651,131,0,13.png,False,Text layer present. Fidelity and layout review pending,True,131
+monogatari-33,652,160,0,13.png,False,Text layer present. Fidelity and layout review pending,True,160
+monogatari-33,653,46,0,13.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-33,655,171,0,13.png,False,Text layer present. Fidelity and layout review pending,True,171
+monogatari-34,1,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-34,2,87,0,13.png,False,Text layer present. Fidelity and layout review pending,True,87
+monogatari-34,3,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-34,4,36,0,13.png,False,Text layer present. Fidelity and layout review pending,True,36
+monogatari-34,5,0,1,13.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-34,28,12,0,13.png,False,Text layer present. Fidelity and layout review pending,True,12
+monogatari-34,72,15,0,14.png,False,Text layer present. Fidelity and layout review pending,True,15
+monogatari-34,80,51,0,14.png,False,Text layer present. Fidelity and layout review pending,True,51
+monogatari-34,88,12,0,14.png,False,Text layer present. Fidelity and layout review pending,True,12
+monogatari-34,98,19,0,14.png,False,Text layer present. Fidelity and layout review pending,True,19
+monogatari-34,129,55,0,14.png,False,Text layer present. Fidelity and layout review pending,True,55
+monogatari-34,186,66,0,14.png,False,Text layer present. Fidelity and layout review pending,True,66
+monogatari-34,245,53,0,14.png,False,Text layer present. Fidelity and layout review pending,True,53
+monogatari-34,282,47,0,14.png,False,Text layer present. Fidelity and layout review pending,True,47
+monogatari-34,309,38,0,14.png,False,Text layer present. Fidelity and layout review pending,True,38
+monogatari-34,325,24,0,14.png,False,Text layer present. Fidelity and layout review pending,True,24
+monogatari-34,335,0,1,14.png,True,No extracted text. Review artwork and any printed captions,True,0
+monogatari-34,336,131,0,14.png,False,Text layer present. Fidelity and layout review pending,True,131
+monogatari-34,337,169,0,14.png,False,Text layer present. Fidelity and layout review pending,True,169
+monogatari-34,338,46,0,14.png,False,Text layer present. Fidelity and layout review pending,True,46
+monogatari-34,340,174,0,14.png,False,Text layer present. Fidelity and layout review pending,True,174
+monogatari-34,341,0,1,14.png,True,No extracted text. Review artwork and any printed captions,True,0

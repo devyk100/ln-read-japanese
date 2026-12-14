@@ -1,0 +1,308 @@
+{
+  "monogatari-01": {
+    "page": 202,
+    "expected": "お義兄ちゃん﹄と呼ば",
+    "copies": [
+      "お義兄ちゃん』と呼ば",
+      "お義兄ちゃん』と呼ば"
+    ],
+    "passed": true
+  },
+  "monogatari-02": {
+    "page": 274,
+    "expected": "ドの⽅が有利だろうと",
+    "copies": [
+      "ドの方が有利だろうと",
+      "ドの方が有利だろうと"
+    ],
+    "passed": true
+  },
+  "monogatari-03": {
+    "page": 196,
+    "expected": "してしまえば︑相⼿が",
+    "copies": [
+      "してしまえば、相手が",
+      "してしまえば、相手が"
+    ],
+    "passed": true
+  },
+  "monogatari-04": {
+    "page": 296,
+    "expected": "られないだろうと︑ど",
+    "copies": [
+      "られないだろうと、ど",
+      "られないだろうと、ど"
+    ],
+    "passed": true
+  },
+  "monogatari-05": {
+    "page": 228,
+    "expected": "のだろう。お前らの役",
+    "copies": [
+      "のだろう。お前らの役",
+      "のだろう。お前らの役"
+    ],
+    "passed": true
+  },
+  "monogatari-06": {
+    "page": 221,
+    "expected": "ったわ！」「本音が漏",
+    "copies": [
+      "ったわ！」「本音が漏",
+      "ったわ！」「本音が漏"
+    ],
+    "passed": true
+  },
+  "monogatari-07": {
+    "page": 202,
+    "expected": "いて来る。いや、羽川",
+    "copies": [
+      "いて来る。いや、羽川",
+      "いて来る。いや、羽川"
+    ],
+    "passed": true
+  },
+  "monogatari-08": {
+    "page": 201,
+    "expected": "と向かう。よく考えた",
+    "copies": [
+      "と向かう。よく考えた",
+      "と向かう。よく考えた"
+    ],
+    "passed": true
+  },
+  "monogatari-09": {
+    "page": 230,
+    "expected": "ト気味に空中でくるく",
+    "copies": [
+      "ト気味に空中でくるく",
+      "ト気味に空中でくるく"
+    ],
+    "passed": true
+  },
+  "monogatari-10": {
+    "page": 179,
+    "expected": "はなかんずく、それだ",
+    "copies": [
+      "はなかんずく、それだ",
+      "はなかんずく、それだ"
+    ],
+    "passed": true
+  },
+  "monogatari-11": {
+    "page": 196,
+    "expected": "も随分、そうやって黙",
+    "copies": [
+      "も随分、そうやって黙",
+      "も随分、そうやって黙"
+    ],
+    "passed": true
+  },
+  "monogatari-12": {
+    "page": 185,
+    "expected": "ライを期待していたの",
+    "copies": [
+      "ライを期待していたの",
+      "ライを期待していたの"
+    ],
+    "passed": true
+  },
+  "monogatari-13": {
+    "page": 180,
+    "expected": "の情緒を学べていない ",
+    "copies": [
+      "の情緒を学べていない",
+      "の情緒を学べていない"
+    ],
+    "passed": true
+  },
+  "monogatari-14": {
+    "page": 180,
+    "expected": "ていたであろう負傷が",
+    "copies": [
+      "ていたであろう負傷が",
+      "ていたであろう負傷が"
+    ],
+    "passed": true
+  },
+  "monogatari-15": {
+    "page": 276,
+    "expected": "ただと、他の土地に移",
+    "copies": [
+      "ただと、他の土地に移",
+      "ただと、他の土地に移"
+    ],
+    "passed": true
+  },
+  "monogatari-16": {
+    "page": 236,
+    "expected": "を飲み込まんばかりの",
+    "copies": [
+      "を飲み込まんばかりの",
+      "を飲み込まんばかりの"
+    ],
+    "passed": true
+  },
+  "monogatari-17": {
+    "page": 212,
+    "expected": "絞ることはないのだ。",
+    "copies": [
+      "絞ることはないのだ。",
+      "絞ることはないのだ。"
+    ],
+    "passed": true
+  },
+  "monogatari-18": {
+    "page": 247,
+    "expected": "リスクを冒してまで助",
+    "copies": [
+      "リスクを冒してまで助",
+      "リスクを冒してまで助"
+    ],
+    "passed": true
+  },
+  "monogatari-19": {
+    "page": 172,
+    "expected": "ないけれども、つまり",
+    "copies": [
+      "ないけれども、つまり",
+      "ないけれども、つまり"
+    ],
+    "passed": true
+  },
+  "monogatari-20": {
+    "page": 200,
+    "expected": "えているなんて想定外",
+    "copies": [
+      "えているなんて想定外",
+      "えているなんて想定外"
+    ],
+    "passed": true
+  },
+  "monogatari-21": {
+    "page": 192,
+    "expected": "にあたり、⼭をひとつ",
+    "copies": [
+      "にあたり、山をひとつ",
+      "にあたり、山をひとつ"
+    ],
+    "passed": true
+  },
+  "monogatari-22": {
+    "page": 178,
+    "expected": "同じです︒ただし︑選",
+    "copies": [
+      "同じです。ただし、選",
+      "同じです。ただし、選"
+    ],
+    "passed": true
+  },
+  "monogatari-23": {
+    "page": 144,
+    "expected": "そうか︑フィギュアに",
+    "copies": [
+      "そうか、フィギュアに",
+      "そうか、フィギュアに"
+    ],
+    "passed": true
+  },
+  "monogatari-24": {
+    "page": 212,
+    "expected": "ルトゥオーゾ・スーサ",
+    "copies": [
+      "ルトゥオーゾ・スーサ",
+      "ルトゥオーゾ・スーサ"
+    ],
+    "passed": true
+  },
+  "monogatari-25": {
+    "page": 180,
+    "expected": "分だった︒平和で︑穏",
+    "copies": [
+      "分だった。平和で、穏",
+      "分だった。平和で、穏"
+    ],
+    "passed": true
+  },
+  "monogatari-26": {
+    "page": 197,
+    "expected": "ちゃんは︒﹁開放され",
+    "copies": [
+      "ちゃんは。「開放され",
+      "ちゃんは。「開放され"
+    ],
+    "passed": true
+  },
+  "monogatari-27": {
+    "page": 172,
+    "expected": "るかもしれないけれど",
+    "copies": [
+      "るかもしれないけれど",
+      "るかもしれないけれど"
+    ],
+    "passed": true
+  },
+  "monogatari-28": {
+    "page": 173,
+    "expected": "くらしい︒﹁もっとも",
+    "copies": [
+      "くらしい。「もっとも",
+      "くらしい。「もっとも"
+    ],
+    "passed": true
+  },
+  "monogatari-29": {
+    "page": 165,
+    "expected": "しまうと︑何の絵か逆",
+    "copies": [
+      "しまうと、何の絵か逆",
+      "しまうと、何の絵か逆"
+    ],
+    "passed": true
+  },
+  "monogatari-30": {
+    "page": 150,
+    "expected": "し︑僕にも緊張感はあ",
+    "copies": [
+      "し、僕にも緊張感はあ",
+      "し、僕にも緊張感はあ"
+    ],
+    "passed": true
+  },
+  "monogatari-31": {
+    "page": 156,
+    "expected": "って、真相はおろか詳",
+    "copies": [
+      "って、真相はおろか詳",
+      "って、真相はおろか詳"
+    ],
+    "passed": true
+  },
+  "monogatari-32": {
+    "page": 168,
+    "expected": "けている︒打撃ありな",
+    "copies": [
+      "けている。打撃ありな",
+      "けている。打撃ありな"
+    ],
+    "passed": true
+  },
+  "monogatari-33": {
+    "page": 328,
+    "expected": "かと思ったが、そんな",
+    "copies": [
+      "かと思ったが、そんな",
+      "かと思ったが、そんな"
+    ],
+    "passed": true
+  },
+  "monogatari-34": {
+    "page": 171,
+    "expected": "ス﹄の︑バリエーショ",
+    "copies": [
+      "ス』の、バリエーショ",
+      "ス』の、バリエーショ"
+    ],
+    "passed": true
+  }
+}
